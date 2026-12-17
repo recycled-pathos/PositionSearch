@@ -1,0 +1,91 @@
+name: Scrape German Art Universities & Deploy Pages
+
+on:
+  schedule:
+    # Twice daily at 06:23 and 18:23 UTC (offset from :00 to avoid runner congestion)
+    - cron: "23 6,18 * * *"
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+    inputs:
+      no_llm:
+        description: "Disable GitHub Models LLM classification (deterministic scoring only)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: "pages-scrape-deploy"
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit & safety tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Prepare dist directory and run scraper
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL }}
+          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL || 'openai/gpt-4o-mini' }}
+          INPUT_NO_LLM: ${{ inputs.no_llm }}
+        run: |
+          rm -rf dist
+          cp -r site dist
+
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          if [ -n "$PAGES_BASE_URL" ]; then
+            SITE_URL="${PAGES_BASE_URL%/}"
+          else
+            SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO_NAME}"
+          fi
+          PREV_URL="${SITE_URL}/data/jobs.json"
+
+          LLM_FLAG="--use-llm"
+          if [ "$INPUT_NO_LLM" = "true" ]; then
+            LLM_FLAG="--no-llm"
+          fi
+
+          python -m scraper.main \
+            --config config/universities.yaml \
+            --taxonomy config/taxonomy.yaml \
+            --output-dir dist \
+            --previous-url "$PREV_URL" \
+            --site-url "$SITE_URL" \
+            "$LLM_FLAG"
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

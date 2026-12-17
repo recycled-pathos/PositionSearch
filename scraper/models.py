@@ -1,0 +1,76 @@
+"""Core data models for the job monitor pipeline."""
+
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass, field
+from typing import Any
+
+
+@dataclass
+class RawJob:
+    university_id: str
+    title: str
+    url: str
+    snippet: str = ""
+    published_hint: str = ""
+    source_kind: str = "html"  # html | rss | pdf
+
+
+@dataclass
+class ScoredJob:
+    job_id: str
+    content_hash: str
+    university_id: str
+    university_name: str
+    university_short: str
+    city: str
+    state: str
+    tier: str
+    title: str
+    url: str
+    snippet: str
+    det_score: int
+    categories: list[str] = field(default_factory=list)
+    matched_keywords: list[str] = field(default_factory=list)
+    role_type: str = "other"
+    is_student_role: bool = False
+    pay_grade: str | None = None
+    deadline: str | None = None
+    hard_excluded: bool = False
+    # Hybrid LLM classification fields
+    llm_classified: bool = False
+    llm_relevant: bool | None = None
+    llm_confidence: int | None = None
+    llm_categories: list[str] = field(default_factory=list)
+    summary_en: str = ""
+    # Final status & timestamps
+    status_tier: str = "excluded"  # matched | borderline | excluded
+    first_seen: str = ""
+    last_seen: str = ""
+
+    def to_public_dict(self) -> dict[str, Any]:
+        data = asdict(self)
+        data.pop("hard_excluded", None)
+        return data
+
+
+@dataclass
+class UniversityStatus:
+    university_id: str
+    name: str
+    short_name: str
+    city: str
+    state: str
+    tier: str
+    focus: str
+    jobs_url: str
+    resolved_url: str
+    status: str  # ok | zero_jobs | fallback_url_used | http_error | cached_fallback
+    total_postings_found: int = 0
+    matched_count: int = 0
+    borderline_count: int = 0
+    checked_at: str = ""
+    note: str = ""
+
+    def to_dict(self) -> dict[str, Any]:
+        return asdict(self)

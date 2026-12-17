@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-17T18:36:40Z",
+  "is_seed": true,
+  "institution_count": 51,
+  "summary": {
+    "matched_total": 0,
+    "matched_non_student": 0,
+    "matched_student": 0,
+    "borderline_total": 0
+  },
+  "llm": {
+    "enabled": false,
+    "mode": "offline_seed",
+    "model": "openai/gpt-4o-mini",
+    "calls_made": 0,
+    "cache_hits": 0,
+    "note": "Initial offline seed state; run GitHub Actions or scraper locally to populate live jobs."
+  },
+  "categories": [
+    {
+      "id": "new_media_art",
+      "label": "New Media Art"
+    },
+    {
+      "id": "creative_tech",
+      "label": "Creative Technologies"
+    },
+    {
+      "id": "electronics_workshops",
+      "label": "Electronics & Tech Workshops"
+    },
+    {
+      "id": "ai_in_art",
+      "label": "AI in Art & Design"
+    },
+    {
+      "id": "tech_and_design",
+      "label": "Tech & Design"
+    }
+  ],
+  "jobs": []
+}

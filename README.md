@@ -1,0 +1,86 @@
+# KunstTech Jobs DE — German Art & Media University Job Monitor
+
+A zero-backend **GitHub Pages** website powered by a twice-daily **GitHub Actions** pipeline that monitors **51 German art, design, film, media, and music-informatics universities** for positions in:
+
+- **New Media Art** (*Medienkunst, Zeitbasierte Medien, Klangkunst / Sound Art, Generative Art, Game Art*)
+- **Creative Technologies** (*Creative Coding, Physical Computing, Interaction/Interface Design, XR/VR/AR, Realtime, Music Informatics*)
+- **Electronics & Tech Workshops** (*Elektronikwerkstatt, Medienlabor, FabLab, Prototyping, Mechatronics, Robotics, Digital Fabrication, Studio Leads*)
+- **AI in Art & Design** (*Künstliche Intelligenz, Generative AI, Machine Learning, Algorithmic/Computational Art & Design*)
+- **Tech & Design** (*Art & Technology, Art & Science, Hybrid Media, Media Environments, Speculative Design*)
+
+---
+
+## Monitored Institutions (51 Total)
+
+Defined in [`config/universities.yaml`](config/universities.yaml) across five tiers:
+
+- **Public Art Universities (26)**: All 25 members of the *Kunsthochschulenkonferenz (KHK)* plus *Folkwang Universität der Künste* (UdK Berlin, khb Berlin, HBK Braunschweig, HfK Bremen, HfBK Dresden, Kunstakademie Düsseldorf, Folkwang, Städelschule, Burg Halle, HFBK Hamburg, ABK Karlsruhe, HfG Karlsruhe, KhKassel, Muthesius Kiel, KHM Köln, HGB Leipzig, KhMainz, AdBK München, HFF München, Kunstakademie Münster, AdBK Nürnberg, HfG Offenbach, Filmuniversität Babelsberg, HBKsaar, ABK Stuttgart, Bauhaus-Universität Weimar).
+- **Specialized Public Film & Design Universities (5)**: HfG Schwäbisch Gmünd, Filmakademie Baden-Württemberg (incl. Animationsinstitut), DFFB Berlin, ifs Köln, HdM Stuttgart.
+- **State-Recognized Art Academies (4)**: Merz Akademie Stuttgart, Alanus Hochschule, HBK Essen, HKS Ottersberg.
+- **Major FH Design, Interaction, Media & Game Faculties (13)**: TH Köln (KISD & Cologne Game Lab), HAW Hamburg (Finkenau), FH Potsdam, Hochschule Darmstadt, HTW Berlin (DE:HIVE), Hochschule Düsseldorf (PBSA & ISD), FH Münster (MSD), Hochschule Hannover, TH Augsburg, TH Nürnberg, HFU Furtwangen, Hochschule Mainz, HAWK Hildesheim.
+- **Music University Sound-Art & Music-Informatics Institutes (3)**: HfM Karlsruhe (IMWI), Robert Schumann Hochschule Düsseldorf (IMM), HfMT Hamburg (ligeti zentrum / Multimedia Composition).
+
+---
+
+## Hybrid Classification (Deterministic + Native GitHub Models)
+
+1. **Stage 1 — Bilingual Deterministic Scorer (`scraper/scorer.py`)**:
+   - Evaluates German & English keywords across titles, page snippets, and official job PDFs (`pypdf` / `pdftotext`).
+   - Enforces a multi-faculty context guard (`context_required: true`) so large FHs only match art/design/media/game/sound roles rather than unrelated mechanical/civil engineering or business roles.
+   - Extracts application deadlines (`Bewerbungsfrist`), pay grades (`W2`, `W3`, `TV-L E13`), and role levels—tagging student roles (`SHK`/`WHK`/`Tutor*in`) so they stay hidden by default behind an opt-in UI checkbox.
+2. **Stage 2 — Native GitHub Models (`scraper/llm_classifier.py`)**:
+   - Uses GitHub Actions' built-in `GITHUB_TOKEN` with `permissions: models: read` (`https://models.github.ai/inference/chat/completions`, default `openai/gpt-4o-mini`)—no external API keys required.
+   - Caches prior classifications by `(job_id, content_hash)` from the live deployed `jobs.json` so only newly discovered postings consume quota (capped at 25 new calls/run).
+   - Hardened against prompt injection (delimited `<UNTRUSTED_JOB_POSTING>`, strict JSON schema validation, HTML stripping) and falls back automatically to Stage 1 on rate limits (`429`) or missing permissions.
+
+---
+
+## Link Safety & Crawl Hygiene
+
+Implemented in [`scraper/safety.py`](scraper/safety.py) and [`scraper/fetch.py`](scraper/fetch.py):
+
+- **Strict Domain Allowlist**: Each institution lists explicit official `allowed_domains`. Every initial URL, discovered link, PDF link, and HTTP redirect hop (`Location`) is verified before fetching.
+- **Bounded Depth (`depth <= 1`)**: Fetches only official job-board URLs (plus at most one same-domain fallback discovery from the homepage if a URL returns 404) and direct job detail pages/PDFs on allowlisted hosts.
+- **Polite & Bounded**: Enforces `https://`-only URLs, `robots.txt` rules, per-host request throttling (`1.2s`), 15s timeouts, MIME-type allowlisting, and hard size limits (5 MB HTML / 10 MB PDF).
+- **XSS-Safe Frontend**: All scraped fields are rendered via DOM `textContent` and `https://`-validated links (`rel="noopener noreferrer"`).
+
+---
+
+## Deploying to GitHub Pages (3 Steps)
+
+1. **Push this repository to GitHub**:
+   ```bash
+   git add .
+   git commit -m "Initial German art university tech job monitor"
+   git remote add origin https://github.com/<your-username>/<your-repo>.git
+   git push -u origin main
+   ```
+2. **Enable GitHub Pages via GitHub Actions**:
+   - Open your repository on GitHub → **Settings → Pages**.
+   - Under **Build and deployment → Source**, select **GitHub Actions**.
+3. **Trigger the first scrape**:
+   - Open the **Actions** tab → **Scrape German Art Universities & Deploy Pages** → **Run workflow**.
+   - Thereafter, GitHub Actions runs automatically twice daily at `06:23` and `18:23` UTC and deploys fresh `data/jobs.json`, `data/status.json`, and `feed.xml` without committing bot noise to `main`.
+
+> **Optional Repository Variables (`Settings → Secrets and variables → Actions → Variables`)**:
+> - `GITHUB_MODELS_MODEL`: Override the GitHub Models model ID (default: `openai/gpt-4o-mini`).
+> - `PAGES_BASE_URL`: Set if using a custom domain (e.g., `https://jobs.example.org`).
+
+---
+
+## Running Locally
+
+```bash
+# Run unit & safety tests (offline, uses Python stdlib unittest)
+python3 -m unittest discover -s tests -v
+
+# Run a live scrape (deterministic mode, no token required)
+python3 -m scraper.main --output-dir site --no-llm
+
+# Or test hybrid GitHub Models locally (requires a GitHub PAT with models:read)
+GITHUB_TOKEN=ghp_... python3 -m scraper.main --output-dir site --use-llm --limit-unis 5
+
+# Preview the website locally
+python3 -m http.server -d site 8000
+# Open http://localhost:8000
+```

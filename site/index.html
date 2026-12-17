@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KunstTech Jobs DE — German Art &amp; Media University Positions</title>
+  <meta name="description" content="Automated monitor of 51 German art, design, film, and media universities for jobs in New Media Art, Creative Technologies, Electronics Workshops, AI in Art, and Tech & Design.">
+  <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs DE Atom Feed" href="./feed.xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <span class="shape-circle"></span>
+          <span class="shape-square"></span>
+          <span class="shape-bar"></span>
+        </div>
+        <div>
+          <h1>KunstTech Jobs <span class="country-tag">DE</span></h1>
+          <p class="subtitle">New Media Art, Creative Technologies, Electronics Workshops, AI &amp; Tech/Design across German Art Universities</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <a class="btn btn-outline" href="./feed.xml" title="Subscribe via Atom/RSS">
+          RSS / Atom Feed
+        </a>
+        <button id="theme-toggle" class="btn btn-outline" type="button" aria-label="Toggle color theme">
+          Theme
+        </button>
+      </div>
+    </div>
+
+    <div class="container stats-strip" aria-live="polite">
+      <div class="stat-item">
+        <span class="stat-value" id="stat-matched">—</span>
+        <span class="stat-label">Active Matches</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value stat-accent" id="stat-new">—</span>
+        <span class="stat-label">New (48h)</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value" id="stat-unis">—</span>
+        <span class="stat-label">Institutions Monitored</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value stat-small" id="stat-updated">—</span>
+        <span class="stat-label">Last Checked</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-value stat-small" id="stat-classifier">—</span>
+        <span class="stat-label">Classifier Mode</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <nav class="tab-bar" role="tablist" aria-label="Primary Views">
+      <button id="tab-btn-positions" class="tab-btn is-active" type="button" role="tab" aria-selected="true" aria-controls="panel-positions">
+        Open Positions <span id="tab-count-positions" class="pill-count">0</span>
+      </button>
+      <button id="tab-btn-universities" class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-universities">
+        Universities &amp; Source Health <span id="tab-count-universities" class="pill-count">51</span>
+      </button>
+    </nav>
+
+    <!-- POSITIONS PANEL -->
+    <section id="panel-positions" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-positions">
+      <div class="filter-panel">
+        <div class="search-row">
+          <label class="sr-only" for="search-input">Search positions</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search titles, keywords, universities, cities (e.g. Medienkunst, Elektronikwerkstatt, AI, Berlin)..."
+            autocomplete="off"
+          >
+          <button id="reset-filters" class="btn btn-subtle" type="button">Reset</button>
+        </div>
+
+        <div id="category-pills" class="category-pills" role="group" aria-label="Filter by topic category">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="select-grid">
+          <label class="control-group">
+            <span>Role Level</span>
+            <select id="filter-role">
+              <option value="all">All Roles</option>
+              <option value="professorship">Professorships (W1–W3 / Gast)</option>
+              <option value="academic_artistic_staff">Artistic &amp; Academic Staff</option>
+              <option value="workshop_lab">Workshop &amp; Lab Tech</option>
+              <option value="lecturer">Lecturers (Lehrauftrag / LfbA)</option>
+              <option value="student_assistant">Student / Tutor (SHK / WHK)</option>
+              <option value="other">Other Roles</option>
+            </select>
+          </label>
+
+          <label class="control-group">
+            <span>Institution Tier</span>
+            <select id="filter-tier">
+              <option value="all">All Institutions</option>
+              <option value="public_art_uni">Public Art Universities (26)</option>
+              <option value="film_design_uni">Film &amp; Design Universities (5)</option>
+              <option value="private_art_uni">State-Recognized Art Academies (4)</option>
+              <option value="fh_design_media">FH Design &amp; Media Faculties (13)</option>
+              <option value="music_sound_uni">Music &amp; Sound Art Institutes (3)</option>
+            </select>
+          </label>
+
+          <label class="control-group">
+            <span>State (Bundesland)</span>
+            <select id="filter-state">
+              <option value="all">All States</option>
+            </select>
+          </label>
+
+          <label class="control-group">
+            <span>Sort By</span>
+            <select id="sort-select">
+              <option value="relevance">Relevance &amp; Newest</option>
+              <option value="newest">Newest Discovered</option>
+              <option value="deadline">Deadline (Soonest)</option>
+              <option value="university">Institution (A–Z)</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="toggle-row">
+          <label class="checkbox-label">
+            <input id="toggle-students" type="checkbox">
+            <span>Show Student / Tutor positions (SHK / WHK)</span>
+          </label>
+          <label class="checkbox-label">
+            <input id="toggle-borderline" type="checkbox">
+            <span>Include broader design &amp; workshop roles</span>
+          </label>
+          <label class="checkbox-label">
+            <input id="toggle-hide-expired" type="checkbox" checked>
+            <span>Hide expired deadlines</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="seed-banner" class="notice-banner is-hidden" role="status"></div>
+      <div id="results-meta" class="results-meta"></div>
+      <div id="jobs-list" class="jobs-grid"></div>
+      <div id="empty-state" class="empty-state is-hidden">
+        <h3>No matching positions right now</h3>
+        <p id="empty-state-message">Try clearing a filter or enabling broader design &amp; workshop roles.</p>
+      </div>
+    </section>
+
+    <!-- UNIVERSITIES & HEALTH PANEL -->
+    <section id="panel-universities" class="tab-panel is-hidden" role="tabpanel" aria-labelledby="tab-btn-universities">
+      <div class="filter-panel uni-controls">
+        <div class="search-row">
+          <label class="sr-only" for="uni-search-input">Filter universities</label>
+          <input
+            id="uni-search-input"
+            type="search"
+            placeholder="Filter universities by name, city, state, or focus area..."
+            autocomplete="off"
+          >
+          <select id="uni-tier-filter" aria-label="Filter universities by tier">
+            <option value="all">All Tiers</option>
+            <option value="public_art_uni">Public Art Universities</option>
+            <option value="film_design_uni">Film &amp; Design Universities</option>
+            <option value="private_art_uni">State-Recognized Art Academies</option>
+            <option value="fh_design_media">FH Design &amp; Media Faculties</option>
+            <option value="music_sound_uni">Music &amp; Sound Art Institutes</option>
+          </select>
+        </div>
+        <div id="health-summary" class="health-summary"></div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="uni-table">
+          <thead>
+            <tr>
+              <th>Institution</th>
+              <th>Location</th>
+              <th>Focus Areas</th>
+              <th>Status</th>
+              <th class="num-col">Scanned</th>
+              <th class="num-col">Matched</th>
+              <th>Official Board</th>
+            </tr>
+          </thead>
+          <tbody id="uni-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Updated twice daily via GitHub Actions. Links strictly point to verified official German university domains.
+      </p>
+      <p>
+        Data: <a href="./data/jobs.json">jobs.json</a> · <a href="./data/status.json">status.json</a> · <a href="./feed.xml">feed.xml</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,642 @@
+# Curated Catalog of 51 German Art, Design, Film, Media & Sound-Art Institutions
+# Every institution specifies an explicit `allowed_domains` allowlist enforced by scraper/safety.py.
+
+universities:
+  # =========================================================================
+  # Tier 1: Public Art Universities (25 KHK Members + Folkwang = 26)
+  # =========================================================================
+  - id: udk-berlin
+    name: "Universität der Künste Berlin"
+    short_name: "UdK Berlin"
+    city: "Berlin"
+    state: "Berlin"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Design, New Media, Generative Art, Sound"
+    homepage: "https://www.udk-berlin.de/"
+    jobs_url: "https://www.udk-berlin.de/universitaet/stellenausschreibungen/"
+    allowed_domains: ["udk-berlin.de", "stellenticket.de"]
+
+  - id: kh-berlin
+    name: "Weißensee Kunsthochschule Berlin"
+    short_name: "khb Berlin"
+    city: "Berlin"
+    state: "Berlin"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Product/Textile Design, Digital Labs"
+    homepage: "https://www.kh-berlin.de/"
+    jobs_url: "https://www.kh-berlin.de/service/careers"
+    fallback_urls:
+      - "https://www.kh-berlin.de/hochschule/stellenangebote"
+    allowed_domains: ["kh-berlin.de"]
+
+  - id: hbk-braunschweig
+    name: "Hochschule für Bildende Künste Braunschweig"
+    short_name: "HBK Braunschweig"
+    city: "Braunschweig"
+    state: "Niedersachsen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Digital Media, Sound, Transformation Design"
+    homepage: "https://www.hbk-bs.de/"
+    jobs_url: "https://www.hbk-bs.de/hochschule/organisation/verwaltung/dezernat-1-personal-und-finanzen/stellenausschreibungen"
+    allowed_domains: ["hbk-bs.de"]
+
+  - id: hfk-bremen
+    name: "Hochschule für Künste Bremen"
+    short_name: "HfK Bremen"
+    city: "Bremen"
+    state: "Bremen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Digital Media, Integrated Design, Fine Arts, Sound Lab"
+    homepage: "https://www.hfk-bremen.de/"
+    jobs_url: "https://www.hfk-bremen.de/de/stellenausschreibungen"
+    allowed_domains: ["hfk-bremen.de"]
+
+  - id: hfbk-dresden
+    name: "Hochschule für Bildende Künste Dresden"
+    short_name: "HfBK Dresden"
+    city: "Dresden"
+    state: "Sachsen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Media & Stage Technology, Workshops"
+    homepage: "https://www.hfbk-dresden.de/"
+    jobs_url: "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/"
+    allowed_domains: ["hfbk-dresden.de", "b-ite.com"]
+
+  - id: kunstakademie-duesseldorf
+    name: "Kunstakademie Düsseldorf"
+    short_name: "KA Düsseldorf"
+    city: "Düsseldorf"
+    state: "Nordrhein-Westfalen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Photography, Video, Workshops"
+    homepage: "https://www.kunstakademie-duesseldorf.de/"
+    jobs_url: "https://www.kunstakademie-duesseldorf.de/stellenanzeigen/"
+    allowed_domains: ["kunstakademie-duesseldorf.de"]
+
+  - id: folkwang-essen
+    name: "Folkwang Universität der Künste"
+    short_name: "Folkwang"
+    city: "Essen"
+    state: "Nordrhein-Westfalen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Industrial/Communication Design, Media, Electronic Music (ICEM)"
+    homepage: "https://www.folkwang-uni.de/"
+    jobs_url: "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/"
+    allowed_domains: ["folkwang-uni.de"]
+
+  - id: staedelschule-frankfurt
+    name: "Staatliche Hochschule für Bildende Künste – Städelschule"
+    short_name: "Städelschule"
+    city: "Frankfurt am Main"
+    state: "Hessen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Film, Architecture & Digital Practices"
+    homepage: "https://www.staedelschule.de/"
+    jobs_url: "https://www.staedelschule.de/de/aktuelles/stellenangebote"
+    allowed_domains: ["staedelschule.de"]
+
+  - id: burg-halle
+    name: "Burg Giebichenstein Kunsthochschule Halle"
+    short_name: "Burg Halle"
+    city: "Halle (Saale)"
+    state: "Sachsen-Anhalt"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Multimedia/VR, Game Design, Industrial Design, Digital Labs"
+    homepage: "https://www.burg-halle.de/"
+    jobs_url: "https://www.burg-halle.de/hochschule/aktuelles/stellenausschreibungen/"
+    allowed_domains: ["burg-halle.de"]
+
+  - id: hfbk-hamburg
+    name: "Hochschule für bildende Künste Hamburg"
+    short_name: "HFBK Hamburg"
+    city: "Hamburg"
+    state: "Hamburg"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Time-Based Media, Design, Film, Electronic & Digital Workshops"
+    homepage: "https://hfbk-hamburg.de/"
+    jobs_url: "https://hfbk-hamburg.de/de/hochschule/stellen/"
+    allowed_domains: ["hfbk-hamburg.de"]
+
+  - id: abk-karlsruhe
+    name: "Staatliche Akademie der Bildenden Künste Karlsruhe"
+    short_name: "ABK Karlsruhe"
+    city: "Karlsruhe"
+    state: "Baden-Württemberg"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Media Workshops"
+    homepage: "https://www.kunstakademie-karlsruhe.de/"
+    jobs_url: "https://www.kunstakademie-karlsruhe.de/informieren/stellenangebote/"
+    fallback_urls:
+      - "https://www.kunstakademie-karlsruhe.de/en/information/vacancies"
+    allowed_domains: ["kunstakademie-karlsruhe.de"]
+
+  - id: hfg-karlsruhe
+    name: "Staatliche Hochschule für Gestaltung Karlsruhe"
+    short_name: "HfG Karlsruhe"
+    city: "Karlsruhe"
+    state: "Baden-Württemberg"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Art, Product/Comm Design, AI/Biomedia/Electronics Labs"
+    homepage: "https://hfg-karlsruhe.de/"
+    jobs_url: "https://hfg-karlsruhe.de/hochschule/offene-stellen/"
+    allowed_domains: ["hfg-karlsruhe.de"]
+
+  - id: kh-kassel
+    name: "Kunsthochschule Kassel"
+    short_name: "KhKassel"
+    city: "Kassel"
+    state: "Hessen"
+    tier: "public_art_uni"
+    context_required: true
+    focus: "Visual Arts, New Media, Games, Visual Communication"
+    homepage: "https://kunsthochschulekassel.de/"
+    jobs_url: "https://kunsthochschulekassel.de/hochschule/stellenangebote.html"
+    fallback_urls:
+      - "https://kunsthochschulekassel.de/"
+    allowed_domains: ["kunsthochschulekassel.de", "uni-kassel.de"]
+
+  - id: muthesius-kiel
+    name: "Muthesius Kunsthochschule"
+    short_name: "Muthesius Kiel"
+    city: "Kiel"
+    state: "Schleswig-Holstein"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Design, Interactive Systems, Spatial Strategies, Fine Arts"
+    homepage: "https://muthesius-kunsthochschule.de/"
+    jobs_url: "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/"
+    allowed_domains: ["muthesius-kunsthochschule.de"]
+
+  - id: khm-koeln
+    name: "Kunsthochschule für Medien Köln"
+    short_name: "KHM Köln"
+    city: "Köln"
+    state: "Nordrhein-Westfalen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Arts, Creative Coding, Sound/Electronics/AI Labs"
+    homepage: "https://www.khm.de/"
+    jobs_url: "https://www.khm.de/hochschule/jobs/"
+    allowed_domains: ["khm.de"]
+
+  - id: hgb-leipzig
+    name: "Hochschule für Grafik und Buchkunst Leipzig"
+    short_name: "HGB Leipzig"
+    city: "Leipzig"
+    state: "Sachsen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Art (Medienkunst), Expanded Cinema, Photography"
+    homepage: "https://www.hgb-leipzig.de/"
+    jobs_url: "https://www.hgb-leipzig.de/hochschule/stellen"
+    allowed_domains: ["hgb-leipzig.de"]
+
+  - id: kh-mainz
+    name: "Kunsthochschule Mainz"
+    short_name: "KhMainz"
+    city: "Mainz"
+    state: "Rheinland-Pfalz"
+    tier: "public_art_uni"
+    context_required: true
+    focus: "Time-Based Media, Fine Arts, Media Workshops"
+    homepage: "https://www.kunsthochschule-mainz.de/"
+    jobs_url: "https://www.kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/"
+    allowed_domains: ["kunsthochschule-mainz.de", "uni-mainz.de"]
+
+  - id: adbk-muenchen
+    name: "Akademie der Bildenden Künste München"
+    short_name: "AdBK München"
+    city: "München"
+    state: "Bayern"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Media Workshops, Digital Practices"
+    homepage: "https://www.adbk.de/"
+    jobs_url: "https://www.adbk.de/de/aktuell/stellenangebote.html"
+    allowed_domains: ["adbk.de"]
+
+  - id: hff-muenchen
+    name: "Hochschule für Fernsehen und Film München"
+    short_name: "HFF München"
+    city: "München"
+    state: "Bayern"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Film, Creative Tech, VFX/XR, Production Technology"
+    homepage: "https://www.hff-muc.de/"
+    jobs_url: "https://www.hff-muc.de/de_DE/jobs"
+    allowed_domains: ["hff-muc.de"]
+
+  - id: kunstakademie-muenster
+    name: "Kunstakademie Münster"
+    short_name: "KA Münster"
+    city: "Münster"
+    state: "Nordrhein-Westfalen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Film/Video & Digital Media Workshops"
+    homepage: "https://www.kunstakademie-muenster.de/"
+    jobs_url: "https://www.kunstakademie-muenster.de/stellenausschreibungen"
+    allowed_domains: ["kunstakademie-muenster.de"]
+
+  - id: adbk-nuernberg
+    name: "Akademie der Bildenden Künste Nürnberg"
+    short_name: "AdBK Nürnberg"
+    city: "Nürnberg"
+    state: "Bayern"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Interaction/Graphic Design, Digital Workshops"
+    homepage: "https://adbk-nuernberg.de/"
+    jobs_url: "https://adbk-nuernberg.de/stellenanzeigen/"
+    allowed_domains: ["adbk-nuernberg.de"]
+
+  - id: hfg-offenbach
+    name: "Hochschule für Gestaltung Offenbach am Main"
+    short_name: "HfG Offenbach"
+    city: "Offenbach am Main"
+    state: "Hessen"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Electronic Media, Interactive Design, Digital Labs"
+    homepage: "https://www.hfg-offenbach.de/"
+    jobs_url: "https://www.hfg-offenbach.de/de/pages/stellenausschreibungen"
+    fallback_urls:
+      - "https://www.hfg-offenbach.de/"
+    allowed_domains: ["hfg-offenbach.de"]
+
+  - id: filmuniversitaet-babelsberg
+    name: "Filmuniversität Babelsberg KONRAD WOLF"
+    short_name: "Filmuni Babelsberg"
+    city: "Potsdam"
+    state: "Brandenburg"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Creative Technologies (M.A.), Sound, Digital Production"
+    homepage: "https://www.filmuniversitaet.de/"
+    jobs_url: "https://www.filmuniversitaet.de/aktuelles/stellenausschreibungen"
+    allowed_domains: ["filmuniversitaet.de"]
+
+  - id: hbksaar
+    name: "Hochschule der Bildenden Künste Saar"
+    short_name: "HBKsaar"
+    city: "Saarbrücken"
+    state: "Saarland"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Art & Design, Physical Computing, Prototyping Labs"
+    homepage: "https://www.hbksaar.de/"
+    jobs_url: "https://www.hbksaar.de/hochschule/stellenausschreibungen"
+    fallback_urls:
+      - "https://www.hbksaar.de/"
+    allowed_domains: ["hbksaar.de"]
+
+  - id: abk-stuttgart
+    name: "Staatliche Akademie der Bildenden Künste Stuttgart"
+    short_name: "ABK Stuttgart"
+    city: "Stuttgart"
+    state: "Baden-Württemberg"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Industrial/Comm Design, Digital & Electronics Labs"
+    homepage: "https://www.abk-stuttgart.de/"
+    jobs_url: "https://www.abk-stuttgart.de/stellen.html"
+    allowed_domains: ["abk-stuttgart.de"]
+
+  - id: bauhaus-weimar
+    name: "Bauhaus-Universität Weimar"
+    short_name: "Bauhaus Weimar"
+    city: "Weimar"
+    state: "Thüringen"
+    tier: "public_art_uni"
+    context_required: true
+    focus: "Media Art & Design, Interface Design, Media Environments"
+    homepage: "https://www.uni-weimar.de/"
+    jobs_url: "https://www.uni-weimar.de/de/universitaet/aktuell/stellenausschreibungen/"
+    allowed_domains: ["uni-weimar.de"]
+
+  # =========================================================================
+  # Tier 2: Specialized Public Design, Media & Film Universities (5)
+  # =========================================================================
+  - id: hfg-gmuend
+    name: "Hochschule für Gestaltung Schwäbisch Gmünd"
+    short_name: "HfG Gmünd"
+    city: "Schwäbisch Gmünd"
+    state: "Baden-Württemberg"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Interaction Design, Physical Computing, Prototyping Labs"
+    homepage: "https://www.hfg-gmuend.de/"
+    jobs_url: "https://www.hfg-gmuend.de/stellenangebote.html"
+    allowed_domains: ["hfg-gmuend.de"]
+
+  - id: filmakademie-bw
+    name: "Filmakademie Baden-Württemberg & Animationsinstitut"
+    short_name: "Filmakademie BW"
+    city: "Ludwigsburg"
+    state: "Baden-Württemberg"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Technical Directing, Interactive Media, XR, Real-Time & AI"
+    homepage: "https://www.filmakademie.de/"
+    jobs_url: "https://www.filmakademie.de/de/aktuelles/ausschreibungen-jobs/"
+    allowed_domains: ["filmakademie.de", "animationsinstitut.de"]
+
+  - id: dffb-berlin
+    name: "Deutsche Film- und Fernsehakademie Berlin"
+    short_name: "DFFB Berlin"
+    city: "Berlin"
+    state: "Berlin"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Film & Digital Media Production Technology"
+    homepage: "https://www.dffb.de/"
+    jobs_url: "https://www.dffb.de/jobs/"
+    allowed_domains: ["dffb.de"]
+
+  - id: ifs-koeln
+    name: "ifs Internationale Filmschule Köln"
+    short_name: "ifs Köln"
+    city: "Köln"
+    state: "Nordrhein-Westfalen"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Digital Narratives, VFX, Creative Technologies"
+    homepage: "https://www.filmschule.de/"
+    jobs_url: "https://www.filmschule.de/de/aktuelles/jobs-praktika"
+    allowed_domains: ["filmschule.de"]
+
+  - id: hdm-stuttgart
+    name: "Hochschule der Medien Stuttgart"
+    short_name: "HdM Stuttgart"
+    city: "Stuttgart"
+    state: "Baden-Württemberg"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Audiovisual Media, Media Informatics, XR & Game Labs"
+    homepage: "https://www.hdm-stuttgart.de/"
+    jobs_url: "https://www.hdm-stuttgart.de/hochschule/stellenangebote"
+    allowed_domains: ["hdm-stuttgart.de"]
+
+  # =========================================================================
+  # Tier 3: State-Recognized Non-Profit / Private Art & Design Academies (4)
+  # =========================================================================
+  - id: merz-akademie
+    name: "Merz Akademie – Hochschule für Gestaltung, Kunst und Medien"
+    short_name: "Merz Akademie"
+    city: "Stuttgart"
+    state: "Baden-Württemberg"
+    tier: "private_art_uni"
+    context_required: false
+    focus: "New Media, Crossmedia, Creative Coding & VR"
+    homepage: "https://www.merz-akademie.de/"
+    jobs_url: "https://www.merz-akademie.de/chancen/"
+    allowed_domains: ["merz-akademie.de"]
+
+  - id: alanus-hochschule
+    name: "Alanus Hochschule für Kunst und Gesellschaft"
+    short_name: "Alanus"
+    city: "Alfter"
+    state: "Nordrhein-Westfalen"
+    tier: "private_art_uni"
+    context_required: false
+    focus: "Fine Arts, Architecture, Media"
+    homepage: "https://www.alanus.edu/"
+    jobs_url: "https://www.alanus.edu/de/hochschule/karriere-stellenangebote"
+    allowed_domains: ["alanus.edu"]
+
+  - id: hbk-essen
+    name: "Hochschule der bildenden Künste Essen"
+    short_name: "HBK Essen"
+    city: "Essen"
+    state: "Nordrhein-Westfalen"
+    tier: "private_art_uni"
+    context_required: false
+    focus: "Digital Media, Game Art, Photography, Sculpture"
+    homepage: "https://www.hbk-essen.de/"
+    jobs_url: "https://www.hbk-essen.de/hochschule/stellenausschreibungen/"
+    allowed_domains: ["hbk-essen.de"]
+
+  - id: hks-ottersberg
+    name: "Hochschule für Künste im Sozialen, Ottersberg"
+    short_name: "HKS Ottersberg"
+    city: "Ottersberg"
+    state: "Niedersachsen"
+    tier: "private_art_uni"
+    context_required: false
+    focus: "Art & Media Workshops"
+    homepage: "https://www.hks-ottersberg.de/"
+    jobs_url: "https://www.hks-ottersberg.de/hochschule/stellenangebote/"
+    allowed_domains: ["hks-ottersberg.de"]
+
+  # =========================================================================
+  # Tier 4A: Major FH Design, Interaction, Media & Game Faculties (13)
+  # =========================================================================
+  - id: th-koeln-kisd
+    name: "TH Köln – KISD & Cologne Game Lab"
+    short_name: "TH Köln / KISD"
+    city: "Köln"
+    state: "Nordrhein-Westfalen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Integrated Design (KISD), Game Design & Game Art (CGL)"
+    homepage: "https://www.th-koeln.de/"
+    jobs_url: "https://www.th-koeln.de/hochschule/stellenangebote_8155.php"
+    allowed_domains: ["th-koeln.de", "kisd.de", "colognegamelab.de"]
+
+  - id: haw-hamburg
+    name: "HAW Hamburg – Fakultät Design, Medien und Information"
+    short_name: "HAW Hamburg"
+    city: "Hamburg"
+    state: "Hamburg"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Art & Media Campus Finkenau, Interaction Design, Media Systems"
+    homepage: "https://www.haw-hamburg.de/"
+    jobs_url: "https://www.haw-hamburg.de/hochschule/stellenangebote/"
+    allowed_domains: ["haw-hamburg.de"]
+
+  - id: fh-potsdam
+    name: "Fachhochschule Potsdam – Fachbereich Design"
+    short_name: "FH Potsdam"
+    city: "Potsdam"
+    state: "Brandenburg"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Interface Design, Interaction Design Lab, Urban Complexity Lab"
+    homepage: "https://www.fh-potsdam.de/"
+    jobs_url: "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote"
+    allowed_domains: ["fh-potsdam.de"]
+
+  - id: hs-darmstadt
+    name: "Hochschule Darmstadt – Gestaltung & Media"
+    short_name: "h_da Darmstadt"
+    city: "Darmstadt"
+    state: "Hessen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Expanded Realities, Animation & Game, Sound & Music Production, Design"
+    homepage: "https://www.h-da.de/"
+    jobs_url: "https://www.h-da.de/hochschule/aktuelles-stellen-termine/stellenangebote"
+    allowed_domains: ["h-da.de"]
+
+  - id: htw-berlin
+    name: "HTW Berlin – Gestaltung und Kultur / DE:HIVE"
+    short_name: "HTW Berlin"
+    city: "Berlin"
+    state: "Berlin"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Game Design (DE:HIVE), Industrial & Communication Design"
+    homepage: "https://www.htw-berlin.de/"
+    jobs_url: "https://www.htw-berlin.de/karriere/stellenangebote/"
+    allowed_domains: ["htw-berlin.de"]
+
+  - id: hs-duesseldorf-pbsa
+    name: "Hochschule Düsseldorf – Peter Behrens School of Arts & ISD"
+    short_name: "HSD / PBSA"
+    city: "Düsseldorf"
+    state: "Nordrhein-Westfalen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Media & Interaction Design, Sound & Vibration, Exhibition Design"
+    homepage: "https://www.hs-duesseldorf.de/"
+    jobs_url: "https://jobs.hs-duesseldorf.de/"
+    allowed_domains: ["hs-duesseldorf.de"]
+
+  - id: fh-muenster-msd
+    name: "FH Münster – Münster School of Design"
+    short_name: "FH Münster / MSD"
+    city: "Münster"
+    state: "Nordrhein-Westfalen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Communication, Media & Product Design"
+    homepage: "https://www.fh-muenster.de/"
+    jobs_url: "https://www.fh-muenster.de/hochschule/aktuelles/stellenangebote.php"
+    allowed_domains: ["fh-muenster.de"]
+
+  - id: hs-hannover
+    name: "Hochschule Hannover – Fakultät Medien, Information und Design"
+    short_name: "HsH Hannover"
+    city: "Hannover"
+    state: "Niedersachsen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Media Design, Visual Journalism, Experimental Design"
+    homepage: "https://www.hs-hannover.de/"
+    jobs_url: "https://karriere.hs-hannover.de/"
+    allowed_domains: ["hs-hannover.de"]
+
+  - id: tha-augsburg
+    name: "Technische Hochschule Augsburg – Fakultät für Gestaltung"
+    short_name: "TH Augsburg"
+    city: "Augsburg"
+    state: "Bayern"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Interactive Media, Communication Design"
+    homepage: "https://www.tha.de/"
+    jobs_url: "https://karriere.tha.de/"
+    allowed_domains: ["tha.de"]
+
+  - id: th-nuernberg
+    name: "TH Nürnberg Georg Simon Ohm – Fakultät Design"
+    short_name: "TH Nürnberg"
+    city: "Nürnberg"
+    state: "Bayern"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "CGI, Interaction, Film & Animation, Graphic Design"
+    homepage: "https://www.th-nuernberg.de/"
+    jobs_url: "https://www.th-nuernberg.de/hochschule/aktuelles-und-service/stellenangebote/"
+    allowed_domains: ["th-nuernberg.de"]
+
+  - id: hfu-furtwangen
+    name: "Hochschule Furtwangen – Fakultät Digitale Medien"
+    short_name: "HFU Furtwangen"
+    city: "Furtwangen"
+    state: "Baden-Württemberg"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Digital Media, MusicDesign, Games & Immersive Media"
+    homepage: "https://www.hs-furtwangen.de/"
+    jobs_url: "https://www.hs-furtwangen.de/universitaet/hochschule/stellenangebote/"
+    fallback_urls:
+      - "https://www.hs-furtwangen.de/"
+    allowed_domains: ["hs-furtwangen.de"]
+
+  - id: hs-mainz
+    name: "Hochschule Mainz – Fachbereich Gestaltung"
+    short_name: "HS Mainz"
+    city: "Mainz"
+    state: "Rheinland-Pfalz"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Time-Based Media, Media Design, Communication Design"
+    homepage: "https://www.hs-mainz.de/"
+    jobs_url: "https://www.hs-mainz.de/hochschule/profil/stellenangebote/"
+    allowed_domains: ["hs-mainz.de"]
+
+  - id: hawk-hildesheim
+    name: "HAWK Hildesheim/Holzminden/Göttingen – Fakultät Gestaltung"
+    short_name: "HAWK Hildesheim"
+    city: "Hildesheim"
+    state: "Niedersachsen"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Digital Environments, Lighting Design, Interaction & Product Design"
+    homepage: "https://www.hawk.de/"
+    jobs_url: "https://www.hawk.de/de/hochschule/stellenangebote"
+    allowed_domains: ["hawk.de"]
+
+  # =========================================================================
+  # Tier 4B: Music Universities with Sound Art & Music Informatics Labs (3)
+  # =========================================================================
+  - id: hfm-karlsruhe
+    name: "Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)"
+    short_name: "HfM Karlsruhe"
+    city: "Karlsruhe"
+    state: "Baden-Württemberg"
+    tier: "music_sound_uni"
+    context_required: false
+    focus: "Music Informatics, Electroacoustic Composition, Sound Art"
+    homepage: "https://www.hfm-karlsruhe.de/"
+    jobs_url: "https://www.hfm-karlsruhe.de/hochschule/stellenangebote"
+    allowed_domains: ["hfm-karlsruhe.de"]
+
+  - id: rsh-duesseldorf
+    name: "Robert Schumann Hochschule Düsseldorf – Institut für Musik und Medien (IMM)"
+    short_name: "RSH Düsseldorf"
+    city: "Düsseldorf"
+    state: "Nordrhein-Westfalen"
+    tier: "music_sound_uni"
+    context_required: false
+    focus: "Music & Media, Sound Engineering, Audiovisual Composition"
+    homepage: "https://www.rsh-duesseldorf.de/"
+    jobs_url: "https://www.rsh-duesseldorf.de/hochschule/stellenangebote/"
+    allowed_domains: ["rsh-duesseldorf.de"]
+
+  - id: hfmt-hamburg
+    name: "Hochschule für Musik und Theater Hamburg – Multimedia Composition / ligeti zentrum"
+    short_name: "HfMT Hamburg"
+    city: "Hamburg"
+    state: "Hamburg"
+    tier: "music_sound_uni"
+    context_required: false
+    focus: "Multimedia Composition, Music & Tech Labs (ligeti zentrum)"
+    homepage: "https://www.hfmt-hamburg.de/"
+    jobs_url: "https://www.hfmt-hamburg.de/hochschule/stellen/"
+    allowed_domains: ["hfmt-hamburg.de"]
