@@ -493,6 +493,7 @@ function renderStatusBadge(status) {
     zero_jobs: ["0 Open Roles", "status-muted"],
     fallback_url_used: ["Fallback URL", "status-warn"],
     cached_fallback: ["Cached (72h)", "status-warn"],
+    site_maintenance: ["Site Maintenance", "status-muted"],
     http_error: ["Fetch Warning", "status-err"],
     not_yet_scraped: ["Pending First Run", "status-muted"],
   };
@@ -510,6 +511,7 @@ function renderUniversities() {
     `Healthy: ${summary.ok || 0}`,
     `Zero Open: ${summary.zero_jobs || 0}`,
     `Fallback: ${(summary.fallback_url_used || 0) + (summary.cached_fallback || 0)}`,
+    `Maintenance: ${summary.site_maintenance || 0}`,
     `Warnings: ${summary.http_error || 0}`,
   ];
   for (const text of parts) {

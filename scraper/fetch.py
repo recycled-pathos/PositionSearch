@@ -60,7 +60,7 @@ class SafeFetcher:
         self.respect_robots = respect_robots
         self._last_fetch: dict[str, float] = {}
         self._client = httpx.Client(
-            timeout=httpx.Timeout(15.0, connect=8.0),
+            timeout=httpx.Timeout(25.0, connect=10.0),
             headers={
                 "User-Agent": USER_AGENT,
                 "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf;q=0.8,*/*;q=0.5",
@@ -91,7 +91,26 @@ class SafeFetcher:
                 time.sleep(wait)
         self._last_fetch[hostname] = time.monotonic()
 
-    def get(self, url: str, allowed_domains: list[str]) -> FetchResult:
+    def get(self, url: str, allowed_domains: list[str], retries: int = 1) -> FetchResult:
+        last_result: FetchResult | None = None
+        for attempt in range(retries + 1):
+            result = self._get_once(url, allowed_domains)
+            last_result = result
+            is_transient = (
+                result.status_code in (502, 503, 504)
+                or (
+                    result.status_code == 0
+                    and result.error is not None
+                    and result.error.startswith("HTTP error:")
+                    and "Blocked" not in result.error
+                )
+            )
+            if result.ok or not is_transient or attempt >= retries:
+                return result
+            time.sleep(2.0 if self.min_interval > 0 else 0.0)
+        return last_result  # type: ignore[return-value]
+
+    def _get_once(self, url: str, allowed_domains: list[str]) -> FetchResult:
         current_url = url.strip()
         for hop in range(self.max_redirects + 1):
             if not is_allowed_url(current_url, allowed_domains):

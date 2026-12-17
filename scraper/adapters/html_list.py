@@ -129,6 +129,14 @@ _FALLBACK_JOB_PAGE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Official site-wide maintenance notice detector
+_MAINTENANCE_PAGE_RE = re.compile(
+    r"(wegen\s+wartungsarbeiten|im\s+wartungsmodus|"
+    r"aktuell\s+nicht\s+erreichbar.*wartung|"
+    r"site\s+is\s+under\s+maintenance|temporarily\s+unavailable\s+for\s+maintenance)",
+    re.IGNORECASE | re.DOTALL,
+)
+
 
 def _clean_text(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
@@ -377,7 +385,7 @@ def scrape_university(
                 note = f"Primary returned HTTP 404; used fallback {resolved_url}"
                 break
 
-    if not result.ok and result.status_code in (404, 410) and homepage_url:
+    if not result.ok and result.status_code in (404, 410, 503) and homepage_url:
         home_res = fetcher.get(homepage_url, allowed_domains)
         if home_res.ok and "html" in home_res.content_type:
             discovered = discover_fallback_jobs_url(home_res.text, home_res.url, allowed_domains)
@@ -388,6 +396,13 @@ def scrape_university(
                     resolved_url = disc_res.url
                     status = "fallback_url_used"
                     note = f"Discovered jobs page via homepage: {resolved_url}"
+            if not result.ok and _MAINTENANCE_PAGE_RE.search(home_res.text):
+                return (
+                    [],
+                    homepage_url,
+                    "site_maintenance",
+                    "Official university website is temporarily offline for maintenance (Wartungsarbeiten).",
+                )
 
     if not result.ok:
         return [], resolved_url, "http_error", result.error or f"HTTP {result.status_code}"
@@ -469,6 +484,10 @@ def scrape_university(
     ]
 
     if not verified_jobs and status == "ok":
-        status = "zero_jobs"
+        if "html" in result.content_type and len(result.text) < 4000 and _MAINTENANCE_PAGE_RE.search(result.text):
+            status = "site_maintenance"
+            note = "Official university website is temporarily offline for maintenance (Wartungsarbeiten)."
+        else:
+            status = "zero_jobs"
 
     return verified_jobs, resolved_url, status, note

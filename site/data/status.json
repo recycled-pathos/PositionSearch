@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:09:33Z",
+  "generated_at": "2026-12-17T19:21:46Z",
   "is_seed": true,
   "institution_count": 51,
   "llm": {
@@ -15,6 +15,7 @@
     "zero_jobs": 0,
     "fallback_url_used": 0,
     "cached_fallback": 0,
+    "site_maintenance": 0,
     "http_error": 0,
     "not_yet_scraped": 51
   },
@@ -33,7 +34,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -50,7 +51,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -61,13 +62,13 @@
       "state": "Niedersachsen",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Digital Media, Sound, Transformation Design",
-      "jobs_url": "https://www.hbk-bs.de/hochschule/organisation/verwaltung/dezernat-1-personal-und-finanzen/stellenausschreibungen",
-      "resolved_url": "https://www.hbk-bs.de/hochschule/organisation/verwaltung/dezernat-1-personal-und-finanzen/stellenausschreibungen",
+      "jobs_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
+      "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -84,7 +85,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -101,7 +102,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -118,7 +119,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -135,7 +136,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -152,7 +153,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -169,7 +170,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -186,7 +187,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -203,7 +204,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -220,7 +221,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -237,7 +238,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -254,7 +255,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -271,7 +272,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -288,7 +289,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -305,7 +306,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -322,7 +323,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -339,7 +340,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -350,13 +351,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Film/Video & Digital Media Workshops",
-      "jobs_url": "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html",
-      "resolved_url": "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html",
+      "jobs_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
+      "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -367,13 +368,13 @@
       "state": "Bayern",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Interaction/Graphic Design, Digital Workshops",
-      "jobs_url": "https://adbk-nuernberg.de/stellenanzeigen/",
-      "resolved_url": "https://adbk-nuernberg.de/stellenanzeigen/",
+      "jobs_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
+      "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -384,13 +385,13 @@
       "state": "Hessen",
       "tier": "public_art_uni",
       "focus": "Electronic Media, Interactive Design, Digital Labs",
-      "jobs_url": "https://www.hfg-offenbach.de/de/pages/jobborse",
-      "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobborse",
+      "jobs_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
+      "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -407,7 +408,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -424,7 +425,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -441,7 +442,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -458,7 +459,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -475,7 +476,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -492,7 +493,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -509,7 +510,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -520,13 +521,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "film_design_uni",
       "focus": "Digital Narratives, VFX, Creative Technologies",
-      "jobs_url": "https://www.filmschule.de/de/aktuelles/news-events-jobs",
-      "resolved_url": "https://www.filmschule.de/de/aktuelles/news-events-jobs",
+      "jobs_url": "https://www.filmschule.de/de/aktuelles?content=job",
+      "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -543,7 +544,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -554,13 +555,13 @@
       "state": "Baden-Württemberg",
       "tier": "private_art_uni",
       "focus": "New Media, Crossmedia, Creative Coding & VR",
-      "jobs_url": "https://www.merz-akademie.de/chancen/",
-      "resolved_url": "https://www.merz-akademie.de/chancen/",
+      "jobs_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
+      "resolved_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -577,7 +578,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -594,7 +595,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -605,13 +606,13 @@
       "state": "Niedersachsen",
       "tier": "private_art_uni",
       "focus": "Art & Media Workshops",
-      "jobs_url": "https://www.hks-ottersberg.de/aktuell/jobboerse/",
-      "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse/",
+      "jobs_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
+      "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -628,7 +629,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -645,7 +646,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -662,7 +663,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -679,7 +680,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -696,7 +697,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -713,7 +714,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -730,7 +731,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -747,7 +748,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -764,7 +765,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -781,7 +782,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -798,7 +799,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -815,7 +816,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -832,7 +833,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -849,7 +850,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -866,7 +867,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -883,7 +884,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T19:09:33Z",
+      "checked_at": "2026-12-17T19:21:46Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     }
   ]

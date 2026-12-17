@@ -16,6 +16,7 @@ from scraper.adapters.html_list import (
     discover_fallback_jobs_url,
     extract_jobs_from_html,
     is_genuine_job_posting,
+    scrape_university,
 )
 from scraper.adapters.rss_json import extract_jobs_from_feed
 from scraper.feeds import generate_atom_feed
@@ -292,6 +293,32 @@ class TestAdaptersAndFeeds(unittest.TestCase):
         self.assertEqual(jobs[0].published_hint, "Bewerbungsfrist: 2027-01-08")
         self.assertIn("Mediale Künste", jobs[0].snippet)
         self.assertNotIn("SEO_SPAM_ELEKTRONIKWERKSTATT_DO_NOT_INCLUDE", jobs[0].snippet)
+
+    def test_maintenance_mode_detection(self) -> None:
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/robots.txt":
+                return httpx.Response(404)
+            if request.url.path == "/stellenausschreibungen":
+                return httpx.Response(404)
+            if request.url.path == "/":
+                return httpx.Response(
+                    200,
+                    headers={"Content-Type": "text/html"},
+                    text="<html><body><h2>Wegen Wartungsarbeiten ist die Webseite der Kunstakademie aktuell nicht erreichbar.</h2></body></html>",
+                )
+            return httpx.Response(404)
+
+        uni = {
+            "id": "kunstakademie-muenster",
+            "homepage": "https://www.kunstakademie-muenster.de/",
+            "jobs_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
+            "allowed_domains": ["kunstakademie-muenster.de"],
+        }
+        with SafeFetcher(min_interval=0, transport=httpx.MockTransport(handler)) as fetcher:
+            jobs, resolved, status, note = scrape_university(uni, fetcher)
+        self.assertEqual(jobs, [])
+        self.assertEqual(status, "site_maintenance")
+        self.assertIn("Wartungsarbeiten", note)
 
 
 if __name__ == "__main__":

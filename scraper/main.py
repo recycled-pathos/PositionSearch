@@ -179,6 +179,7 @@ def write_outputs(
             "zero_jobs": sum(1 for s in statuses if s["status"] == "zero_jobs"),
             "fallback_url_used": sum(1 for s in statuses if s["status"] == "fallback_url_used"),
             "cached_fallback": sum(1 for s in statuses if s["status"] == "cached_fallback"),
+            "site_maintenance": sum(1 for s in statuses if s["status"] == "site_maintenance"),
             "http_error": sum(1 for s in statuses if s["status"] == "http_error"),
             "not_yet_scraped": sum(1 for s in statuses if s["status"] == "not_yet_scraped"),
         },

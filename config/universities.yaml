@@ -40,7 +40,7 @@ universities:
     context_required: false
     focus: "Fine Arts, Digital Media, Sound, Transformation Design"
     homepage: "https://www.hbk-bs.de/"
-    jobs_url: "https://www.hbk-bs.de/hochschule/organisation/verwaltung/dezernat-1-personal-und-finanzen/stellenausschreibungen"
+    jobs_url: "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/"
     allowed_domains: ["hbk-bs.de", "b-ite.com"]
 
   - id: hfk-bremen
@@ -248,7 +248,9 @@ universities:
     context_required: false
     focus: "Fine Arts, Film/Video & Digital Media Workshops"
     homepage: "https://www.kunstakademie-muenster.de/"
-    jobs_url: "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html"
+    jobs_url: "https://www.kunstakademie-muenster.de/stellenausschreibungen"
+    fallback_urls:
+      - "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html"
     allowed_domains: ["kunstakademie-muenster.de", "b-ite.com"]
 
   - id: adbk-nuernberg
@@ -260,7 +262,7 @@ universities:
     context_required: false
     focus: "Fine Arts, Interaction/Graphic Design, Digital Workshops"
     homepage: "https://adbk-nuernberg.de/"
-    jobs_url: "https://adbk-nuernberg.de/stellenanzeigen/"
+    jobs_url: "https://adbk-nuernberg.de/akademie/stellenanzeigen/"
     allowed_domains: ["adbk-nuernberg.de", "b-ite.com"]
 
   - id: hfg-offenbach
@@ -272,7 +274,7 @@ universities:
     context_required: false
     focus: "Electronic Media, Interactive Design, Digital Labs"
     homepage: "https://www.hfg-offenbach.de/"
-    jobs_url: "https://www.hfg-offenbach.de/de/pages/jobborse"
+    jobs_url: "https://www.hfg-offenbach.de/de/pages/jobboerse"
     allowed_domains: ["hfg-offenbach.de", "b-ite.com"]
 
   - id: filmuniversitaet-babelsberg
@@ -371,7 +373,7 @@ universities:
     context_required: false
     focus: "Digital Narratives, VFX, Creative Technologies"
     homepage: "https://www.filmschule.de/"
-    jobs_url: "https://www.filmschule.de/de/aktuelles/news-events-jobs"
+    jobs_url: "https://www.filmschule.de/de/aktuelles?content=job"
     allowed_domains: ["filmschule.de", "b-ite.com"]
 
   - id: hdm-stuttgart
@@ -398,7 +400,9 @@ universities:
     context_required: false
     focus: "New Media, Crossmedia, Creative Coding & VR"
     homepage: "https://www.merz-akademie.de/"
-    jobs_url: "https://www.merz-akademie.de/chancen/"
+    jobs_url: "https://pinnwand.merz-akademie.de/stellenangebote/"
+    fallback_urls:
+      - "https://pinnwand.merz-akademie.de/"
     allowed_domains: ["merz-akademie.de", "b-ite.com"]
 
   - id: alanus-hochschule
@@ -434,7 +438,7 @@ universities:
     context_required: false
     focus: "Art & Media Workshops"
     homepage: "https://www.hks-ottersberg.de/"
-    jobs_url: "https://www.hks-ottersberg.de/aktuell/jobboerse/"
+    jobs_url: "https://www.hks-ottersberg.de/aktuell/jobboerse.php"
     allowed_domains: ["hks-ottersberg.de", "b-ite.com"]
 
   # =========================================================================
