@@ -29,7 +29,7 @@ from scraper.scorer import score_posting
 logger = logging.getLogger("scraper")
 
 TRANSIENT_RETENTION_HOURS = 72
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 def utc_now_iso() -> str:

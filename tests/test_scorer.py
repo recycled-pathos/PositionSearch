@@ -150,6 +150,20 @@ class TestScorer(unittest.TestCase):
         self.assertTrue(biz_job.hard_excluded)
         self.assertEqual(biz_job.status_tier, "excluded")
 
+        # Recall-first: Interesting sensing / deep-learning / computer-vision role at FH passes to Gemini!
+        sensing_job = score_posting(
+            RawJob(
+                "hawk-hildesheim",
+                "Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Bereich fernerkundliches Monitoring urbaner Baumbestände",
+                "https://bewerbung.hawk.de/jobposting/remote-sensing-1",
+                "Deep Learning, Computer Vision, Fernerkundung und Sensorik.",
+            ),
+            self.fh_uni,
+            self.taxonomy,
+        )
+        self.assertFalse(sensing_job.hard_excluded)
+        self.assertEqual(sensing_job.status_tier, "matched")
+
     def test_student_role_detection(self) -> None:
         shk = score_posting(
             RawJob(

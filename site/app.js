@@ -1,32 +1,31 @@
 /**
- * KunstTech Jobs DE — Zero-dependency static frontend
- * Uses strictly relative data paths (./data/...) for GitHub Pages subpath hosting
- * and safe DOM construction (textContent + https:// validation) to prevent XSS.
+ * KunstTech Jobs DE — Style B (2001 Net.Art / Minimal HTML)
+ * Strictly relative data paths (./data/...) and XSS-safe DOM construction.
  */
 
 const CATEGORY_LABELS = {
   new_media_art: "New Media Art",
-  creative_tech: "Creative Technologies",
-  electronics_workshops: "Electronics & Workshops",
-  ai_in_art: "AI in Art & Design",
+  creative_tech: "Creative Tech",
+  electronics_workshops: "Workshops & Labs",
+  ai_in_art: "AI in Art",
   tech_and_design: "Tech & Design",
 };
 
 const ROLE_LABELS = {
   professorship: "Professorship",
-  academic_artistic_staff: "Artistic / Academic Staff",
-  workshop_lab: "Workshop & Lab Tech",
-  lecturer: "Lecturer / LfbA",
-  student_assistant: "Student / Tutor",
-  other: "Other Role",
+  academic_artistic_staff: "Staff/Research",
+  workshop_lab: "Workshop/Lab",
+  lecturer: "Lecturer/LfbA",
+  student_assistant: "Student/SHK",
+  other: "Position",
 };
 
 const TIER_LABELS = {
-  public_art_uni: "Public Art University",
-  film_design_uni: "Film & Design University",
-  private_art_uni: "State-Recognized Art Academy",
-  fh_design_media: "FH Design & Media",
-  music_sound_uni: "Music & Sound Art Institute",
+  public_art_uni: "Public Art Uni",
+  film_design_uni: "Film & Design",
+  private_art_uni: "Private Art",
+  fh_design_media: "FH Design/Media",
+  music_sound_uni: "Music & Sound",
 };
 
 const state = {
@@ -125,32 +124,23 @@ function formatTimestamp(isoString) {
   if (!isoString) return "—";
   const dt = new Date(isoString);
   if (Number.isNaN(dt.getTime())) return isoString;
-  try {
-    return new Intl.DateTimeFormat("en-GB", {
-      dateStyle: "medium",
-      timeStyle: "short",
-      timeZone: "Europe/Berlin",
-    }).format(dt) + " CET/CEST";
-  } catch {
-    return dt.toISOString().slice(0, 16).replace("T", " ") + " UTC";
-  }
+  return dt.toISOString().slice(0, 16).replace("T", " ") + " UTC";
 }
 
 function initTheme() {
-  const stored = localStorage.getItem("kunsttech-theme");
-  const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  const theme = stored || (prefersDark ? "dark" : "light");
-  applyTheme(theme);
-  els.themeToggle.addEventListener("click", () => {
-    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    localStorage.setItem("kunsttech-theme", next);
-    applyTheme(next);
+  const stored = localStorage.getItem("kunsttech-invert");
+  applyInvert(stored === "1");
+  els.themeToggle.addEventListener("click", (e) => {
+    e.preventDefault();
+    const next = !document.body.classList.contains("theme-inverted");
+    localStorage.setItem("kunsttech-invert", next ? "1" : "0");
+    applyInvert(next);
   });
 }
 
-function applyTheme(theme) {
-  document.documentElement.dataset.theme = theme;
-  els.themeToggle.textContent = theme === "dark" ? "Light Mode" : "Dark Mode";
+function applyInvert(inverted) {
+  document.body.classList.toggle("theme-inverted", inverted);
+  els.themeToggle.textContent = inverted ? "[Standard]" : "[Invert]";
 }
 
 function readStateFromUrl() {
@@ -204,11 +194,11 @@ function writeStateToUrl() {
 function switchTab(tabName, updateUrl = true) {
   state.tab = tabName === "universities" ? "universities" : "positions";
   const isPos = state.tab === "positions";
-  els.tabBtnPositions.classList.toggle("is-active", isPos);
+  els.tabBtnPositions.classList.toggle("is-current", isPos);
   els.tabBtnPositions.setAttribute("aria-selected", String(isPos));
   els.panelPositions.classList.toggle("is-hidden", !isPos);
 
-  els.tabBtnUniversities.classList.toggle("is-active", !isPos);
+  els.tabBtnUniversities.classList.toggle("is-current", !isPos);
   els.tabBtnUniversities.setAttribute("aria-selected", String(!isPos));
   els.panelUniversities.classList.toggle("is-hidden", isPos);
 
@@ -221,7 +211,9 @@ function populateStateDropdown(universities) {
   ).sort((a, b) => a.localeCompare(b, "de"));
 
   els.filterState.textContent = "";
-  els.filterState.appendChild(el("option", "", "All States")).value = "all";
+  const allOpt = el("option", "", "All states");
+  allOpt.value = "all";
+  els.filterState.appendChild(allOpt);
   for (const st of states) {
     const opt = el("option", "", st);
     opt.value = st;
@@ -294,7 +286,6 @@ function getFilteredJobs() {
     if (state.sort === "university") {
       return String(a.university_short || "").localeCompare(String(b.university_short || ""), "de");
     }
-    // Default: relevance & newest
     const tierDiff = (a.status_tier === "matched" ? 0 : 1) - (b.status_tier === "matched" ? 0 : 1);
     if (tierDiff !== 0) return tierDiff;
     const confDiff = (b.llm_confidence || 0) - (a.llm_confidence || 0);
@@ -327,26 +318,25 @@ function renderHeaderStats() {
 
   const llm = (state.jobsData && state.jobsData.llm) || {};
   const modeMap = {
-    hybrid_gemini: `Hybrid Gemini (${llm.model || "gemini-3.5-flash-lite"})`,
-    hybrid_llm: `Hybrid AI (${llm.model || "LLM"})`,
-    hybrid_github_models: `Hybrid (${llm.model || "AI"})`,
-    deterministic_fallback: "Deterministic (AI Fallback)",
-    deterministic_only: "Deterministic Bilingual",
-    offline_seed: "Awaiting First Run",
+    hybrid_gemini: llm.model || "gemini-3.5-flash-lite",
+    hybrid_llm: llm.model || "LLM",
+    deterministic_fallback: "deterministic (fallback)",
+    deterministic_only: "deterministic",
+    offline_seed: "awaiting first run",
   };
-  els.statClassifier.textContent = modeMap[llm.mode] || "Deterministic";
+  els.statClassifier.textContent = modeMap[llm.mode] || "deterministic";
   els.tabCountUniversities.textContent = String(unis.length || 51);
 
   if (state.jobsData && state.jobsData.is_seed) {
     els.seedBanner.classList.remove("is-hidden");
     els.seedBanner.textContent =
-      "Initial repository setup complete — awaiting the first scheduled GitHub Actions scrape (runs twice daily at 06:23 & 18:23 UTC, or trigger manually via Actions → Run workflow). Browse all 51 official university job boards in the Universities tab right now.";
+      "Initial repository setup — awaiting the first scheduled GitHub Actions scrape (06:23 & 18:23 UTC).";
   } else {
     els.seedBanner.classList.add("is-hidden");
   }
 }
 
-function renderCategoryPills() {
+function renderCategoryBar() {
   const baseJobs = getBaseEligibleJobs();
   const counts = { all: baseJobs.length };
   for (const key of Object.keys(CATEGORY_LABELS)) counts[key] = 0;
@@ -357,179 +347,159 @@ function renderCategoryPills() {
   }
 
   els.categoryPills.textContent = "";
-  const items = [["all", "All Categories"], ...Object.entries(CATEGORY_LABELS)];
-  for (const [id, label] of items) {
-    const btn = el("button", `cat-pill${state.category === id ? " is-active" : ""}`);
-    btn.type = "button";
-    btn.appendChild(document.createTextNode(label));
-    btn.appendChild(el("span", "cat-count", counts[id] || 0));
-    btn.addEventListener("click", () => {
+  els.categoryPills.appendChild(document.createTextNode("Topics: [ "));
+  const items = [["all", "All"], ...Object.entries(CATEGORY_LABELS)];
+  items.forEach(([id, label], idx) => {
+    if (idx > 0) els.categoryPills.appendChild(document.createTextNode(" | "));
+    const a = el("a", state.category === id ? "is-active" : "", `${label} (${counts[id] || 0})`);
+    a.href = `#topic-${id}`;
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
       state.category = id;
       writeStateToUrl();
       renderPositions();
     });
-    els.categoryPills.appendChild(btn);
-  }
+    els.categoryPills.appendChild(a);
+  });
+  els.categoryPills.appendChild(document.createTextNode(" ]"));
 }
 
-function buildJobCard(job) {
-  const card = el("article", `job-card${job.status_tier === "borderline" ? " is-borderline" : ""}`);
+function buildJobRow(job) {
+  const li = el("li", `job-row${job.status_tier === "borderline" ? " is-borderline" : ""}`);
 
-  const top = el("div", "card-top");
-  const uniMeta = el("div", "uni-meta");
-  uniMeta.appendChild(el("span", "uni-badge", job.university_short || job.university_name));
-  const loc = [job.city, job.state].filter(Boolean).join(", ");
-  if (loc) uniMeta.appendChild(el("span", "uni-location", loc));
-  top.appendChild(uniMeta);
-
-  const badges = el("div", "card-badges");
+  const head = el("div", "job-head");
   if (isNewWithin48h(job.first_seen)) {
-    badges.appendChild(el("span", "badge badge-new", "NEW"));
+    head.appendChild(el("span", "tag-new", "[NEW]"));
   }
-  if (job.llm_classified && job.llm_relevant) {
-    const label = job.llm_confidence ? `AI ${job.llm_confidence}%` : "AI Verified";
-    badges.appendChild(el("span", "badge badge-ai", label));
-  }
-  if (job.is_student_role) {
-    badges.appendChild(el("span", "badge badge-student", "Student / SHK"));
-  }
-  if (job.status_tier === "borderline") {
-    badges.appendChild(el("span", "badge badge-borderline", "Broader Match"));
-  }
-  top.appendChild(badges);
-  card.appendChild(top);
 
   const origTitle = (job.title || "Untitled Position").trim();
   const translatedTitle = (job.title_en || "").trim();
   const hasTranslation =
     Boolean(translatedTitle) && translatedTitle.toLowerCase() !== origTitle.toLowerCase();
-
-  const heading = el("h2", "job-title");
   const displayTitle = hasTranslation ? translatedTitle : origTitle;
+
   const href = safeHttpsUrl(job.url);
   if (href) {
     const link = el("a", "", displayTitle);
     link.href = href;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    heading.appendChild(link);
+    head.appendChild(link);
   } else {
-    heading.textContent = displayTitle;
+    head.appendChild(el("strong", "", displayTitle));
   }
-  card.appendChild(heading);
+
+  if (job.llm_classified && job.llm_relevant) {
+    const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
+    head.appendChild(el("span", "tag-ai", label));
+  }
+  if (job.is_student_role) {
+    head.appendChild(el("span", "tag-student", "[SHK]"));
+  }
+  if (job.status_tier === "borderline") {
+    head.appendChild(el("span", "tag-borderline", "[broader]"));
+  }
+  li.appendChild(head);
 
   if (hasTranslation) {
-    card.appendChild(el("div", "job-title-original", origTitle));
+    li.appendChild(el("div", "job-orig", origTitle));
   }
 
-  const summaryText = job.summary_en || (job.snippet ? `${job.snippet.slice(0, 240)}${job.snippet.length > 240 ? "…" : ""}` : "");
+  const summaryText =
+    job.summary_en ||
+    (job.snippet ? `${job.snippet.slice(0, 220)}${job.snippet.length > 220 ? "…" : ""}` : "");
   if (summaryText) {
-    card.appendChild(el("p", "job-summary", summaryText));
+    li.appendChild(el("div", "job-summary", summaryText));
   }
 
-  const details = el("div", "card-details");
-  details.appendChild(el("span", "detail-chip", ROLE_LABELS[job.role_type] || "Position"));
-  if (job.pay_grade) {
-    details.appendChild(el("span", "detail-chip", job.pay_grade));
-  }
+  const meta = el("div", "job-meta");
+  const loc = job.city ? `${job.university_short || job.university_name} (${job.city})` : (job.university_short || job.university_name);
+  const catTags = (job.categories || []).map((c) => `#${c}`).join(" ");
+  const parts = [
+    loc,
+    ROLE_LABELS[job.role_type] || "Position",
+    job.pay_grade || null,
+    catTags || null,
+  ].filter(Boolean);
+  meta.appendChild(document.createTextNode(parts.join(" | ")));
+
   if (job.deadline) {
+    meta.appendChild(document.createTextNode(" | Deadline: "));
     const days = daysUntilDeadline(job.deadline);
-    let dlLabel = `Deadline: ${formatGermanDate(job.deadline)}`;
-    let dlClass = "detail-chip";
+    let dlText = formatGermanDate(job.deadline);
+    let urgent = false;
     if (days !== null) {
-      if (days < 0) {
-        dlLabel += " (Expired)";
-      } else if (days === 0) {
-        dlLabel += " (Today)";
-        dlClass = "badge badge-urgent";
-      } else if (days <= 14) {
-        dlLabel += ` (${days}d left)`;
-        dlClass = "badge badge-urgent";
+      if (days < 0) dlText += " (expired)";
+      else if (days === 0) {
+        dlText += " (today)";
+        urgent = true;
       } else {
-        dlLabel += ` (${days}d left)`;
+        dlText += ` (${days}d)`;
+        if (days <= 14) urgent = true;
       }
     }
-    details.appendChild(el("span", dlClass, dlLabel));
+    meta.appendChild(el("span", urgent ? "deadline-urgent" : "", dlText));
   }
+
   if (job.first_seen) {
-    details.appendChild(el("span", "", `First seen ${formatGermanDate(job.first_seen.slice(0, 10))}`));
-  }
-  card.appendChild(details);
-
-  const tags = el("div", "card-tags");
-  for (const cat of job.categories || []) {
-    if (CATEGORY_LABELS[cat]) {
-      tags.appendChild(el("span", "tag-cat", CATEGORY_LABELS[cat]));
-    }
-  }
-  for (const kw of (job.matched_keywords || []).slice(0, 6)) {
-    tags.appendChild(el("span", "tag-kw", kw));
-  }
-  if (tags.childElementCount > 0) {
-    card.appendChild(tags);
+    meta.appendChild(document.createTextNode(` | Seen: ${formatGermanDate(job.first_seen.slice(0, 10))}`));
   }
 
-  return card;
+  li.appendChild(meta);
+  return li;
 }
 
 function renderPositions() {
-  renderCategoryPills();
+  renderCategoryBar();
   const filtered = getFilteredJobs();
   els.tabCountPositions.textContent = String(filtered.length);
-  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}`;
+  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"} (sorted by ${state.sort}):`;
 
   els.jobsList.textContent = "";
   if (filtered.length === 0) {
     els.emptyState.classList.remove("is-hidden");
     const totalAll = ((state.jobsData && state.jobsData.jobs) || []).length;
-    if (totalAll === 0) {
-      els.emptyStateMessage.textContent =
-        "No postings are loaded yet. Trigger the GitHub Actions workflow or check the Universities & Source Health tab to visit official portals directly.";
-    } else {
-      els.emptyStateMessage.textContent =
-        "No jobs match your current filters. Try resetting filters or toggling Student / Broader roles.";
-    }
+    els.emptyStateMessage.textContent =
+      totalAll === 0
+        ? " No postings loaded yet. Check the Monitored Universities tab for direct official links."
+        : " Try clearing a filter or enabling broader / student roles.";
     return;
   }
 
   els.emptyState.classList.add("is-hidden");
   const frag = document.createDocumentFragment();
   for (const job of filtered) {
-    frag.appendChild(buildJobCard(job));
+    frag.appendChild(buildJobRow(job));
   }
   els.jobsList.appendChild(frag);
 }
 
-function renderStatusBadge(status) {
+function renderStatusSpan(status) {
   const map = {
-    ok: ["Healthy", "status-ok"],
-    zero_jobs: ["0 Open Roles", "status-muted"],
-    fallback_url_used: ["Fallback URL", "status-warn"],
-    cached_fallback: ["Cached (72h)", "status-warn"],
-    site_maintenance: ["Site Maintenance", "status-muted"],
-    http_error: ["Fetch Warning", "status-err"],
-    not_yet_scraped: ["Pending First Run", "status-muted"],
+    ok: ["OK", "st-ok"],
+    zero_jobs: ["0 open", "st-muted"],
+    fallback_url_used: ["Fallback URL", "st-warn"],
+    cached_fallback: ["Cached (72h)", "st-warn"],
+    site_maintenance: ["Maintenance", "st-warn"],
+    http_error: ["Fetch Warning", "st-err"],
+    not_yet_scraped: ["Pending", "st-muted"],
   };
-  const [label, cls] = map[status] || [status || "Unknown", "status-muted"];
-  return el("span", `status-pill ${cls}`, label);
+  const [label, cls] = map[status] || [status || "Unknown", "st-muted"];
+  return el("span", cls, label);
 }
 
 function renderUniversities() {
   const unis = (state.statusData && state.statusData.universities) || [];
   const summary = (state.statusData && state.statusData.summary) || {};
 
-  els.healthSummary.textContent = "";
-  const parts = [
+  els.healthSummary.textContent = [
     `Total: ${unis.length}`,
-    `Healthy: ${summary.ok || 0}`,
-    `Zero Open: ${summary.zero_jobs || 0}`,
-    `Fallback: ${(summary.fallback_url_used || 0) + (summary.cached_fallback || 0)}`,
+    `OK: ${summary.ok || 0}`,
+    `0 Open: ${summary.zero_jobs || 0}`,
+    `Fallback/Cached: ${(summary.fallback_url_used || 0) + (summary.cached_fallback || 0)}`,
     `Maintenance: ${summary.site_maintenance || 0}`,
     `Warnings: ${summary.http_error || 0}`,
-  ];
-  for (const text of parts) {
-    els.healthSummary.appendChild(el("span", "", text));
-  }
+  ].join(" | ");
 
   const q = state.uniQuery.trim().toLowerCase();
   const filtered = unis.filter((u) => {
@@ -547,28 +517,26 @@ function renderUniversities() {
   for (const u of filtered) {
     const tr = document.createElement("tr");
 
-    const nameTd = el("td", "uni-name-cell");
+    const nameTd = document.createElement("td");
     nameTd.appendChild(el("strong", "", u.name));
-    nameTd.appendChild(el("span", "uni-tier-sub", TIER_LABELS[u.tier] || u.tier));
+    nameTd.appendChild(el("span", "uni-sub", TIER_LABELS[u.tier] || u.tier));
     tr.appendChild(nameTd);
 
     tr.appendChild(el("td", "", [u.city, u.state].filter(Boolean).join(", ")));
     tr.appendChild(el("td", "", u.focus || "—"));
 
     const statusTd = document.createElement("td");
-    statusTd.appendChild(renderStatusBadge(u.status));
-    if (u.note) {
-      statusTd.appendChild(el("div", "uni-tier-sub", u.note));
-    }
+    statusTd.appendChild(renderStatusSpan(u.status));
+    if (u.note) statusTd.appendChild(el("span", "uni-sub", u.note));
     tr.appendChild(statusTd);
 
-    tr.appendChild(el("td", "num-col", u.total_postings_found ?? 0));
-    tr.appendChild(el("td", "num-col", u.matched_count ?? 0));
+    tr.appendChild(el("td", "num", u.total_postings_found ?? 0));
+    tr.appendChild(el("td", "num", u.matched_count ?? 0));
 
     const linkTd = document.createElement("td");
     const safeUrl = safeHttpsUrl(u.resolved_url || u.jobs_url);
     if (safeUrl) {
-      const a = el("a", "", "Official Jobs ↗");
+      const a = el("a", "", "jobs »");
       a.href = safeUrl;
       a.target = "_blank";
       a.rel = "noopener noreferrer";
@@ -585,8 +553,14 @@ function renderUniversities() {
 }
 
 function bindEvents() {
-  els.tabBtnPositions.addEventListener("click", () => switchTab("positions"));
-  els.tabBtnUniversities.addEventListener("click", () => switchTab("universities"));
+  els.tabBtnPositions.addEventListener("click", (e) => {
+    e.preventDefault();
+    switchTab("positions");
+  });
+  els.tabBtnUniversities.addEventListener("click", (e) => {
+    e.preventDefault();
+    switchTab("universities");
+  });
 
   let searchTimer = null;
   els.searchInput.addEventListener("input", () => {
@@ -595,7 +569,7 @@ function bindEvents() {
       state.q = els.searchInput.value;
       writeStateToUrl();
       renderPositions();
-    }, 120);
+    }, 100);
   });
 
   els.filterRole.addEventListener("change", () => {
@@ -685,7 +659,7 @@ async function init() {
       fetch("./data/status.json", { cache: "no-store" }),
     ]);
     if (!jobsRes.ok || !statusRes.ok) {
-      throw new Error(`HTTP error loading data (${jobsRes.status}/${statusRes.status})`);
+      throw new Error(`HTTP ${jobsRes.status}/${statusRes.status}`);
     }
     state.jobsData = await jobsRes.json();
     state.statusData = await statusRes.json();
@@ -699,7 +673,7 @@ async function init() {
     els.resultsMeta.textContent = "Could not load job data.";
     els.emptyState.classList.remove("is-hidden");
     els.emptyStateMessage.textContent =
-      `Data files (./data/jobs.json) could not be loaded: ${err instanceof Error ? err.message : String(err)}`;
+      ` (${err instanceof Error ? err.message : String(err)})`;
   }
 }
 

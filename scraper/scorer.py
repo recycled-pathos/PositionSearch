@@ -213,20 +213,26 @@ def classify_role(title: str, snippet: str) -> tuple[str, bool]:
 
 
 def compute_status_tier(job: ScoredJob) -> str:
-    """Compute final visibility tier (`matched`, `borderline`, or `excluded`)."""
+    """Compute final visibility tier (`matched`, `borderline`, or `excluded`).
+
+    Tuned for high recall (preferring false positives over false negatives):
+    - Matched: Gemini relevant with confidence >= 40 (or deterministic score >= 2 when LLM unavailable)
+    - Borderline: Gemini relevant with confidence < 40, OR Gemini uncertain rejection (<= 75),
+      OR deterministic keyword hit >= 2 so interesting edge cases remain browsable.
+    """
     if job.hard_excluded:
         return "excluded"
 
     if job.llm_classified and job.llm_relevant is not None:
         conf = job.llm_confidence if job.llm_confidence is not None else 0
-        if job.llm_relevant and conf >= 60:
+        if job.llm_relevant and conf >= 40:
             return "matched"
-        if (job.llm_relevant and conf < 60) or (not job.llm_relevant and job.det_score >= 3):
+        if (job.llm_relevant and conf < 40) or (not job.llm_relevant and (conf <= 75 or job.det_score >= 2)):
             return "borderline"
         return "excluded"
 
     # Deterministic fallback when LLM did not run or was skipped
-    if job.det_score >= 3:
+    if job.det_score >= 2:
         return "matched"
     if job.det_score >= 1:
         return "borderline"
@@ -299,7 +305,9 @@ def score_posting(raw_job: RawJob, uni_config: dict, taxonomy: dict) -> ScoredJo
             if not has_digital_tech:
                 hard_excluded = True
 
-    # 3. Multi-faculty noise guard (context_required: true)
+    # 3. Multi-faculty noise guard (context_required: true) — recall-first:
+    # Allow interesting tech/AI/sensing/computer-vision/prototyping/media roles through to Gemini;
+    # only hard-exclude unmistakable non-art business/heavy-engineering/care faculties.
     if not hard_excluded and uni_config.get("context_required", False):
         job_host = (urlsplit(raw_job.url).hostname or "").lower()
         art_domains = taxonomy.get("art_specific_domains", [])
@@ -308,10 +316,21 @@ def score_posting(raw_job: RawJob, uni_config: dict, taxonomy: dict) -> ScoredJo
         if not on_art_domain:
             art_signals = taxonomy.get("art_context_signals", [])
             has_art_context = any(_term_in_text(sig, combined_l) for sig in art_signals)
+            has_interesting_tech = any(
+                cid in ("ai_in_art", "creative_tech", "new_media_art") for cid in ordered_cats
+            ) or any(
+                kw in combined_l
+                for kw in (
+                    "fernerkundung", "remote sensing", "computer vision", "deep learning",
+                    "machine learning", "robotik", "robotics", "sensorik", "prototyping",
+                    "fablab", "makerspace", "xr", "vr", "ar", "interaktiv", "interactive",
+                    "akustik", "acoustics", "lichtgestaltung", "lighting design", "biodesign",
+                )
+            )
             non_art_terms = taxonomy.get("non_art_faculty_exclusions", [])
             has_non_art_faculty = any(_term_in_text(term, combined_l) for term in non_art_terms)
 
-            if not has_art_context:
+            if not (has_art_context or has_interesting_tech):
                 hard_excluded = True
             elif has_non_art_faculty:
                 non_art_in_title = any(_term_in_text(term, title_l) for term in non_art_terms)

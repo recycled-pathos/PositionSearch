@@ -83,7 +83,7 @@ class TestAdaptersAndFeeds(unittest.TestCase):
             # Seed a previous jobs.json with an active job at kh-berlin (which will simulate HTTP 503)
             prev_file = tmp / "prev_jobs.json"
             prev_file.write_text(json.dumps({
-                "schema_version": 2,
+                "schema_version": 3,
                 "jobs": [
                     {
                         "job_id": "retained00000001",
