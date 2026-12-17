@@ -31,6 +31,9 @@ categories:
       - "audiovisuelle kunst"
       - "experimentelle medien"
       - "experimental media"
+      - "experimental film"
+      - "moving image"
+      - "bewegtbild"
       - "sonic arts"
       - "sound studies"
 
@@ -284,6 +287,11 @@ hard_exclude_title_terms:
   - "datenschutzbeauftragte"
   - "gleichstellungsbeauftragte"
   - "sekretariat"
+  - "instandhaltung"
+  - "ausbildung zum"
+  - "ausbildung zur"
+  - "berufsausbildung"
+  - "bibliotheks"
 
 # Traditional analog-only workshops excluded unless paired with digital/tech/electronics signals
 traditional_workshop_exclusions:
@@ -313,6 +321,11 @@ non_art_faculty_exclusions:
   - "verfahrenstechnik"
   - "anlagenbau"
   - "logistik"
+  - "wirtschaftsinformatik"
+  - "wirtschaftswissenschaft"
+  - "bau- und umweltingenieur"
+  - "elektrotechnik und informationstechnik"
+  - "architektur und urbanistik"
 
 # Dedicated art/design/media domains that automatically satisfy art context even on context_required schools
 art_specific_domains:

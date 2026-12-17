@@ -5,7 +5,7 @@ from __future__ import annotations
 import logging
 import time
 from dataclasses import dataclass
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 import httpx
 
@@ -14,6 +14,7 @@ from scraper.safety import (
     MAX_PDF_BYTES,
     USER_AGENT,
     RobotsCache,
+    host_matches_allowlist,
     is_allowed_content_type,
     is_allowed_url,
     parse_content_type,
@@ -127,6 +128,18 @@ class SafeFetcher:
                                 error="Redirect missing Location header",
                             )
                         next_url = urljoin(current_url, location.strip())
+                        # Upgrade accidental http:// redirects on allowlisted university hosts to https://
+                        parsed_next = urlsplit(next_url)
+                        if parsed_next.scheme.lower() == "http" and host_matches_allowlist(
+                            parsed_next.hostname or "", allowed_domains
+                        ):
+                            next_url = urlunsplit((
+                                "https",
+                                parsed_next.netloc,
+                                parsed_next.path,
+                                parsed_next.query,
+                                parsed_next.fragment,
+                            ))
                         if not is_allowed_url(next_url, allowed_domains):
                             return FetchResult(
                                 url=current_url,

@@ -1,4 +1,4 @@
-"""Resilient HTML job page parser, fallback discovery, and bounded detail/PDF enricher."""
+"""Resilient HTML job page parser, strict genuine-job gate, BITE integration, and fallback discovery."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup, Tag
 
+from scraper.adapters.bite import extract_jobs_from_bite, find_bite_listings
 from scraper.adapters.rss_json import extract_jobs_from_feed
 from scraper.fetch import SafeFetcher
 from scraper.models import RawJob
@@ -18,7 +19,7 @@ logger = logging.getLogger(__name__)
 
 _WS_RE = re.compile(r"\s+")
 
-# Anchor text / URL patterns that indicate boilerplate navigation rather than job postings
+# Anchor text that indicates boilerplate navigation rather than job postings
 _BOILERPLATE_TEXT_RE = re.compile(
     r"^(impressum|datenschutz|datenschutzhinweise|kontakt|startseite|home|suche|search|"
     r"menü|menu|navigation|sitemap|barrierefreiheit|leichte sprache|gebärdensprache|"
@@ -29,27 +30,95 @@ _BOILERPLATE_TEXT_RE = re.compile(
     r"datenschutzinformationen für bewerber|gleichstellung|chancengleichheit|"
     r"familienfreundliche hochschule|karriere|stellenangebote|stellenausschreibungen|"
     r"offene stellen|stellenanzeigen|jobs|vacancies|berufungen|lehraufträge|aktuelles|"
-    r"hochschule|studium|forschung|lehre|service|verwaltung|organisation|über uns)$",
+    r"hochschule|studium|forschung|lehre|service|verwaltung|organisation|über uns|"
+    r"berufungsmonitor|berufsausbildungen|interne stellenausschreibungen|"
+    r"job- und praktikabörse|jobbörse|jobbörse für studierende|karriere ausbildung & praktikum)$",
     re.IGNORECASE,
 )
 
-# URL slugs strongly suggesting an actual job posting or official PDF
+# Structured ATS detail URLs that represent real individual job postings
+ATS_DETAIL_URL_RE = re.compile(
+    r"(/jobposting/[0-9a-f]{12,}|-[a-z]{2}-j\d+\.html\b|stellenticket\.de/.*/offers/)",
+    re.IGNORECASE,
+)
+
+# URL slugs that suggest a candidate job posting or official PDF
 _JOB_URL_HINT_RE = re.compile(
-    r"(\.pdf$|/stelle|/stellen|/job|/jobs|/karriere|/vacanc|/berufung|/ausschreibung|"
-    r"/career|/offene-stelle|/jobposting|b-ite\.com|stellenticket|id=\d+|job_id=|tx_news|"
-    r"tx_job|stellenangebot|stellenausschreibung)",
+    r"(\.pdf$|/jobposting/|-[a-z]{2}-j\d+\.html\b|/stellenausschreibung|/stellenangebot|"
+    r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job)",
     re.IGNORECASE,
 )
 
-# Title hints that look like real German/English academic/workshop job titles
-_JOB_TITLE_HINT_RE = re.compile(
-    r"(\(m/w/d\)|\(w/m/d\)|\(d/m/w\)|\(m/f/d\)|\(all genders\)|professur|professor|"
-    r"mitarbeiter|werkstatt|labor|lehrkraft|lfba|lehrauftrag|dozent|lecturer|"
-    r"leitung|referent|koordinator|engineer|ingenieur|techniker|technische|"
-    r"hilfskraft|shk|whk|tutor|assistenz|assistant|research|fellow|postdoc|"
-    r"doktorand|phd|tv-l|tvöd|w2|w3|w1|e\s?1[0-5]|e\s?[6-9]|ausschreibung|stelle|"
-    r"medien|media|design|kunst|art|film|sound|klang|digital|elektronik|ki\b|ai\b|"
-    r"studio|werk|gestalt|informatik|game|xr|vr|coding|prototyp|fablab)",
+# Strict AGG gender/diversity markers present on nearly all German job postings
+GENDER_MARKER_RE = re.compile(
+    r"(\(\s*(?:m|w|d|f|x|gn|divers|\*)\s*[/|,-]\s*(?:m|w|d|f|x|divers|\*)"
+    r"(?:\s*[/|,-]\s*(?:m|w|d|f|x|divers|\*))?\s*\)"
+    r"|\(\s*all\s+genders\s*\)"
+    r"|\b(?:m/w/d|w/m/d|d/m/w|m\|w\|d|w\|m\|d|m/f/d|f/m/d|m/w/x|w/m/x)\b)",
+    re.IGNORECASE,
+)
+
+# Strict employment role nouns (NO generic subject-matter words like "Kunst", "Design", "Medien", "Informatik"!)
+STRONG_ROLE_TITLE_RE = re.compile(
+    r"\b(professur|professor\*?in|professorin|professor|gastprofessur|vertretungsprofessur|juniorprofessur|"
+    r"mitarbeiter\*?in|mitarbeiterin|mitarbeiter|akademische\s+mitarbeit|künstlerische\s+mitarbeit|"
+    r"wissenschaftliche\s+mitarbeit|beschäftigte[rn]?|"
+    r"lehrkraft|lfba|lehrauftrag|lehrbeauftragte[rn]?|dozent\*?in|dozentin|lecturer|"
+    r"werkstattleitung|werkstattleiter\*?in|laborleitung|studioleitung|laboringenieur\*?in|"
+    r"techniker\*?in|meister\*?in|meister/-in|veranstaltungstechniker\*?in|"
+    r"studentische[rns]?\s+hilfskraft|wissenschaftliche[rns]?\s+hilfskraft|\bshk\b|\bwhk\b|werkstudent\*?in|"
+    r"referent\*?in|sachbearbeiter\*?in|stellenausschreibung|stellenangebot|"
+    r"research\s+associate|research\s+fellow|research\s+assistant|postdoc|phd\s+position|doktorand\*?in|"
+    r"open\s+position|job\s+opening|vacancy)\b",
+    re.IGNORECASE,
+)
+
+# Concrete employment/contract proof in title or body
+EMPLOYMENT_PROOF_RE = re.compile(
+    r"\b(tv-l|tvöd|tv-h|entgeltgruppe|besoldungsgruppe|\bw\s?[123]\b|eg\s?\d{1,2}|e\s?1[0-5]\b|"
+    r"vollzeit|teilzeit|\d{2}\s*%|wochenstunden|kennziffer|bewerbungsfrist|zu\s+besetzen|"
+    r"stellenausschreibung|application\s+deadline|full-time|part-time|unbefristet|befristet)\b",
+    re.IGNORECASE,
+)
+
+# Non-job paths: degree programs, student admission, library, directories, news, policy pages
+_SKIP_PATH_RE = re.compile(
+    r"(/impressum|/datenschutz|/privacy|/kontakt|/contact|/sitemap|/suche|/search|"
+    r"/login|/wp-login|/calendar|/events|/veranstaltungen|/ausstellungen|/termine|/kalender|"
+    r"/presse(?:/|$)|/studium(?:/|$)|/studiengaenge|/studiengang|/studienangebot|"
+    r"/studienbewerbung|/studieninteressierte|/studienstart|/studienberatung|"
+    r"/studierende(?:/|$)|/bewerbung-informationen|/bewerbung-studium|/zulassung|"
+    r"/immatrikulation|/mappenberatung|/eignungspruefung|/modulplan|/weiterbildung|"
+    r"/campus(?:/|$)|/international-office|/career-service|/career_center|/alumni|"
+    r"/bibliothek|/datenbanken|/organisation(?:/|$)|/fachbereiche(?:/|$)|/fachbereich-|"
+    r"/fakultaeten(?:/|$)|/fakultaet-|/institute(?:/|$)|/institut-fuer-|/personen(?:/|$)|"
+    r"/lehrende(?:/|$)|/artikel/a/|/projekt/project/|/publikation/|/berufungsmonitor|"
+    r"/laufende-berufungsverfahren|/berufungsverfahren/?$|/benefits/?$|/chancengerechtigkeit/?$|"
+    r"/interne-stellenausschreibungen|/job-und-praktikaboerse|/ausbildung-praktikum|"
+    r"/berufsausbildungen|/anlaufstellen|/ansprechpartner|/stabsstellen/?$|/forschungsstellen)",
+    re.IGNORECASE,
+)
+
+# Generic hub/directory/program titles that are never individual vacancies
+_NON_JOB_TITLE_PREFIX_RE = re.compile(
+    r"^(jobbörse|stellenangebote|stellenausschreibungen|offene stellen|stellenanzeigen|"
+    r"karriere\b|berufungsmonitor|fachbereich\b|fakultät\b|institut\s+für\b|"
+    r"modulplan\b|studienschwerpunkte\b|tutoren\s*\(w/m\)$|studienrichtungskoordinatoren|"
+    r"ausbildung\s*&\s*praktikum|beratungsthemen|kompetenzwerkstatt)",
+    re.IGNORECASE,
+)
+
+# Press releases, prizes, exhibitions, and completed appointments (not open vacancies)
+_NEWS_OR_AWARD_TITLE_RE = re.compile(
+    r"\b(wird\s+(?:neue[rs]?|direktor|professor|rektor|präsident)|"
+    r"erhält\s+.*(?:preis|award)|ausgezeichnet\s+mit|gewinnen\s+.*preis|nachruf|trauert\s+um)\b",
+    re.IGNORECASE,
+)
+
+# Student degree-program admission announcements ("Bewerbungsschluss für das Wintersemester")
+_STUDENT_ADMISSION_RE = re.compile(
+    r"((?:bewerbungsschluss|bewerbungsfrist|bewerbung)\s+(?:für\s+das\s+|zum\s+)?(?:wintersemester|sommersemester|studium|bachelor|master)|"
+    r"studienbewerbung|eignungsprüfung|mappenprüfung|aufnahmeprüfung|zulassung\s+zum\s+studium|immatrikulation)",
     re.IGNORECASE,
 )
 
@@ -60,16 +129,64 @@ _FALLBACK_JOB_PAGE_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Non-job path patterns to ignore
-_SKIP_PATH_RE = re.compile(
-    r"(/impressum|/datenschutz|/privacy|/kontakt|/contact|/sitemap|/suche|/search|"
-    r"/login|/wp-login|/calendar|/events|/veranstaltungen|/ausstellungen|/presse)",
-    re.IGNORECASE,
-)
-
 
 def _clean_text(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
+
+
+def is_genuine_job_posting(
+    title: str,
+    url: str,
+    snippet: str = "",
+    source_kind: str = "html",
+) -> bool:
+    """Strict gate ensuring only genuine employment vacancies enter the scoring pipeline."""
+    clean_title = _clean_text(title, 300)
+    clean_snippet = _clean_text(snippet, 1200)
+    if len(clean_title) < 10:
+        return False
+
+    parsed = urlsplit(url)
+    path_lower = (parsed.path or "").lower()
+    stripped_path = path_lower.strip("/")
+
+    # A root domain URL or generic home page is never an individual job posting
+    if stripped_path in ("", "startseite", "de", "en", "home", "index.html", "index.php"):
+        return False
+
+    if _SKIP_PATH_RE.search(path_lower):
+        return False
+
+    if _BOILERPLATE_TEXT_RE.match(clean_title) or _NON_JOB_TITLE_PREFIX_RE.match(clean_title):
+        return False
+
+    if _NEWS_OR_AWARD_TITLE_RE.search(clean_title):
+        return False
+
+    has_gender_title = bool(GENDER_MARKER_RE.search(clean_title))
+    has_role_title = bool(STRONG_ROLE_TITLE_RE.search(clean_title))
+
+    # Reject student degree-program admission pages unless the title is explicitly an employment role
+    if _STUDENT_ADMISSION_RE.search(f"{clean_title} {clean_snippet[:400]}") and not (
+        has_gender_title or has_role_title
+    ):
+        return False
+
+    # Structured ATS records (BITE JSON API or explicit ATS job-detail URLs) are verified vacancies
+    if source_kind == "bite" or ATS_DETAIL_URL_RE.search(url):
+        return True
+
+    # Generic HTML / PDF / RSS items MUST exhibit concrete employment proof
+    if has_gender_title or GENDER_MARKER_RE.search(clean_snippet[:600]):
+        return True
+
+    if has_role_title and (
+        EMPLOYMENT_PROOF_RE.search(f"{clean_title} {clean_snippet}")
+        or path_lower.endswith(".pdf")
+    ):
+        return True
+
+    return False
 
 
 def find_alternate_feed_url(html: str, base_url: str, allowed_domains: list[str]) -> str | None:
@@ -82,7 +199,6 @@ def find_alternate_feed_url(html: str, base_url: str, allowed_domains: list[str]
             ft in ltype for ft in ("rss+xml", "atom+xml", "application/json")
         ):
             href = str(link.get("href", ""))
-            # Only use feed if URL or title suggests jobs/stellen (avoid general news feeds)
             title_attr = str(link.get("title", "")).lower()
             if any(k in (href.lower() + " " + title_attr) for k in ("stelle", "job", "karriere", "vacanc")):
                 valid = resolve_and_validate_link(href, base_url, allowed_domains)
@@ -92,7 +208,7 @@ def find_alternate_feed_url(html: str, base_url: str, allowed_domains: list[str]
 
 
 def discover_fallback_jobs_url(html: str, homepage_url: str, allowed_domains: list[str]) -> str | None:
-    """Scan homepage for a same-domain link to Stellenausschreibungen/Karriere/Jobs."""
+    """Scan homepage for a same-domain index link to Stellenausschreibungen/Karriere/Jobs."""
     soup = BeautifulSoup(html, "lxml")
     best_url: str | None = None
     best_score = 0
@@ -102,15 +218,24 @@ def discover_fallback_jobs_url(html: str, homepage_url: str, allowed_domains: li
         valid = resolve_and_validate_link(href, homepage_url, allowed_domains)
         if not valid or valid.rstrip("/") == homepage_url.rstrip("/"):
             continue
-        combined = f"{text} {urlsplit(valid).path}"
+        path = urlsplit(valid).path
+        path_lower = path.lower()
+        # Avoid selecting a single news article or individual job posting as the university index page
+        if len(path) > 65 or any(tok in path_lower for tok in ("/news/", "m-w-d", "mwithd", "w-m-d", ".pdf")):
+            continue
+        if re.search(r"/aktuelles/stellenausschreibung-", path_lower):
+            continue
+        if _SKIP_PATH_RE.search(path_lower):
+            continue
+        combined = f"{text} {path}"
         if not _FALLBACK_JOB_PAGE_RE.search(combined):
             continue
         score = 1
-        if "stellenausschreibung" in combined.lower() or "stellenangebot" in combined.lower():
+        if "stellenausschreibungen" in combined.lower() or "stellenangebote" in combined.lower():
             score += 4
-        elif "offene" in combined.lower() or "stellenanzeig" in combined.lower():
+        elif "offene-stellen" in path_lower or "stellenanzeigen" in combined.lower():
             score += 3
-        elif "vacanc" in combined.lower() or "/jobs" in valid.lower():
+        elif "vacanc" in combined.lower() or path_lower.rstrip("/").endswith(("/jobs", "/stellen", "/karriere")):
             score += 2
         if score > best_score:
             best_score = score
@@ -124,7 +249,6 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
     uni_id = uni_config["id"]
     soup = BeautifulSoup(html, "lxml")
 
-    # Prefer <main> or primary content area when present to avoid sidebar/menu noise
     root: Tag = (
         soup.find("main")
         or soup.find(attrs={"role": "main"})
@@ -133,11 +257,10 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
         or soup
     )
 
-    # Work on a detached copy so removing boilerplate doesn't mutate caller state
     for unwanted in root.find_all(["nav", "footer", "script", "style", "noscript", "svg", "form"]):
         unwanted.decompose()
     for banner in root.find_all(
-        attrs={"class": re.compile(r"(cookie|consent|breadcrumb|pagination|social-share|skip-link)", re.I)}
+        attrs={"class": re.compile(r"(cookie|consent|breadcrumb|pagination|social-share|skip-link|main-nav|menu)", re.I)}
     ):
         banner.decompose()
 
@@ -148,47 +271,53 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
     for anchor in root.find_all("a", href=True):
         href = str(anchor.get("href", "")).strip()
         valid_url = resolve_and_validate_link(href, base_url, allowed_domains)
-        if not valid_url:
-            continue
-        if valid_url.rstrip("/") == base_clean:
+        if not valid_url or valid_url.rstrip("/") == base_clean:
             continue
 
         path_lower = urlsplit(valid_url).path.lower()
+        if path_lower.strip("/") in ("", "startseite", "de", "en", "home"):
+            continue
         if _SKIP_PATH_RE.search(path_lower):
             continue
         if valid_url in seen_urls:
             continue
 
         link_text = _clean_text(anchor.get_text(" ", strip=True), 260)
-        # If anchor text is generic ("PDF", "Details", "Mehr"), look for heading in parent container
         container = _find_job_container(anchor)
         container_text = _clean_text(container.get_text(" ", strip=True), 700) if container else link_text
 
         title = link_text
-        if len(title) < 10 or _BOILERPLATE_TEXT_RE.match(title) or title.lower() in ("pdf", "download", "details", "ausschreibung", "zur ausschreibung"):
+        if (
+            len(title) < 10
+            or _BOILERPLATE_TEXT_RE.match(title)
+            or title.lower() in ("pdf", "download", "details", "ausschreibung", "zur ausschreibung")
+        ):
             heading = container.find(["h1", "h2", "h3", "h4", "h5", "strong", "td"]) if container else None
             if heading:
                 candidate_title = _clean_text(heading.get_text(" ", strip=True), 260)
                 if len(candidate_title) >= 10:
                     title = candidate_title
 
-        if len(title) < 10 or _BOILERPLATE_TEXT_RE.match(title):
+        if len(title) < 10 or _BOILERPLATE_TEXT_RE.match(title) or _NON_JOB_TITLE_PREFIX_RE.match(title):
+            continue
+        if _NEWS_OR_AWARD_TITLE_RE.search(title):
             continue
 
-        url_looks_like_job = bool(_JOB_URL_HINT_RE.search(valid_url))
-        title_looks_like_job = bool(_JOB_TITLE_HINT_RE.search(title))
         is_pdf = path_lower.endswith(".pdf")
+        is_ats = bool(ATS_DETAIL_URL_RE.search(valid_url))
+        has_employment_title = bool(GENDER_MARKER_RE.search(title) or STRONG_ROLE_TITLE_RE.search(title))
+        url_looks_like_job = bool(_JOB_URL_HINT_RE.search(valid_url))
 
-        # Require at least one positive signal (job-like URL, PDF, or job-like title)
-        if not (url_looks_like_job or title_looks_like_job or is_pdf):
+        # Only accept candidates with a real employment marker, ATS detail URL, or job PDF/slug
+        if not (is_ats or has_employment_title or is_pdf or url_looks_like_job):
             continue
 
-        # Skip PDFs that are clearly generic info brochures (e.g., Datenschutz, Leitfaden)
+        # Skip generic administrative/info PDFs
         if is_pdf and re.search(
-            r"(datenschutz|hinweise|leitfaden|satzung|ordnung|berufungsordnung|merkblatt|formular|lageplan)",
+            r"(datenschutz|hinweise|leitfaden|satzung|ordnung|berufungsordnung|merkblatt|formular|lageplan|modulhandbuch|studienordnung)",
             title + " " + path_lower,
             re.IGNORECASE,
-        ) and not _JOB_TITLE_HINT_RE.search(title):
+        ) and not has_employment_title:
             continue
 
         seen_urls.add(valid_url)
@@ -224,12 +353,9 @@ def scrape_university(
     uni_config: dict,
     fetcher: SafeFetcher,
     max_detail_fetches: int = 12,
+    bite_transport: object | None = None,
 ) -> tuple[list[RawJob], str, str, str]:
-    """Scrape a single university safely within its allowed_domains.
-
-    Returns:
-        (raw_jobs, resolved_url, status_code_label, note)
-    """
+    """Scrape a single university safely within its allowed_domains."""
     allowed_domains = uni_config.get("allowed_domains", [])
     primary_url = uni_config["jobs_url"]
     fallback_urls = list(uni_config.get("fallback_urls") or [])
@@ -241,7 +367,6 @@ def scrape_university(
 
     result = fetcher.get(primary_url, allowed_domains)
 
-    # Try explicit fallback URLs if primary returns 404/410
     if not result.ok and result.status_code in (404, 410):
         for fb in fallback_urls:
             fb_res = fetcher.get(fb, allowed_domains)
@@ -252,7 +377,6 @@ def scrape_university(
                 note = f"Primary returned HTTP 404; used fallback {resolved_url}"
                 break
 
-    # Self-healing same-domain discovery from homepage if still 404
     if not result.ok and result.status_code in (404, 410) and homepage_url:
         home_res = fetcher.get(homepage_url, allowed_domains)
         if home_res.ok and "html" in home_res.content_type:
@@ -270,29 +394,54 @@ def scrape_university(
 
     resolved_url = result.url
     raw_jobs: list[RawJob] = []
+    seen_urls: set[str] = set()
 
     if any(ft in result.content_type for ft in ("xml", "rss", "atom", "json")):
         raw_jobs = extract_jobs_from_feed(result.text, resolved_url, uni_config)
+        seen_urls = {j.url for j in raw_jobs}
     elif "html" in result.content_type:
         html_text = result.text
-        # Check if an explicit job RSS/Atom feed is advertised on the page
+
+        # 1. Structured BITE Bewerbermanager widgets (used by many German art universities)
+        bite_listings = find_bite_listings(html_text)
+        if bite_listings:
+            bite_jobs = extract_jobs_from_bite(
+                bite_listings,
+                uni_config,
+                max_detail_fetches=max_detail_fetches,
+                transport=bite_transport,  # type: ignore[arg-type]
+            )
+            for bj in bite_jobs:
+                if bj.url not in seen_urls:
+                    seen_urls.add(bj.url)
+                    raw_jobs.append(bj)
+
+        # 2. Advertised job RSS/Atom feed
         alt_feed = find_alternate_feed_url(html_text, resolved_url, allowed_domains)
-        if alt_feed:
+        if alt_feed and not raw_jobs:
             feed_res = fetcher.get(alt_feed, allowed_domains)
             if feed_res.ok:
-                raw_jobs = extract_jobs_from_feed(feed_res.text, feed_res.url, uni_config)
-        if not raw_jobs:
-            raw_jobs = extract_jobs_from_html(html_text, resolved_url, uni_config)
+                for fj in extract_jobs_from_feed(feed_res.text, feed_res.url, uni_config):
+                    if fj.url not in seen_urls:
+                        seen_urls.add(fj.url)
+                        raw_jobs.append(fj)
 
-    # Bounded depth-1 enrichment for short snippets or official job PDFs
+        # 3. Direct HTML / PDF postings on the page
+        for hj in extract_jobs_from_html(html_text, resolved_url, uni_config):
+            if hj.url not in seen_urls:
+                seen_urls.add(hj.url)
+                raw_jobs.append(hj)
+
+    # Bounded depth-1 enrichment for non-BITE short snippets or official job PDFs
     enriched_count = 0
     for job in raw_jobs:
+        if job.source_kind == "bite":
+            continue
         if enriched_count >= max_detail_fetches:
             break
         needs_enrich = job.source_kind == "pdf" or len(job.snippet) < 250
         if not needs_enrich:
             continue
-        # Only enrich if URL is strictly allowlisted and different from listing page
         if job.url.rstrip("/") == resolved_url.rstrip("/"):
             continue
         detail_res = fetcher.get(job.url, allowed_domains)
@@ -313,7 +462,13 @@ def scrape_university(
             if len(detail_text) > len(job.snippet):
                 job.snippet = detail_text
 
-    if not raw_jobs and status == "ok":
+    # Final strict verification: drop any page that is not a genuine employment job posting
+    verified_jobs = [
+        job for job in raw_jobs
+        if is_genuine_job_posting(job.title, job.url, job.snippet, job.source_kind)
+    ]
+
+    if not verified_jobs and status == "ok":
         status = "zero_jobs"
 
-    return raw_jobs, resolved_url, status, note
+    return verified_jobs, resolved_url, status, note

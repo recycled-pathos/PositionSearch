@@ -18,6 +18,8 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_ENDPOINT = "https://models.github.ai/inference/chat/completions"
 DEFAULT_MODEL = "openai/gpt-4o-mini"
+GEMINI_OPENAI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
 MAX_LLM_CALLS_PER_RUN = 25
 
 _HTML_TAG_RE = re.compile(r"<[^>]*>")
@@ -143,11 +145,22 @@ class GitHubModelsClassifier:
         min_interval: float = 1.0,
         transport: httpx.BaseTransport | None = None,
     ) -> None:
-        self.token = token if token is not None else (
-            os.environ.get("GITHUB_MODELS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-        )
-        self.endpoint = endpoint or os.environ.get("GITHUB_MODELS_ENDPOINT") or DEFAULT_ENDPOINT
-        self.model = model or os.environ.get("GITHUB_MODELS_MODEL") or DEFAULT_MODEL
+        if token is not None:
+            self.token = token
+            self.endpoint = endpoint or os.environ.get("GITHUB_MODELS_ENDPOINT") or DEFAULT_ENDPOINT
+            self.model = model or os.environ.get("GITHUB_MODELS_MODEL") or DEFAULT_MODEL
+        elif os.environ.get("GEMINI_API_KEY"):
+            self.token = os.environ["GEMINI_API_KEY"]
+            self.endpoint = endpoint or os.environ.get("LLM_API_BASE") or GEMINI_OPENAI_ENDPOINT
+            self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_GEMINI_MODEL
+        elif os.environ.get("LLM_API_KEY") and os.environ.get("LLM_API_BASE"):
+            self.token = os.environ["LLM_API_KEY"]
+            self.endpoint = endpoint or os.environ["LLM_API_BASE"]
+            self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_MODEL
+        else:
+            self.token = os.environ.get("GITHUB_MODELS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+            self.endpoint = endpoint or os.environ.get("GITHUB_MODELS_ENDPOINT") or DEFAULT_ENDPOINT
+            self.model = model or os.environ.get("GITHUB_MODELS_MODEL") or DEFAULT_MODEL
         self.max_calls = max_calls
         self.min_interval = min_interval
         self.calls_made = 0
@@ -225,25 +238,36 @@ class GitHubModelsClassifier:
             self.disabled_reason = f"Network error: {exc}"
             return False
 
-        if resp.status_code in (401, 403, 429):
-            self.disabled_reason = f"GitHub Models HTTP {resp.status_code}; fell back to deterministic scoring."
+        if resp.status_code in (401, 403, 410, 429):
+            self.disabled_reason = f"LLM endpoint HTTP {resp.status_code}; fell back to deterministic scoring."
             logger.warning("%s", self.disabled_reason)
             return False
 
         if resp.status_code >= 500:
-            self.disabled_reason = f"GitHub Models server error HTTP {resp.status_code}; fell back to deterministic scoring."
+            self.disabled_reason = f"LLM endpoint server error HTTP {resp.status_code}; fell back to deterministic scoring."
             logger.warning("%s", self.disabled_reason)
             return False
 
         if resp.status_code != 200:
-            logger.warning("Unexpected GitHub Models status %s", resp.status_code)
+            self.disabled_reason = f"Unexpected LLM endpoint HTTP {resp.status_code}; fell back to deterministic scoring."
+            logger.warning("%s", self.disabled_reason)
+            return False
+
+        content_type = (resp.headers.get("content-type") or "").lower()
+        if "json" not in content_type:
+            self.disabled_reason = (
+                f"LLM endpoint unavailable/retired (returned {content_type or 'non-JSON'}); "
+                "fell back to deterministic scoring."
+            )
+            logger.warning("%s", self.disabled_reason)
             return False
 
         try:
             body = resp.json()
             content = body["choices"][0]["message"]["content"]
         except (ValueError, KeyError, IndexError, TypeError):
-            logger.warning("Malformed GitHub Models envelope for job %s", job.job_id)
+            self.disabled_reason = "LLM endpoint returned unexpected envelope; fell back to deterministic scoring."
+            logger.warning("%s", self.disabled_reason)
             return False
 
         parsed = parse_llm_json(content)

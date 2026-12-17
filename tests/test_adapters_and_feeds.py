@@ -11,7 +11,12 @@ from pathlib import Path
 
 import httpx
 
-from scraper.adapters.html_list import discover_fallback_jobs_url, extract_jobs_from_html
+from scraper.adapters.bite import extract_jobs_from_bite, find_bite_listings
+from scraper.adapters.html_list import (
+    discover_fallback_jobs_url,
+    extract_jobs_from_html,
+    is_genuine_job_posting,
+)
 from scraper.adapters.rss_json import extract_jobs_from_feed
 from scraper.feeds import generate_atom_feed
 from scraper.fetch import SafeFetcher
@@ -77,6 +82,7 @@ class TestAdaptersAndFeeds(unittest.TestCase):
             # Seed a previous jobs.json with an active job at kh-berlin (which will simulate HTTP 503)
             prev_file = tmp / "prev_jobs.json"
             prev_file.write_text(json.dumps({
+                "schema_version": 2,
                 "jobs": [
                     {
                         "job_id": "retained00000001",
@@ -168,6 +174,124 @@ class TestAdaptersAndFeeds(unittest.TestCase):
         )
         root = ET.fromstring(xml_str)
         self.assertEqual(root.tag, "{http://www.w3.org/2005/Atom}feed")
+
+    def test_genuine_job_posting_gate_rejects_v1_false_positives(self) -> None:
+        false_positives = [
+            (
+                "Geänderte Bewerbungsfrist: 31. März 2027 Bewerbungsschluss für das Wintersemester 2027/28",
+                "https://www.hbksaar.de/bewerbung-informationen",
+                "Bewerbung für das Studium im Wintersemester.",
+            ),
+            (
+                "Design, Kunst und Kultur",
+                "https://www.th-koeln.de/studium/design-kunst-und-kultur_135138.php",
+                "Studiengänge im Bereich Design, Kunst und Kultur.",
+            ),
+            (
+                "Klang und Realität",
+                "https://www.rsh-duesseldorf.de/studiengaenge/master/klang-und-realitaet",
+                "Master Studiengang Klang und Realität.",
+            ),
+            (
+                "Musik & Medien",
+                "https://www.rsh-duesseldorf.de/studienbewerbung/anforderungen/bachelor/musik-medien",
+                "Anforderungen für die Eignungsprüfung.",
+            ),
+            (
+                "Berufungsmonitor",
+                "https://www.khm.de/berufungsmonitor/",
+                "Übersicht laufender Berufungsverfahren an der KHM.",
+            ),
+            (
+                "Fachbereich Gestaltung",
+                "https://www.hs-mainz.de/hochschule/organisation/fachbereiche/fachbereich-gestaltung/",
+                "Kommunikationsdesign, Innenarchitektur, Zeitbasierte Medien.",
+            ),
+            (
+                "Jobbörse für Studierende",
+                "https://jobboerse.th-nuernberg.de/",
+                "Stellenangebote für Studierende.",
+            ),
+            (
+                "Preis für starke Erzählkunst Selya Kostova erhält Dock 11 Comic Award 2026",
+                "https://www.hbksaar.de/news/reader/preis-fuer-starke-erzaehlkunst",
+                "Auszeichnung für Absolventin.",
+            ),
+            (
+                "Kunsthistoriker Michael Tymkiw wird Direktor des documenta Instituts in Kassel",
+                "https://kunsthochschulekassel.de/news/michael-tymkiw.html",
+                "Neuer Direktor berufen.",
+            ),
+        ]
+        for title, url, snippet in false_positives:
+            self.assertFalse(
+                is_genuine_job_posting(title, url, snippet, "html"),
+                f"Should have rejected non-job page: {title} ({url})",
+            )
+
+        # Real job postings MUST pass
+        self.assertTrue(
+            is_genuine_job_posting(
+                "Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d)",
+                "https://hfm-karlsruhe.de/files/261215_Stellenausschreibung.pdf",
+                "TV-L E9b, Bewerbungsfrist 15.01.2027",
+                "pdf",
+            )
+        )
+        self.assertTrue(
+            is_genuine_job_posting(
+                "Professur für das Lehrgebiet Experimental Film, Moving Image (m/w/d)",
+                "https://jobs.khm.de/jobposting/879258177a75dcf4b899e2b6fd620e5cd53034b40",
+                "Besoldungsgruppe W3",
+                "bite",
+            )
+        )
+
+    def test_bite_adapter_parses_postings_and_ignores_seo_keywords(self) -> None:
+        html = '<div data-bite-jobs-api-listing="kunsthochschule-fuer-medien-koeln:lehre-listing"></div>'
+        listings = find_bite_listings(html)
+        self.assertEqual(listings, [("kunsthochschule-fuer-medien-koeln", "lehre-listing")])
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.host == "cs-assets.b-ite.com":
+                return httpx.Response(
+                    200,
+                    text='a.createClient({key:"140bf5d67661d5eb44d541b3542ae8dd051262aa"})',
+                )
+            if request.url.host == "jobs.b-ite.com" and request.url.path == "/api/v1/postings/search":
+                return httpx.Response(
+                    200,
+                    json={
+                        "jobPostings": [
+                            {
+                                "id": "abc123",
+                                "title": "Professur für Experimental Film, Moving Image (m/w/d)",
+                                "url": "https://jobs.khm.de/jobposting/879258177a75dcf4b899e2b6fd620e5cd53034b40",
+                                "endsOn": "2027-01-08T22:59:00+00:00",
+                                "description": "Vollzeit W3.",
+                                "keywords": ["SEO_SPAM_ELEKTRONIKWERKSTATT_DO_NOT_INCLUDE"],
+                            }
+                        ]
+                    },
+                )
+            if request.url.host == "jobs.khm.de" and request.url.path.endswith("/raw"):
+                return httpx.Response(
+                    200,
+                    text="<html><body><h1>Professur W3</h1><p>Mediale Künste und Bewegtbild.</p></body></html>",
+                )
+            return httpx.Response(404)
+
+        jobs = extract_jobs_from_bite(
+            listings,
+            {"id": "khm-koeln", "allowed_domains": ["khm.de", "b-ite.com"]},
+            max_detail_fetches=5,
+            transport=httpx.MockTransport(handler),
+        )
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].source_kind, "bite")
+        self.assertEqual(jobs[0].published_hint, "Bewerbungsfrist: 2027-01-08")
+        self.assertIn("Mediale Künste", jobs[0].snippet)
+        self.assertNotIn("SEO_SPAM_ELEKTRONIKWERKSTATT_DO_NOT_INCLUDE", jobs[0].snippet)
 
 
 if __name__ == "__main__":

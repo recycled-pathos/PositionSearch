@@ -136,6 +136,20 @@ class TestScorer(unittest.TestCase):
         self.assertTrue(mech_job.hard_excluded)
         self.assertEqual(mech_job.status_tier, "excluded")
 
+        # Rejected: Wirtschaftsinformatik IT-Venture-Design professorship at FH (business IT, not art/design faculty)
+        biz_job = score_posting(
+            RawJob(
+                "th-koeln-kisd",
+                'Professur "Wirtschaftsinformatik und Datenbanken mit dem Schwerpunkt IT-Venture-Design" (m/w/d)',
+                "https://jobs.hs-duesseldorf.de/Professur-Wirtschaftsinformatik-de-j482.html",
+                "Fachbereich Wirtschaftswissenschaften, Wirtschaftsinformatik.",
+            ),
+            self.fh_uni,
+            self.taxonomy,
+        )
+        self.assertTrue(biz_job.hard_excluded)
+        self.assertEqual(biz_job.status_tier, "excluded")
+
     def test_student_role_detection(self) -> None:
         shk = score_posting(
             RawJob(

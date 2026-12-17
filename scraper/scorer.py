@@ -313,11 +313,19 @@ def score_posting(raw_job: RawJob, uni_config: dict, taxonomy: dict) -> ScoredJo
 
             if not has_art_context:
                 hard_excluded = True
-            elif has_non_art_faculty and not any(
-                _term_in_text(sig, title_l)
-                for sig in ("kunst", "art", "design", "gestaltung", "medien", "media", "game", "film", "sound", "kisd", "interaktion")
-            ):
-                hard_excluded = True
+            elif has_non_art_faculty:
+                non_art_in_title = any(_term_in_text(term, title_l) for term in non_art_terms)
+                strong_art_in_title = any(
+                    _term_in_text(sig, title_l)
+                    for sig in (
+                        "kunst", "medien", "media", "gestaltung", "game", "film", "sound",
+                        "kisd", "peter behrens", "interaktion", "mediendesign",
+                        "kommunikationsdesign", "produktdesign", "industrial design",
+                        "interaction design", "interface design", "game design",
+                    )
+                )
+                if non_art_in_title or not strong_art_in_title:
+                    hard_excluded = True
 
     if hard_excluded:
         total_score = 0

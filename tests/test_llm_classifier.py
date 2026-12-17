@@ -144,6 +144,25 @@ class TestGitHubModelsClassifier(unittest.TestCase):
     def test_sanitize_summary_strips_control_and_tags(self) -> None:
         self.assertEqual(sanitize_summary("Hello <img src=x> \x00 world"), "Hello world")
 
+    def test_fast_disables_on_retired_text_plain_ok_stub(self) -> None:
+        def handler_retired(request: httpx.Request) -> httpx.Response:
+            return httpx.Response(200, headers={"Content-Type": "text/plain"}, text="OK")
+
+        job = _sample_job(det_score=4)
+        uni = {"name": job.university_name, "city": job.city, "tier": job.tier, "context_required": False}
+        with GitHubModelsClassifier(
+            token="ghp_test",
+            min_interval=0,
+            transport=httpx.MockTransport(handler_retired),
+        ) as clf:
+            ok1 = clf.classify_job(job, uni)
+            ok2 = clf.classify_job(job, uni)
+            self.assertFalse(ok1)
+            self.assertFalse(ok2)
+            self.assertEqual(clf.calls_made, 1)
+            self.assertFalse(clf.active)
+            self.assertIn("retired", (clf.disabled_reason or "").lower())
+
 
 if __name__ == "__main__":
     unittest.main()

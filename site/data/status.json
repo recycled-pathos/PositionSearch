@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:36:40Z",
+  "generated_at": "2026-12-17T19:09:33Z",
   "is_seed": true,
   "institution_count": 51,
   "llm": {
@@ -27,13 +27,13 @@
       "state": "Berlin",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Design, New Media, Generative Art, Sound",
-      "jobs_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/",
-      "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/",
+      "jobs_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
+      "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -44,13 +44,13 @@
       "state": "Berlin",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Product/Textile Design, Digital Labs",
-      "jobs_url": "https://www.kh-berlin.de/service/careers",
-      "resolved_url": "https://www.kh-berlin.de/service/careers",
+      "jobs_url": "https://kh-berlin.de/bewerbung/stellenangebote",
+      "resolved_url": "https://kh-berlin.de/bewerbung/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -67,7 +67,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -84,7 +84,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -101,7 +101,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -112,13 +112,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Photography, Video, Workshops",
-      "jobs_url": "https://www.kunstakademie-duesseldorf.de/stellenanzeigen/",
-      "resolved_url": "https://www.kunstakademie-duesseldorf.de/stellenanzeigen/",
+      "jobs_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
+      "resolved_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -135,7 +135,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -146,13 +146,13 @@
       "state": "Hessen",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Film, Architecture & Digital Practices",
-      "jobs_url": "https://www.staedelschule.de/de/aktuelles/stellenangebote",
-      "resolved_url": "https://www.staedelschule.de/de/aktuelles/stellenangebote",
+      "jobs_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
+      "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -163,13 +163,13 @@
       "state": "Sachsen-Anhalt",
       "tier": "public_art_uni",
       "focus": "Multimedia/VR, Game Design, Industrial Design, Digital Labs",
-      "jobs_url": "https://www.burg-halle.de/hochschule/aktuelles/stellenausschreibungen/",
-      "resolved_url": "https://www.burg-halle.de/hochschule/aktuelles/stellenausschreibungen/",
+      "jobs_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
+      "resolved_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -180,13 +180,13 @@
       "state": "Hamburg",
       "tier": "public_art_uni",
       "focus": "Time-Based Media, Design, Film, Electronic & Digital Workshops",
-      "jobs_url": "https://hfbk-hamburg.de/de/hochschule/stellen/",
-      "resolved_url": "https://hfbk-hamburg.de/de/hochschule/stellen/",
+      "jobs_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
+      "resolved_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -197,13 +197,13 @@
       "state": "Baden-Württemberg",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Media Workshops",
-      "jobs_url": "https://www.kunstakademie-karlsruhe.de/informieren/stellenangebote/",
-      "resolved_url": "https://www.kunstakademie-karlsruhe.de/informieren/stellenangebote/",
+      "jobs_url": "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/",
+      "resolved_url": "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -214,13 +214,13 @@
       "state": "Baden-Württemberg",
       "tier": "public_art_uni",
       "focus": "Media Art, Product/Comm Design, AI/Biomedia/Electronics Labs",
-      "jobs_url": "https://hfg-karlsruhe.de/hochschule/offene-stellen/",
-      "resolved_url": "https://hfg-karlsruhe.de/hochschule/offene-stellen/",
+      "jobs_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen",
+      "resolved_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -231,13 +231,13 @@
       "state": "Hessen",
       "tier": "public_art_uni",
       "focus": "Visual Arts, New Media, Games, Visual Communication",
-      "jobs_url": "https://kunsthochschulekassel.de/hochschule/stellenangebote.html",
-      "resolved_url": "https://kunsthochschulekassel.de/hochschule/stellenangebote.html",
+      "jobs_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote",
+      "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -254,7 +254,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -265,13 +265,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "public_art_uni",
       "focus": "Media Arts, Creative Coding, Sound/Electronics/AI Labs",
-      "jobs_url": "https://www.khm.de/hochschule/jobs/",
-      "resolved_url": "https://www.khm.de/hochschule/jobs/",
+      "jobs_url": "https://www.khm.de/jobs/",
+      "resolved_url": "https://www.khm.de/jobs/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -288,7 +288,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -299,13 +299,13 @@
       "state": "Rheinland-Pfalz",
       "tier": "public_art_uni",
       "focus": "Time-Based Media, Fine Arts, Media Workshops",
-      "jobs_url": "https://www.kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/",
-      "resolved_url": "https://www.kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/",
+      "jobs_url": "https://kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/",
+      "resolved_url": "https://kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -322,7 +322,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -339,7 +339,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -350,13 +350,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Film/Video & Digital Media Workshops",
-      "jobs_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
-      "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
+      "jobs_url": "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html",
+      "resolved_url": "https://www.kunstakademie-muenster.de/hochschule/aktuelles/stellenausschreibungen.html",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -373,7 +373,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -384,13 +384,13 @@
       "state": "Hessen",
       "tier": "public_art_uni",
       "focus": "Electronic Media, Interactive Design, Digital Labs",
-      "jobs_url": "https://www.hfg-offenbach.de/de/pages/stellenausschreibungen",
-      "resolved_url": "https://www.hfg-offenbach.de/de/pages/stellenausschreibungen",
+      "jobs_url": "https://www.hfg-offenbach.de/de/pages/jobborse",
+      "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobborse",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -401,13 +401,13 @@
       "state": "Brandenburg",
       "tier": "public_art_uni",
       "focus": "Creative Technologies (M.A.), Sound, Digital Production",
-      "jobs_url": "https://www.filmuniversitaet.de/aktuelles/stellenausschreibungen",
-      "resolved_url": "https://www.filmuniversitaet.de/aktuelles/stellenausschreibungen",
+      "jobs_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
+      "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -418,13 +418,13 @@
       "state": "Saarland",
       "tier": "public_art_uni",
       "focus": "Media Art & Design, Physical Computing, Prototyping Labs",
-      "jobs_url": "https://www.hbksaar.de/hochschule/stellenausschreibungen",
-      "resolved_url": "https://www.hbksaar.de/hochschule/stellenausschreibungen",
+      "jobs_url": "https://www.hbksaar.de/stellenausschreibungen",
+      "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -435,13 +435,13 @@
       "state": "Baden-Württemberg",
       "tier": "public_art_uni",
       "focus": "Fine Arts, Industrial/Comm Design, Digital & Electronics Labs",
-      "jobs_url": "https://www.abk-stuttgart.de/stellen.html",
-      "resolved_url": "https://www.abk-stuttgart.de/stellen.html",
+      "jobs_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
+      "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -452,13 +452,13 @@
       "state": "Thüringen",
       "tier": "public_art_uni",
       "focus": "Media Art & Design, Interface Design, Media Environments",
-      "jobs_url": "https://www.uni-weimar.de/de/universitaet/aktuell/stellenausschreibungen/",
-      "resolved_url": "https://www.uni-weimar.de/de/universitaet/aktuell/stellenausschreibungen/",
+      "jobs_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
+      "resolved_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -469,13 +469,13 @@
       "state": "Baden-Württemberg",
       "tier": "film_design_uni",
       "focus": "Interaction Design, Physical Computing, Prototyping Labs",
-      "jobs_url": "https://www.hfg-gmuend.de/stellenangebote.html",
-      "resolved_url": "https://www.hfg-gmuend.de/stellenangebote.html",
+      "jobs_url": "https://www.hfg-gmuend.de/service/stellenangebote",
+      "resolved_url": "https://www.hfg-gmuend.de/service/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -486,13 +486,13 @@
       "state": "Baden-Württemberg",
       "tier": "film_design_uni",
       "focus": "Technical Directing, Interactive Media, XR, Real-Time & AI",
-      "jobs_url": "https://www.filmakademie.de/de/aktuelles/ausschreibungen-jobs/",
-      "resolved_url": "https://www.filmakademie.de/de/aktuelles/ausschreibungen-jobs/",
+      "jobs_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
+      "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -503,13 +503,13 @@
       "state": "Berlin",
       "tier": "film_design_uni",
       "focus": "Film & Digital Media Production Technology",
-      "jobs_url": "https://www.dffb.de/jobs/",
-      "resolved_url": "https://www.dffb.de/jobs/",
+      "jobs_url": "https://www.dffb.de/service/jobs/",
+      "resolved_url": "https://www.dffb.de/service/jobs/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -520,13 +520,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "film_design_uni",
       "focus": "Digital Narratives, VFX, Creative Technologies",
-      "jobs_url": "https://www.filmschule.de/de/aktuelles/jobs-praktika",
-      "resolved_url": "https://www.filmschule.de/de/aktuelles/jobs-praktika",
+      "jobs_url": "https://www.filmschule.de/de/aktuelles/news-events-jobs",
+      "resolved_url": "https://www.filmschule.de/de/aktuelles/news-events-jobs",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -537,13 +537,13 @@
       "state": "Baden-Württemberg",
       "tier": "film_design_uni",
       "focus": "Audiovisual Media, Media Informatics, XR & Game Labs",
-      "jobs_url": "https://www.hdm-stuttgart.de/hochschule/stellenangebote",
-      "resolved_url": "https://www.hdm-stuttgart.de/hochschule/stellenangebote",
+      "jobs_url": "https://www.hdm-stuttgart.de/karriere/stellenangebote",
+      "resolved_url": "https://www.hdm-stuttgart.de/karriere/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -560,7 +560,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -571,13 +571,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "private_art_uni",
       "focus": "Fine Arts, Architecture, Media",
-      "jobs_url": "https://www.alanus.edu/de/hochschule/karriere-stellenangebote",
-      "resolved_url": "https://www.alanus.edu/de/hochschule/karriere-stellenangebote",
+      "jobs_url": "https://www.alanus.edu/karriere/",
+      "resolved_url": "https://www.alanus.edu/karriere/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -588,13 +588,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "private_art_uni",
       "focus": "Digital Media, Game Art, Photography, Sculpture",
-      "jobs_url": "https://www.hbk-essen.de/hochschule/stellenausschreibungen/",
-      "resolved_url": "https://www.hbk-essen.de/hochschule/stellenausschreibungen/",
+      "jobs_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
+      "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -605,13 +605,13 @@
       "state": "Niedersachsen",
       "tier": "private_art_uni",
       "focus": "Art & Media Workshops",
-      "jobs_url": "https://www.hks-ottersberg.de/hochschule/stellenangebote/",
-      "resolved_url": "https://www.hks-ottersberg.de/hochschule/stellenangebote/",
+      "jobs_url": "https://www.hks-ottersberg.de/aktuell/jobboerse/",
+      "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -622,13 +622,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "fh_design_media",
       "focus": "Integrated Design (KISD), Game Design & Game Art (CGL)",
-      "jobs_url": "https://www.th-koeln.de/hochschule/stellenangebote_8155.php",
-      "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_8155.php",
+      "jobs_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
+      "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -645,7 +645,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -656,13 +656,13 @@
       "state": "Brandenburg",
       "tier": "fh_design_media",
       "focus": "Interface Design, Interaction Design Lab, Urban Complexity Lab",
-      "jobs_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote",
-      "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote",
+      "jobs_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
+      "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -673,13 +673,13 @@
       "state": "Hessen",
       "tier": "fh_design_media",
       "focus": "Expanded Realities, Animation & Game, Sound & Music Production, Design",
-      "jobs_url": "https://www.h-da.de/hochschule/aktuelles-stellen-termine/stellenangebote",
-      "resolved_url": "https://www.h-da.de/hochschule/aktuelles-stellen-termine/stellenangebote",
+      "jobs_url": "https://h-da.de/stellen",
+      "resolved_url": "https://h-da.de/stellen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -690,13 +690,13 @@
       "state": "Berlin",
       "tier": "fh_design_media",
       "focus": "Game Design (DE:HIVE), Industrial & Communication Design",
-      "jobs_url": "https://www.htw-berlin.de/karriere/stellenangebote/",
-      "resolved_url": "https://www.htw-berlin.de/karriere/stellenangebote/",
+      "jobs_url": "https://www.htw-berlin.de/karriere/jobs",
+      "resolved_url": "https://www.htw-berlin.de/karriere/jobs",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -713,7 +713,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -724,13 +724,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "fh_design_media",
       "focus": "Communication, Media & Product Design",
-      "jobs_url": "https://www.fh-muenster.de/hochschule/aktuelles/stellenangebote.php",
-      "resolved_url": "https://www.fh-muenster.de/hochschule/aktuelles/stellenangebote.php",
+      "jobs_url": "https://www.fh-muenster.de/karriere/index.php",
+      "resolved_url": "https://www.fh-muenster.de/karriere/index.php",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -747,7 +747,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -764,7 +764,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -775,13 +775,13 @@
       "state": "Bayern",
       "tier": "fh_design_media",
       "focus": "CGI, Interaction, Film & Animation, Graphic Design",
-      "jobs_url": "https://www.th-nuernberg.de/hochschule/aktuelles-und-service/stellenangebote/",
-      "resolved_url": "https://www.th-nuernberg.de/hochschule/aktuelles-und-service/stellenangebote/",
+      "jobs_url": "https://karriere.th-nuernberg.de/stellenangebote/",
+      "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -792,13 +792,13 @@
       "state": "Baden-Württemberg",
       "tier": "fh_design_media",
       "focus": "Digital Media, MusicDesign, Games & Immersive Media",
-      "jobs_url": "https://www.hs-furtwangen.de/universitaet/hochschule/stellenangebote/",
-      "resolved_url": "https://www.hs-furtwangen.de/universitaet/hochschule/stellenangebote/",
+      "jobs_url": "https://www.hs-furtwangen.de/stellenangebote",
+      "resolved_url": "https://www.hs-furtwangen.de/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -809,13 +809,13 @@
       "state": "Rheinland-Pfalz",
       "tier": "fh_design_media",
       "focus": "Time-Based Media, Media Design, Communication Design",
-      "jobs_url": "https://www.hs-mainz.de/hochschule/profil/stellenangebote/",
-      "resolved_url": "https://www.hs-mainz.de/hochschule/profil/stellenangebote/",
+      "jobs_url": "https://www.hs-mainz.de/karriere/",
+      "resolved_url": "https://www.hs-mainz.de/karriere/",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -826,13 +826,13 @@
       "state": "Niedersachsen",
       "tier": "fh_design_media",
       "focus": "Digital Environments, Lighting Design, Interaction & Product Design",
-      "jobs_url": "https://www.hawk.de/de/hochschule/stellenangebote",
-      "resolved_url": "https://www.hawk.de/de/hochschule/stellenangebote",
+      "jobs_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
+      "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -843,13 +843,13 @@
       "state": "Baden-Württemberg",
       "tier": "music_sound_uni",
       "focus": "Music Informatics, Electroacoustic Composition, Sound Art",
-      "jobs_url": "https://www.hfm-karlsruhe.de/hochschule/stellenangebote",
-      "resolved_url": "https://www.hfm-karlsruhe.de/hochschule/stellenangebote",
+      "jobs_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
+      "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -860,13 +860,13 @@
       "state": "Nordrhein-Westfalen",
       "tier": "music_sound_uni",
       "focus": "Music & Media, Sound Engineering, Audiovisual Composition",
-      "jobs_url": "https://www.rsh-duesseldorf.de/hochschule/stellenangebote/",
-      "resolved_url": "https://www.rsh-duesseldorf.de/hochschule/stellenangebote/",
+      "jobs_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
+      "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     },
     {
@@ -877,13 +877,13 @@
       "state": "Hamburg",
       "tier": "music_sound_uni",
       "focus": "Multimedia Composition, Music & Tech Labs (ligeti zentrum)",
-      "jobs_url": "https://www.hfmt-hamburg.de/hochschule/stellen/",
-      "resolved_url": "https://www.hfmt-hamburg.de/hochschule/stellen/",
+      "jobs_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
+      "resolved_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
       "status": "not_yet_scraped",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-17T18:36:40Z",
+      "checked_at": "2026-12-17T19:09:33Z",
       "note": "Awaiting first GitHub Actions scheduled scrape."
     }
   ]

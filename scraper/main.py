@@ -29,6 +29,7 @@ from scraper.scorer import score_posting
 logger = logging.getLogger("scraper")
 
 TRANSIENT_RETENTION_HOURS = 72
+SCHEMA_VERSION = 2
 
 
 def utc_now_iso() -> str:
@@ -78,6 +79,9 @@ def load_previous_jobs(previous_file: Path | None, previous_url: str | None) -> 
                 logger.info("Previous state unavailable at %s: %s", safe_url, exc)
 
     if not isinstance(payload, dict):
+        return {}
+    if payload.get("schema_version") != SCHEMA_VERSION:
+        logger.info("Ignoring prior jobs.json due to schema_version mismatch (clean v%d slate).", SCHEMA_VERSION)
         return {}
 
     indexed: dict[str, dict[str, Any]] = {}
@@ -150,6 +154,7 @@ def write_outputs(
     borderline_count = sum(1 for j in jobs if j.get("status_tier") == "borderline")
 
     jobs_payload = {
+        "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
         "is_seed": is_seed,
         "institution_count": len(statuses),
