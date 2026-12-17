@@ -531,6 +531,13 @@ select {
   color: var(--accent);
 }
 
+.job-title-original {
+  margin: -4px 0 9px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
 .job-summary {
   margin: 0 0 12px;
   color: var(--ink-muted);

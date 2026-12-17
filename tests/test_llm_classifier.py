@@ -48,6 +48,7 @@ class TestGitHubModelsClassifier(unittest.TestCase):
                                 "categories": ["electronics_workshops", "creative_tech", "invalid_cat"],
                                 "role_type": "workshop_lab",
                                 "is_student_role": False,
+                                "title_en": "<i>Workshop Lead</i> Electronics & Interactive Media (m/f/d)",
                                 "summary_en": "<b>Workshop lead</b> for electronics & <script>x()</script> interactive media lab.",
                             })
                         }
@@ -71,6 +72,8 @@ class TestGitHubModelsClassifier(unittest.TestCase):
         self.assertTrue(job.llm_relevant)
         self.assertEqual(job.llm_confidence, 92)
         self.assertEqual(job.llm_categories, ["electronics_workshops", "creative_tech"])
+        self.assertEqual(job.title_en, "Workshop Lead Electronics & Interactive Media (m/f/d)")
+        self.assertNotIn("<", job.title_en)
         self.assertNotIn("<", job.summary_en)
         self.assertNotIn("<b>", job.summary_en)
         self.assertIn("Workshop lead", job.summary_en)
@@ -127,6 +130,7 @@ class TestGitHubModelsClassifier(unittest.TestCase):
             "llm_categories": ["electronics_workshops"],
             "role_type": "workshop_lab",
             "is_student_role": False,
+            "title_en": "Workshop Lead Electronics & Interactive Media",
             "summary_en": "Cached English summary for electronics workshop lead.",
         }
         reused = apply_cached_llm(job, prev_record)
@@ -134,6 +138,7 @@ class TestGitHubModelsClassifier(unittest.TestCase):
         self.assertTrue(job.llm_classified)
         self.assertEqual(job.llm_confidence, 87)
         self.assertEqual(job.status_tier, "matched")
+        self.assertEqual(job.title_en, "Workshop Lead Electronics & Interactive Media")
         self.assertEqual(job.summary_en, "Cached English summary for electronics workshop lead.")
 
         # Modified content_hash MUST NOT reuse stale cache

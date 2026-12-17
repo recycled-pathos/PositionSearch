@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       no_llm:
-        description: "Disable GitHub Models LLM classification (deterministic scoring only)"
+        description: "Disable Gemini/LLM classification & translation (deterministic scoring only)"
         required: false
         default: false
         type: boolean
@@ -18,7 +18,6 @@ permissions:
   contents: read
   pages: write
   id-token: write
-  models: read
 
 concurrency:
   group: "pages-scrape-deploy"
@@ -49,13 +48,11 @@ jobs:
 
       - name: Prepare dist directory and run scraper
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_API_BASE: ${{ vars.LLM_API_BASE }}
-          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'gemini-3.5-flash-lite' }}
           PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL }}
-          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL || 'openai/gpt-4o-mini' }}
           INPUT_NO_LLM: ${{ inputs.no_llm }}
         run: |
           rm -rf dist

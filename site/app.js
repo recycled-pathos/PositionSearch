@@ -265,6 +265,7 @@ function getFilteredJobs() {
     if (query) {
       const haystack = [
         job.title,
+        job.title_en,
         job.university_name,
         job.university_short,
         job.city,
@@ -326,8 +327,10 @@ function renderHeaderStats() {
 
   const llm = (state.jobsData && state.jobsData.llm) || {};
   const modeMap = {
-    hybrid_github_models: `Hybrid (${llm.model || "GitHub Models"})`,
-    deterministic_fallback: "Deterministic (LLM Fallback)",
+    hybrid_gemini: `Hybrid Gemini (${llm.model || "gemini-3.5-flash-lite"})`,
+    hybrid_llm: `Hybrid AI (${llm.model || "LLM"})`,
+    hybrid_github_models: `Hybrid (${llm.model || "AI"})`,
+    deterministic_fallback: "Deterministic (AI Fallback)",
     deterministic_only: "Deterministic Bilingual",
     offline_seed: "Awaiting First Run",
   };
@@ -396,18 +399,28 @@ function buildJobCard(job) {
   top.appendChild(badges);
   card.appendChild(top);
 
+  const origTitle = (job.title || "Untitled Position").trim();
+  const translatedTitle = (job.title_en || "").trim();
+  const hasTranslation =
+    Boolean(translatedTitle) && translatedTitle.toLowerCase() !== origTitle.toLowerCase();
+
   const heading = el("h2", "job-title");
+  const displayTitle = hasTranslation ? translatedTitle : origTitle;
   const href = safeHttpsUrl(job.url);
   if (href) {
-    const link = el("a", "", job.title || "Untitled Position");
+    const link = el("a", "", displayTitle);
     link.href = href;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
     heading.appendChild(link);
   } else {
-    heading.textContent = job.title || "Untitled Position";
+    heading.textContent = displayTitle;
   }
   card.appendChild(heading);
+
+  if (hasTranslation) {
+    card.appendChild(el("div", "job-title-original", origTitle));
+  }
 
   const summaryText = job.summary_en || (job.snippet ? `${job.snippet.slice(0, 240)}${job.snippet.length > 240 ? "…" : ""}` : "");
   if (summaryText) {

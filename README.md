@@ -22,16 +22,17 @@ Defined in [`config/universities.yaml`](config/universities.yaml) across five ti
 
 ---
 
-## Hybrid Classification (Deterministic + Native GitHub Models)
+## Hybrid Classification & English Translation (Deterministic + Gemini API)
 
 1. **Stage 1 — Bilingual Deterministic Scorer (`scraper/scorer.py`)**:
-   - Evaluates German & English keywords across titles, page snippets, and official job PDFs (`pypdf` / `pdftotext`).
+   - Evaluates German & English keywords across titles, page snippets, BITE ATS JSON postings, and official job PDFs (`pypdf` / `pdftotext`).
    - Enforces a multi-faculty context guard (`context_required: true`) so large FHs only match art/design/media/game/sound roles rather than unrelated mechanical/civil engineering or business roles.
    - Extracts application deadlines (`Bewerbungsfrist`), pay grades (`W2`, `W3`, `TV-L E13`), and role levels—tagging student roles (`SHK`/`WHK`/`Tutor*in`) so they stay hidden by default behind an opt-in UI checkbox.
-2. **Stage 2 — Native GitHub Models (`scraper/llm_classifier.py`)**:
-   - Uses GitHub Actions' built-in `GITHUB_TOKEN` with `permissions: models: read` (`https://models.github.ai/inference/chat/completions`, default `openai/gpt-4o-mini`)—no external API keys required.
-   - Caches prior classifications by `(job_id, content_hash)` from the live deployed `jobs.json` so only newly discovered postings consume quota (capped at 25 new calls/run).
-   - Hardened against prompt injection (delimited `<UNTRUSTED_JOB_POSTING>`, strict JSON schema validation, HTML stripping) and falls back automatically to Stage 1 on rate limits (`429`) or missing permissions.
+2. **Stage 2 — Gemini API Classifier & Translator (`scraper/llm_classifier.py`)**:
+   - Uses Google's OpenAI-compatible Gemini API (`gemini-3.5-flash-lite`) via a `GEMINI_API_KEY` repository secret (or any OpenAI-compatible `LLM_API_KEY` + `LLM_API_BASE`).
+   - Translates German job titles into natural English (`title_en`), writes a 1-sentence English summary (`summary_en`), and assigns confidence scores and topic categories.
+   - Caches prior classifications by `(job_id, content_hash)` from the live deployed `jobs.json` so only newly discovered postings consume quota (capped at 30 new calls/run).
+   - Hardened against prompt injection (delimited `<UNTRUSTED_JOB_POSTING>`, strict JSON schema validation, HTML stripping) and falls back automatically to Stage 1 if no key is configured or rate limits occur.
 
 ---
 
@@ -62,9 +63,10 @@ Implemented in [`scraper/safety.py`](scraper/safety.py) and [`scraper/fetch.py`]
    - Open the **Actions** tab → **Scrape German Art Universities & Deploy Pages** → **Run workflow**.
    - Thereafter, GitHub Actions runs automatically twice daily at `06:23` and `18:23` UTC and deploys fresh `data/jobs.json`, `data/status.json`, and `feed.xml` without committing bot noise to `main`.
 
-> **Optional Repository Variables (`Settings → Secrets and variables → Actions → Variables`)**:
-> - `GITHUB_MODELS_MODEL`: Override the GitHub Models model ID (default: `openai/gpt-4o-mini`).
-> - `PAGES_BASE_URL`: Set if using a custom domain (e.g., `https://jobs.example.org`).
+> **Optional Repository Secrets & Variables (`Settings → Secrets and variables → Actions`)**:
+> - Secret `GEMINI_API_KEY`: Free-tier Google AI Studio key enabling `gemini-3.5-flash-lite` classification, English job title translation, and English summaries.
+> - Variable `LLM_MODEL`: Override the model ID (default: `gemini-3.5-flash-lite`).
+> - Variable `PAGES_BASE_URL`: Set if using a custom domain (e.g., `https://jobs.example.org`).
 
 ---
 
@@ -77,8 +79,8 @@ python3 -m unittest discover -s tests -v
 # Run a live scrape (deterministic mode, no token required)
 python3 -m scraper.main --output-dir site --no-llm
 
-# Or test hybrid GitHub Models locally (requires a GitHub PAT with models:read)
-GITHUB_TOKEN=ghp_... python3 -m scraper.main --output-dir site --use-llm --limit-unis 5
+# Or test hybrid Gemini locally
+GEMINI_API_KEY=... python3 -m scraper.main --output-dir site --use-llm --limit-unis 5
 
 # Preview the website locally
 python3 -m http.server -d site 8000

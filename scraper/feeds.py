@@ -49,8 +49,10 @@ def generate_atom_feed(
         entry = ET.SubElement(feed, _tag("entry"))
         ET.SubElement(entry, _tag("id")).text = f"urn:art-uni-jobs-de:{job.get('job_id', '')}"
         uni_short = str(job.get("university_short") or job.get("university_name") or "")
-        title = str(job.get("title") or "Untitled Position")
-        ET.SubElement(entry, _tag("title")).text = f"[{uni_short}] {title}" if uni_short else title
+        orig_title = str(job.get("title") or "Untitled Position")
+        title_en = str(job.get("title_en") or "").strip()
+        display_title = title_en if title_en else orig_title
+        ET.SubElement(entry, _tag("title")).text = f"[{uni_short}] {display_title}" if uni_short else display_title
         ET.SubElement(entry, _tag("link"), {"href": safe_link, "rel": "alternate"})
         ET.SubElement(entry, _tag("updated")).text = str(job.get("first_seen") or updated_iso)
 
@@ -61,6 +63,8 @@ def generate_atom_feed(
             ET.SubElement(entry, _tag("category"), {"term": str(cat)})
 
         parts: list[str] = []
+        if title_en and title_en.lower() != orig_title.lower():
+            parts.append(f"Original: {orig_title}")
         if job.get("city"):
             parts.append(f"Location: {job['city']}")
         if job.get("pay_grade"):

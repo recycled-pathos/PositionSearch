@@ -42,6 +42,7 @@ class ScoredJob:
     llm_relevant: bool | None = None
     llm_confidence: int | None = None
     llm_categories: list[str] = field(default_factory=list)
+    title_en: str = ""
     summary_en: str = ""
     # Final status & timestamps
     status_tier: str = "excluded"  # matched | borderline | excluded

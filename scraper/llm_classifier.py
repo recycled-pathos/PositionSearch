@@ -16,11 +16,11 @@ from scraper.scorer import ALLOWED_CATEGORIES, ALLOWED_ROLE_TYPES, compute_statu
 
 logger = logging.getLogger(__name__)
 
-DEFAULT_ENDPOINT = "https://models.github.ai/inference/chat/completions"
-DEFAULT_MODEL = "openai/gpt-4o-mini"
+DEFAULT_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 GEMINI_OPENAI_ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
-MAX_LLM_CALLS_PER_RUN = 25
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+MAX_LLM_CALLS_PER_RUN = 30
 
 _HTML_TAG_RE = re.compile(r"<[^>]*>")
 _CONTROL_RE = re.compile(r"[\x00-\x1f\x7f]+")
@@ -55,6 +55,7 @@ Return ONLY a valid JSON object matching this exact schema (no markdown fences):
   "categories": array of zero or more strings from ["new_media_art", "creative_tech", "electronics_workshops", "ai_in_art", "tech_and_design"],
   "role_type": one of ["professorship", "academic_artistic_staff", "workshop_lab", "lecturer", "student_assistant", "other"],
   "is_student_role": boolean,
+  "title_en": concise, natural English translation of the job title (if already English, return clean English title; max 180 chars, plain text, no HTML),
   "summary_en": concise 1-sentence plain-text English summary (max 200 chars, no HTML)
 }"""
 
@@ -109,6 +110,7 @@ def parse_llm_json(raw_content: str) -> dict[str, Any] | None:
     if not isinstance(is_student_role, bool):
         is_student_role = None
 
+    title_en = sanitize_summary(data.get("title_en", ""), max_len=180)
     summary_en = sanitize_summary(data.get("summary_en", ""), max_len=220)
 
     return {
@@ -117,6 +119,7 @@ def parse_llm_json(raw_content: str) -> dict[str, Any] | None:
         "categories": categories,
         "role_type": role_type,
         "is_student_role": is_student_role,
+        "title_en": title_en,
         "summary_en": summary_en,
     }
 
@@ -147,8 +150,8 @@ class GitHubModelsClassifier:
     ) -> None:
         if token is not None:
             self.token = token
-            self.endpoint = endpoint or os.environ.get("GITHUB_MODELS_ENDPOINT") or DEFAULT_ENDPOINT
-            self.model = model or os.environ.get("GITHUB_MODELS_MODEL") or DEFAULT_MODEL
+            self.endpoint = endpoint or os.environ.get("LLM_API_BASE") or DEFAULT_ENDPOINT
+            self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_MODEL
         elif os.environ.get("GEMINI_API_KEY"):
             self.token = os.environ["GEMINI_API_KEY"]
             self.endpoint = endpoint or os.environ.get("LLM_API_BASE") or GEMINI_OPENAI_ENDPOINT
@@ -158,9 +161,9 @@ class GitHubModelsClassifier:
             self.endpoint = endpoint or os.environ["LLM_API_BASE"]
             self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_MODEL
         else:
-            self.token = os.environ.get("GITHUB_MODELS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
-            self.endpoint = endpoint or os.environ.get("GITHUB_MODELS_ENDPOINT") or DEFAULT_ENDPOINT
-            self.model = model or os.environ.get("GITHUB_MODELS_MODEL") or DEFAULT_MODEL
+            self.token = ""
+            self.endpoint = endpoint or DEFAULT_ENDPOINT
+            self.model = model or DEFAULT_MODEL
         self.max_calls = max_calls
         self.min_interval = min_interval
         self.calls_made = 0
@@ -172,7 +175,7 @@ class GitHubModelsClassifier:
             transport=transport,
         )
         if not self.token:
-            self.disabled_reason = "No GITHUB_TOKEN / GITHUB_MODELS_TOKEN configured; using deterministic fallback."
+            self.disabled_reason = "No GEMINI_API_KEY / LLM_API_KEY configured; using deterministic fallback."
 
     @property
     def active(self) -> bool:
@@ -216,7 +219,7 @@ class GitHubModelsClassifier:
                 {"role": "user", "content": user_prompt},
             ],
             "temperature": 0.1,
-            "max_tokens": 260,
+            "max_tokens": 400,
             "response_format": {"type": "json_object"},
         }
 
@@ -228,7 +231,7 @@ class GitHubModelsClassifier:
                 self.endpoint,
                 headers={
                     "Authorization": f"Bearer {self.token}",
-                    "Accept": "application/vnd.github+json",
+                    "Accept": "application/json",
                     "Content-Type": "application/json",
                 },
                 json=payload,
@@ -298,6 +301,8 @@ def apply_llm_result(job: ScoredJob, parsed: dict[str, Any]) -> None:
         job.is_student_role = True
         if job.role_type == "other":
             job.role_type = "student_assistant"
+    if parsed.get("title_en"):
+        job.title_en = parsed["title_en"]
     if parsed.get("summary_en"):
         job.summary_en = parsed["summary_en"]
     job.status_tier = compute_status_tier(job)
@@ -316,6 +321,7 @@ def apply_cached_llm(job: ScoredJob, prev_record: dict[str, Any]) -> bool:
         "categories": [c for c in (prev_record.get("llm_categories") or []) if c in ALLOWED_CATEGORIES],
         "role_type": prev_record.get("role_type") if prev_record.get("role_type") in ALLOWED_ROLE_TYPES else None,
         "is_student_role": prev_record.get("is_student_role") if isinstance(prev_record.get("is_student_role"), bool) else None,
+        "title_en": sanitize_summary(prev_record.get("title_en", ""), max_len=180),
         "summary_en": sanitize_summary(prev_record.get("summary_en", "")),
     }
     apply_llm_result(job, parsed)

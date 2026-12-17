@@ -242,7 +242,7 @@ def run_pipeline(
         llm_info = {
             "enabled": False,
             "mode": "offline_seed",
-            "model": os.environ.get("GITHUB_MODELS_MODEL", "openai/gpt-4o-mini"),
+            "model": os.environ.get("LLM_MODEL", "gemini-3.5-flash-lite"),
             "calls_made": 0,
             "cache_hits": 0,
             "note": "Initial offline seed state; run GitHub Actions or scraper locally to populate live jobs.",
@@ -258,7 +258,7 @@ def run_pipeline(
     own_classifier = False
     active_classifier = classifier
     if use_llm and active_classifier is None:
-        active_classifier = GitHubModelsClassifier(max_calls=MAX_LLM_CALLS_PER_RUN, min_interval=1.0)
+        active_classifier = GitHubModelsClassifier(max_calls=MAX_LLM_CALLS_PER_RUN, min_interval=1.5)
         own_classifier = True
 
     all_scored: list[tuple[ScoredJob, dict[str, Any]]] = []
@@ -353,14 +353,20 @@ def run_pipeline(
 
     statuses_list = [uni_status_map[u["id"]].to_dict() for u in universities_cfg if u["id"] in uni_status_map]
 
+    llm_mode = "deterministic_only"
+    if use_llm:
+        if active_classifier is not None and active_classifier.disabled_reason is None:
+            if "generativelanguage.googleapis.com" in active_classifier.endpoint:
+                llm_mode = "hybrid_gemini"
+            else:
+                llm_mode = "hybrid_llm"
+        else:
+            llm_mode = "deterministic_fallback"
+
     llm_info = {
         "enabled": bool(use_llm),
-        "mode": (
-            "hybrid_github_models"
-            if (use_llm and active_classifier is not None and active_classifier.disabled_reason is None)
-            else ("deterministic_fallback" if use_llm else "deterministic_only")
-        ),
-        "model": active_classifier.model if active_classifier else os.environ.get("GITHUB_MODELS_MODEL", "openai/gpt-4o-mini"),
+        "mode": llm_mode,
+        "model": active_classifier.model if active_classifier else os.environ.get("LLM_MODEL", "gemini-3.5-flash-lite"),
         "calls_made": active_classifier.calls_made if active_classifier else 0,
         "cache_hits": active_classifier.cache_hits if active_classifier else 0,
         "note": (active_classifier.disabled_reason or "Active") if active_classifier else "LLM disabled",
