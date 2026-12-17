@@ -61,10 +61,10 @@ _EN_NAMED_DATE_RE = re.compile(
     re.IGNORECASE,
 )
 
-_PAY_GRADE_RE = re.compile(
+_PAY_GRADE_W_RE = re.compile(r"\b(?:Besoldungsgruppe\s+)?W\s?[123]\b")
+_PAY_GRADE_TV_RE = re.compile(
     r"\b("
-    r"(?:Besoldungsgruppe\s+)?W\s?[123]\b"
-    r"|(?:TV-L|TVöD|TV-H|TV-BA|Entgeltgruppe|EG)\s*E?\s*\d{1,2}[a-zA-Z]?"
+    r"(?:TV-L|TVöD|TV-H|TV-BA|Entgeltgruppe|EG)\s*E?\s*\d{1,2}[a-zA-Z]?"
     r"|E\s?(?:9[a-c]?|1[0-5])\s*(?:TV-L|TVöD|TV-H)"
     r")",
     re.IGNORECASE,
@@ -174,10 +174,10 @@ def extract_deadline(text: str) -> str | None:
 def extract_pay_grade(text: str) -> str | None:
     if not text:
         return None
-    m = _PAY_GRADE_RE.search(text)
+    m = _PAY_GRADE_W_RE.search(text) or _PAY_GRADE_TV_RE.search(text)
     if not m:
         return None
-    grade = re.sub(r"\s+", " ", m.group(1)).strip()
+    grade = re.sub(r"\s+", " ", m.group(0)).strip()
     grade = re.sub(r"^Besoldungsgruppe\s+", "", grade, flags=re.IGNORECASE)
     grade = re.sub(r"^Entgeltgruppe\s+", "EG ", grade, flags=re.IGNORECASE)
     return grade.upper() if len(grade) <= 4 else grade

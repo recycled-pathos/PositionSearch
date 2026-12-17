@@ -168,6 +168,68 @@ class TestGitHubModelsClassifier(unittest.TestCase):
             self.assertFalse(clf.active)
             self.assertIn("retired", (clf.disabled_reason or "").lower())
 
+    def test_classify_batch_processes_multiple_jobs_in_one_call_and_retries_429(self) -> None:
+        attempts = {"n": 0}
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            attempts["n"] += 1
+            if attempts["n"] == 1:
+                return httpx.Response(429, json={"error": "rate_limit_exceeded"})
+            return httpx.Response(
+                200,
+                json={
+                    "choices": [
+                        {
+                            "message": {
+                                "content": json.dumps({
+                                    "results": {
+                                        "job_one": {
+                                            "relevant": True,
+                                            "confidence": 91,
+                                            "categories": ["electronics_workshops"],
+                                            "role_type": "workshop_lab",
+                                            "is_student_role": False,
+                                            "title_en": "Electronics Workshop Lead",
+                                            "summary_en": "Leads the electronics workshop.",
+                                        },
+                                        "job_two": {
+                                            "relevant": True,
+                                            "confidence": 86,
+                                            "categories": ["ai_in_art"],
+                                            "role_type": "professorship",
+                                            "is_student_role": False,
+                                            "title_en": "Professorship in AI and Art",
+                                            "summary_en": "Teaches AI in art and design.",
+                                        },
+                                    }
+                                })
+                            }
+                        }
+                    ]
+                },
+            )
+
+        j1 = _sample_job(det_score=4)
+        j1.job_id = "job_one"
+        j2 = _sample_job(det_score=3)
+        j2.job_id = "job_two"
+        uni = {"name": j1.university_name, "city": j1.city, "tier": j1.tier, "context_required": False}
+
+        with GitHubModelsClassifier(
+            token="test_key",
+            min_interval=0,
+            retry_429_wait=0,
+            transport=httpx.MockTransport(handler),
+        ) as clf:
+            count = clf.classify_batch([(j1, uni), (j2, uni)], batch_size=10)
+            self.assertEqual(count, 2)
+            self.assertEqual(attempts["n"], 2)
+            self.assertTrue(clf.active)
+
+        self.assertEqual(j1.title_en, "Electronics Workshop Lead")
+        self.assertEqual(j2.title_en, "Professorship in AI and Art")
+        self.assertEqual(j2.status_tier, "matched")
+
 
 if __name__ == "__main__":
     unittest.main()

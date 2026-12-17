@@ -172,6 +172,7 @@ class TestScorer(unittest.TestCase):
         self.assertEqual(extract_pay_grade("Besoldungsgruppe W2"), "W2")
         self.assertEqual(extract_pay_grade("Vergütung nach TV-L E13 (50%)"), "TV-L E13")
         self.assertEqual(extract_pay_grade("Entgeltgruppe 11 TV-L"), "EG 11")
+        self.assertIsNone(extract_pay_grade("m/w 20h pro Woche"))
 
 
 if __name__ == "__main__":

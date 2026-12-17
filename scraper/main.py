@@ -258,7 +258,7 @@ def run_pipeline(
     own_classifier = False
     active_classifier = classifier
     if use_llm and active_classifier is None:
-        active_classifier = GitHubModelsClassifier(max_calls=MAX_LLM_CALLS_PER_RUN, min_interval=1.5)
+        active_classifier = GitHubModelsClassifier(max_calls=MAX_LLM_CALLS_PER_RUN, min_interval=4.5)
         own_classifier = True
 
     all_scored: list[tuple[ScoredJob, dict[str, Any]]] = []
@@ -315,7 +315,7 @@ def run_pipeline(
 
             uni_status_map[uni_id] = uni_status
 
-        # Stage 2: Prioritize uncached LLM candidates (highest deterministic score first)
+        # Stage 2: Batch uncached LLM candidates (up to 10 jobs/request) to stay well under RPM limits
         if use_llm and active_classifier is not None and active_classifier.active:
             candidates = [
                 (job, uni)
@@ -323,10 +323,7 @@ def run_pipeline(
                 if not job.llm_classified and is_candidate_for_llm(job, bool(uni.get("context_required", False)))
             ]
             candidates.sort(key=lambda pair: (-pair[0].det_score, pair[0].university_id, pair[0].job_id))
-            for job, uni in candidates:
-                if not active_classifier.active:
-                    break
-                active_classifier.classify_job(job, uni)
+            active_classifier.classify_batch(candidates)
     finally:
         if own_fetcher:
             active_fetcher.close()

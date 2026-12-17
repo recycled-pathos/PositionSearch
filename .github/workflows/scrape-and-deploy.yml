@@ -57,6 +57,8 @@ jobs:
         run: |
           rm -rf dist
           cp -r site dist
+          SHORT_SHA="${GITHUB_SHA::7}"
+          sed -i "s/?v=[0-9a-zA-Z]*/?v=${SHORT_SHA}/g" dist/index.html
 
           REPO_NAME="${GITHUB_REPOSITORY#*/}"
           if [ -n "$PAGES_BASE_URL" ]; then
