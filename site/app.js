@@ -169,10 +169,40 @@ function formatGermanDate(isoDate) {
   return `${d}.${m}.${y}`;
 }
 
+const LOCAL_TS_FORMATTER = (() => {
+  try {
+    return new Intl.DateTimeFormat("en-CA", {
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23",
+      timeZoneName: "short",
+    });
+  } catch {
+    return null;
+  }
+})();
+
 function formatTimestamp(isoString) {
   if (!isoString) return "—";
   const dt = new Date(isoString);
   if (Number.isNaN(dt.getTime())) return isoString;
+  if (LOCAL_TS_FORMATTER) {
+    try {
+      const parts = {};
+      for (const p of LOCAL_TS_FORMATTER.formatToParts(dt)) {
+        if (p.type !== "literal") parts[p.type] = p.value;
+      }
+      if (parts.year && parts.month && parts.day && parts.hour && parts.minute) {
+        const tz = parts.timeZoneName ? ` ${parts.timeZoneName}` : "";
+        return `${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}${tz}`;
+      }
+    } catch {
+      /* Fall back to UTC formatting below */
+    }
+  }
   return dt.toISOString().slice(0, 16).replace("T", " ") + " UTC";
 }
 
@@ -419,7 +449,13 @@ function renderHeaderStats() {
   els.statMatched.textContent = String(activeMatched.length);
   els.statNew.textContent = String(newCount);
   els.statUnis.textContent = String(unis.length || (state.jobsData && state.jobsData.institution_count) || 86);
-  els.statUpdated.textContent = formatTimestamp(state.jobsData && state.jobsData.generated_at);
+  const generatedAt = state.jobsData && state.jobsData.generated_at;
+  if (generatedAt) {
+    els.statUpdated.dateTime = generatedAt;
+  } else {
+    els.statUpdated.removeAttribute("datetime");
+  }
+  els.statUpdated.textContent = formatTimestamp(generatedAt);
 
   const llm = (state.jobsData && state.jobsData.llm) || {};
   const modeMap = {
@@ -606,11 +642,16 @@ function buildJobRow(job) {
         if (days <= 14) urgent = true;
       }
     }
-    meta.appendChild(el("span", urgent ? "deadline-urgent" : "", dlText));
+    const dlTime = el("time", urgent ? "deadline-urgent" : "", dlText);
+    dlTime.dateTime = job.deadline;
+    meta.appendChild(dlTime);
   }
 
   if (job.first_seen) {
-    meta.appendChild(document.createTextNode(` | Seen: ${formatGermanDate(job.first_seen.slice(0, 10))}`));
+    meta.appendChild(document.createTextNode(" | First discovered: "));
+    const seenTime = el("time", "", formatTimestamp(job.first_seen));
+    seenTime.dateTime = job.first_seen;
+    meta.appendChild(seenTime);
   }
 
   li.appendChild(meta);
