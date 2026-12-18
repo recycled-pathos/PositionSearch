@@ -293,9 +293,13 @@ class GitHubModelsClassifier:
                 self.disabled_reason = f"Network error: {exc}"
                 return None
 
-            if resp.status_code == 429 and attempt == 0 and self.calls_made < self.max_calls:
-                wait_s = self.retry_429_wait if self.min_interval > 0 else 0.0
-                logger.info("LLM endpoint HTTP 429; waiting %.1fs before single retry.", wait_s)
+            if resp.status_code in (429, 502, 503, 504) and attempt == 0 and self.calls_made < self.max_calls:
+                wait_s = (
+                    (self.retry_429_wait if resp.status_code == 429 else min(self.retry_429_wait, 8.0))
+                    if self.min_interval > 0
+                    else 0.0
+                )
+                logger.info("LLM endpoint HTTP %s; waiting %.1fs before single retry.", resp.status_code, wait_s)
                 if wait_s > 0:
                     time.sleep(wait_s)
                 continue

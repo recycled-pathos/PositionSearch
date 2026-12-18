@@ -43,8 +43,10 @@ ATS_DETAIL_URL_RE = re.compile(
     r"candidate\.hr-manager\.net/ApplicationInit\.aspx\?.*ProjectId=\d+|"
     r"\.varbi\.com/.*what:job/jobID:\d+|"
     r"(?:rmpage=job&rmjob=\d+|reachmee\.com/.*job_id=\d+)|"
-    r"jobbnorge\.no/.*/job/\d+|"
+    r"jobbnorge\.no/.*/(?:job|stilling)/\d+|"
     r"kuntarekry\.fi/.*/\d+|"
+    r"taleo\.net/.*/viewRequisition\?.*rid=\d+|"
+    r"preview\.cfm\?posting_id=\d+|"
     r"myworkdayjobs\.com/.*/job/)",
     re.IGNORECASE,
 )
@@ -53,7 +55,8 @@ ATS_DETAIL_URL_RE = re.compile(
 _JOB_URL_HINT_RE = re.compile(
     r"(\.pdf$|/jobposting/|-[a-z]{2}-j\d+\.html\b|/stellenausschreibung|/stellenangebot|"
     r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job|"
-    r"ProjectId=\d+|what:job/jobID:\d+|rmpage=job|jobbnorge\.no/.*/job/|"
+    r"ProjectId=\d+|what:job/jobID:\d+|rmpage=job|jobbnorge\.no/.*/(?:job|stilling)/|"
+    r"taleo\.net/.*/viewRequisition|preview\.cfm\?posting_id=|"
     r"myworkdayjobs\.com/.*/job/|/vacancies/[^/]+|/open-positions/[^/]+|/careers/[^/]+)",
     re.IGNORECASE,
 )

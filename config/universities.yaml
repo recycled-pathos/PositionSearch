@@ -776,7 +776,7 @@ universities:
     context_required: false
     focus: "Film & Media, Performing Arts, Sound & Stage Technology"
     homepage: "https://www.skh.se/"
-    jobs_url: "https://www.skh.se/om-skh/jobba-hos-oss/lediga-jobb/"
+    jobs_url: "https://www.skh.se/om-skh/jobba-pa-skh/"
     allowed_domains: ["skh.se", "uniarts.se", "varbi.com", "reachmee.com"]
 
   - id: se-beckmans
@@ -856,8 +856,10 @@ universities:
     tier: "public_art_uni"
     context_required: false
     focus: "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs"
-    homepage: "https://aho.no/"
-    jobs_url: "https://aho.no/en/about/vacancies"
+    homepage: "https://www.aho.no/english/"
+    jobs_url: "https://www.aho.no/english/about/vacancies/"
+    fallback_urls:
+      - "https://www.aho.no/om/ledige-stillinger/"
     allowed_domains: ["aho.no", "jobbnorge.no"]
 
   - id: no-uib-kmd
@@ -952,7 +954,7 @@ universities:
     context_required: true
     focus: "Audiovisual Media Culture, Industrial & Service Design, Art & Tech"
     homepage: "https://www.ulapland.fi/EN"
-    jobs_url: "https://www.ulapland.fi/en/about-us/vacancies"
+    jobs_url: "https://www.ulapland.fi/en/university/work-with-us/"
     allowed_domains: ["ulapland.fi", "lapinamk.fi", "kuntarekry.fi", "laura.fi", "varbi.com"]
 
   - id: fi-lab
@@ -978,7 +980,7 @@ universities:
     context_required: true
     focus: "Helsinki XR Center, 3D/Game Design, Industrial Design, Film & Media"
     homepage: "https://www.metropolia.fi/en"
-    jobs_url: "https://www.metropolia.fi/en/about-us/work-with-us/open-vacancies"
+    jobs_url: "https://www.metropolia.fi/en/about-us/this-is-how-we-work"
     allowed_domains: ["metropolia.fi", "kuntarekry.fi", "laura.fi", "varbi.com"]
 
   - id: fi-tuni
@@ -1007,8 +1009,10 @@ universities:
     context_required: false
     focus: "Digital Futures, Integrated Media, Experimental Animation, Physical Computing & Labs"
     homepage: "https://www.ocadu.ca/"
-    jobs_url: "https://www.ocadu.ca/about-ocad-u/careers"
-    allowed_domains: ["ocadu.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca", "bamboohr.com"]
+    jobs_url: "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37"
+    fallback_urls:
+      - "https://www.ocadu.ca/employment/job-opportunities"
+    allowed_domains: ["ocadu.ca", "taleo.net", "myworkdayjobs.com", "dayforcehcm.com"]
 
   - id: ca-ecuad
     name: "Emily Carr University of Art + Design"
@@ -1056,11 +1060,13 @@ universities:
     city: "Montreal"
     state: "Quebec"
     tier: "fh_design_media"
-    context_required: true
+    context_required: false
     focus: "Computation Arts, Design & Computation Arts, Hexagram Network, Electroacoustics"
-    homepage: "https://www.concordia.ca/"
-    jobs_url: "https://www.concordia.ca/hr/jobs.html"
-    allowed_domains: ["concordia.ca", "myworkdayjobs.com", "dayforcehcm.com"]
+    homepage: "https://www.concordia.ca/finearts.html"
+    jobs_url: "https://www.concordia.ca/finearts/about/jobs.html"
+    fallback_urls:
+      - "https://www.concordia.ca/hr/jobs/openings.html"
+    allowed_domains: ["concordia.ca", "myworkdayjobs.com", "sapsf.com"]
 
   - id: ca-sfu
     name: "Simon Fraser University – SIAT & School for the Contemporary Arts"
@@ -1072,8 +1078,10 @@ universities:
     context_required: true
     focus: "Interactive Arts & Technology (SIAT), Sound, Tangible Computing & Contemporary Arts"
     homepage: "https://www.sfu.ca/"
-    jobs_url: "https://www.sfu.ca/main/dashboard/careers.html"
-    allowed_domains: ["sfu.ca", "myworkdayjobs.com"]
+    jobs_url: "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37"
+    fallback_urls:
+      - "https://www.sfu.ca/human-resources/join-SFU.html"
+    allowed_domains: ["sfu.ca", "taleo.net", "myworkdayjobs.com"]
 
   - id: ca-tmu
     name: "Toronto Metropolitan University – The Creative School"
@@ -1085,7 +1093,9 @@ universities:
     context_required: true
     focus: "New Media (RTA), Creative Industries, Spatial/Media Production Labs"
     homepage: "https://www.torontomu.ca/"
-    jobs_url: "https://www.torontomu.ca/jobs/"
+    jobs_url: "https://hr.cf.torontomu.ca/ams/faculty/"
+    fallback_urls:
+      - "https://www.torontomu.ca/careers/"
     allowed_domains: ["torontomu.ca", "myworkdayjobs.com"]
 
   - id: ca-york
@@ -1111,5 +1121,7 @@ universities:
     context_required: false
     focus: "Media & Production, Audio/Stage/AV Technology, Visual Arts Studios"
     homepage: "https://www.banffcentre.ca/"
-    jobs_url: "https://www.banffcentre.ca/careers"
-    allowed_domains: ["banffcentre.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca", "icims.com", "bamboohr.com"]
+    jobs_url: "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39"
+    fallback_urls:
+      - "https://www.banffcentre.ca/careers"
+    allowed_domains: ["banffcentre.ca", "taleo.net", "myworkdayjobs.com", "dayforcehcm.com", "icims.com", "bamboohr.com"]
