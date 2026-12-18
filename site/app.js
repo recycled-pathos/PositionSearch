@@ -15,6 +15,15 @@ const COUNTRY_LABELS = {
   CA: "Canada",
 };
 
+const COUNTRY_LANG = {
+  DE: "de",
+  DK: "da",
+  SE: "sv",
+  NO: "nb",
+  FI: "fi",
+  CA: "fr",
+};
+
 const CATEGORY_LABELS = {
   new_media_art: "New Media Art",
   creative_tech: "Creative Tech",
@@ -40,6 +49,9 @@ const TIER_LABELS = {
   music_sound_uni: "Music & Sound",
 };
 
+const SUPPORTS_UNTIL_FOUND =
+  typeof HTMLElement !== "undefined" && "onbeforematch" in HTMLElement.prototype;
+
 const state = {
   jobsData: null,
   statusData: null,
@@ -59,6 +71,7 @@ const state = {
 };
 
 const els = {
+  colorSchemeMeta: document.querySelector('meta[name="color-scheme"]'),
   statMatched: document.getElementById("stat-matched"),
   statNew: document.getElementById("stat-new"),
   statUnis: document.getElementById("stat-unis"),
@@ -112,6 +125,18 @@ function el(tag, className, text) {
   return node;
 }
 
+function setPanelHidden(panel, hidden) {
+  if (!hidden) {
+    panel.removeAttribute("hidden");
+    return;
+  }
+  if (SUPPORTS_UNTIL_FOUND) {
+    panel.setAttribute("hidden", "until-found");
+  } else {
+    panel.hidden = true;
+  }
+}
+
 function isNewWithin48h(isoString) {
   if (!isoString) return false;
   const ts = Date.parse(isoString);
@@ -121,11 +146,21 @@ function isNewWithin48h(isoString) {
 
 function daysUntilDeadline(deadlineIso) {
   if (!deadlineIso) return null;
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const target = new Date(`${deadlineIso}T00:00:00`);
-  if (Number.isNaN(target.getTime())) return null;
-  return Math.round((target.getTime() - today.getTime()) / (24 * 60 * 60 * 1000));
+  if (typeof Temporal !== "undefined" && Temporal.PlainDate && Temporal.Now) {
+    try {
+      const target = Temporal.PlainDate.from(deadlineIso);
+      const today = Temporal.Now.plainDateISO();
+      return today.until(target, { largestUnit: "day" }).days;
+    } catch {
+      return null;
+    }
+  }
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(deadlineIso);
+  if (!match) return null;
+  const now = new Date();
+  const todayUtc = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+  const targetUtc = Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
+  return Math.round((targetUtc - todayUtc) / 86_400_000);
 }
 
 function formatGermanDate(isoDate) {
@@ -141,20 +176,51 @@ function formatTimestamp(isoString) {
   return dt.toISOString().slice(0, 16).replace("T", " ") + " UTC";
 }
 
-function initTheme() {
-  const stored = localStorage.getItem("kunsttech-invert");
-  applyInvert(stored === "1");
-  els.themeToggle.addEventListener("click", (e) => {
-    e.preventDefault();
-    const next = !document.body.classList.contains("theme-inverted");
-    localStorage.setItem("kunsttech-invert", next ? "1" : "0");
-    applyInvert(next);
-  });
+function readStoredInvert() {
+  try {
+    return localStorage.getItem("kunsttech-invert") === "1";
+  } catch {
+    return document.documentElement.dataset.theme === "dark";
+  }
+}
+
+function writeStoredInvert(inverted) {
+  try {
+    if (inverted) {
+      localStorage.setItem("kunsttech-invert", "1");
+    } else {
+      localStorage.removeItem("kunsttech-invert");
+    }
+  } catch {
+    /* Storage blocked; theme still applies in-memory for this session. */
+  }
 }
 
 function applyInvert(inverted) {
-  document.body.classList.toggle("theme-inverted", inverted);
+  if (els.colorSchemeMeta) {
+    els.colorSchemeMeta.content = inverted ? "dark" : "light";
+  }
+  if (inverted) {
+    document.documentElement.dataset.theme = "dark";
+  } else {
+    delete document.documentElement.dataset.theme;
+  }
+  els.themeToggle.setAttribute("aria-pressed", String(inverted));
   els.themeToggle.textContent = inverted ? "[Standard]" : "[Invert]";
+}
+
+function initTheme() {
+  applyInvert(readStoredInvert());
+  els.themeToggle.addEventListener("click", () => {
+    const next = document.documentElement.dataset.theme !== "dark";
+    writeStoredInvert(next);
+    applyInvert(next);
+  });
+  window.addEventListener("storage", (event) => {
+    if (event.key === "kunsttech-invert" || event.key === null) {
+      applyInvert(event.newValue === "1");
+    }
+  });
 }
 
 function readStateFromUrl() {
@@ -211,13 +277,14 @@ function writeStateToUrl() {
 function switchTab(tabName, updateUrl = true) {
   state.tab = tabName === "universities" ? "universities" : "positions";
   const isPos = state.tab === "positions";
-  els.tabBtnPositions.classList.toggle("is-current", isPos);
-  els.tabBtnPositions.setAttribute("aria-selected", String(isPos));
-  els.panelPositions.classList.toggle("is-hidden", !isPos);
 
-  els.tabBtnUniversities.classList.toggle("is-current", !isPos);
+  els.tabBtnPositions.setAttribute("aria-selected", String(isPos));
+  els.tabBtnPositions.tabIndex = isPos ? 0 : -1;
+  setPanelHidden(els.panelPositions, !isPos);
+
   els.tabBtnUniversities.setAttribute("aria-selected", String(!isPos));
-  els.panelUniversities.classList.toggle("is-hidden", isPos);
+  els.tabBtnUniversities.tabIndex = isPos ? -1 : 0;
+  setPanelHidden(els.panelUniversities, isPos);
 
   renderCountryTabs();
   if (updateUrl) writeStateToUrl();
@@ -240,17 +307,20 @@ function populateStateDropdown(universities) {
   });
   const states = Array.from(
     new Set(scoped.map((u) => u.state).filter(Boolean))
-  ).sort((a, b) => a.localeCompare(b, "en"));
+  ).toSorted((a, b) => a.localeCompare(b, "en"));
 
-  els.filterState.textContent = "";
   const allOpt = el("option", "", "All regions");
   allOpt.value = "all";
-  els.filterState.appendChild(allOpt);
-  for (const st of states) {
-    const opt = el("option", "", st);
-    opt.value = st;
-    els.filterState.appendChild(opt);
-  }
+  const options = [
+    allOpt,
+    ...states.map((st) => {
+      const opt = el("option", "", st);
+      opt.value = st;
+      return opt;
+    }),
+  ];
+  els.filterState.replaceChildren(...options);
+
   if (states.includes(state.bundesland)) {
     els.filterState.value = state.bundesland;
   } else {
@@ -311,7 +381,7 @@ function getFilteredJobs() {
     return true;
   });
 
-  filtered.sort((a, b) => {
+  return filtered.toSorted((a, b) => {
     if (state.sort === "newest") {
       return String(b.first_seen || "").localeCompare(String(a.first_seen || ""));
     }
@@ -331,8 +401,6 @@ function getFilteredJobs() {
     if (scoreDiff !== 0) return scoreDiff;
     return String(b.first_seen || "").localeCompare(String(a.first_seen || ""));
   });
-
-  return filtered;
 }
 
 function renderHeaderStats() {
@@ -364,11 +432,11 @@ function renderHeaderStats() {
   els.statClassifier.textContent = modeMap[llm.mode] || "deterministic";
 
   if (state.jobsData && state.jobsData.is_seed) {
-    els.seedBanner.classList.remove("is-hidden");
+    els.seedBanner.hidden = false;
     els.seedBanner.textContent =
       "Initial repository setup — awaiting the first scheduled GitHub Actions scrape (06:23 & 18:23 UTC).";
   } else {
-    els.seedBanner.classList.add("is-hidden");
+    els.seedBanner.hidden = true;
   }
 }
 
@@ -393,37 +461,40 @@ function renderCountryTabs() {
     }
   }
 
-  els.countryTabs.textContent = "";
-  els.countryTabs.appendChild(el("span", "country-tabs-label", "Country:"));
-  els.countryTabs.appendChild(document.createTextNode(" [ "));
+  const nodes = [
+    el("span", "country-tabs-label", "Country:"),
+    document.createTextNode(" [ "),
+  ];
 
   COUNTRY_ORDER.forEach((code, idx) => {
-    if (idx > 0) els.countryTabs.appendChild(document.createTextNode(" | "));
+    if (idx > 0) nodes.push(document.createTextNode(" | "));
     const isSelected = state.country === code;
-    const label = `${COUNTRY_LABELS[code]} (${counts[code] || 0})`;
-    const a = el("a", isSelected ? "is-current" : "", label);
-    a.href = code === "all" ? "#country-all" : `?country=${code}`;
-    a.setAttribute("role", "tab");
-    a.setAttribute("aria-selected", String(isSelected));
-    a.setAttribute("tabindex", isSelected ? "0" : "-1");
-    a.dataset.country = code;
-    a.addEventListener("click", (e) => {
+    const btn = el("button", "tab-btn", `${COUNTRY_LABELS[code]} (${counts[code] || 0})`);
+    btn.type = "button";
+    btn.setAttribute("role", "tab");
+    btn.setAttribute("aria-selected", String(isSelected));
+    btn.tabIndex = isSelected ? 0 : -1;
+    btn.dataset.country = code;
+    btn.addEventListener("click", () => selectCountry(code));
+    btn.addEventListener("keydown", (e) => {
+      let nextIdx = -1;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % COUNTRY_ORDER.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + COUNTRY_ORDER.length) % COUNTRY_ORDER.length;
+      else if (e.key === "Home") nextIdx = 0;
+      else if (e.key === "End") nextIdx = COUNTRY_ORDER.length - 1;
+      else return;
+
       e.preventDefault();
-      selectCountry(code);
-    });
-    a.addEventListener("keydown", (e) => {
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-      e.preventDefault();
-      const delta = e.key === "ArrowRight" ? 1 : -1;
-      const nextCode = COUNTRY_ORDER[(idx + delta + COUNTRY_ORDER.length) % COUNTRY_ORDER.length];
+      const nextCode = COUNTRY_ORDER[nextIdx];
       selectCountry(nextCode);
-      const nextLink = els.countryTabs.querySelector(`a[data-country="${nextCode}"]`);
-      if (nextLink) nextLink.focus();
+      const nextBtn = els.countryTabs.querySelector(`button[data-country="${nextCode}"]`);
+      if (nextBtn) nextBtn.focus();
     });
-    els.countryTabs.appendChild(a);
+    nodes.push(btn);
   });
 
-  els.countryTabs.appendChild(document.createTextNode(" ]"));
+  nodes.push(document.createTextNode(" ]"));
+  els.countryTabs.replaceChildren(...nodes);
 }
 
 function renderCategoryBar() {
@@ -436,22 +507,22 @@ function renderCategoryBar() {
     }
   }
 
-  els.categoryPills.textContent = "";
-  els.categoryPills.appendChild(document.createTextNode("Topics: [ "));
+  const nodes = [document.createTextNode("Topics: [ ")];
   const items = [["all", "All"], ...Object.entries(CATEGORY_LABELS)];
   items.forEach(([id, label], idx) => {
-    if (idx > 0) els.categoryPills.appendChild(document.createTextNode(" | "));
-    const a = el("a", state.category === id ? "is-active" : "", `${label} (${counts[id] || 0})`);
-    a.href = `#topic-${id}`;
-    a.addEventListener("click", (e) => {
-      e.preventDefault();
+    if (idx > 0) nodes.push(document.createTextNode(" | "));
+    const btn = el("button", "link-btn", `${label} (${counts[id] || 0})`);
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", String(state.category === id));
+    btn.addEventListener("click", () => {
       state.category = id;
       writeStateToUrl();
       renderPositions();
     });
-    els.categoryPills.appendChild(a);
+    nodes.push(btn);
   });
-  els.categoryPills.appendChild(document.createTextNode(" ]"));
+  nodes.push(document.createTextNode(" ]"));
+  els.categoryPills.replaceChildren(...nodes);
 }
 
 function buildJobRow(job) {
@@ -496,7 +567,10 @@ function buildJobRow(job) {
   li.appendChild(head);
 
   if (hasTranslation) {
-    li.appendChild(el("div", "job-orig", origTitle));
+    const origDiv = el("div", "job-orig", origTitle);
+    const origLang = COUNTRY_LANG[jobCountry];
+    if (origLang) origDiv.lang = origLang;
+    li.appendChild(origDiv);
   }
 
   const summaryText =
@@ -551,9 +625,9 @@ function renderPositions() {
   const countrySuffix = state.country === "all" ? "" : ` in ${COUNTRY_LABELS[state.country]}`;
   els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${countrySuffix} (sorted by ${state.sort}):`;
 
-  els.jobsList.textContent = "";
   if (filtered.length === 0) {
-    els.emptyState.classList.remove("is-hidden");
+    els.jobsList.replaceChildren();
+    els.emptyState.hidden = false;
     const totalAll = ((state.jobsData && state.jobsData.jobs) || []).length;
     els.emptyStateMessage.textContent =
       totalAll === 0
@@ -562,12 +636,8 @@ function renderPositions() {
     return;
   }
 
-  els.emptyState.classList.add("is-hidden");
-  const frag = document.createDocumentFragment();
-  for (const job of filtered) {
-    frag.appendChild(buildJobRow(job));
-  }
-  els.jobsList.appendChild(frag);
+  els.emptyState.hidden = true;
+  els.jobsList.replaceChildren(...filtered.map(buildJobRow));
 }
 
 function renderStatusSpan(status) {
@@ -626,17 +696,15 @@ function renderUniversities() {
     return true;
   });
 
-  els.uniTableBody.textContent = "";
-  const frag = document.createDocumentFragment();
-
-  for (const u of filtered) {
+  const rows = filtered.map((u) => {
     const tr = document.createElement("tr");
     const c = u.country || "DE";
 
-    const nameTd = document.createElement("td");
-    nameTd.appendChild(el("strong", "", u.name));
-    nameTd.appendChild(el("span", "uni-sub", TIER_LABELS[u.tier] || u.tier));
-    tr.appendChild(nameTd);
+    const nameTh = document.createElement("th");
+    nameTh.scope = "row";
+    nameTh.appendChild(el("strong", "", u.name));
+    nameTh.appendChild(el("span", "uni-sub", TIER_LABELS[u.tier] || u.tier));
+    tr.appendChild(nameTh);
 
     const locParts = [u.city, u.state].filter(Boolean).join(", ");
     const locLabel = state.country === "all" ? `[${c}] ${locParts}` : locParts;
@@ -658,27 +726,45 @@ function renderUniversities() {
       a.href = safeUrl;
       a.target = "_blank";
       a.rel = "noopener noreferrer";
+      a.appendChild(el("span", "visually-hidden", ` (${u.name})`));
       linkTd.appendChild(a);
     } else {
       linkTd.textContent = "—";
     }
     tr.appendChild(linkTd);
 
-    frag.appendChild(tr);
-  }
+    return tr;
+  });
 
-  els.uniTableBody.appendChild(frag);
+  els.uniTableBody.replaceChildren(...rows);
 }
 
 function bindEvents() {
-  els.tabBtnPositions.addEventListener("click", (e) => {
-    e.preventDefault();
-    switchTab("positions");
+  const viewTabs = [
+    [els.tabBtnPositions, "positions"],
+    [els.tabBtnUniversities, "universities"],
+  ];
+
+  viewTabs.forEach(([btn, name], idx) => {
+    btn.addEventListener("click", () => switchTab(name));
+    btn.addEventListener("keydown", (e) => {
+      let nextIdx = -1;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % viewTabs.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + viewTabs.length) % viewTabs.length;
+      else if (e.key === "Home") nextIdx = 0;
+      else if (e.key === "End") nextIdx = viewTabs.length - 1;
+      else return;
+
+      e.preventDefault();
+      const [nextBtn, nextName] = viewTabs[nextIdx];
+      switchTab(nextName);
+      nextBtn.focus();
+    });
   });
-  els.tabBtnUniversities.addEventListener("click", (e) => {
-    e.preventDefault();
-    switchTab("universities");
-  });
+
+  // Sync active tab when browser Find-in-page reveals a hidden="until-found" panel
+  els.panelPositions.addEventListener("beforematch", () => switchTab("positions"));
+  els.panelUniversities.addEventListener("beforematch", () => switchTab("universities"));
 
   let searchTimer = null;
   els.searchInput.addEventListener("input", () => {
@@ -766,6 +852,14 @@ function bindEvents() {
   });
 }
 
+function createFetchOptions() {
+  const opts = { cache: "no-store" };
+  if (typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function") {
+    opts.signal = AbortSignal.timeout(15_000);
+  }
+  return opts;
+}
+
 async function init() {
   initTheme();
   readStateFromUrl();
@@ -773,8 +867,8 @@ async function init() {
 
   try {
     const [jobsRes, statusRes] = await Promise.all([
-      fetch("./data/jobs.json", { cache: "no-store" }),
-      fetch("./data/status.json", { cache: "no-store" }),
+      fetch("./data/jobs.json", createFetchOptions()),
+      fetch("./data/status.json", createFetchOptions()),
     ]);
     if (!jobsRes.ok || !statusRes.ok) {
       throw new Error(`HTTP ${jobsRes.status}/${statusRes.status}`);
@@ -789,9 +883,14 @@ async function init() {
     renderUniversities();
   } catch (err) {
     els.resultsMeta.textContent = "Could not load job data.";
-    els.emptyState.classList.remove("is-hidden");
-    els.emptyStateMessage.textContent =
-      ` (${err instanceof Error ? err.message : String(err)})`;
+    els.emptyState.hidden = false;
+    const msg =
+      err instanceof DOMException && err.name === "TimeoutError"
+        ? "Request timed out after 15s"
+        : err instanceof Error
+          ? err.message
+          : String(err);
+    els.emptyStateMessage.textContent = ` (${msg})`;
   }
 }
 

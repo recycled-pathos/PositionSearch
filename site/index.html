@@ -3,19 +3,26 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="text-scale" content="scale">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script';">
+  <script src="./theme-init.js?v=6"></script>
   <title>KunstTech Jobs — Art, Design &amp; Creative Tech University Positions</title>
   <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 86 art, design, film, and media universities in Germany, Denmark, Sweden, Norway, Finland, and Canada.">
   <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs Atom Feed" href="./feed.xml">
-  <link rel="stylesheet" href="./styles.css?v=5">
+  <link rel="stylesheet" href="./styles.css?v=6">
 </head>
 <body>
   <div class="page-wrap" id="top">
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
     <header>
       <div class="banner-row">
         <h1>KunstTech Jobs</h1>
       </div>
       <p class="tagline">Index of open positions in New Media Art, Creative Technologies, Electronics &amp; Tech Workshops, AI, Sensing &amp; Design across 86 art, design, film &amp; media universities in Germany, Denmark, Sweden, Norway, Finland &amp; Canada.</p>
-      <div class="meta-bar" aria-live="polite">
+      <div class="meta-bar">
         MATCHED: <strong id="stat-matched">—</strong>
         | NEW (48H): <strong id="stat-new" class="accent-num">—</strong>
         | SOURCES: <strong id="stat-unis">86</strong>
@@ -23,119 +30,122 @@
         | AI: <span id="stat-classifier">—</span>
         | <a href="./feed.xml">[RSS/Atom]</a>
         <a href="./data/jobs.json">[jobs.json]</a>
-        <a href="#invert" id="theme-toggle">[Invert]</a>
+        <button type="button" id="theme-toggle" class="link-btn" aria-pressed="false">[Invert]</button>
       </div>
     </header>
 
     <hr>
 
-    <nav id="country-tabs" class="country-tabs" role="tablist" aria-label="Filter by Country"></nav>
+    <main id="main-content" tabindex="-1">
+      <div id="country-tabs" class="country-tabs" role="tablist" aria-label="Filter by country"></div>
 
-    <nav class="nav-links" role="tablist" aria-label="Primary Views">
-      [ <a href="#positions" id="tab-btn-positions" class="is-current" role="tab" aria-selected="true" aria-controls="panel-positions">Open Positions (<span id="tab-count-positions">0</span>)</a>
-      | <a href="#universities" id="tab-btn-universities" role="tab" aria-selected="false" aria-controls="panel-universities">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</a> ]
-    </nav>
+      <div id="view-tabs" class="nav-links" role="tablist" aria-label="Primary views">
+        [ <button type="button" id="tab-btn-positions" class="tab-btn" role="tab" aria-selected="true" tabindex="0">Open Positions (<span id="tab-count-positions">0</span>)</button>
+        | <button type="button" id="tab-btn-universities" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</button> ]
+      </div>
 
-    <!-- POSITIONS VIEW -->
-    <section id="panel-positions" role="tabpanel" aria-labelledby="tab-btn-positions">
-      <div class="controls-box">
-        <div class="controls-row">
-          <label>Search:
-            <input id="search-input" type="text" placeholder="sound, AI, sensing, workshop, Berlin, Toronto..." autocomplete="off">
-          </label>
-          <label>Role:
-            <select id="filter-role">
-              <option value="all">All roles</option>
-              <option value="professorship">Professorship / Faculty</option>
-              <option value="academic_artistic_staff">Artistic / Academic Staff</option>
-              <option value="workshop_lab">Workshop / Lab Tech</option>
-              <option value="lecturer">Lecturer / LfbA</option>
-              <option value="student_assistant">Student / RA / SHK</option>
-              <option value="other">Other</option>
-            </select>
-          </label>
-          <label>Tier:
-            <select id="filter-tier">
-              <option value="all">All institutions</option>
-              <option value="public_art_uni">Public Art Unis</option>
-              <option value="film_design_uni">Film &amp; Design</option>
-              <option value="private_art_uni">Private Art</option>
-              <option value="fh_design_media">Design / Media Faculties</option>
-              <option value="music_sound_uni">Music &amp; Sound</option>
-            </select>
-          </label>
-          <label>Region:
-            <select id="filter-state">
-              <option value="all">All regions</option>
-            </select>
-          </label>
-          <label>Sort:
-            <select id="sort-select">
-              <option value="relevance">Relevance</option>
-              <option value="newest">Newest</option>
-              <option value="deadline">Deadline (soonest)</option>
-              <option value="university">University (A-Z)</option>
-            </select>
-          </label>
-          <button id="reset-filters" class="btn-classic" type="button">Reset</button>
+      <!-- POSITIONS VIEW -->
+      <section id="panel-positions" role="tabpanel" aria-labelledby="tab-btn-positions">
+        <search class="controls-box" aria-label="Filter open positions">
+          <div class="controls-row">
+            <label for="search-input">Search:
+              <input id="search-input" type="search" placeholder="sound, AI, sensing, workshop, Berlin, Toronto..." autocomplete="off">
+            </label>
+            <label for="filter-role">Role:
+              <select id="filter-role">
+                <option value="all">All roles</option>
+                <option value="professorship">Professorship / Faculty</option>
+                <option value="academic_artistic_staff">Artistic / Academic Staff</option>
+                <option value="workshop_lab">Workshop / Lab Tech</option>
+                <option value="lecturer">Lecturer / LfbA</option>
+                <option value="student_assistant">Student / RA / SHK</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+            <label for="filter-tier">Tier:
+              <select id="filter-tier">
+                <option value="all">All institutions</option>
+                <option value="public_art_uni">Public Art Unis</option>
+                <option value="film_design_uni">Film &amp; Design</option>
+                <option value="private_art_uni">Private Art</option>
+                <option value="fh_design_media">Design / Media Faculties</option>
+                <option value="music_sound_uni">Music &amp; Sound</option>
+              </select>
+            </label>
+            <label for="filter-state">Region:
+              <select id="filter-state">
+                <option value="all">All regions</option>
+              </select>
+            </label>
+            <label for="sort-select">Sort:
+              <select id="sort-select">
+                <option value="relevance">Relevance</option>
+                <option value="newest">Newest</option>
+                <option value="deadline">Deadline (soonest)</option>
+                <option value="university">University (A-Z)</option>
+              </select>
+            </label>
+            <button id="reset-filters" class="btn-classic" type="button">Reset</button>
+          </div>
+
+          <div id="category-pills" class="cat-bar" role="group" aria-label="Filter by topic"></div>
+
+          <div class="controls-row">
+            <label class="chk-label" for="toggle-borderline"><input id="toggle-borderline" type="checkbox"> Include broader / borderline matches</label>
+            <label class="chk-label" for="toggle-students"><input id="toggle-students" type="checkbox"> Show student / RA / SHK roles</label>
+            <label class="chk-label" for="toggle-hide-expired"><input id="toggle-hide-expired" type="checkbox" checked> Hide expired deadlines</label>
+          </div>
+        </search>
+
+        <div id="seed-banner" class="notice-box" role="status" hidden></div>
+        <div id="results-meta" class="count-line" aria-live="polite"></div>
+        <ul id="jobs-list" class="job-list" role="list"></ul>
+        <div id="empty-state" class="empty-box" hidden>
+          <strong>No matching positions.</strong>
+          <span id="empty-state-message">Try resetting filters or enabling broader matches.</span>
         </div>
+      </section>
 
-        <div id="category-pills" class="cat-bar" role="group" aria-label="Filter by topic"></div>
+      <!-- UNIVERSITIES VIEW -->
+      <section id="panel-universities" role="tabpanel" aria-labelledby="tab-btn-universities" hidden="until-found">
+        <search class="controls-box" aria-label="Filter monitored universities">
+          <div class="controls-row">
+            <label for="uni-search-input">Filter:
+              <input id="uni-search-input" type="search" placeholder="name, city, region, or focus..." autocomplete="off">
+            </label>
+            <label for="uni-tier-filter">Tier:
+              <select id="uni-tier-filter">
+                <option value="all">All tiers</option>
+                <option value="public_art_uni">Public Art Universities</option>
+                <option value="film_design_uni">Film &amp; Design Universities</option>
+                <option value="private_art_uni">State-Recognized Art Academies</option>
+                <option value="fh_design_media">FH Design &amp; Media Faculties</option>
+                <option value="music_sound_uni">Music &amp; Sound Art Institutes</option>
+              </select>
+            </label>
+          </div>
+          <div id="health-summary" class="count-line" aria-live="polite"></div>
+        </search>
 
-        <div class="controls-row">
-          <label class="chk-label"><input id="toggle-borderline" type="checkbox"> Include broader / borderline matches</label>
-          <label class="chk-label"><input id="toggle-students" type="checkbox"> Show student / RA / SHK roles</label>
-          <label class="chk-label"><input id="toggle-hide-expired" type="checkbox" checked> Hide expired deadlines</label>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="uni-table-caption">
+          <table class="classic-table">
+            <caption id="uni-table-caption" class="visually-hidden">Monitored universities and scrape status</caption>
+            <thead>
+              <tr>
+                <th scope="col">Institution</th>
+                <th scope="col">Location</th>
+                <th scope="col">Focus Areas</th>
+                <th scope="col">Status</th>
+                <th scope="col" class="num">Scanned</th>
+                <th scope="col" class="num">Matched</th>
+                <th scope="col">Board</th>
+              </tr>
+            </thead>
+            <tbody id="uni-table-body"></tbody>
+          </table>
         </div>
-      </div>
-
-      <div id="seed-banner" class="notice-box is-hidden" role="status"></div>
-      <div id="results-meta" class="count-line"></div>
-      <ul id="jobs-list" class="job-list"></ul>
-      <div id="empty-state" class="empty-box is-hidden">
-        <strong>No matching positions.</strong>
-        <span id="empty-state-message">Try resetting filters or enabling broader matches.</span>
-      </div>
-    </section>
-
-    <!-- UNIVERSITIES VIEW -->
-    <section id="panel-universities" class="is-hidden" role="tabpanel" aria-labelledby="tab-btn-universities">
-      <div class="controls-box">
-        <div class="controls-row">
-          <label>Filter:
-            <input id="uni-search-input" type="text" placeholder="name, city, region, or focus..." autocomplete="off">
-          </label>
-          <label>Tier:
-            <select id="uni-tier-filter">
-              <option value="all">All tiers</option>
-              <option value="public_art_uni">Public Art Universities</option>
-              <option value="film_design_uni">Film &amp; Design Universities</option>
-              <option value="private_art_uni">State-Recognized Art Academies</option>
-              <option value="fh_design_media">FH Design &amp; Media Faculties</option>
-              <option value="music_sound_uni">Music &amp; Sound Art Institutes</option>
-            </select>
-          </label>
-        </div>
-        <div id="health-summary" class="count-line"></div>
-      </div>
-
-      <div class="table-scroll">
-        <table class="classic-table">
-          <thead>
-            <tr>
-              <th>Institution</th>
-              <th>Location</th>
-              <th>Focus Areas</th>
-              <th>Status</th>
-              <th class="num">Scanned</th>
-              <th class="num">Matched</th>
-              <th>Board</th>
-            </tr>
-          </thead>
-          <tbody id="uni-table-body"></tbody>
-        </table>
-      </div>
-    </section>
+      </section>
+    </main>
 
     <hr>
     <footer class="site-footer">
@@ -148,6 +158,6 @@
     </footer>
   </div>
 
-  <script type="module" src="./app.js?v=5"></script>
+  <script type="module" src="./app.js?v=6"></script>
 </body>
 </html>
