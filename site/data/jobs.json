@@ -1,8 +1,34 @@
 {
-  "schema_version": 3,
-  "generated_at": "2026-12-17T23:42:33Z",
+  "schema_version": 4,
+  "generated_at": "2026-12-18T00:07:09Z",
   "is_seed": true,
-  "institution_count": 51,
+  "institution_count": 86,
+  "countries": [
+    {
+      "code": "DE",
+      "label": "Germany"
+    },
+    {
+      "code": "DK",
+      "label": "Denmark"
+    },
+    {
+      "code": "SE",
+      "label": "Sweden"
+    },
+    {
+      "code": "NO",
+      "label": "Norway"
+    },
+    {
+      "code": "FI",
+      "label": "Finland"
+    },
+    {
+      "code": "CA",
+      "label": "Canada"
+    }
+  ],
   "summary": {
     "matched_total": 0,
     "matched_non_student": 0,

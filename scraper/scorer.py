@@ -78,27 +78,32 @@ _STUDENT_RE = re.compile(
     re.IGNORECASE,
 )
 _PROF_RE = re.compile(
-    r"(professur|professor\*?in|professor\b|gastprofessur|vertretungsprofessur|"
-    r"juniorprofessur|w\s?[123]\s*-?\s*professur)",
+    r"(professur|professor\*?in|professor\b|professori|professeur|gastprofessur|vertretungsprofessur|"
+    r"juniorprofessur|w\s?[123]\s*-?\s*professur|assistant\s+professor|associate\s+professor|full\s+professor|"
+    r"førsteamanuensis|universitetslektor)",
     re.IGNORECASE,
 )
 _WORKSHOP_RE = re.compile(
     r"(werkstattleitung|werkstattleiter|studioleitung|laborleitung|laboringenieur|"
     r"künstlerisch-technische|technische[rns]?\s+mitarbeiter|elektronikwerkstatt|"
     r"medienwerkstatt|medienlabor|digitalwerkstatt|fablab|makerspace|medientechnik|"
-    r"workshop\s+lead|lab\s+manager|lab\s+technician|werkstattmitarbeiter)",
+    r"workshop\s+(?:lead|manager|technician)|lab\s+(?:manager|technician|coordinator)|"
+    r"studio\s+technician|\btechnician\b|werkstattmitarbeiter|verkstedmester|verkstadstekniker|"
+    r"työpajamestari|teknikko|tonmeister|sound\s+engineer|veranstaltungstechnik)",
     re.IGNORECASE,
 )
 _LECTURER_RE = re.compile(
     r"(lehrauftrag|lehrbeauftragte|lehrkraft\s+für\s+besondere\s+aufgaben|\blfba\b|"
-    r"dozent\*?in|dozentur|lecturer\b|visiting\s+lecturer|lehrperson)",
+    r"dozent\*?in|dozentur|lecturer\b|visiting\s+lecturer|lehrperson|"
+    r"sessional\s+(?:instructor|lecturer)|adjunct|instructor\b|\blektor\b|\badjunkt\b|\blehtori\b|chargé\s+de\s+cours)",
     re.IGNORECASE,
 )
 _STAFF_RE = re.compile(
     r"(künstlerische[rns]?\s+mitarbeiter|wissenschaftliche[rns]?\s+mitarbeiter|"
     r"künstlerisch-wissenschaftliche|akademische[rns]?\s+mitarbeiter|"
-    r"research\s+associate|research\s+assistant|postdoc|qualifikationsstelle|"
-    r"projektmitarbeiter|projektkoordinator|fellowship|\bwimi\b|\bkümi\b)",
+    r"research\s+associate|research\s+assistant|research\s+fellow|researcher\b|postdoc|postdoctoral|"
+    r"qualifikationsstelle|projektmitarbeiter|projektkoordinator|fellowship|\bwimi\b|\bkümi\b|"
+    r"phd\s+(?:position|fellow|candidate)|stipendiat|doktorand|forskare|tutkija|väitöskirjatutkija)",
     re.IGNORECASE,
 )
 
@@ -359,6 +364,7 @@ def score_posting(raw_job: RawJob, uni_config: dict, taxonomy: dict) -> ScoredJo
         university_id=uni_config["id"],
         university_name=uni_config["name"],
         university_short=uni_config.get("short_name", uni_config["name"]),
+        country=uni_config.get("country", "DE"),
         city=uni_config.get("city", ""),
         state=uni_config.get("state", ""),
         tier=uni_config.get("tier", "public_art_uni"),

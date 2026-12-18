@@ -23,6 +23,7 @@ class ScoredJob:
     university_id: str
     university_name: str
     university_short: str
+    country: str
     city: str
     state: str
     tier: str
@@ -60,6 +61,7 @@ class UniversityStatus:
     university_id: str
     name: str
     short_name: str
+    country: str
     city: str
     state: str
     tier: str

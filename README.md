@@ -1,6 +1,6 @@
-# KunstTech Jobs DE — German Art & Media University Job Monitor
+# KunstTech Jobs — Art & Media University Job Monitor
 
-A zero-backend **GitHub Pages** website powered by a twice-daily **GitHub Actions** pipeline that monitors **51 German art, design, film, media, and music-informatics universities** for positions in:
+A zero-backend **GitHub Pages** website powered by a twice-daily **GitHub Actions** pipeline that monitors **86 art, design, film, media, and creative-technology universities** across **Germany, Denmark, Sweden, Norway, Finland, and Canada** for positions in:
 
 - **New Media Art** (*Medienkunst, Zeitbasierte Medien, Klangkunst / Sound Art, Generative Art, Game Art*)
 - **Creative Technologies** (*Creative Coding, Physical Computing, Interaction/Interface Design, XR/VR/AR, Realtime, Music Informatics*)
@@ -10,15 +10,16 @@ A zero-backend **GitHub Pages** website powered by a twice-daily **GitHub Action
 
 ---
 
-## Monitored Institutions (51 Total)
+## Monitored Institutions (86 Total across 6 Countries)
 
-Defined in [`config/universities.yaml`](config/universities.yaml) across five tiers:
+Defined in [`config/universities.yaml`](config/universities.yaml) with dedicated Country Tabs in the UI:
 
-- **Public Art Universities (26)**: All 25 members of the *Kunsthochschulenkonferenz (KHK)* plus *Folkwang Universität der Künste* (UdK Berlin, khb Berlin, HBK Braunschweig, HfK Bremen, HfBK Dresden, Kunstakademie Düsseldorf, Folkwang, Städelschule, Burg Halle, HFBK Hamburg, ABK Karlsruhe, HfG Karlsruhe, KhKassel, Muthesius Kiel, KHM Köln, HGB Leipzig, KhMainz, AdBK München, HFF München, Kunstakademie Münster, AdBK Nürnberg, HfG Offenbach, Filmuniversität Babelsberg, HBKsaar, ABK Stuttgart, Bauhaus-Universität Weimar).
-- **Specialized Public Film & Design Universities (5)**: HfG Schwäbisch Gmünd, Filmakademie Baden-Württemberg (incl. Animationsinstitut), DFFB Berlin, ifs Köln, HdM Stuttgart.
-- **State-Recognized Art Academies (4)**: Merz Akademie Stuttgart, Alanus Hochschule, HBK Essen, HKS Ottersberg.
-- **Major FH Design, Interaction, Media & Game Faculties (13)**: TH Köln (KISD & Cologne Game Lab), HAW Hamburg (Finkenau), FH Potsdam, Hochschule Darmstadt, HTW Berlin (DE:HIVE), Hochschule Düsseldorf (PBSA & ISD), FH Münster (MSD), Hochschule Hannover, TH Augsburg, TH Nürnberg, HFU Furtwangen, Hochschule Mainz, HAWK Hildesheim.
-- **Music University Sound-Art & Music-Informatics Institutes (3)**: HfM Karlsruhe (IMWI), Robert Schumann Hochschule Düsseldorf (IMM), HfMT Hamburg (ligeti zentrum / Multimedia Composition).
+- **Germany (51)**: All 25 KHK public art universities + Folkwang, 5 film & design universities, 4 state-recognized art academies, 13 FH design/media/game faculties, and 3 music-informatics & sound-art institutes.
+- **Denmark (7)**: Royal Danish Academy (KADK), Royal Danish Academy of Fine Arts (Kunstakademiet), Design School Kolding, Aarhus School of Architecture, The Animation Workshop (VIA), National Film School of Denmark, and IT University of Copenhagen (ITU).
+- **Sweden (7)**: Konstfack, Royal Institute of Art (KKH), Stockholm University of the Arts (SKH), HDK-Valand (Gothenburg), Beckmans, Umeå Institute of Design (UID), and Malmö University (K3).
+- **Norway (6)**: Oslo National Academy of the Arts (KHiO), Oslo School of Architecture and Design (AHO), Faculty of Fine Art, Music and Design (KMD Bergen), NTNU KiT, UiT Fine Art (Tromsø), and Norwegian Film School (INN).
+- **Finland (6)**: Uniarts Helsinki (Academy of Fine Arts / Sibelius / Theatre), Aalto University (ARTS), University of Lapland (Art & Design), Tampere University (Game & Media Lab), LAB Institute of Design & Fine Arts, and Turku Arts Academy.
+- **Canada (9)**: OCAD University, Emily Carr University of Art + Design (ECUAD), NSCAD University, Alberta University of the Arts (AUArts), Concordia University (Hexagram / Computation Arts), SFU (SIAT / SCA), Toronto Metropolitan University (The Creative School), York University (AMPD), and Banff Centre for Arts and Creativity.
 
 ---
 

@@ -1,7 +1,19 @@
 /**
- * KunstTech Jobs DE — Style B (2001 Net.Art / Minimal HTML)
+ * KunstTech Jobs — Style B (2001 Net.Art / Minimal HTML)
  * Strictly relative data paths (./data/...) and XSS-safe DOM construction.
  */
+
+const COUNTRY_ORDER = ["all", "DE", "DK", "SE", "NO", "FI", "CA"];
+
+const COUNTRY_LABELS = {
+  all: "All",
+  DE: "Germany",
+  DK: "Denmark",
+  SE: "Sweden",
+  NO: "Norway",
+  FI: "Finland",
+  CA: "Canada",
+};
 
 const CATEGORY_LABELS = {
   new_media_art: "New Media Art",
@@ -24,13 +36,14 @@ const TIER_LABELS = {
   public_art_uni: "Public Art Uni",
   film_design_uni: "Film & Design",
   private_art_uni: "Private Art",
-  fh_design_media: "FH Design/Media",
+  fh_design_media: "Design/Media Faculty",
   music_sound_uni: "Music & Sound",
 };
 
 const state = {
   jobsData: null,
   statusData: null,
+  country: "all",
   tab: "positions",
   q: "",
   category: "all",
@@ -52,6 +65,7 @@ const els = {
   statUpdated: document.getElementById("stat-updated"),
   statClassifier: document.getElementById("stat-classifier"),
   themeToggle: document.getElementById("theme-toggle"),
+  countryTabs: document.getElementById("country-tabs"),
   tabBtnPositions: document.getElementById("tab-btn-positions"),
   tabBtnUniversities: document.getElementById("tab-btn-universities"),
   tabCountPositions: document.getElementById("tab-count-positions"),
@@ -145,6 +159,8 @@ function applyInvert(inverted) {
 
 function readStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
+  const rawCountry = (params.get("country") || "").toUpperCase();
+  if (COUNTRY_ORDER.includes(rawCountry)) state.country = rawCountry;
   if (params.get("tab") === "universities") state.tab = "universities";
   if (params.has("q")) state.q = params.get("q") || "";
   if (params.has("cat")) state.category = params.get("cat") || "all";
@@ -175,6 +191,7 @@ function syncControlsFromState() {
 
 function writeStateToUrl() {
   const params = new URLSearchParams();
+  if (state.country !== "all") params.set("country", state.country);
   if (state.tab !== "positions") params.set("tab", state.tab);
   if (state.q.trim()) params.set("q", state.q.trim());
   if (state.category !== "all") params.set("cat", state.category);
@@ -202,16 +219,31 @@ function switchTab(tabName, updateUrl = true) {
   els.tabBtnUniversities.setAttribute("aria-selected", String(!isPos));
   els.panelUniversities.classList.toggle("is-hidden", isPos);
 
+  renderCountryTabs();
+  if (updateUrl) writeStateToUrl();
+}
+
+function selectCountry(code, updateUrl = true) {
+  state.country = COUNTRY_ORDER.includes(code) ? code : "all";
+  state.bundesland = "all";
+  populateStateDropdown((state.statusData && state.statusData.universities) || []);
+  renderCountryTabs();
+  renderPositions();
+  renderUniversities();
   if (updateUrl) writeStateToUrl();
 }
 
 function populateStateDropdown(universities) {
+  const scoped = (universities || []).filter((u) => {
+    const c = u.country || "DE";
+    return state.country === "all" || c === state.country;
+  });
   const states = Array.from(
-    new Set((universities || []).map((u) => u.state).filter(Boolean))
-  ).sort((a, b) => a.localeCompare(b, "de"));
+    new Set(scoped.map((u) => u.state).filter(Boolean))
+  ).sort((a, b) => a.localeCompare(b, "en"));
 
   els.filterState.textContent = "";
-  const allOpt = el("option", "", "All states");
+  const allOpt = el("option", "", "All regions");
   allOpt.value = "all";
   els.filterState.appendChild(allOpt);
   for (const st of states) {
@@ -226,9 +258,11 @@ function populateStateDropdown(universities) {
   }
 }
 
-function getBaseEligibleJobs() {
+function getBaseEligibleJobs(countryFilter = state.country) {
   const all = (state.jobsData && state.jobsData.jobs) || [];
   return all.filter((job) => {
+    const jobCountry = job.country || "DE";
+    if (countryFilter !== "all" && jobCountry !== countryFilter) return false;
     if (!state.showBorderline && job.status_tier !== "matched") return false;
     if (!state.showStudents && job.is_student_role) return false;
     if (state.hideExpired && job.deadline) {
@@ -255,11 +289,14 @@ function getFilteredJobs() {
       return false;
     }
     if (query) {
+      const jobCountry = job.country || "DE";
       const haystack = [
         job.title,
         job.title_en,
         job.university_name,
         job.university_short,
+        jobCountry,
+        COUNTRY_LABELS[jobCountry],
         job.city,
         job.state,
         job.summary_en,
@@ -313,7 +350,7 @@ function renderHeaderStats() {
   const unis = (state.statusData && state.statusData.universities) || [];
   els.statMatched.textContent = String(activeMatched.length);
   els.statNew.textContent = String(newCount);
-  els.statUnis.textContent = String(unis.length || (state.jobsData && state.jobsData.institution_count) || 51);
+  els.statUnis.textContent = String(unis.length || (state.jobsData && state.jobsData.institution_count) || 86);
   els.statUpdated.textContent = formatTimestamp(state.jobsData && state.jobsData.generated_at);
 
   const llm = (state.jobsData && state.jobsData.llm) || {};
@@ -325,7 +362,6 @@ function renderHeaderStats() {
     offline_seed: "awaiting first run",
   };
   els.statClassifier.textContent = modeMap[llm.mode] || "deterministic";
-  els.tabCountUniversities.textContent = String(unis.length || 51);
 
   if (state.jobsData && state.jobsData.is_seed) {
     els.seedBanner.classList.remove("is-hidden");
@@ -334,6 +370,60 @@ function renderHeaderStats() {
   } else {
     els.seedBanner.classList.add("is-hidden");
   }
+}
+
+function renderCountryTabs() {
+  if (!els.countryTabs) return;
+  const counts = { all: 0 };
+  for (const code of COUNTRY_ORDER) counts[code] = 0;
+
+  if (state.tab === "universities") {
+    const unis = (state.statusData && state.statusData.universities) || [];
+    counts.all = unis.length;
+    for (const u of unis) {
+      const c = u.country || "DE";
+      if (counts[c] !== undefined) counts[c] += 1;
+    }
+  } else {
+    const allEligible = getBaseEligibleJobs("all");
+    counts.all = allEligible.length;
+    for (const job of allEligible) {
+      const c = job.country || "DE";
+      if (counts[c] !== undefined) counts[c] += 1;
+    }
+  }
+
+  els.countryTabs.textContent = "";
+  els.countryTabs.appendChild(el("span", "country-tabs-label", "Country:"));
+  els.countryTabs.appendChild(document.createTextNode(" [ "));
+
+  COUNTRY_ORDER.forEach((code, idx) => {
+    if (idx > 0) els.countryTabs.appendChild(document.createTextNode(" | "));
+    const isSelected = state.country === code;
+    const label = `${COUNTRY_LABELS[code]} (${counts[code] || 0})`;
+    const a = el("a", isSelected ? "is-current" : "", label);
+    a.href = code === "all" ? "#country-all" : `?country=${code}`;
+    a.setAttribute("role", "tab");
+    a.setAttribute("aria-selected", String(isSelected));
+    a.setAttribute("tabindex", isSelected ? "0" : "-1");
+    a.dataset.country = code;
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      selectCountry(code);
+    });
+    a.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      e.preventDefault();
+      const delta = e.key === "ArrowRight" ? 1 : -1;
+      const nextCode = COUNTRY_ORDER[(idx + delta + COUNTRY_ORDER.length) % COUNTRY_ORDER.length];
+      selectCountry(nextCode);
+      const nextLink = els.countryTabs.querySelector(`a[data-country="${nextCode}"]`);
+      if (nextLink) nextLink.focus();
+    });
+    els.countryTabs.appendChild(a);
+  });
+
+  els.countryTabs.appendChild(document.createTextNode(" ]"));
 }
 
 function renderCategoryBar() {
@@ -370,6 +460,10 @@ function buildJobRow(job) {
   const head = el("div", "job-head");
   if (isNewWithin48h(job.first_seen)) {
     head.appendChild(el("span", "tag-new", "[NEW]"));
+  }
+  const jobCountry = job.country || "DE";
+  if (state.country === "all") {
+    head.appendChild(el("span", "tag-country", `[${jobCountry}]`));
   }
 
   const origTitle = (job.title || "Untitled Position").trim();
@@ -450,10 +544,12 @@ function buildJobRow(job) {
 }
 
 function renderPositions() {
+  renderCountryTabs();
   renderCategoryBar();
   const filtered = getFilteredJobs();
   els.tabCountPositions.textContent = String(filtered.length);
-  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"} (sorted by ${state.sort}):`;
+  const countrySuffix = state.country === "all" ? "" : ` in ${COUNTRY_LABELS[state.country]}`;
+  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${countrySuffix} (sorted by ${state.sort}):`;
 
   els.jobsList.textContent = "";
   if (filtered.length === 0) {
@@ -462,7 +558,7 @@ function renderPositions() {
     els.emptyStateMessage.textContent =
       totalAll === 0
         ? " No postings loaded yet. Check the Monitored Universities tab for direct official links."
-        : " Try clearing a filter or enabling broader / student roles.";
+        : " Try switching country tabs, clearing a filter, or enabling broader / student roles.";
     return;
   }
 
@@ -489,23 +585,42 @@ function renderStatusSpan(status) {
 }
 
 function renderUniversities() {
-  const unis = (state.statusData && state.statusData.universities) || [];
-  const summary = (state.statusData && state.statusData.summary) || {};
+  const allUnis = (state.statusData && state.statusData.universities) || [];
+  const countryUnis = allUnis.filter((u) => {
+    const c = u.country || "DE";
+    return state.country === "all" || c === state.country;
+  });
 
+  els.tabCountUniversities.textContent = String(countryUnis.length);
+
+  const counts = {
+    ok: 0,
+    zero_jobs: 0,
+    fallback_url_used: 0,
+    cached_fallback: 0,
+    site_maintenance: 0,
+    http_error: 0,
+  };
+  for (const u of countryUnis) {
+    if (counts[u.status] !== undefined) counts[u.status] += 1;
+  }
+
+  const scopeLabel = state.country === "all" ? "Total" : COUNTRY_LABELS[state.country];
   els.healthSummary.textContent = [
-    `Total: ${unis.length}`,
-    `OK: ${summary.ok || 0}`,
-    `0 Open: ${summary.zero_jobs || 0}`,
-    `Fallback/Cached: ${(summary.fallback_url_used || 0) + (summary.cached_fallback || 0)}`,
-    `Maintenance: ${summary.site_maintenance || 0}`,
-    `Warnings: ${summary.http_error || 0}`,
+    `${scopeLabel}: ${countryUnis.length}`,
+    `OK: ${counts.ok}`,
+    `0 Open: ${counts.zero_jobs}`,
+    `Fallback/Cached: ${counts.fallback_url_used + counts.cached_fallback}`,
+    `Maintenance: ${counts.site_maintenance}`,
+    `Warnings: ${counts.http_error}`,
   ].join(" | ");
 
   const q = state.uniQuery.trim().toLowerCase();
-  const filtered = unis.filter((u) => {
+  const filtered = countryUnis.filter((u) => {
     if (state.uniTier !== "all" && u.tier !== state.uniTier) return false;
     if (q) {
-      const hay = `${u.name} ${u.short_name} ${u.city} ${u.state} ${u.focus}`.toLowerCase();
+      const c = u.country || "DE";
+      const hay = `${u.name} ${u.short_name} ${c} ${COUNTRY_LABELS[c] || ""} ${u.city} ${u.state} ${u.focus}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -516,13 +631,16 @@ function renderUniversities() {
 
   for (const u of filtered) {
     const tr = document.createElement("tr");
+    const c = u.country || "DE";
 
     const nameTd = document.createElement("td");
     nameTd.appendChild(el("strong", "", u.name));
     nameTd.appendChild(el("span", "uni-sub", TIER_LABELS[u.tier] || u.tier));
     tr.appendChild(nameTd);
 
-    tr.appendChild(el("td", "", [u.city, u.state].filter(Boolean).join(", ")));
+    const locParts = [u.city, u.state].filter(Boolean).join(", ");
+    const locLabel = state.country === "all" ? `[${c}] ${locParts}` : locParts;
+    tr.appendChild(el("td", "", locLabel));
     tr.appendChild(el("td", "", u.focus || "—"));
 
     const statusTd = document.createElement("td");

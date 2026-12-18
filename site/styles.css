@@ -80,6 +80,35 @@ hr {
   margin: 10px 0;
 }
 
+/* Country Tabs */
+.country-tabs {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 13px;
+  margin: 6px 0 8px;
+  padding: 5px 8px;
+  background: #e2e2da;
+  border: 1px solid #000000;
+  line-height: 1.9;
+}
+
+.country-tabs-label {
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.country-tabs a {
+  display: inline-block;
+  padding: 0 5px;
+  margin: 1px 2px;
+}
+
+.country-tabs a.is-current {
+  background: #000000;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
 /* Bracketed Navigation */
 .nav-links {
   font-family: "Courier New", Courier, monospace;
@@ -224,6 +253,17 @@ input[type="text"] {
 
 .job-head a {
   font-weight: bold;
+}
+
+.tag-country {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 11px;
+  font-weight: bold;
+  background: #e2e2da;
+  border: 1px solid #555555;
+  color: #111111;
+  padding: 0 4px;
+  margin-right: 5px;
 }
 
 .tag-new {
@@ -415,6 +455,22 @@ body.theme-inverted .uni-sub {
 
 body.theme-inverted hr {
   border-top-color: #666660;
+}
+
+body.theme-inverted .country-tabs {
+  background: #1e1e1c;
+  border-color: #666660;
+}
+
+body.theme-inverted .country-tabs a.is-current {
+  background: #e6e6e0;
+  color: #111111;
+}
+
+body.theme-inverted .tag-country {
+  background: #282824;
+  border-color: #666660;
+  color: #e6e6e0;
 }
 
 body.theme-inverted .nav-links a.is-current {

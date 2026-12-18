@@ -29,7 +29,7 @@ from scraper.scorer import score_posting
 logger = logging.getLogger("scraper")
 
 TRANSIENT_RETENTION_HOURS = 72
-SCHEMA_VERSION = 3
+SCHEMA_VERSION = 4
 
 
 def utc_now_iso() -> str:
@@ -153,11 +153,21 @@ def write_outputs(
     )
     borderline_count = sum(1 for j in jobs if j.get("status_tier") == "borderline")
 
+    countries_meta = [
+        {"code": "DE", "label": "Germany"},
+        {"code": "DK", "label": "Denmark"},
+        {"code": "SE", "label": "Sweden"},
+        {"code": "NO", "label": "Norway"},
+        {"code": "FI", "label": "Finland"},
+        {"code": "CA", "label": "Canada"},
+    ]
+
     jobs_payload = {
         "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
         "is_seed": is_seed,
         "institution_count": len(statuses),
+        "countries": countries_meta,
         "summary": {
             "matched_total": matched_non_student + matched_student,
             "matched_non_student": matched_non_student,
@@ -227,6 +237,7 @@ def run_pipeline(
                 university_id=u["id"],
                 name=u["name"],
                 short_name=u.get("short_name", u["name"]),
+                country=u.get("country", "DE"),
                 city=u.get("city", ""),
                 state=u.get("state", ""),
                 tier=u.get("tier", "public_art_uni"),
@@ -253,7 +264,7 @@ def run_pipeline(
     previous_jobs = load_previous_jobs(previous_file, previous_url)
 
     own_fetcher = fetcher is None
-    active_fetcher = fetcher or SafeFetcher(min_interval=1.2, max_redirects=4, respect_robots=True)
+    active_fetcher = fetcher or SafeFetcher(min_interval=0.6, max_redirects=4, respect_robots=True)
 
     own_classifier = False
     active_classifier = classifier
@@ -277,6 +288,7 @@ def run_pipeline(
                 university_id=uni_id,
                 name=uni["name"],
                 short_name=uni.get("short_name", uni["name"]),
+                country=uni.get("country", "DE"),
                 city=uni.get("city", ""),
                 state=uni.get("state", ""),
                 tier=uni.get("tier", "public_art_uni"),
@@ -395,7 +407,7 @@ def build_arg_parser() -> argparse.ArgumentParser:
     llm_group.add_argument("--use-llm", action="store_true", help="Enable GitHub Models Stage-2 classifier.")
     llm_group.add_argument("--no-llm", action="store_true", help="Disable LLM classification (deterministic only).")
     parser.add_argument("--limit-unis", type=int, default=None, help="Limit number of universities (for testing).")
-    parser.add_argument("--max-detail-fetches", type=int, default=12, help="Max detail/PDF fetches per university.")
+    parser.add_argument("--max-detail-fetches", type=int, default=10, help="Max detail/PDF fetches per university.")
     parser.add_argument("--offline-seed", action="store_true", help="Generate valid offline seed JSON/XML files.")
     parser.add_argument("--site-url", type=str, default="https://github.com", help="Public GitHub Pages site URL for Atom feed.")
     parser.add_argument("--verbose", action="store_true")

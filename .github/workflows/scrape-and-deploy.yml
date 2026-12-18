@@ -1,4 +1,4 @@
-name: Scrape German Art Universities & Deploy Pages
+name: Scrape Art & Media Universities & Deploy Pages
 
 on:
   schedule:

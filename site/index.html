@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KunstTech Jobs DE — German Art &amp; Media University Positions</title>
-  <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 51 German art, design, film, and media universities.">
-  <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs DE Atom Feed" href="./feed.xml">
-  <link rel="stylesheet" href="./styles.css?v=4">
+  <title>KunstTech Jobs — Art, Design &amp; Creative Tech University Positions</title>
+  <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 86 art, design, film, and media universities in Germany, Denmark, Sweden, Norway, Finland, and Canada.">
+  <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs Atom Feed" href="./feed.xml">
+  <link rel="stylesheet" href="./styles.css?v=5">
 </head>
 <body>
   <div class="page-wrap" id="top">
     <header>
       <div class="banner-row">
-        <h1>KunstTech Jobs DE</h1>
+        <h1>KunstTech Jobs</h1>
       </div>
-      <p class="tagline">Index of open positions in New Media Art, Creative Technologies, Electronics &amp; Tech Workshops, AI, Sensing &amp; Design across 51 German art, design, film &amp; media universities.</p>
+      <p class="tagline">Index of open positions in New Media Art, Creative Technologies, Electronics &amp; Tech Workshops, AI, Sensing &amp; Design across 86 art, design, film &amp; media universities in Germany, Denmark, Sweden, Norway, Finland &amp; Canada.</p>
       <div class="meta-bar" aria-live="polite">
         MATCHED: <strong id="stat-matched">—</strong>
         | NEW (48H): <strong id="stat-new" class="accent-num">—</strong>
-        | SOURCES: <strong id="stat-unis">51</strong>
+        | SOURCES: <strong id="stat-unis">86</strong>
         | UPDATED: <span id="stat-updated">—</span>
         | AI: <span id="stat-classifier">—</span>
         | <a href="./feed.xml">[RSS/Atom]</a>
@@ -29,9 +29,11 @@
 
     <hr>
 
+    <nav id="country-tabs" class="country-tabs" role="tablist" aria-label="Filter by Country"></nav>
+
     <nav class="nav-links" role="tablist" aria-label="Primary Views">
       [ <a href="#positions" id="tab-btn-positions" class="is-current" role="tab" aria-selected="true" aria-controls="panel-positions">Open Positions (<span id="tab-count-positions">0</span>)</a>
-      | <a href="#universities" id="tab-btn-universities" role="tab" aria-selected="false" aria-controls="panel-universities">Monitored Universities &amp; Status (<span id="tab-count-universities">51</span>)</a> ]
+      | <a href="#universities" id="tab-btn-universities" role="tab" aria-selected="false" aria-controls="panel-universities">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</a> ]
     </nav>
 
     <!-- POSITIONS VIEW -->
@@ -39,32 +41,32 @@
       <div class="controls-box">
         <div class="controls-row">
           <label>Search:
-            <input id="search-input" type="text" placeholder="sound, AI, sensing, workshop, Berlin..." autocomplete="off">
+            <input id="search-input" type="text" placeholder="sound, AI, sensing, workshop, Berlin, Toronto..." autocomplete="off">
           </label>
           <label>Role:
             <select id="filter-role">
               <option value="all">All roles</option>
-              <option value="professorship">Professorship (W1-W3)</option>
+              <option value="professorship">Professorship / Faculty</option>
               <option value="academic_artistic_staff">Artistic / Academic Staff</option>
               <option value="workshop_lab">Workshop / Lab Tech</option>
               <option value="lecturer">Lecturer / LfbA</option>
-              <option value="student_assistant">Student / SHK</option>
+              <option value="student_assistant">Student / RA / SHK</option>
               <option value="other">Other</option>
             </select>
           </label>
           <label>Tier:
             <select id="filter-tier">
               <option value="all">All institutions</option>
-              <option value="public_art_uni">Public Art Unis (26)</option>
-              <option value="film_design_uni">Film &amp; Design (5)</option>
-              <option value="private_art_uni">Private Art (4)</option>
-              <option value="fh_design_media">FH Design/Media (13)</option>
-              <option value="music_sound_uni">Music &amp; Sound (3)</option>
+              <option value="public_art_uni">Public Art Unis</option>
+              <option value="film_design_uni">Film &amp; Design</option>
+              <option value="private_art_uni">Private Art</option>
+              <option value="fh_design_media">Design / Media Faculties</option>
+              <option value="music_sound_uni">Music &amp; Sound</option>
             </select>
           </label>
-          <label>State:
+          <label>Region:
             <select id="filter-state">
-              <option value="all">All states</option>
+              <option value="all">All regions</option>
             </select>
           </label>
           <label>Sort:
@@ -82,7 +84,7 @@
 
         <div class="controls-row">
           <label class="chk-label"><input id="toggle-borderline" type="checkbox"> Include broader / borderline matches</label>
-          <label class="chk-label"><input id="toggle-students" type="checkbox"> Show student / SHK roles</label>
+          <label class="chk-label"><input id="toggle-students" type="checkbox"> Show student / RA / SHK roles</label>
           <label class="chk-label"><input id="toggle-hide-expired" type="checkbox" checked> Hide expired deadlines</label>
         </div>
       </div>
@@ -101,7 +103,7 @@
       <div class="controls-box">
         <div class="controls-row">
           <label>Filter:
-            <input id="uni-search-input" type="text" placeholder="name, city, state, or focus..." autocomplete="off">
+            <input id="uni-search-input" type="text" placeholder="name, city, region, or focus..." autocomplete="off">
           </label>
           <label>Tier:
             <select id="uni-tier-filter">
@@ -146,6 +148,6 @@
     </footer>
   </div>
 
-  <script type="module" src="./app.js?v=4"></script>
+  <script type="module" src="./app.js?v=5"></script>
 </body>
 </html>

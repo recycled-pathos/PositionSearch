@@ -640,3 +640,476 @@ universities:
     homepage: "https://www.hfmt-hamburg.de/"
     jobs_url: "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen"
     allowed_domains: ["hfmt-hamburg.de", "b-ite.com"]
+
+  # =========================================================================
+  # DENMARK (DK) — 7 Art, Design, Film & Creative Tech Institutions
+  # =========================================================================
+  - id: dk-royal-academy
+    name: "Royal Danish Academy – Architecture, Design, Conservation"
+    short_name: "Royal Danish Academy"
+    country: "DK"
+    city: "Copenhagen"
+    state: "Capital Region"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Design, Architecture, Digital Fabrication, Interaction & Game Design"
+    homepage: "https://royaldanishacademy.com/"
+    jobs_url: "https://royaldanishacademy.com/vacancies"
+    allowed_domains: ["royaldanishacademy.com", "hr-manager.net"]
+
+  - id: dk-kunstakademiet
+    name: "Royal Danish Academy of Fine Arts – Schools of Visual Arts"
+    short_name: "Kunstakademiet"
+    country: "DK"
+    city: "Copenhagen"
+    state: "Capital Region"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Media Arts, Sound & Video Labs"
+    homepage: "https://kunstakademiet.dk/"
+    jobs_url: "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger"
+    allowed_domains: ["kunstakademiet.dk", "hr-manager.net", "emply.com"]
+
+  - id: dk-designskolen-kolding
+    name: "Design School Kolding (Designskolen Kolding)"
+    short_name: "DSKD Kolding"
+    country: "DK"
+    city: "Kolding"
+    state: "Southern Denmark"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Communication, Industrial & Play Design, Labs"
+    homepage: "https://www.designskolenkolding.dk/"
+    jobs_url: "https://www.designskolenkolding.dk/skolen/ledige-stillinger"
+    allowed_domains: ["designskolenkolding.dk", "hr-manager.net", "emply.com"]
+
+  - id: dk-aarch
+    name: "Aarhus School of Architecture (Arkitektskolen Aarhus)"
+    short_name: "Aarch Aarhus"
+    country: "DK"
+    city: "Aarhus"
+    state: "Central Denmark"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Architecture, Robotics & Digital Fabrication Labs"
+    homepage: "https://aarch.dk/"
+    jobs_url: "https://aarch.varbi.com/"
+    fallback_urls:
+      - "https://aarch.dk/jobs/"
+    allowed_domains: ["aarch.dk", "varbi.com"]
+
+  - id: dk-filmskolen
+    name: "National Film School of Denmark (Den Danske Filmskole)"
+    short_name: "Filmskolen DK"
+    country: "DK"
+    city: "Copenhagen"
+    state: "Capital Region"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Film, Animation, Sound, Games (DADIU) & Interactive Production"
+    homepage: "https://www.filmskolen.dk/"
+    jobs_url: "https://www.filmskolen.dk/ledige-stillinger"
+    allowed_domains: ["filmskolen.dk", "hr-manager.net", "emply.com"]
+
+  - id: dk-itu
+    name: "IT University of Copenhagen (ITU)"
+    short_name: "ITU Copenhagen"
+    country: "DK"
+    city: "Copenhagen"
+    state: "Capital Region"
+    tier: "fh_design_media"
+    context_required: false
+    focus: "Digital Design, Games, Creative AI, Interaction & Robotics"
+    homepage: "https://en.itu.dk/"
+    jobs_url: "https://en.itu.dk/about-itu/vacancies"
+    allowed_domains: ["itu.dk", "hr-manager.net"]
+
+  - id: dk-aau
+    name: "Aalborg University – Art & Technology / Medialogy"
+    short_name: "AAU Aalborg"
+    country: "DK"
+    city: "Aalborg"
+    state: "North Denmark"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Art & Technology, Medialogy, Sound & Music Computing, Robotics"
+    homepage: "https://www.aau.dk/"
+    jobs_url: "https://www.stillinger.aau.dk/"
+    allowed_domains: ["aau.dk", "hr-manager.net"]
+
+  # =========================================================================
+  # SWEDEN (SE) — 7 Art, Design & Media Universities
+  # =========================================================================
+  - id: se-konstfack
+    name: "Konstfack – University of Arts, Crafts and Design"
+    short_name: "Konstfack"
+    country: "SE"
+    city: "Stockholm"
+    state: "Stockholm"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Art, Visual Communication, Industrial Design, Digital & Craft Workshops"
+    homepage: "https://www.konstfack.se/"
+    jobs_url: "https://www.konstfack.se/sv/Aktuellt/Jobba-pa-Konstfack/"
+    allowed_domains: ["konstfack.se", "reachmee.com", "varbi.com"]
+
+  - id: se-kkh
+    name: "Royal Institute of Art (Kungl. Konsthögskolan)"
+    short_name: "KKH Stockholm"
+    country: "SE"
+    city: "Stockholm"
+    state: "Stockholm"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Art, Media & Sound Labs, Digital Fabrication Workshops"
+    homepage: "https://kkh.se/"
+    jobs_url: "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/"
+    allowed_domains: ["kkh.se", "varbi.com", "reachmee.com"]
+
+  - id: se-skh
+    name: "Stockholm University of the Arts (SKH)"
+    short_name: "SKH Stockholm"
+    country: "SE"
+    city: "Stockholm"
+    state: "Stockholm"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Film & Media, Performing Arts, Sound & Stage Technology"
+    homepage: "https://www.skh.se/"
+    jobs_url: "https://www.skh.se/om-skh/jobba-hos-oss/lediga-jobb/"
+    allowed_domains: ["skh.se", "uniarts.se", "varbi.com", "reachmee.com"]
+
+  - id: se-beckmans
+    name: "Beckmans College of Design"
+    short_name: "Beckmans"
+    country: "SE"
+    city: "Stockholm"
+    state: "Stockholm"
+    tier: "private_art_uni"
+    context_required: false
+    focus: "Visual Communication, Product & Fashion Design"
+    homepage: "https://www.beckmans.se/"
+    jobs_url: "https://www.beckmans.se/om-beckmans/lediga-tjanster"
+    allowed_domains: ["beckmans.se", "varbi.com"]
+
+  - id: se-gu-hdk
+    name: "University of Gothenburg – HDK-Valand Academy of Art and Design"
+    short_name: "GU / HDK-Valand"
+    country: "SE"
+    city: "Gothenburg"
+    state: "Västra Götaland"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Fine Art, Design, Film, Photography, Applied IT & Interaction"
+    homepage: "https://www.gu.se/en"
+    jobs_url: "https://www.gu.se/en/work-at-the-university-of-gothenburg"
+    allowed_domains: ["gu.se", "reachmee.com", "varbi.com"]
+
+  - id: se-umu-uid
+    name: "Umeå University – Umeå Institute of Design (UID) & Academy of Fine Arts"
+    short_name: "Umeå / UID"
+    country: "SE"
+    city: "Umeå"
+    state: "Västerbotten"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Interaction Design, Industrial Design, Fine Arts, Prototyping Labs"
+    homepage: "https://www.umu.se/en/"
+    jobs_url: "https://www.umu.se/en/work-with-us/open-positions/"
+    allowed_domains: ["umu.se", "varbi.com"]
+
+  - id: se-lu-malmo
+    name: "Lund University – Malmö Art Academy & Industrial Design"
+    short_name: "Lund / Malmö Art"
+    country: "SE"
+    city: "Malmö / Lund"
+    state: "Skåne"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Fine Arts (Malmö Art Academy), Industrial Design, Sound & Media"
+    homepage: "https://www.lunduniversity.lu.se/"
+    jobs_url: "https://www.lunduniversity.lu.se/vacancies"
+    allowed_domains: ["lu.se", "varbi.com"]
+
+  # =========================================================================
+  # NORWAY (NO) — 6 Art, Design, Film & Media Universities
+  # =========================================================================
+  - id: no-khio
+    name: "Oslo National Academy of the Arts (KHiO)"
+    short_name: "KHiO Oslo"
+    country: "NO"
+    city: "Oslo"
+    state: "Oslo"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Art, Design, Performing Arts, Digital & Technical Workshops"
+    homepage: "https://khio.no/"
+    jobs_url: "https://khio.no/om-kunsthogskolen-i-oslo/organisasjon"
+    allowed_domains: ["khio.no", "jobbnorge.no"]
+
+  - id: no-aho
+    name: "Oslo School of Architecture and Design (AHO)"
+    short_name: "AHO Oslo"
+    country: "NO"
+    city: "Oslo"
+    state: "Oslo"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs"
+    homepage: "https://aho.no/"
+    jobs_url: "https://aho.no/en/about/vacancies"
+    allowed_domains: ["aho.no", "jobbnorge.no"]
+
+  - id: no-uib-kmd
+    name: "University of Bergen – Faculty of Fine Art, Music and Design (KMD)"
+    short_name: "UiB / KMD Bergen"
+    country: "NO"
+    city: "Bergen"
+    state: "Vestland"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Contemporary Art, Visual Communication, Sound & Electronic Media Labs"
+    homepage: "https://www.uib.no/en"
+    jobs_url: "https://www.uib.no/en/about-uib/career-at-uib"
+    allowed_domains: ["uib.no", "jobbnorge.no"]
+
+  - id: no-ntnu
+    name: "NTNU – Trondheim Academy of Fine Art & Department of Design"
+    short_name: "NTNU Trondheim"
+    country: "NO"
+    city: "Trondheim"
+    state: "Trøndelag"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Fine Art (KiT), Interaction & Industrial Design, Music Technology"
+    homepage: "https://www.ntnu.edu/"
+    jobs_url: "https://www.ntnu.edu/vacancies"
+    allowed_domains: ["ntnu.edu", "ntnu.no", "jobbnorge.no"]
+
+  - id: no-oslomet
+    name: "OsloMet – Department of Art, Design and Drama"
+    short_name: "OsloMet"
+    country: "NO"
+    city: "Oslo"
+    state: "Oslo"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Art & Design, Product Design, Media & Creative Computing"
+    homepage: "https://www.oslomet.no/en"
+    jobs_url: "https://www.oslomet.no/en/about/job-openings"
+    allowed_domains: ["oslomet.no", "jobbnorge.no"]
+
+  - id: no-inn-filmskolen
+    name: "University of Inland Norway – The Norwegian Film School"
+    short_name: "INN / Film School"
+    country: "NO"
+    city: "Lillehammer"
+    state: "Innlandet"
+    tier: "film_design_uni"
+    context_required: true
+    focus: "Film, Game School (Hamar), VR/AR, Animation & Sound"
+    homepage: "https://www.inn.no/english/"
+    jobs_url: "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/"
+    allowed_domains: ["inn.no", "jobbnorge.no"]
+
+  # =========================================================================
+  # FINLAND (FI) — 6 Art, Design & Creative Tech Universities
+  # =========================================================================
+  - id: fi-uniarts
+    name: "University of the Arts Helsinki (Uniarts Helsinki)"
+    short_name: "Uniarts Helsinki"
+    country: "FI"
+    city: "Helsinki"
+    state: "Uusimaa"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Fine Arts, Time & Space Arts, Sound Design, Lighting & Music Tech"
+    homepage: "https://www.uniarts.fi/en/"
+    jobs_url: "https://www.uniarts.fi/en/mista-meilla-on-kyse/open-positions/"
+    allowed_domains: ["uniarts.fi", "varbi.com"]
+
+  - id: fi-aalto
+    name: "Aalto University – School of Arts, Design and Architecture (ARTS)"
+    short_name: "Aalto ARTS"
+    country: "FI"
+    city: "Espoo / Helsinki"
+    state: "Uusimaa"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "New Media, Game Design, Sound in New Media, AI, Acoustics & FabLab"
+    homepage: "https://www.aalto.fi/en"
+    jobs_url: "https://www.aalto.fi/en/open-positions"
+    workday_url: "https://aalto.wd3.myworkdayjobs.com/en-US/aalto"
+    allowed_domains: ["aalto.fi", "myworkdayjobs.com"]
+
+  - id: fi-lapland
+    name: "University of Lapland – Faculty of Art and Design"
+    short_name: "Univ. of Lapland"
+    country: "FI"
+    city: "Rovaniemi"
+    state: "Lapland"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Audiovisual Media Culture, Industrial & Service Design, Art & Tech"
+    homepage: "https://www.ulapland.fi/EN"
+    jobs_url: "https://www.ulapland.fi/en/about-us/vacancies"
+    allowed_domains: ["ulapland.fi", "lapinamk.fi", "kuntarekry.fi", "laura.fi", "varbi.com"]
+
+  - id: fi-lab
+    name: "LAB University of Applied Sciences – Institute of Design & Fine Arts"
+    short_name: "LAB Design"
+    country: "FI"
+    city: "Lahti"
+    state: "Päijät-Häme"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Industrial/UX Design, Visual Communication, Fine Arts & Prototyping"
+    homepage: "https://lab.fi/en"
+    jobs_url: "https://lab.fi/en/info/open-jobs"
+    allowed_domains: ["lab.fi", "laura.fi", "kuntarekry.fi", "varbi.com"]
+
+  - id: fi-metropolia
+    name: "Metropolia UAS – Culture, XR Center & Media"
+    short_name: "Metropolia"
+    country: "FI"
+    city: "Helsinki"
+    state: "Uusimaa"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Helsinki XR Center, 3D/Game Design, Industrial Design, Film & Media"
+    homepage: "https://www.metropolia.fi/en"
+    jobs_url: "https://www.metropolia.fi/en/about-us/work-with-us/open-vacancies"
+    allowed_domains: ["metropolia.fi", "kuntarekry.fi", "laura.fi", "varbi.com"]
+
+  - id: fi-tuni
+    name: "Tampere University – Media, Games & Computing"
+    short_name: "Tampere Univ."
+    country: "FI"
+    city: "Tampere"
+    state: "Pirkanmaa"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Game Research, HCI, Signal/Audio Processing, AI & Media"
+    homepage: "https://www.tuni.fi/en"
+    jobs_url: "https://www.tuni.fi/en/tau/work-with-us"
+    allowed_domains: ["tuni.fi", "myworkdayjobs.com", "laura.fi", "varbi.com"]
+
+  # =========================================================================
+  # CANADA (CA) — 9 Art, Design, Media & Creative Tech Institutions
+  # =========================================================================
+  - id: ca-ocad
+    name: "OCAD University"
+    short_name: "OCAD U"
+    country: "CA"
+    city: "Toronto"
+    state: "Ontario"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Digital Futures, Integrated Media, Experimental Animation, Physical Computing & Labs"
+    homepage: "https://www.ocadu.ca/"
+    jobs_url: "https://www.ocadu.ca/about-ocad-u/careers"
+    allowed_domains: ["ocadu.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca", "bamboohr.com"]
+
+  - id: ca-ecuad
+    name: "Emily Carr University of Art + Design"
+    short_name: "Emily Carr"
+    country: "CA"
+    city: "Vancouver"
+    state: "British Columbia"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Interaction Design, New Media & Sound Arts, 3D/Animation, Wearables & Fabrication Labs"
+    homepage: "https://www.ecuad.ca/"
+    jobs_url: "https://www.ecuad.ca/about/careers-at-ecu"
+    allowed_domains: ["ecuad.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca"]
+
+  - id: ca-nscad
+    name: "NSCAD University"
+    short_name: "NSCAD"
+    country: "CA"
+    city: "Halifax"
+    state: "Nova Scotia"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Interdisciplinary Media Arts, Design, Craft & Studio Workshops"
+    homepage: "https://nscad.ca/"
+    jobs_url: "https://nscad.ca/careers/"
+    allowed_domains: ["nscad.ca", "myworkdayjobs.com", "dayforcehcm.com", "bamboohr.com"]
+
+  - id: ca-auarts
+    name: "Alberta University of the Arts (AUArts)"
+    short_name: "AUArts"
+    country: "CA"
+    city: "Calgary"
+    state: "Alberta"
+    tier: "public_art_uni"
+    context_required: false
+    focus: "Media Arts, Visual Communication Design, Studio Workshops"
+    homepage: "https://www.auarts.ca/"
+    jobs_url: "https://www.auarts.ca/about-auarts/careers-at-auarts"
+    allowed_domains: ["auarts.ca", "myworkdayjobs.com", "dayforcehcm.com", "bamboohr.com"]
+
+  - id: ca-concordia
+    name: "Concordia University – Faculty of Fine Arts / Computation Arts / Hexagram"
+    short_name: "Concordia"
+    country: "CA"
+    city: "Montreal"
+    state: "Quebec"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Computation Arts, Design & Computation Arts, Hexagram Network, Electroacoustics"
+    homepage: "https://www.concordia.ca/"
+    jobs_url: "https://www.concordia.ca/hr/jobs.html"
+    allowed_domains: ["concordia.ca", "myworkdayjobs.com", "dayforcehcm.com"]
+
+  - id: ca-sfu
+    name: "Simon Fraser University – SIAT & School for the Contemporary Arts"
+    short_name: "SFU / SIAT"
+    country: "CA"
+    city: "Burnaby / Vancouver"
+    state: "British Columbia"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Interactive Arts & Technology (SIAT), Sound, Tangible Computing & Contemporary Arts"
+    homepage: "https://www.sfu.ca/"
+    jobs_url: "https://www.sfu.ca/main/dashboard/careers.html"
+    allowed_domains: ["sfu.ca", "myworkdayjobs.com"]
+
+  - id: ca-tmu
+    name: "Toronto Metropolitan University – The Creative School"
+    short_name: "TMU Creative"
+    country: "CA"
+    city: "Toronto"
+    state: "Ontario"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "New Media (RTA), Creative Industries, Spatial/Media Production Labs"
+    homepage: "https://www.torontomu.ca/"
+    jobs_url: "https://www.torontomu.ca/jobs/"
+    allowed_domains: ["torontomu.ca", "myworkdayjobs.com"]
+
+  - id: ca-york
+    name: "York University – School of the Arts, Media, Performance & Design (AMPD)"
+    short_name: "York / AMPD"
+    country: "CA"
+    city: "Toronto"
+    state: "Ontario"
+    tier: "fh_design_media"
+    context_required: true
+    focus: "Digital Media, Computational Arts, Film, Sound & Design"
+    homepage: "https://www.yorku.ca/"
+    jobs_url: "https://www.yorku.ca/about/careers/"
+    allowed_domains: ["yorku.ca", "myworkdayjobs.com"]
+
+  - id: ca-banff
+    name: "Banff Centre for Arts and Creativity"
+    short_name: "Banff Centre"
+    country: "CA"
+    city: "Banff"
+    state: "Alberta"
+    tier: "film_design_uni"
+    context_required: false
+    focus: "Media & Production, Audio/Stage/AV Technology, Visual Arts Studios"
+    homepage: "https://www.banffcentre.ca/"
+    jobs_url: "https://www.banffcentre.ca/careers"
+    allowed_domains: ["banffcentre.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca", "icims.com", "bamboohr.com"]

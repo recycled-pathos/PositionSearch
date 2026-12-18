@@ -18,6 +18,7 @@ def _sample_job(det_score: int = 4) -> ScoredJob:
         university_id="hfg-karlsruhe",
         university_name="Staatliche Hochschule für Gestaltung Karlsruhe",
         university_short="HfG Karlsruhe",
+        country="DE",
         city="Karlsruhe",
         state="Baden-Württemberg",
         tier="public_art_uni",

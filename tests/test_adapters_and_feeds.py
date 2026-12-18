@@ -19,6 +19,7 @@ from scraper.adapters.html_list import (
     scrape_university,
 )
 from scraper.adapters.rss_json import extract_jobs_from_feed
+from scraper.adapters.workday import extract_jobs_from_workday, find_workday_sites
 from scraper.feeds import generate_atom_feed
 from scraper.fetch import SafeFetcher
 from scraper.main import run_pipeline
@@ -83,7 +84,7 @@ class TestAdaptersAndFeeds(unittest.TestCase):
             # Seed a previous jobs.json with an active job at kh-berlin (which will simulate HTTP 503)
             prev_file = tmp / "prev_jobs.json"
             prev_file.write_text(json.dumps({
-                "schema_version": 3,
+                "schema_version": 4,
                 "jobs": [
                     {
                         "job_id": "retained00000001",
@@ -91,6 +92,7 @@ class TestAdaptersAndFeeds(unittest.TestCase):
                         "university_id": "kh-berlin",
                         "university_name": "Weißensee Kunsthochschule Berlin",
                         "university_short": "khb Berlin",
+                        "country": "DE",
                         "city": "Berlin",
                         "state": "Berlin",
                         "tier": "public_art_uni",
@@ -319,6 +321,77 @@ class TestAdaptersAndFeeds(unittest.TestCase):
         self.assertEqual(jobs, [])
         self.assertEqual(status, "site_maintenance")
         self.assertIn("Wartungsarbeiten", note)
+
+    def test_workday_adapter_and_nordic_ats_detection(self) -> None:
+        html = '<a href="https://aalto.wd3.myworkdayjobs.com/en-US/aalto">Open positions</a>'
+        sites = find_workday_sites(html)
+        self.assertEqual(sites, [("aalto", "wd3.myworkdayjobs.com", "aalto")])
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.path == "/wday/cxs/aalto/aalto/jobs":
+                return httpx.Response(
+                    200,
+                    json={
+                        "jobPostings": [
+                            {
+                                "title": "Workshop Master in Physical Computing & Electronics",
+                                "externalPath": "/job/Espoo/Workshop-Master_R12345",
+                                "locationsText": "Espoo, Finland",
+                                "postedOn": "Posted Today",
+                                "bulletFields": ["R12345", "School of Arts, Design and Architecture"],
+                            }
+                        ]
+                    },
+                )
+            return httpx.Response(404)
+
+        jobs = extract_jobs_from_workday(
+            sites,
+            {
+                "id": "fi-aalto-arts",
+                "allowed_domains": ["aalto.fi", "myworkdayjobs.com"],
+                "context_required": False,
+            },
+            transport=httpx.MockTransport(handler),
+        )
+        self.assertEqual(len(jobs), 1)
+        self.assertEqual(jobs[0].source_kind, "workday")
+        self.assertEqual(
+            jobs[0].url,
+            "https://aalto.wd3.myworkdayjobs.com/aalto/job/Espoo/Workshop-Master_R12345",
+        )
+        self.assertTrue(
+            is_genuine_job_posting(jobs[0].title, jobs[0].url, jobs[0].snippet, "workday")
+        )
+
+        # Verify Nordic ATS URLs pass the genuine-job gate
+        nordic_cases = [
+            (
+                "Adjunkt i interaktionsdesign",
+                "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=180123",
+                "Royal Danish Academy",
+            ),
+            (
+                "Universitetslektor i medieteknik",
+                "https://web103.reachmee.com/ext/I005/1234/job?site=5&rmpage=job&rmjob=999",
+                "Konstfack",
+            ),
+            (
+                "Førsteamanuensis i lydkunst og nye medier",
+                "https://www.jobbnorge.no/en/available-jobs/job/265001/associate-professor",
+                "KHiO Oslo",
+            ),
+            (
+                "Yliopistonlehtori, mediataide",
+                "https://taiy.varbi.com/what:job/jobID:750012/",
+                "Uniarts Helsinki",
+            ),
+        ]
+        for title, url, snippet in nordic_cases:
+            self.assertTrue(
+                is_genuine_job_posting(title, url, snippet, "html"),
+                f"Nordic ATS job should pass gate: {title} ({url})",
+            )
 
 
 if __name__ == "__main__":

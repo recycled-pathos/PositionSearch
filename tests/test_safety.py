@@ -1,4 +1,4 @@
-"""Tests for strict link safety, redirect validation, and 51-university config integrity."""
+"""Tests for strict link safety, redirect validation, and 86-university multi-country config integrity."""
 
 from __future__ import annotations
 
@@ -76,17 +76,22 @@ class TestSafetyValidation(unittest.TestCase):
         finally:
             fetcher.close()
 
-    def test_all_51_universities_config_valid_and_allowlisted(self) -> None:
+    def test_all_86_universities_config_valid_and_allowlisted(self) -> None:
         cfg_path = REPO_ROOT / "config" / "universities.yaml"
         data = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))
         unis = data.get("universities", [])
-        self.assertEqual(len(unis), 51, f"Expected 51 institutions, found {len(unis)}")
+        self.assertEqual(len(unis), 86, f"Expected 86 institutions, found {len(unis)}")
 
+        valid_countries = {"DE", "DK", "SE", "NO", "FI", "CA"}
+        country_counts: dict[str, int] = {c: 0 for c in valid_countries}
         seen_ids: set[str] = set()
         for uni in unis:
             uid = uni["id"]
             self.assertNotIn(uid, seen_ids, f"Duplicate university id: {uid}")
             seen_ids.add(uid)
+            country = uni.get("country", "DE")
+            self.assertIn(country, valid_countries, f"Invalid country for {uid}: {country}")
+            country_counts[country] += 1
             allowed = uni["allowed_domains"]
             self.assertTrue(allowed, f"Empty allowed_domains for {uid}")
             self.assertTrue(
@@ -97,11 +102,23 @@ class TestSafetyValidation(unittest.TestCase):
                 is_allowed_url(uni["jobs_url"], allowed),
                 f"jobs_url not allowlisted for {uid}: {uni['jobs_url']}",
             )
+            if uni.get("workday_url"):
+                self.assertTrue(
+                    is_allowed_url(uni["workday_url"], allowed),
+                    f"workday_url not allowlisted for {uid}: {uni['workday_url']}",
+                )
             for fb in uni.get("fallback_urls") or []:
                 self.assertTrue(
                     is_allowed_url(fb, allowed),
                     f"fallback_url not allowlisted for {uid}: {fb}",
                 )
+
+        self.assertEqual(country_counts["DE"], 51)
+        self.assertGreaterEqual(country_counts["DK"], 6)
+        self.assertGreaterEqual(country_counts["SE"], 6)
+        self.assertGreaterEqual(country_counts["NO"], 5)
+        self.assertGreaterEqual(country_counts["FI"], 5)
+        self.assertGreaterEqual(country_counts["CA"], 8)
 
 
 if __name__ == "__main__":

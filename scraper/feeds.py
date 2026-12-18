@@ -1,4 +1,4 @@
-"""Atom 1.0 XML feed generator for newly discovered German art-tech university jobs."""
+"""Atom 1.0 XML feed generator for newly discovered art-tech university jobs."""
 
 from __future__ import annotations
 
@@ -26,10 +26,11 @@ def generate_atom_feed(
 
     feed = ET.Element(_tag("feed"))
     ET.SubElement(feed, _tag("id")).text = f"{safe_site.rstrip('/')}/feed.xml"
-    ET.SubElement(feed, _tag("title")).text = "German Art & Media University Tech Jobs"
+    ET.SubElement(feed, _tag("title")).text = "KunstTech Jobs — Art & Media University Tech Positions"
     ET.SubElement(feed, _tag("subtitle")).text = (
         "New Media Art, Creative Technologies, Electronics Workshops, AI in Art & Tech/Design "
-        "positions across 51 German art, design, film, and media universities."
+        "positions across 86 art, design, film, and media universities in Germany, Denmark, Sweden, "
+        "Norway, Finland, and Canada."
     )
     ET.SubElement(feed, _tag("updated")).text = updated_iso
     ET.SubElement(feed, _tag("link"), {"href": safe_site, "rel": "alternate"})
@@ -48,11 +49,13 @@ def generate_atom_feed(
 
         entry = ET.SubElement(feed, _tag("entry"))
         ET.SubElement(entry, _tag("id")).text = f"urn:art-uni-jobs-de:{job.get('job_id', '')}"
+        country = str(job.get("country") or "DE")
         uni_short = str(job.get("university_short") or job.get("university_name") or "")
         orig_title = str(job.get("title") or "Untitled Position")
         title_en = str(job.get("title_en") or "").strip()
         display_title = title_en if title_en else orig_title
-        ET.SubElement(entry, _tag("title")).text = f"[{uni_short}] {display_title}" if uni_short else display_title
+        prefix = f"[{country} · {uni_short}]" if uni_short else f"[{country}]"
+        ET.SubElement(entry, _tag("title")).text = f"{prefix} {display_title}"
         ET.SubElement(entry, _tag("link"), {"href": safe_link, "rel": "alternate"})
         ET.SubElement(entry, _tag("updated")).text = str(job.get("first_seen") or updated_iso)
 

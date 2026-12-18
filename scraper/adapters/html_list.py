@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup, Tag
 
 from scraper.adapters.bite import extract_jobs_from_bite, find_bite_listings
 from scraper.adapters.rss_json import extract_jobs_from_feed
+from scraper.adapters.workday import extract_jobs_from_workday, find_workday_sites
 from scraper.fetch import SafeFetcher
 from scraper.models import RawJob
 from scraper.pdf_parser import extract_pdf_text
@@ -38,14 +39,22 @@ _BOILERPLATE_TEXT_RE = re.compile(
 
 # Structured ATS detail URLs that represent real individual job postings
 ATS_DETAIL_URL_RE = re.compile(
-    r"(/jobposting/[0-9a-f]{12,}|-[a-z]{2}-j\d+\.html\b|stellenticket\.de/.*/offers/)",
+    r"(/jobposting/[0-9a-f]{12,}|-[a-z]{2}-j\d+\.html\b|stellenticket\.de/.*/offers/|"
+    r"candidate\.hr-manager\.net/ApplicationInit\.aspx\?.*ProjectId=\d+|"
+    r"\.varbi\.com/.*what:job/jobID:\d+|"
+    r"(?:rmpage=job&rmjob=\d+|reachmee\.com/.*job_id=\d+)|"
+    r"jobbnorge\.no/.*/job/\d+|"
+    r"kuntarekry\.fi/.*/\d+|"
+    r"myworkdayjobs\.com/.*/job/)",
     re.IGNORECASE,
 )
 
 # URL slugs that suggest a candidate job posting or official PDF
 _JOB_URL_HINT_RE = re.compile(
     r"(\.pdf$|/jobposting/|-[a-z]{2}-j\d+\.html\b|/stellenausschreibung|/stellenangebot|"
-    r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job)",
+    r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job|"
+    r"ProjectId=\d+|what:job/jobID:\d+|rmpage=job|jobbnorge\.no/.*/job/|"
+    r"myworkdayjobs\.com/.*/job/|/vacancies/[^/]+|/open-positions/[^/]+|/careers/[^/]+)",
     re.IGNORECASE,
 )
 
@@ -58,33 +67,44 @@ GENDER_MARKER_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Strict employment role nouns (NO generic subject-matter words like "Kunst", "Design", "Medien", "Informatik"!)
+# Strict employment role nouns (DE, EN, DK, SE, NO, FI, FR — NO generic subject-matter words!)
 STRONG_ROLE_TITLE_RE = re.compile(
-    r"\b(professur|professor\*?in|professorin|professor|gastprofessur|vertretungsprofessur|juniorprofessur|"
+    r"\b(professur|professor\*?in|professorin|professor|professori|professeur|"
+    r"gastprofessur|vertretungsprofessur|juniorprofessur|"
+    r"assistant\s+professor|associate\s+professor|full\s+professor|visiting\s+professor|"
     r"mitarbeiter\*?in|mitarbeiterin|mitarbeiter|akademische\s+mitarbeit|künstlerische\s+mitarbeit|"
     r"wissenschaftliche\s+mitarbeit|beschäftigte[rn]?|"
     r"lehrkraft|lfba|lehrauftrag|lehrbeauftragte[rn]?|dozent\*?in|dozentin|lecturer|"
+    r"sessional\s+(?:instructor|lecturer|faculty)|adjunct|instructor|chargé\s+de\s+cours|"
+    r"lektor|universitetslektor|biträdande\s+lektor|adjunkt|førsteamanuensis|amanuensis|"
+    r"lehtori|yliopistonlehtori|tutkija|väitöskirjatutkija|tohtorikoulutettava|"
     r"werkstattleitung|werkstattleiter\*?in|laborleitung|studioleitung|laboringenieur\*?in|"
     r"techniker\*?in|meister\*?in|meister/-in|veranstaltungstechniker\*?in|"
+    r"technician|studio\s+technician|lab\s+(?:manager|coordinator|technician)|workshop\s+(?:manager|lead|technician)|"
+    r"fabricator|verkstedmester|verkstedleder|verkstadstekniker|tekniker|työpajamestari|teknikko|avdelingsingeniør|overingeniør|"
     r"studentische[rns]?\s+hilfskraft|wissenschaftliche[rns]?\s+hilfskraft|\bshk\b|\bwhk\b|werkstudent\*?in|"
     r"referent\*?in|sachbearbeiter\*?in|stellenausschreibung|stellenangebot|"
-    r"research\s+associate|research\s+fellow|research\s+assistant|postdoc|phd\s+position|doktorand\*?in|"
-    r"open\s+position|job\s+opening|vacancy)\b",
+    r"research\s+associate|research\s+fellow|research\s+assistant|researcher|forskare|"
+    r"postdoc|postdoctoral|phd\s+(?:position|fellow|candidate|student)|ph\.d\.-stipendiat|stipendiat|doktorand\*?in|"
+    r"curator|director\s+of|head\s+of|coordinator|specialist|engineer|developer|"
+    r"open\s+position|job\s+opening|vacancy|faculty\s+position|tenure-track|tenure\s+track)\b",
     re.IGNORECASE,
 )
 
-# Concrete employment/contract proof in title or body
+# Concrete employment/contract proof in title or body (multilingual)
 EMPLOYMENT_PROOF_RE = re.compile(
     r"\b(tv-l|tvöd|tv-h|entgeltgruppe|besoldungsgruppe|\bw\s?[123]\b|eg\s?\d{1,2}|e\s?1[0-5]\b|"
     r"vollzeit|teilzeit|\d{2}\s*%|wochenstunden|kennziffer|bewerbungsfrist|zu\s+besetzen|"
-    r"stellenausschreibung|application\s+deadline|full-time|part-time|unbefristet|befristet)\b",
+    r"stellenausschreibung|application\s+deadline|closing\s+date|apply\s+(?:now|by)|full-time|part-time|"
+    r"tenure-track|permanent|fixed-term|salary|unbefristet|befristet|"
+    r"ansøgningsfrist|søknadsfrist|sista\s+ansökningsdag|ansök\s+senast|haku\s+päättyy|ledig\s+stilling)\b",
     re.IGNORECASE,
 )
 
 # Non-job paths: degree programs, student admission, library, directories, news, policy pages
 _SKIP_PATH_RE = re.compile(
     r"(/impressum|/datenschutz|/privacy|/kontakt|/contact|/sitemap|/suche|/search|"
-    r"/login|/wp-login|/calendar|/events|/veranstaltungen|/ausstellungen|/termine|/kalender|"
+    r"/login|/sign_in|/wp-login|/calendar|/events|/veranstaltungen|/ausstellungen|/termine|/kalender|"
     r"/presse(?:/|$)|/studium(?:/|$)|/studiengaenge|/studiengang|/studienangebot|"
     r"/studienbewerbung|/studieninteressierte|/studienstart|/studienberatung|"
     r"/studierende(?:/|$)|/bewerbung-informationen|/bewerbung-studium|/zulassung|"
@@ -95,7 +115,10 @@ _SKIP_PATH_RE = re.compile(
     r"/lehrende(?:/|$)|/artikel/a/|/projekt/project/|/publikation/|/berufungsmonitor|"
     r"/laufende-berufungsverfahren|/berufungsverfahren/?$|/benefits/?$|/chancengerechtigkeit/?$|"
     r"/interne-stellenausschreibungen|/job-und-praktikaboerse|/ausbildung-praktikum|"
-    r"/berufsausbildungen|/anlaufstellen|/ansprechpartner|/stabsstellen/?$|/forschungsstellen)",
+    r"/berufsausbildungen|/anlaufstellen|/ansprechpartner|/stabsstellen/?$|/forschungsstellen|"
+    r"/admissions(?:/|$)|/how-to-apply|/uddannelser|/utbildning|/opptak|/hakeminen|"
+    r"/future-students|/current-students|/student-services|/co-op-careers|/career-development|"
+    r"/career-coop|/karriereveje|/karrierevaerkstedet|/application-faqs|jobteaser\.com)",
     re.IGNORECASE,
 )
 
@@ -125,7 +148,9 @@ _STUDENT_ADMISSION_RE = re.compile(
 # Used only for self-healing same-domain fallback discovery from homepage
 _FALLBACK_JOB_PAGE_RE = re.compile(
     r"(stellenausschreibung|stellenangebot|offene[- ]stellen|stellenanzeigen|"
-    r"karriere|vacancies|/jobs/?$|/stellen/?$|/stellen\.html|/careers/?$)",
+    r"karriere|vacancies|ledige-stillinger|lediga-tjanster|lediga-jobb|"
+    r"jobba-pa|jobba-hos-oss|open-positions|open-jobs|vacant-positions|"
+    r"careers-at|work-with-us|work-at|/jobs/?$|/stellen/?$|/stellen\.html|/careers/?$)",
     re.IGNORECASE,
 )
 
@@ -180,8 +205,8 @@ def is_genuine_job_posting(
     ):
         return False
 
-    # Structured ATS records (BITE JSON API or explicit ATS job-detail URLs) are verified vacancies
-    if source_kind == "bite" or ATS_DETAIL_URL_RE.search(url):
+    # Structured ATS records (BITE / Workday JSON APIs or explicit ATS job-detail URLs) are verified vacancies
+    if source_kind in ("bite", "workday") or ATS_DETAIL_URL_RE.search(url):
         return True
 
     # Generic HTML / PDF / RSS items MUST exhibit concrete employment proof
@@ -431,6 +456,14 @@ def scrape_university(
                     seen_urls.add(bj.url)
                     raw_jobs.append(bj)
 
+        # 1b. Workday CXS JSON boards (used by Aalto & several Canadian universities)
+        workday_sites = find_workday_sites(html_text, explicit_url=uni_config.get("workday_url"))
+        if workday_sites:
+            for wj in extract_jobs_from_workday(workday_sites, uni_config):
+                if wj.url not in seen_urls:
+                    seen_urls.add(wj.url)
+                    raw_jobs.append(wj)
+
         # 2. Advertised job RSS/Atom feed
         alt_feed = find_alternate_feed_url(html_text, resolved_url, allowed_domains)
         if alt_feed and not raw_jobs:
@@ -447,10 +480,10 @@ def scrape_university(
                 seen_urls.add(hj.url)
                 raw_jobs.append(hj)
 
-    # Bounded depth-1 enrichment for non-BITE short snippets or official job PDFs
+    # Bounded depth-1 enrichment for non-BITE/non-Workday short snippets or official job PDFs
     enriched_count = 0
     for job in raw_jobs:
-        if job.source_kind == "bite":
+        if job.source_kind in ("bite", "workday"):
             continue
         if enriched_count >= max_detail_fetches:
             break
