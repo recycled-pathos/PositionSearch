@@ -272,6 +272,23 @@ def _compute_inline_diff_lines(prev_lines: list[str], curr_lines: list[str], max
     return [_neutralize_untrusted(ln, 260) for ln in added[:max_lines]]
 
 
+def _parse_explicit_bite_listings(raw: Any) -> list[tuple[str, str]]:
+    pairs: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for item in raw or []:
+        if isinstance(item, str) and ":" in item:
+            cust, targ = item.split(":", 1)
+            pair = (cust.strip(), targ.strip())
+        elif isinstance(item, (list, tuple)) and len(item) == 2:
+            pair = (str(item[0]).strip(), str(item[1]).strip())
+        else:
+            continue
+        if pair[0] and pair[1] and pair not in seen:
+            seen.add(pair)
+            pairs.append(pair)
+    return pairs
+
+
 def fetch_university_permissive(
     uni_config: dict[str, Any],
     fetcher: SafeFetcher,
@@ -323,7 +340,26 @@ def fetch_university_permissive(
                     "main_lines": [],
                 }
 
+    explicit_bite_listings = _parse_explicit_bite_listings(uni_config.get("bite_listings"))
+
     if not result.ok:
+        if explicit_bite_listings:
+            fallback_bite_jobs = extract_jobs_from_bite(
+                explicit_bite_listings,
+                uni_config,
+                max_detail_fetches=max_new_detail_fetches,
+                transport=bite_transport,
+                seen_urls_hint=known_urls,
+            )
+            if fallback_bite_jobs:
+                return {
+                    "candidates": fallback_bite_jobs,
+                    "resolved_url": resolved_url,
+                    "status": "ok",
+                    "note": f"Fetched {len(fallback_bite_jobs)} posting(s) via configured BITE API.",
+                    "main_text_hash": "",
+                    "main_lines": [],
+                }
         return {
             "candidates": [],
             "resolved_url": resolved_url,
@@ -358,7 +394,11 @@ def fetch_university_permissive(
             raw_html_samples.append(html_text[:40000])
 
             bite_listings = find_bite_listings(html_text)
+            for pair in explicit_bite_listings:
+                if pair not in bite_listings:
+                    bite_listings.append(pair)
             bite_inline_keys = find_bite_inline_keys(html_text)
+            ats_jobs_found = False
             if bite_listings or bite_inline_keys:
                 for bj in extract_jobs_from_bite(
                     bite_listings,
@@ -368,6 +408,7 @@ def fetch_university_permissive(
                     extra_keys=bite_inline_keys,
                     seen_urls_hint=known_urls,
                 ):
+                    ats_jobs_found = True
                     if bj.url not in seen_urls:
                         seen_urls.add(bj.url)
                         raw_jobs.append(bj)
@@ -382,6 +423,7 @@ def fetch_university_permissive(
                     max_detail_fetches=max_new_detail_fetches,
                     seen_urls_hint=known_urls,
                 ):
+                    ats_jobs_found = True
                     if wj.url not in seen_urls:
                         seen_urls.add(wj.url)
                         raw_jobs.append(wj)
@@ -399,10 +441,11 @@ def fetch_university_permissive(
             if norm_text:
                 all_norm_texts.append(norm_text)
             all_main_lines.extend(main_lines)
-            for hj in html_candidates:
-                if hj.url not in seen_urls:
-                    seen_urls.add(hj.url)
-                    raw_jobs.append(hj)
+            if not ats_jobs_found:
+                for hj in html_candidates:
+                    if hj.url not in seen_urls:
+                        seen_urls.add(hj.url)
+                        raw_jobs.append(hj)
 
     combined_norm_text = " ".join(all_norm_texts).strip()
     main_text_hash = hashlib.sha256(combined_norm_text.encode("utf-8")).hexdigest()[:16] if combined_norm_text else ""
