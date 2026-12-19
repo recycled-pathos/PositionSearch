@@ -195,6 +195,39 @@ print("STDLIB_OK")
             state_dir.mkdir(parents=True)
             (pub_dir / "data").mkdir(parents=True)
 
+            now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            # Seed a legacy carried-forward job containing "=>>" (angle brackets) on js-portal-uni (transient grace)
+            # to verify publish_agent_run sanitizes carried-forward records cleanly!
+            (pub_dir / "data" / "jobs.json").write_text(
+                json.dumps({
+                    "schema_version": 5,
+                    "generated_at": now_iso,
+                    "jobs": [
+                        {
+                            "job_id": "legacy0000000001",
+                            "university_id": "js-portal-uni",
+                            "university_name": "JS Art School",
+                            "university_short": "JS Art",
+                            "country": "SE",
+                            "city": "Stockholm",
+                            "state": "Stockholm",
+                            "tier": "public_art_uni",
+                            "title": "=>> Stellenausschreibung Medienlabor (m/w/d)",
+                            "url": "https://js-art.se/jobs/legacy-media-lab",
+                            "snippet": "=>> Betreuung Medienlabor & Prototyping",
+                            "categories": ["electronics_workshops"],
+                            "role_type": "workshop_lab",
+                            "is_student_role": False,
+                            "status_tier": "matched",
+                            "first_seen": now_iso,
+                            "last_seen": now_iso,
+                            "source": "monitored",
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+
             # Mini 3-university config:
             # 1) Art uni (unusual title with prompt injection attempt — no regex markers!)
             # 2) Multi-faculty uni (1 art/tech Bucket A + 1 dentistry Bucket B)
@@ -395,7 +428,10 @@ universities:
 
             pub_jobs = json.loads((pub_dir / "data" / "jobs.json").read_text(encoding="utf-8"))
             self.assertEqual(pub_jobs["schema_version"], 5)
-            self.assertEqual(len(pub_jobs["jobs"]), 3)  # UdK + JS Art audit + MIT proactive (evil dropped)
+            self.assertEqual(len(pub_jobs["jobs"]), 4)  # UdK + JS Art audit + legacy carried-forward + MIT proactive
+            legacy_out = next(j for j in pub_jobs["jobs"] if j["job_id"] == "legacy0000000001")
+            self.assertNotIn(">", legacy_out["title"])
+            self.assertNotIn(">", legacy_out["snippet"])
             proactive = next(j for j in pub_jobs["jobs"] if j["source"] == "proactive_discovery")
             self.assertEqual(proactive["url"], "https://media.mit.edu/jobs/creative-computing")
             self.assertEqual(proactive["country"], "US")

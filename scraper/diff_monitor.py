@@ -735,7 +735,6 @@ def run_diff_monitor(
             "bucket_b_items": bucket_b_used,
         },
         "categories": categories_meta,
-        "universities_meta": universities_meta,
         "unchanged_ids": unchanged_ids,
         "deferred_uni_ids": deferred_uni_ids,
         "changed_universities": changed_universities,
@@ -745,6 +744,7 @@ def run_diff_monitor(
     pending_doc = {
         "run_diff_id": run_diff_id,
         "generated_at": generated_at,
+        "universities_meta": universities_meta,
         "universities": pending_snapshots,
     }
 

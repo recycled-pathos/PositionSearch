@@ -186,7 +186,9 @@ def publish_agent_run(
     decisions_doc = _load_json(state_dir / "agent_decisions.json", {})
     prev_pub = _load_json(pub_data_dir / "jobs.json", {})
 
-    universities_meta: dict[str, dict[str, Any]] = dict(run_diff.get("universities_meta") or {})
+    universities_meta: dict[str, dict[str, Any]] = dict(
+        pending_doc.get("universities_meta") or run_diff.get("universities_meta") or {}
+    )
     pending_snaps: dict[str, dict[str, Any]] = dict(pending_doc.get("universities") or {})
     site_snaps: dict[str, dict[str, Any]] = dict(snapshots_doc.get("universities") or {})
     ledger_entries: dict[str, dict[str, Any]] = dict(ledger_doc.get("entries") or {})
@@ -617,7 +619,24 @@ def publish_agent_run(
         seen_canonical_urls.add(safe_url)
         proactive_added += 1
 
-    all_public_jobs = _sort_jobs(list(final_jobs_by_id.values()) + proactive_jobs)
+    raw_public_jobs = _sort_jobs(list(final_jobs_by_id.values()) + proactive_jobs)
+    all_public_jobs: list[dict[str, Any]] = []
+    for raw_item in raw_public_jobs:
+        item = dict(raw_item)
+        for field_name, max_len in (
+            ("title", 280),
+            ("title_en", 180),
+            ("summary_en", 220),
+            ("snippet", 600),
+            ("university_name", 200),
+            ("university_short", 100),
+            ("city", 100),
+            ("state", 100),
+            ("discovery_rationale", 240),
+        ):
+            if isinstance(item.get(field_name), str):
+                item[field_name] = sanitize_text_field(item[field_name], max_len=max_len)
+        all_public_jobs.append(item)
 
     # Prune old ledger entries (> 90 days)
     ledger_cutoff = now_dt - timedelta(days=LEDGER_RETENTION_DAYS)
