@@ -124,6 +124,7 @@ const state = {
   uniTier: "all",
   uniIssuesOnly: false,
   uniFixesOnly: false,
+  fitIncludePhd: true,
   fitHideApplied: false,
   selectedFitJobId: null,
   auditRejQuery: "",
@@ -205,6 +206,7 @@ const els = {
   fitmapUnseen: document.getElementById("fitmap-unseen"),
   fitmapUrgent: document.getElementById("fitmap-urgent"),
   fitmapBorderline: document.getElementById("fitmap-borderline"),
+  fitmapPhd: document.getElementById("fitmap-phd"),
   fitmapStudents: document.getElementById("fitmap-students"),
   fitmapHideApplied: document.getElementById("fitmap-hide-applied"),
   fitmapMeta: document.getElementById("fitmap-meta"),
@@ -591,6 +593,7 @@ function syncControlsFromState() {
   if (els.fitmapUnseen) els.fitmapUnseen.checked = state.unseenOnly;
   if (els.fitmapUrgent) els.fitmapUrgent.checked = state.urgentOnly;
   if (els.fitmapBorderline) els.fitmapBorderline.checked = state.showBorderline;
+  if (els.fitmapPhd) els.fitmapPhd.checked = state.fitIncludePhd;
   if (els.fitmapStudents) els.fitmapStudents.checked = state.showStudents;
   if (els.fitmapHideApplied) els.fitmapHideApplied.checked = state.fitHideApplied;
   switchTab(state.tab, false);
@@ -1745,7 +1748,15 @@ function renderUniversities() {
 
 /* ==================== 2D FIT MAP (SVG SCATTER PLOT) ==================== */
 
-let fitTooltipHideTimer = null;
+const PHD_TITLE_RE = /\b(ph\.?\s*d\.?|doctoral|doktorand\w*|promovend\w*|zur promotion)\b/i;
+const NON_PHD_ROLE_RE = /\b(post-?doc(?:toral)?|professor|professur)\b/i;
+
+function isPhdJob(job) {
+  if (!job || job.role_type === "professorship") return false;
+  const text = `${job.title || ""} ${job.title_en || ""}`;
+  if (NON_PHD_ROLE_RE.test(text)) return false;
+  return PHD_TITLE_RE.test(text);
+}
 
 function svgEl(tag, attrs = {}, text = null) {
   const node = document.createElementNS(SVG_NS, tag);
@@ -1793,6 +1804,9 @@ function getJobFitInfo(job) {
 
 function getFitMapJobs() {
   let jobs = getBaseEligibleJobs(state.country, false).filter((j) => !state.triage.hidden[j.job_id]);
+  if (!state.fitIncludePhd) {
+    jobs = jobs.filter((j) => !isPhdJob(j));
+  }
   if (state.fitHideApplied) {
     jobs = jobs.filter((j) => !state.triage.applied[j.job_id]);
   }
@@ -1819,16 +1833,8 @@ function hideFitTooltip() {
   }
 }
 
-function scheduleHideFitTooltip() {
-  clearTimeout(fitTooltipHideTimer);
-  fitTooltipHideTimer = setTimeout(() => {
-    hideFitTooltip();
-  }, 160);
-}
-
 function showFitTooltip(job, fitInfo, conf, svgX, svgY, pointNode) {
   if (!els.fitmapTooltip || !els.fitmapStage) return;
-  clearTimeout(fitTooltipHideTimer);
   if (els.fitmapSvg) {
     els.fitmapSvg.querySelectorAll(".fit-point.is-active").forEach((n) => n.classList.remove("is-active"));
   }
@@ -2108,12 +2114,12 @@ function renderFitMap() {
       showFitTooltip(job, fitInfo, conf, sx, sy, pointG);
       renderFitInspector(job, fitInfo, conf);
     });
-    pointG.addEventListener("mouseleave", scheduleHideFitTooltip);
+    pointG.addEventListener("mouseleave", hideFitTooltip);
     pointG.addEventListener("focus", () => {
       showFitTooltip(job, fitInfo, conf, sx, sy, pointG);
       renderFitInspector(job, fitInfo, conf);
     });
-    pointG.addEventListener("blur", scheduleHideFitTooltip);
+    pointG.addEventListener("blur", hideFitTooltip);
 
     nodes.push(pointG);
 
@@ -2545,9 +2551,15 @@ function bindEvents() {
   }
 
   // Fit Map controls (synced with shared filter state)
-  if (els.fitmapTooltip) {
-    els.fitmapTooltip.addEventListener("mouseenter", () => clearTimeout(fitTooltipHideTimer));
-    els.fitmapTooltip.addEventListener("mouseleave", scheduleHideFitTooltip);
+  if (els.fitmapSvg) {
+    els.fitmapSvg.addEventListener("mouseleave", hideFitTooltip);
+  }
+
+  if (els.fitmapPhd) {
+    els.fitmapPhd.addEventListener("change", () => {
+      state.fitIncludePhd = els.fitmapPhd.checked;
+      renderFitMap();
+    });
   }
 
   if (els.fitmapSearch) {

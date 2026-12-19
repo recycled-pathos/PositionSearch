@@ -1161,6 +1161,7 @@ table.classic-table th.num {
 .fitmap-tooltip {
   position: absolute;
   z-index: 20;
+  pointer-events: none;
   max-width: 310px;
   background: var(--bg-page);
   color: var(--fg-primary);
