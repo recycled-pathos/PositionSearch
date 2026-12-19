@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_diff_id": "diff-20261219T173825Z",
-  "generated_at": "2026-12-19T17:38:25Z",
+  "run_diff_id": "diff-20261219T175422Z",
+  "generated_at": "2026-12-19T17:54:22Z",
   "summary": {
     "total_universities": 86,
-    "unchanged_count": 4,
+    "unchanged_count": 3,
     "changed_count": 35,
-    "broken_or_suspicious_count": 5,
-    "deferred_count": 65,
+    "broken_or_suspicious_count": 10,
+    "deferred_count": 59,
     "bucket_a_items": 60,
-    "bucket_b_items": 145
+    "bucket_b_items": 139
   },
   "categories": [
     {
@@ -33,1432 +33,7 @@
       "label": "Tech & Design"
     }
   ],
-  "universities_meta": {
-    "abk-karlsruhe": {
-      "id": "abk-karlsruhe",
-      "name": "Staatliche Akademie der Bildenden Künste Karlsruhe",
-      "short_name": "ABK Karlsruhe",
-      "country": "DE",
-      "city": "Karlsruhe",
-      "state": "Baden-Württemberg",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Media Workshops",
-      "jobs_url": "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/",
-      "allowed_domains": [
-        "kunstakademie-karlsruhe.de",
-        "b-ite.com",
-        "bewerbermanagement.net"
-      ]
-    },
-    "abk-stuttgart": {
-      "id": "abk-stuttgart",
-      "name": "Staatliche Akademie der Bildenden Künste Stuttgart",
-      "short_name": "ABK Stuttgart",
-      "country": "DE",
-      "city": "Stuttgart",
-      "state": "Baden-Württemberg",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Industrial/Comm Design, Digital & Electronics Labs",
-      "jobs_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
-      "allowed_domains": [
-        "abk-stuttgart.de",
-        "b-ite.com",
-        "stelle.pro"
-      ]
-    },
-    "adbk-muenchen": {
-      "id": "adbk-muenchen",
-      "name": "Akademie der Bildenden Künste München",
-      "short_name": "AdBK München",
-      "country": "DE",
-      "city": "München",
-      "state": "Bayern",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Media Workshops, Digital Practices",
-      "jobs_url": "https://www.adbk.de/de/aktuell/stellenangebote.html",
-      "allowed_domains": [
-        "adbk.de",
-        "b-ite.com",
-        "stelle.pro"
-      ]
-    },
-    "adbk-nuernberg": {
-      "id": "adbk-nuernberg",
-      "name": "Akademie der Bildenden Künste Nürnberg",
-      "short_name": "AdBK Nürnberg",
-      "country": "DE",
-      "city": "Nürnberg",
-      "state": "Bayern",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Interaction/Graphic Design, Digital Workshops",
-      "jobs_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
-      "allowed_domains": [
-        "adbk-nuernberg.de",
-        "b-ite.com"
-      ]
-    },
-    "alanus-hochschule": {
-      "id": "alanus-hochschule",
-      "name": "Alanus Hochschule für Kunst und Gesellschaft",
-      "short_name": "Alanus",
-      "country": "DE",
-      "city": "Alfter",
-      "state": "Nordrhein-Westfalen",
-      "tier": "private_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Architecture, Media",
-      "jobs_url": "https://www.alanus.edu/karriere/",
-      "allowed_domains": [
-        "alanus.edu",
-        "b-ite.com"
-      ]
-    },
-    "burg-halle": {
-      "id": "burg-halle",
-      "name": "Burg Giebichenstein Kunsthochschule Halle",
-      "short_name": "Burg Halle",
-      "country": "DE",
-      "city": "Halle (Saale)",
-      "state": "Sachsen-Anhalt",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Multimedia/VR, Game Design, Industrial Design, Digital Labs",
-      "jobs_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
-      "allowed_domains": [
-        "burg-halle.de",
-        "b-ite.com"
-      ]
-    },
-    "ca-auarts": {
-      "id": "ca-auarts",
-      "name": "Alberta University of the Arts (AUArts)",
-      "short_name": "AUArts",
-      "country": "CA",
-      "city": "Calgary",
-      "state": "Alberta",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Arts, Visual Communication Design, Studio Workshops",
-      "jobs_url": "https://www.auarts.ca/about-auarts/careers-at-auarts",
-      "allowed_domains": [
-        "auarts.ca",
-        "myworkdayjobs.com",
-        "dayforcehcm.com",
-        "bamboohr.com"
-      ]
-    },
-    "ca-banff": {
-      "id": "ca-banff",
-      "name": "Banff Centre for Arts and Creativity",
-      "short_name": "Banff Centre",
-      "country": "CA",
-      "city": "Banff",
-      "state": "Alberta",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Media & Production, Audio/Stage/AV Technology, Visual Arts Studios",
-      "jobs_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
-      "allowed_domains": [
-        "banffcentre.ca",
-        "taleo.net",
-        "myworkdayjobs.com",
-        "dayforcehcm.com",
-        "icims.com",
-        "bamboohr.com"
-      ]
-    },
-    "ca-concordia": {
-      "id": "ca-concordia",
-      "name": "Concordia University – Faculty of Fine Arts / Computation Arts / Hexagram",
-      "short_name": "Concordia",
-      "country": "CA",
-      "city": "Montreal",
-      "state": "Quebec",
-      "tier": "fh_design_media",
-      "context_required": false,
-      "focus": "Computation Arts, Design & Computation Arts, Hexagram Network, Electroacoustics",
-      "jobs_url": "https://www.concordia.ca/finearts/about/jobs.html",
-      "allowed_domains": [
-        "concordia.ca",
-        "myworkdayjobs.com",
-        "sapsf.com"
-      ]
-    },
-    "ca-ecuad": {
-      "id": "ca-ecuad",
-      "name": "Emily Carr University of Art + Design",
-      "short_name": "Emily Carr",
-      "country": "CA",
-      "city": "Vancouver",
-      "state": "British Columbia",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Interaction Design, New Media & Sound Arts, 3D/Animation, Wearables & Fabrication Labs",
-      "jobs_url": "https://www.ecuad.ca/about/careers-at-ecu",
-      "allowed_domains": [
-        "ecuad.ca",
-        "myworkdayjobs.com",
-        "dayforcehcm.com",
-        "ultipro.ca"
-      ]
-    },
-    "ca-nscad": {
-      "id": "ca-nscad",
-      "name": "NSCAD University",
-      "short_name": "NSCAD",
-      "country": "CA",
-      "city": "Halifax",
-      "state": "Nova Scotia",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Interdisciplinary Media Arts, Design, Craft & Studio Workshops",
-      "jobs_url": "https://nscad.ca/careers/",
-      "allowed_domains": [
-        "nscad.ca",
-        "myworkdayjobs.com",
-        "dayforcehcm.com",
-        "bamboohr.com"
-      ]
-    },
-    "ca-ocad": {
-      "id": "ca-ocad",
-      "name": "OCAD University",
-      "short_name": "OCAD U",
-      "country": "CA",
-      "city": "Toronto",
-      "state": "Ontario",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Digital Futures, Integrated Media, Experimental Animation, Physical Computing & Labs",
-      "jobs_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
-      "allowed_domains": [
-        "ocadu.ca",
-        "taleo.net",
-        "myworkdayjobs.com",
-        "dayforcehcm.com"
-      ]
-    },
-    "dffb-berlin": {
-      "id": "dffb-berlin",
-      "name": "Deutsche Film- und Fernsehakademie Berlin",
-      "short_name": "DFFB Berlin",
-      "country": "DE",
-      "city": "Berlin",
-      "state": "Berlin",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Film & Digital Media Production Technology",
-      "jobs_url": "https://www.dffb.de/service/jobs/",
-      "allowed_domains": [
-        "dffb.de",
-        "softgarden.io",
-        "b-ite.com"
-      ]
-    },
-    "dk-aarch": {
-      "id": "dk-aarch",
-      "name": "Aarhus School of Architecture (Arkitektskolen Aarhus)",
-      "short_name": "Aarch Aarhus",
-      "country": "DK",
-      "city": "Aarhus",
-      "state": "Central Denmark",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Architecture, Robotics & Digital Fabrication Labs",
-      "jobs_url": "https://aarch.varbi.com/",
-      "allowed_domains": [
-        "aarch.dk",
-        "varbi.com"
-      ]
-    },
-    "dk-designskolen-kolding": {
-      "id": "dk-designskolen-kolding",
-      "name": "Design School Kolding (Designskolen Kolding)",
-      "short_name": "DSKD Kolding",
-      "country": "DK",
-      "city": "Kolding",
-      "state": "Southern Denmark",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Communication, Industrial & Play Design, Labs",
-      "jobs_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
-      "allowed_domains": [
-        "designskolenkolding.dk",
-        "hr-manager.net",
-        "emply.com"
-      ]
-    },
-    "dk-filmskolen": {
-      "id": "dk-filmskolen",
-      "name": "National Film School of Denmark (Den Danske Filmskole)",
-      "short_name": "Filmskolen DK",
-      "country": "DK",
-      "city": "Copenhagen",
-      "state": "Capital Region",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Film, Animation, Sound, Games (DADIU) & Interactive Production",
-      "jobs_url": "https://www.filmskolen.dk/ledige-stillinger",
-      "allowed_domains": [
-        "filmskolen.dk",
-        "hr-manager.net",
-        "emply.com"
-      ]
-    },
-    "dk-itu": {
-      "id": "dk-itu",
-      "name": "IT University of Copenhagen (ITU)",
-      "short_name": "ITU Copenhagen",
-      "country": "DK",
-      "city": "Copenhagen",
-      "state": "Capital Region",
-      "tier": "fh_design_media",
-      "context_required": false,
-      "focus": "Digital Design, Games, Creative AI, Interaction & Robotics",
-      "jobs_url": "https://en.itu.dk/about-itu/vacancies",
-      "allowed_domains": [
-        "itu.dk",
-        "hr-manager.net"
-      ]
-    },
-    "dk-kunstakademiet": {
-      "id": "dk-kunstakademiet",
-      "name": "Royal Danish Academy of Fine Arts – Schools of Visual Arts",
-      "short_name": "Kunstakademiet",
-      "country": "DK",
-      "city": "Copenhagen",
-      "state": "Capital Region",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Media Arts, Sound & Video Labs",
-      "jobs_url": "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger",
-      "allowed_domains": [
-        "kunstakademiet.dk",
-        "hr-manager.net",
-        "emply.com"
-      ]
-    },
-    "dk-royal-academy": {
-      "id": "dk-royal-academy",
-      "name": "Royal Danish Academy – Architecture, Design, Conservation",
-      "short_name": "Royal Danish Academy",
-      "country": "DK",
-      "city": "Copenhagen",
-      "state": "Capital Region",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Design, Architecture, Digital Fabrication, Interaction & Game Design",
-      "jobs_url": "https://royaldanishacademy.com/vacancies",
-      "allowed_domains": [
-        "royaldanishacademy.com",
-        "hr-manager.net"
-      ]
-    },
-    "fi-uniarts": {
-      "id": "fi-uniarts",
-      "name": "University of the Arts Helsinki (Uniarts Helsinki)",
-      "short_name": "Uniarts Helsinki",
-      "country": "FI",
-      "city": "Helsinki",
-      "state": "Uusimaa",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Time & Space Arts, Sound Design, Lighting & Music Tech",
-      "jobs_url": "https://www.uniarts.fi/en/mista-meilla-on-kyse/open-positions/",
-      "allowed_domains": [
-        "uniarts.fi",
-        "varbi.com"
-      ]
-    },
-    "filmakademie-bw": {
-      "id": "filmakademie-bw",
-      "name": "Filmakademie Baden-Württemberg & Animationsinstitut",
-      "short_name": "Filmakademie BW",
-      "country": "DE",
-      "city": "Ludwigsburg",
-      "state": "Baden-Württemberg",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Technical Directing, Interactive Media, XR, Real-Time & AI",
-      "jobs_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
-      "allowed_domains": [
-        "filmakademie.de",
-        "animationsinstitut.de",
-        "b-ite.com"
-      ]
-    },
-    "filmuniversitaet-babelsberg": {
-      "id": "filmuniversitaet-babelsberg",
-      "name": "Filmuniversität Babelsberg KONRAD WOLF",
-      "short_name": "Filmuni Babelsberg",
-      "country": "DE",
-      "city": "Potsdam",
-      "state": "Brandenburg",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Creative Technologies (M.A.), Sound, Digital Production",
-      "jobs_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
-      "allowed_domains": [
-        "filmuniversitaet.de",
-        "b-ite.com"
-      ]
-    },
-    "folkwang-essen": {
-      "id": "folkwang-essen",
-      "name": "Folkwang Universität der Künste",
-      "short_name": "Folkwang",
-      "country": "DE",
-      "city": "Essen",
-      "state": "Nordrhein-Westfalen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Industrial/Communication Design, Media, Electronic Music (ICEM)",
-      "jobs_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
-      "allowed_domains": [
-        "folkwang-uni.de",
-        "b-ite.com"
-      ]
-    },
-    "hbk-braunschweig": {
-      "id": "hbk-braunschweig",
-      "name": "Hochschule für Bildende Künste Braunschweig",
-      "short_name": "HBK Braunschweig",
-      "country": "DE",
-      "city": "Braunschweig",
-      "state": "Niedersachsen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Digital Media, Sound, Transformation Design",
-      "jobs_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
-      "allowed_domains": [
-        "hbk-bs.de",
-        "b-ite.com"
-      ]
-    },
-    "hbk-essen": {
-      "id": "hbk-essen",
-      "name": "Hochschule der bildenden Künste Essen",
-      "short_name": "HBK Essen",
-      "country": "DE",
-      "city": "Essen",
-      "state": "Nordrhein-Westfalen",
-      "tier": "private_art_uni",
-      "context_required": false,
-      "focus": "Digital Media, Game Art, Photography, Sculpture",
-      "jobs_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
-      "allowed_domains": [
-        "hbk-essen.de",
-        "b-ite.com"
-      ]
-    },
-    "hbksaar": {
-      "id": "hbksaar",
-      "name": "Hochschule der Bildenden Künste Saar",
-      "short_name": "HBKsaar",
-      "country": "DE",
-      "city": "Saarbrücken",
-      "state": "Saarland",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Art & Design, Physical Computing, Prototyping Labs",
-      "jobs_url": "https://www.hbksaar.de/stellenausschreibungen",
-      "allowed_domains": [
-        "hbksaar.de",
-        "hbksaar.org",
-        "b-ite.com"
-      ]
-    },
-    "hdm-stuttgart": {
-      "id": "hdm-stuttgart",
-      "name": "Hochschule der Medien Stuttgart",
-      "short_name": "HdM Stuttgart",
-      "country": "DE",
-      "city": "Stuttgart",
-      "state": "Baden-Württemberg",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Audiovisual Media, Media Informatics, XR & Game Labs",
-      "jobs_url": "https://www.hdm-stuttgart.de/karriere/stellenangebote",
-      "allowed_domains": [
-        "hdm-stuttgart.de",
-        "b-ite.com"
-      ]
-    },
-    "hfbk-dresden": {
-      "id": "hfbk-dresden",
-      "name": "Hochschule für Bildende Künste Dresden",
-      "short_name": "HfBK Dresden",
-      "country": "DE",
-      "city": "Dresden",
-      "state": "Sachsen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Media & Stage Technology, Workshops",
-      "jobs_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
-      "allowed_domains": [
-        "hfbk-dresden.de",
-        "b-ite.com"
-      ]
-    },
-    "hfbk-hamburg": {
-      "id": "hfbk-hamburg",
-      "name": "Hochschule für bildende Künste Hamburg",
-      "short_name": "HFBK Hamburg",
-      "country": "DE",
-      "city": "Hamburg",
-      "state": "Hamburg",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Time-Based Media, Design, Film, Electronic & Digital Workshops",
-      "jobs_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
-      "allowed_domains": [
-        "hfbk-hamburg.de",
-        "b-ite.com"
-      ]
-    },
-    "hff-muenchen": {
-      "id": "hff-muenchen",
-      "name": "Hochschule für Fernsehen und Film München",
-      "short_name": "HFF München",
-      "country": "DE",
-      "city": "München",
-      "state": "Bayern",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Film, Creative Tech, VFX/XR, Production Technology",
-      "jobs_url": "https://www.hff-muc.de/de_DE/jobs",
-      "allowed_domains": [
-        "hff-muc.de",
-        "b-ite.com"
-      ]
-    },
-    "hfg-gmuend": {
-      "id": "hfg-gmuend",
-      "name": "Hochschule für Gestaltung Schwäbisch Gmünd",
-      "short_name": "HfG Gmünd",
-      "country": "DE",
-      "city": "Schwäbisch Gmünd",
-      "state": "Baden-Württemberg",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Interaction Design, Physical Computing, Prototyping Labs",
-      "jobs_url": "https://www.hfg-gmuend.de/service/stellenangebote",
-      "allowed_domains": [
-        "hfg-gmuend.de",
-        "b-ite.com"
-      ]
-    },
-    "hfg-karlsruhe": {
-      "id": "hfg-karlsruhe",
-      "name": "Staatliche Hochschule für Gestaltung Karlsruhe",
-      "short_name": "HfG Karlsruhe",
-      "country": "DE",
-      "city": "Karlsruhe",
-      "state": "Baden-Württemberg",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Art, Product/Comm Design, AI/Biomedia/Electronics Labs",
-      "jobs_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen",
-      "allowed_domains": [
-        "hfg-karlsruhe.de",
-        "b-ite.com"
-      ]
-    },
-    "hfg-offenbach": {
-      "id": "hfg-offenbach",
-      "name": "Hochschule für Gestaltung Offenbach am Main",
-      "short_name": "HfG Offenbach",
-      "country": "DE",
-      "city": "Offenbach am Main",
-      "state": "Hessen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Electronic Media, Interactive Design, Digital Labs",
-      "jobs_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
-      "allowed_domains": [
-        "hfg-offenbach.de",
-        "b-ite.com"
-      ]
-    },
-    "hfk-bremen": {
-      "id": "hfk-bremen",
-      "name": "Hochschule für Künste Bremen",
-      "short_name": "HfK Bremen",
-      "country": "DE",
-      "city": "Bremen",
-      "state": "Bremen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Digital Media, Integrated Design, Fine Arts, Sound Lab",
-      "jobs_url": "https://www.hfk-bremen.de/de/stellenausschreibungen",
-      "allowed_domains": [
-        "hfk-bremen.de",
-        "b-ite.com"
-      ]
-    },
-    "hfm-karlsruhe": {
-      "id": "hfm-karlsruhe",
-      "name": "Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)",
-      "short_name": "HfM Karlsruhe",
-      "country": "DE",
-      "city": "Karlsruhe",
-      "state": "Baden-Württemberg",
-      "tier": "music_sound_uni",
-      "context_required": false,
-      "focus": "Music Informatics, Electroacoustic Composition, Sound Art",
-      "jobs_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
-      "allowed_domains": [
-        "hfm-karlsruhe.de",
-        "b-ite.com"
-      ]
-    },
-    "hfmt-hamburg": {
-      "id": "hfmt-hamburg",
-      "name": "Hochschule für Musik und Theater Hamburg – Multimedia Composition / ligeti zentrum",
-      "short_name": "HfMT Hamburg",
-      "country": "DE",
-      "city": "Hamburg",
-      "state": "Hamburg",
-      "tier": "music_sound_uni",
-      "context_required": false,
-      "focus": "Multimedia Composition, Music & Tech Labs (ligeti zentrum)",
-      "jobs_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
-      "allowed_domains": [
-        "hfmt-hamburg.de",
-        "b-ite.com",
-        "stelle.pro"
-      ]
-    },
-    "hgb-leipzig": {
-      "id": "hgb-leipzig",
-      "name": "Hochschule für Grafik und Buchkunst Leipzig",
-      "short_name": "HGB Leipzig",
-      "country": "DE",
-      "city": "Leipzig",
-      "state": "Sachsen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Art (Medienkunst), Expanded Cinema, Photography",
-      "jobs_url": "https://www.hgb-leipzig.de/hochschule/stellen",
-      "allowed_domains": [
-        "hgb-leipzig.de",
-        "b-ite.com"
-      ]
-    },
-    "hks-ottersberg": {
-      "id": "hks-ottersberg",
-      "name": "Hochschule für Künste im Sozialen, Ottersberg",
-      "short_name": "HKS Ottersberg",
-      "country": "DE",
-      "city": "Ottersberg",
-      "state": "Niedersachsen",
-      "tier": "private_art_uni",
-      "context_required": false,
-      "focus": "Art & Media Workshops",
-      "jobs_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
-      "allowed_domains": [
-        "hks-ottersberg.de",
-        "b-ite.com"
-      ]
-    },
-    "ifs-koeln": {
-      "id": "ifs-koeln",
-      "name": "ifs Internationale Filmschule Köln",
-      "short_name": "ifs Köln",
-      "country": "DE",
-      "city": "Köln",
-      "state": "Nordrhein-Westfalen",
-      "tier": "film_design_uni",
-      "context_required": false,
-      "focus": "Digital Narratives, VFX, Creative Technologies",
-      "jobs_url": "https://www.filmschule.de/de/aktuelles?content=job",
-      "allowed_domains": [
-        "filmschule.de",
-        "b-ite.com"
-      ]
-    },
-    "kh-berlin": {
-      "id": "kh-berlin",
-      "name": "Weißensee Kunsthochschule Berlin",
-      "short_name": "khb Berlin",
-      "country": "DE",
-      "city": "Berlin",
-      "state": "Berlin",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Product/Textile Design, Digital Labs",
-      "jobs_url": "https://kh-berlin.de/bewerbung/stellenangebote",
-      "allowed_domains": [
-        "kh-berlin.de",
-        "b-ite.com"
-      ]
-    },
-    "khm-koeln": {
-      "id": "khm-koeln",
-      "name": "Kunsthochschule für Medien Köln",
-      "short_name": "KHM Köln",
-      "country": "DE",
-      "city": "Köln",
-      "state": "Nordrhein-Westfalen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Arts, Creative Coding, Sound/Electronics/AI Labs",
-      "jobs_url": "https://www.khm.de/jobs/",
-      "allowed_domains": [
-        "khm.de",
-        "b-ite.com"
-      ]
-    },
-    "kunstakademie-duesseldorf": {
-      "id": "kunstakademie-duesseldorf",
-      "name": "Kunstakademie Düsseldorf",
-      "short_name": "KA Düsseldorf",
-      "country": "DE",
-      "city": "Düsseldorf",
-      "state": "Nordrhein-Westfalen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Photography, Video, Workshops",
-      "jobs_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
-      "allowed_domains": [
-        "kunstakademie-duesseldorf.de",
-        "b-ite.com"
-      ]
-    },
-    "kunstakademie-muenster": {
-      "id": "kunstakademie-muenster",
-      "name": "Kunstakademie Münster",
-      "short_name": "KA Münster",
-      "country": "DE",
-      "city": "Münster",
-      "state": "Nordrhein-Westfalen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Film/Video & Digital Media Workshops",
-      "jobs_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
-      "allowed_domains": [
-        "kunstakademie-muenster.de",
-        "b-ite.com"
-      ]
-    },
-    "merz-akademie": {
-      "id": "merz-akademie",
-      "name": "Merz Akademie – Hochschule für Gestaltung, Kunst und Medien",
-      "short_name": "Merz Akademie",
-      "country": "DE",
-      "city": "Stuttgart",
-      "state": "Baden-Württemberg",
-      "tier": "private_art_uni",
-      "context_required": false,
-      "focus": "New Media, Crossmedia, Creative Coding & VR",
-      "jobs_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
-      "allowed_domains": [
-        "merz-akademie.de",
-        "b-ite.com"
-      ]
-    },
-    "muthesius-kiel": {
-      "id": "muthesius-kiel",
-      "name": "Muthesius Kunsthochschule",
-      "short_name": "Muthesius Kiel",
-      "country": "DE",
-      "city": "Kiel",
-      "state": "Schleswig-Holstein",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Media Design, Interactive Systems, Spatial Strategies, Fine Arts",
-      "jobs_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
-      "allowed_domains": [
-        "muthesius-kunsthochschule.de",
-        "b-ite.com"
-      ]
-    },
-    "no-aho": {
-      "id": "no-aho",
-      "name": "Oslo School of Architecture and Design (AHO)",
-      "short_name": "AHO Oslo",
-      "country": "NO",
-      "city": "Oslo",
-      "state": "Oslo",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs",
-      "jobs_url": "https://www.aho.no/english/about/vacancies/",
-      "allowed_domains": [
-        "aho.no",
-        "jobbnorge.no"
-      ]
-    },
-    "no-khio": {
-      "id": "no-khio",
-      "name": "Oslo National Academy of the Arts (KHiO)",
-      "short_name": "KHiO Oslo",
-      "country": "NO",
-      "city": "Oslo",
-      "state": "Oslo",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Art, Design, Performing Arts, Digital & Technical Workshops",
-      "jobs_url": "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1",
-      "allowed_domains": [
-        "khio.no",
-        "jobbnorge.no"
-      ]
-    },
-    "rsh-duesseldorf": {
-      "id": "rsh-duesseldorf",
-      "name": "Robert Schumann Hochschule Düsseldorf – Institut für Musik und Medien (IMM)",
-      "short_name": "RSH Düsseldorf",
-      "country": "DE",
-      "city": "Düsseldorf",
-      "state": "Nordrhein-Westfalen",
-      "tier": "music_sound_uni",
-      "context_required": false,
-      "focus": "Music & Media, Sound Engineering, Audiovisual Composition",
-      "jobs_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
-      "allowed_domains": [
-        "rsh-duesseldorf.de",
-        "b-ite.com"
-      ]
-    },
-    "se-beckmans": {
-      "id": "se-beckmans",
-      "name": "Beckmans College of Design",
-      "short_name": "Beckmans",
-      "country": "SE",
-      "city": "Stockholm",
-      "state": "Stockholm",
-      "tier": "private_art_uni",
-      "context_required": false,
-      "focus": "Visual Communication, Product & Fashion Design",
-      "jobs_url": "https://www.beckmans.se/om-beckmans/lediga-tjanster",
-      "allowed_domains": [
-        "beckmans.se",
-        "varbi.com"
-      ]
-    },
-    "se-kkh": {
-      "id": "se-kkh",
-      "name": "Royal Institute of Art (Kungl. Konsthögskolan)",
-      "short_name": "KKH Stockholm",
-      "country": "SE",
-      "city": "Stockholm",
-      "state": "Stockholm",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Art, Media & Sound Labs, Digital Fabrication Workshops",
-      "jobs_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
-      "allowed_domains": [
-        "kkh.se",
-        "varbi.com",
-        "reachmee.com"
-      ]
-    },
-    "se-konstfack": {
-      "id": "se-konstfack",
-      "name": "Konstfack – University of Arts, Crafts and Design",
-      "short_name": "Konstfack",
-      "country": "SE",
-      "city": "Stockholm",
-      "state": "Stockholm",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Art, Visual Communication, Industrial Design, Digital & Craft Workshops",
-      "jobs_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
-      "allowed_domains": [
-        "konstfack.se",
-        "reachmee.com",
-        "varbi.com"
-      ]
-    },
-    "se-skh": {
-      "id": "se-skh",
-      "name": "Stockholm University of the Arts (SKH)",
-      "short_name": "SKH Stockholm",
-      "country": "SE",
-      "city": "Stockholm",
-      "state": "Stockholm",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Film & Media, Performing Arts, Sound & Stage Technology",
-      "jobs_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
-      "allowed_domains": [
-        "skh.se",
-        "uniarts.se",
-        "varbi.com",
-        "reachmee.com"
-      ]
-    },
-    "staedelschule-frankfurt": {
-      "id": "staedelschule-frankfurt",
-      "name": "Staatliche Hochschule für Bildende Künste – Städelschule",
-      "short_name": "Städelschule",
-      "country": "DE",
-      "city": "Frankfurt am Main",
-      "state": "Hessen",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Film, Architecture & Digital Practices",
-      "jobs_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
-      "allowed_domains": [
-        "staedelschule.de",
-        "b-ite.com"
-      ]
-    },
-    "udk-berlin": {
-      "id": "udk-berlin",
-      "name": "Universität der Künste Berlin",
-      "short_name": "UdK Berlin",
-      "country": "DE",
-      "city": "Berlin",
-      "state": "Berlin",
-      "tier": "public_art_uni",
-      "context_required": false,
-      "focus": "Fine Arts, Design, New Media, Generative Art, Sound",
-      "jobs_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
-      "allowed_domains": [
-        "udk-berlin.de",
-        "b-ite.com",
-        "stellenticket.de"
-      ]
-    },
-    "bauhaus-weimar": {
-      "id": "bauhaus-weimar",
-      "name": "Bauhaus-Universität Weimar",
-      "short_name": "Bauhaus Weimar",
-      "country": "DE",
-      "city": "Weimar",
-      "state": "Thüringen",
-      "tier": "public_art_uni",
-      "context_required": true,
-      "focus": "Media Art & Design, Interface Design, Media Environments",
-      "jobs_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
-      "allowed_domains": [
-        "uni-weimar.de",
-        "b-ite.com"
-      ]
-    },
-    "ca-sfu": {
-      "id": "ca-sfu",
-      "name": "Simon Fraser University – SIAT & School for the Contemporary Arts",
-      "short_name": "SFU / SIAT",
-      "country": "CA",
-      "city": "Burnaby / Vancouver",
-      "state": "British Columbia",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Interactive Arts & Technology (SIAT), Sound, Tangible Computing & Contemporary Arts",
-      "jobs_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
-      "allowed_domains": [
-        "sfu.ca",
-        "taleo.net",
-        "myworkdayjobs.com"
-      ]
-    },
-    "ca-tmu": {
-      "id": "ca-tmu",
-      "name": "Toronto Metropolitan University – The Creative School",
-      "short_name": "TMU Creative",
-      "country": "CA",
-      "city": "Toronto",
-      "state": "Ontario",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "New Media (RTA), Creative Industries, Spatial/Media Production Labs",
-      "jobs_url": "https://hr.cf.torontomu.ca/ams/faculty/",
-      "allowed_domains": [
-        "torontomu.ca",
-        "myworkdayjobs.com"
-      ]
-    },
-    "ca-york": {
-      "id": "ca-york",
-      "name": "York University – School of the Arts, Media, Performance & Design (AMPD)",
-      "short_name": "York / AMPD",
-      "country": "CA",
-      "city": "Toronto",
-      "state": "Ontario",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Digital Media, Computational Arts, Film, Sound & Design",
-      "jobs_url": "https://www.yorku.ca/about/careers/",
-      "allowed_domains": [
-        "yorku.ca",
-        "myworkdayjobs.com"
-      ]
-    },
-    "dk-aau": {
-      "id": "dk-aau",
-      "name": "Aalborg University – Art & Technology / Medialogy",
-      "short_name": "AAU Aalborg",
-      "country": "DK",
-      "city": "Aalborg",
-      "state": "North Denmark",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Art & Technology, Medialogy, Sound & Music Computing, Robotics",
-      "jobs_url": "https://www.stillinger.aau.dk/",
-      "allowed_domains": [
-        "aau.dk",
-        "hr-manager.net"
-      ]
-    },
-    "fh-muenster-msd": {
-      "id": "fh-muenster-msd",
-      "name": "FH Münster – Münster School of Design",
-      "short_name": "FH Münster / MSD",
-      "country": "DE",
-      "city": "Münster",
-      "state": "Nordrhein-Westfalen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Communication, Media & Product Design",
-      "jobs_url": "https://www.fh-muenster.de/karriere/index.php",
-      "allowed_domains": [
-        "fh-muenster.de",
-        "b-ite.com"
-      ]
-    },
-    "fh-potsdam": {
-      "id": "fh-potsdam",
-      "name": "Fachhochschule Potsdam – Fachbereich Design",
-      "short_name": "FH Potsdam",
-      "country": "DE",
-      "city": "Potsdam",
-      "state": "Brandenburg",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Interface Design, Interaction Design Lab, Urban Complexity Lab",
-      "jobs_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
-      "allowed_domains": [
-        "fh-potsdam.de",
-        "b-ite.com"
-      ]
-    },
-    "fi-aalto": {
-      "id": "fi-aalto",
-      "name": "Aalto University – School of Arts, Design and Architecture (ARTS)",
-      "short_name": "Aalto ARTS",
-      "country": "FI",
-      "city": "Espoo / Helsinki",
-      "state": "Uusimaa",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "New Media, Game Design, Sound in New Media, AI, Acoustics & FabLab",
-      "jobs_url": "https://www.aalto.fi/en/open-positions",
-      "allowed_domains": [
-        "aalto.fi",
-        "myworkdayjobs.com"
-      ]
-    },
-    "fi-lab": {
-      "id": "fi-lab",
-      "name": "LAB University of Applied Sciences – Institute of Design & Fine Arts",
-      "short_name": "LAB Design",
-      "country": "FI",
-      "city": "Lahti",
-      "state": "Päijät-Häme",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Industrial/UX Design, Visual Communication, Fine Arts & Prototyping",
-      "jobs_url": "https://ats.talentadore.com/positions/33nFJS4/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
-      "allowed_domains": [
-        "lab.fi",
-        "talentadore.com",
-        "laura.fi",
-        "kuntarekry.fi",
-        "varbi.com"
-      ]
-    },
-    "fi-lapland": {
-      "id": "fi-lapland",
-      "name": "University of Lapland – Faculty of Art and Design",
-      "short_name": "Univ. of Lapland",
-      "country": "FI",
-      "city": "Rovaniemi",
-      "state": "Lapland",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Audiovisual Media Culture, Industrial & Service Design, Art & Tech",
-      "jobs_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
-      "allowed_domains": [
-        "ulapland.fi",
-        "lapinamk.fi",
-        "talentadore.com",
-        "kuntarekry.fi",
-        "laura.fi",
-        "varbi.com"
-      ]
-    },
-    "fi-metropolia": {
-      "id": "fi-metropolia",
-      "name": "Metropolia UAS – Culture, XR Center & Media",
-      "short_name": "Metropolia",
-      "country": "FI",
-      "city": "Helsinki",
-      "state": "Uusimaa",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Helsinki XR Center, 3D/Game Design, Industrial Design, Film & Media",
-      "jobs_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
-      "allowed_domains": [
-        "metropolia.fi",
-        "kuntarekry.fi",
-        "laura.fi",
-        "varbi.com"
-      ]
-    },
-    "fi-tuni": {
-      "id": "fi-tuni",
-      "name": "Tampere University – Media, Games & Computing",
-      "short_name": "Tampere Univ.",
-      "country": "FI",
-      "city": "Tampere",
-      "state": "Pirkanmaa",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Game Research, HCI, Signal/Audio Processing, AI & Media",
-      "jobs_url": "https://www.tuni.fi/en/tau/work-with-us",
-      "allowed_domains": [
-        "tuni.fi",
-        "myworkdayjobs.com",
-        "laura.fi",
-        "varbi.com"
-      ]
-    },
-    "haw-hamburg": {
-      "id": "haw-hamburg",
-      "name": "HAW Hamburg – Fakultät Design, Medien und Information",
-      "short_name": "HAW Hamburg",
-      "country": "DE",
-      "city": "Hamburg",
-      "state": "Hamburg",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Art & Media Campus Finkenau, Interaction Design, Media Systems",
-      "jobs_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
-      "allowed_domains": [
-        "haw-hamburg.de",
-        "b-ite.com"
-      ]
-    },
-    "hawk-hildesheim": {
-      "id": "hawk-hildesheim",
-      "name": "HAWK Hildesheim/Holzminden/Göttingen – Fakultät Gestaltung",
-      "short_name": "HAWK Hildesheim",
-      "country": "DE",
-      "city": "Hildesheim",
-      "state": "Niedersachsen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Digital Environments, Lighting Design, Interaction & Product Design",
-      "jobs_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
-      "allowed_domains": [
-        "hawk.de",
-        "b-ite.com"
-      ]
-    },
-    "hfu-furtwangen": {
-      "id": "hfu-furtwangen",
-      "name": "Hochschule Furtwangen – Fakultät Digitale Medien",
-      "short_name": "HFU Furtwangen",
-      "country": "DE",
-      "city": "Furtwangen",
-      "state": "Baden-Württemberg",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Digital Media, MusicDesign, Games & Immersive Media",
-      "jobs_url": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote",
-      "allowed_domains": [
-        "hs-furtwangen.de",
-        "b-ite.com"
-      ]
-    },
-    "hs-darmstadt": {
-      "id": "hs-darmstadt",
-      "name": "Hochschule Darmstadt – Gestaltung & Media",
-      "short_name": "h_da Darmstadt",
-      "country": "DE",
-      "city": "Darmstadt",
-      "state": "Hessen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Expanded Realities, Animation & Game, Sound & Music Production, Design",
-      "jobs_url": "https://h-da.de/stellen",
-      "allowed_domains": [
-        "h-da.de",
-        "b-ite.com"
-      ]
-    },
-    "hs-duesseldorf-pbsa": {
-      "id": "hs-duesseldorf-pbsa",
-      "name": "Hochschule Düsseldorf – Peter Behrens School of Arts & ISD",
-      "short_name": "HSD / PBSA",
-      "country": "DE",
-      "city": "Düsseldorf",
-      "state": "Nordrhein-Westfalen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Media & Interaction Design, Sound & Vibration, Exhibition Design",
-      "jobs_url": "https://jobs.hs-duesseldorf.de/",
-      "allowed_domains": [
-        "hs-duesseldorf.de",
-        "b-ite.com"
-      ]
-    },
-    "hs-hannover": {
-      "id": "hs-hannover",
-      "name": "Hochschule Hannover – Fakultät Medien, Information und Design",
-      "short_name": "HsH Hannover",
-      "country": "DE",
-      "city": "Hannover",
-      "state": "Niedersachsen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Media Design, Visual Journalism, Experimental Design",
-      "jobs_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
-      "allowed_domains": [
-        "hs-hannover.de",
-        "b-ite.com"
-      ]
-    },
-    "hs-mainz": {
-      "id": "hs-mainz",
-      "name": "Hochschule Mainz – Fachbereich Gestaltung",
-      "short_name": "HS Mainz",
-      "country": "DE",
-      "city": "Mainz",
-      "state": "Rheinland-Pfalz",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Time-Based Media, Media Design, Communication Design",
-      "jobs_url": "https://www.hs-mainz.de/karriere/professuren/",
-      "allowed_domains": [
-        "hs-mainz.de",
-        "b-ite.com"
-      ]
-    },
-    "htw-berlin": {
-      "id": "htw-berlin",
-      "name": "HTW Berlin – Gestaltung und Kultur / DE:HIVE",
-      "short_name": "HTW Berlin",
-      "country": "DE",
-      "city": "Berlin",
-      "state": "Berlin",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Game Design (DE:HIVE), Industrial & Communication Design",
-      "jobs_url": "https://www.htw-berlin.de/karriere/jobs",
-      "allowed_domains": [
-        "htw-berlin.de",
-        "b-ite.com"
-      ]
-    },
-    "kh-kassel": {
-      "id": "kh-kassel",
-      "name": "Kunsthochschule Kassel",
-      "short_name": "KhKassel",
-      "country": "DE",
-      "city": "Kassel",
-      "state": "Hessen",
-      "tier": "public_art_uni",
-      "context_required": true,
-      "focus": "Visual Arts, New Media, Games, Visual Communication",
-      "jobs_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote",
-      "allowed_domains": [
-        "kunsthochschulekassel.de",
-        "uni-kassel.de",
-        "b-ite.com"
-      ]
-    },
-    "kh-mainz": {
-      "id": "kh-mainz",
-      "name": "Kunsthochschule Mainz",
-      "short_name": "KhMainz",
-      "country": "DE",
-      "city": "Mainz",
-      "state": "Rheinland-Pfalz",
-      "tier": "public_art_uni",
-      "context_required": true,
-      "focus": "Time-Based Media, Fine Arts, Media Workshops",
-      "jobs_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
-      "allowed_domains": [
-        "kunsthochschule-mainz.de",
-        "uni-mainz.de",
-        "b-ite.com"
-      ]
-    },
-    "no-inn-filmskolen": {
-      "id": "no-inn-filmskolen",
-      "name": "University of Inland Norway – The Norwegian Film School",
-      "short_name": "INN / Film School",
-      "country": "NO",
-      "city": "Lillehammer",
-      "state": "Innlandet",
-      "tier": "film_design_uni",
-      "context_required": true,
-      "focus": "Film, Game School (Hamar), VR/AR, Animation & Sound",
-      "jobs_url": "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/",
-      "allowed_domains": [
-        "inn.no",
-        "jobbnorge.no"
-      ]
-    },
-    "no-ntnu": {
-      "id": "no-ntnu",
-      "name": "NTNU – Trondheim Academy of Fine Art & Department of Design",
-      "short_name": "NTNU Trondheim",
-      "country": "NO",
-      "city": "Trondheim",
-      "state": "Trøndelag",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Fine Art (KiT), Interaction & Industrial Design, Music Technology",
-      "jobs_url": "https://www.ntnu.edu/vacancies",
-      "allowed_domains": [
-        "ntnu.edu",
-        "ntnu.no",
-        "jobbnorge.no"
-      ]
-    },
-    "no-oslomet": {
-      "id": "no-oslomet",
-      "name": "OsloMet – Department of Art, Design and Drama",
-      "short_name": "OsloMet",
-      "country": "NO",
-      "city": "Oslo",
-      "state": "Oslo",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Art & Design, Product Design, Media & Creative Computing",
-      "jobs_url": "https://www.oslomet.no/en/about/job-openings",
-      "allowed_domains": [
-        "oslomet.no",
-        "jobbnorge.no"
-      ]
-    },
-    "no-uib-kmd": {
-      "id": "no-uib-kmd",
-      "name": "University of Bergen – Faculty of Fine Art, Music and Design (KMD)",
-      "short_name": "UiB / KMD Bergen",
-      "country": "NO",
-      "city": "Bergen",
-      "state": "Vestland",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Contemporary Art, Visual Communication, Sound & Electronic Media Labs",
-      "jobs_url": "https://www.uib.no/en/about-uib/career-at-uib",
-      "allowed_domains": [
-        "uib.no",
-        "jobbnorge.no"
-      ]
-    },
-    "se-gu-hdk": {
-      "id": "se-gu-hdk",
-      "name": "University of Gothenburg – HDK-Valand Academy of Art and Design",
-      "short_name": "GU / HDK-Valand",
-      "country": "SE",
-      "city": "Gothenburg",
-      "state": "Västra Götaland",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Fine Art, Design, Film, Photography, Applied IT & Interaction",
-      "jobs_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
-      "allowed_domains": [
-        "gu.se",
-        "reachmee.com",
-        "varbi.com"
-      ]
-    },
-    "se-lu-malmo": {
-      "id": "se-lu-malmo",
-      "name": "Lund University – Malmö Art Academy & Industrial Design",
-      "short_name": "Lund / Malmö Art",
-      "country": "SE",
-      "city": "Malmö / Lund",
-      "state": "Skåne",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Fine Arts (Malmö Art Academy), Industrial Design, Sound & Media",
-      "jobs_url": "https://www.lunduniversity.lu.se/vacancies",
-      "allowed_domains": [
-        "lu.se",
-        "varbi.com"
-      ]
-    },
-    "se-umu-uid": {
-      "id": "se-umu-uid",
-      "name": "Umeå University – Umeå Institute of Design (UID) & Academy of Fine Arts",
-      "short_name": "Umeå / UID",
-      "country": "SE",
-      "city": "Umeå",
-      "state": "Västerbotten",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Interaction Design, Industrial Design, Fine Arts, Prototyping Labs",
-      "jobs_url": "https://www.umu.se/en/work-with-us/open-positions/",
-      "allowed_domains": [
-        "umu.se",
-        "varbi.com"
-      ]
-    },
-    "th-koeln-kisd": {
-      "id": "th-koeln-kisd",
-      "name": "TH Köln – KISD & Cologne Game Lab",
-      "short_name": "TH Köln / KISD",
-      "country": "DE",
-      "city": "Köln",
-      "state": "Nordrhein-Westfalen",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Integrated Design (KISD), Game Design & Game Art (CGL)",
-      "jobs_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
-      "allowed_domains": [
-        "th-koeln.de",
-        "kisd.de",
-        "colognegamelab.de",
-        "b-ite.com"
-      ]
-    },
-    "th-nuernberg": {
-      "id": "th-nuernberg",
-      "name": "TH Nürnberg Georg Simon Ohm – Fakultät Design",
-      "short_name": "TH Nürnberg",
-      "country": "DE",
-      "city": "Nürnberg",
-      "state": "Bayern",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "CGI, Interaction, Film & Animation, Graphic Design",
-      "jobs_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
-      "allowed_domains": [
-        "th-nuernberg.de",
-        "b-ite.com"
-      ]
-    },
-    "tha-augsburg": {
-      "id": "tha-augsburg",
-      "name": "Technische Hochschule Augsburg – Fakultät für Gestaltung",
-      "short_name": "TH Augsburg",
-      "country": "DE",
-      "city": "Augsburg",
-      "state": "Bayern",
-      "tier": "fh_design_media",
-      "context_required": true,
-      "focus": "Interactive Media, Communication Design",
-      "jobs_url": "https://karriere.tha.de/",
-      "allowed_domains": [
-        "tha.de",
-        "b-ite.com"
-      ]
-    }
-  },
   "unchanged_ids": [
-    "merz-akademie",
     "ca-sfu",
     "fi-lab",
     "no-oslomet"
@@ -1472,7 +47,6 @@
     "dk-itu",
     "dk-royal-academy",
     "fi-uniarts",
-    "filmakademie-bw",
     "filmuniversitaet-babelsberg",
     "folkwang-essen",
     "hbk-braunschweig",
@@ -1485,7 +59,6 @@
     "hfg-karlsruhe",
     "hfg-offenbach",
     "hfk-bremen",
-    "hfm-karlsruhe",
     "hfmt-hamburg",
     "hgb-leipzig",
     "hks-ottersberg",
@@ -1495,10 +68,8 @@
     "kunstakademie-duesseldorf",
     "kunstakademie-muenster",
     "muthesius-kiel",
-    "no-aho",
     "no-khio",
     "rsh-duesseldorf",
-    "se-kkh",
     "se-konstfack",
     "se-skh",
     "bauhaus-weimar",
@@ -1520,10 +91,8 @@
     "htw-berlin",
     "kh-kassel",
     "kh-mainz",
-    "no-inn-filmskolen",
     "no-ntnu",
     "no-uib-kmd",
-    "se-gu-hdk",
     "se-lu-malmo",
     "se-umu-uid",
     "th-koeln-kisd",
@@ -2339,6 +908,28 @@
       ]
     },
     {
+      "university_id": "filmakademie-bw",
+      "name": "Filmakademie Baden-Württemberg & Animationsinstitut",
+      "short_name": "Filmakademie BW",
+      "country": "DE",
+      "city": "Ludwigsburg",
+      "context_required": false,
+      "status": "zero_jobs",
+      "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
+      "total_candidates_on_page": 0,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://jobs.animationsinstitut.de/jobposting/7b811700dc48ef306dc8c020f3586feedfa0bc040",
+        "https://jobs.animationsinstitut.de/jobposting/cf8e1b859f82871c07109ffe39b65305d5105eb60",
+        "https://jobs.animationsinstitut.de/jobposting/d88d83104d06bfc01eebf40ea902cabf013186fc0"
+      ],
+      "inline_diff_lines": [
+        "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
+      ]
+    },
+    {
       "university_id": "hfg-gmuend",
       "name": "Hochschule für Gestaltung Schwäbisch Gmünd",
       "short_name": "HfG Gmünd",
@@ -2355,6 +946,26 @@
       "inline_diff_lines": [
         "Die Hoch­schule für Gestal­tung Schwä­bisch Gmünd ist eine national wie inter­na­tional renom­mierte Hoch­schule, die ihre Absolvent*innen für komplexe Aufgaben quali­fi­ziert und auf diesen Gebieten anwen­dungs­ori­en­tierte Forschung betreibt. Sie gehört mit",
         "Zum Stellenportal"
+      ]
+    },
+    {
+      "university_id": "se-kkh",
+      "name": "Royal Institute of Art (Kungl. Konsthögskolan)",
+      "short_name": "KKH Stockholm",
+      "country": "SE",
+      "city": "Stockholm",
+      "context_required": false,
+      "status": "zero_jobs",
+      "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
+      "total_candidates_on_page": 0,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://kkh.se/sv/lediga-tjanster/kungl-konsthogskolan-soker-adjunkt-med-inriktning-rorlig-bild-och-konstnarlig-digitalitet/"
+      ],
+      "inline_diff_lines": [
+        "Bitte warten Sie, während Ihre Anfrage geprüft wird …"
       ]
     },
     {
@@ -3222,68 +1833,6 @@
       "inline_diff_lines": []
     },
     {
-      "university_id": "no-inn-filmskolen",
-      "name": "University of Inland Norway – The Norwegian Film School",
-      "short_name": "INN / Film School",
-      "country": "NO",
-      "city": "Lillehammer",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/",
-      "total_candidates_on_page": 7,
-      "truncated_for_next_run": true,
-      "full_text_items": [],
-      "title_only_items": [
-        {
-          "job_id": "85dea534698c075a",
-          "index_hash": "58d1f3071af27830",
-          "content_hash": "58d1f3071af27830",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/309516/foersteamanuensis-i-historie",
-          "source_kind": "html",
-          "title": "Førsteamanuensis i historie",
-          "context": "Førsteamanuensis i historie Førsteamanuensis i historie - Inland Norway University of Applied Sciences (INN University)"
-        },
-        {
-          "job_id": "361bc8c1f8a9636d",
-          "index_hash": "4e68ecd6c3089407",
-          "content_hash": "4e68ecd6c3089407",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/311518/phd-in-tailoring-magnetic-beads-for-diagnostics-of-infection-and-antimicrobial-resistance",
-          "source_kind": "html",
-          "title": "PhD in Tailoring Magnetic Beads for Diagnostics of Infection and Antimicrobial Resistance",
-          "context": "PhD in Tailoring Magnetic Beads for Diagnostics of Infection and Antimicrobial Resistance PhD in Tailoring Magnetic Beads for Diagnostics of Infection and Antim"
-        },
-        {
-          "job_id": "af9aa053e7e68a1f",
-          "index_hash": "8f0d5f4a38f36051",
-          "content_hash": "8f0d5f4a38f36051",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/311717/hr-direktoer",
-          "source_kind": "html",
-          "title": "HR-direktør",
-          "context": "HR-direktør HR-direktør - HR"
-        },
-        {
-          "job_id": "ac5686b81f3ac24a",
-          "index_hash": "970221737788f881",
-          "content_hash": "970221737788f881",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/311804/phd-candidate-in-applied-ecology-focusing-on-soil-ecology-and-soil-health",
-          "source_kind": "html",
-          "title": "PhD candidate in applied ecology, focusing on soil ecology and soil health.",
-          "context": "PhD candidate in applied ecology, focusing on soil ecology and soil health. PhD candidate in applied ecology, focusing on soil ecology and soil health. - Instit"
-        },
-        {
-          "job_id": "a808be4c7863be2e",
-          "index_hash": "bb1a0d7d2b9756dc",
-          "content_hash": "bb1a0d7d2b9756dc",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313659/renholder",
-          "source_kind": "html",
-          "title": "Renholder",
-          "context": "Renholder Renholder - Bygg- og renholdstjenester"
-        }
-      ],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
       "university_id": "no-ntnu",
       "name": "NTNU – Trondheim Academy of Fine Art & Department of Design",
       "short_name": "NTNU Trondheim",
@@ -3438,32 +1987,6 @@
           "source_kind": "html",
           "title": "Vacancies Find all listings on Jobbnorge.",
           "context": "Vacancies Find all listings on Jobbnorge."
-        }
-      ],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "se-gu-hdk",
-      "name": "University of Gothenburg – HDK-Valand Academy of Art and Design",
-      "short_name": "GU / HDK-Valand",
-      "country": "SE",
-      "city": "Gothenburg",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
-      "total_candidates_on_page": 13,
-      "truncated_for_next_run": true,
-      "full_text_items": [],
-      "title_only_items": [
-        {
-          "job_id": "8d71c814420505db",
-          "index_hash": "1fd431d191f3b0d9",
-          "content_hash": "1fd431d191f3b0d9",
-          "url": "https://www.gu.se/en/about-the-university-of-gothenburg/history-of-the-university-of-gothenburg",
-          "source_kind": "html",
-          "title": "History of the University of Gothenburg",
-          "context": "History of the University of Gothenburg The history of the University of Gothenburg is not just one story, but rather a collection of many."
         }
       ],
       "removed_urls": [],
@@ -4059,6 +2582,48 @@
       ]
     },
     {
+      "university_id": "hfm-karlsruhe",
+      "short_name": "HfM Karlsruhe",
+      "country": "DE",
+      "jobs_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
+      "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
+      "status": "http_error",
+      "zero_streak": 0,
+      "note": "HTTP error: timed out",
+      "allowed_domains": [
+        "hfm-karlsruhe.de",
+        "b-ite.com"
+      ]
+    },
+    {
+      "university_id": "merz-akademie",
+      "short_name": "Merz Akademie",
+      "country": "DE",
+      "jobs_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
+      "resolved_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
+      "status": "http_error",
+      "zero_streak": 0,
+      "note": "HTTP error: timed out",
+      "allowed_domains": [
+        "merz-akademie.de",
+        "b-ite.com"
+      ]
+    },
+    {
+      "university_id": "no-aho",
+      "short_name": "AHO Oslo",
+      "country": "NO",
+      "jobs_url": "https://www.aho.no/english/about/vacancies/",
+      "resolved_url": "https://www.aho.no/english/about/vacancies/",
+      "status": "http_error",
+      "zero_streak": 0,
+      "note": "HTTP 403",
+      "allowed_domains": [
+        "aho.no",
+        "jobbnorge.no"
+      ]
+    },
+    {
       "university_id": "se-beckmans",
       "short_name": "Beckmans",
       "country": "SE",
@@ -4113,6 +2678,35 @@
       "allowed_domains": [
         "fh-muenster.de",
         "b-ite.com"
+      ]
+    },
+    {
+      "university_id": "no-inn-filmskolen",
+      "short_name": "INN / Film School",
+      "country": "NO",
+      "jobs_url": "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/",
+      "resolved_url": "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/",
+      "status": "http_error",
+      "zero_streak": 0,
+      "note": "HTTP 403",
+      "allowed_domains": [
+        "inn.no",
+        "jobbnorge.no"
+      ]
+    },
+    {
+      "university_id": "se-gu-hdk",
+      "short_name": "GU / HDK-Valand",
+      "country": "SE",
+      "jobs_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
+      "resolved_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
+      "status": "http_error",
+      "zero_streak": 0,
+      "note": "HTTP 403",
+      "allowed_domains": [
+        "gu.se",
+        "reachmee.com",
+        "varbi.com"
       ]
     }
   ]
