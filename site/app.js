@@ -1012,8 +1012,13 @@ function buildJobRow(job, index) {
   const isApplied = Boolean(state.triage.applied[jid]);
   const isHidden = Boolean(state.triage.hidden[jid]);
 
+  const fitInfo = getJobFitInfo(job);
+  const combined = getCombinedScore(job);
+  const isHighFit = fitInfo.score >= 70 && combined >= 68;
+
   const classes = ["job-row"];
   if (job.status_tier === "borderline") classes.push("is-borderline");
+  if (isHighFit) classes.push("is-high-fit");
   if (isSaved) classes.push("is-saved");
   if (isApplied) classes.push("is-applied");
   if (index === state.focusedIndex) classes.push("is-kbd-focused");
@@ -1054,11 +1059,12 @@ function buildJobRow(job, index) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
     headMain.appendChild(el("span", "tag-ai", label));
   }
-  const fitInfo = getJobFitInfo(job);
-  const combined = getCombinedScore(job);
-  const fitTierCls = combined >= 70 ? "tag-fit-high" : combined >= 45 ? "tag-fit-mid" : "tag-fit-low";
+  const fitTierCls = isHighFit ? "tag-fit-high" : combined >= 45 ? "tag-fit-mid" : "tag-fit-low";
   const fitPrefix = fitInfo.estimated ? "~" : "";
-  const fitTag = el("span", `tag-fit ${fitTierCls}`, `[Fit ${fitPrefix}${fitInfo.score}% · ★${combined}]`);
+  const fitLabel = isHighFit
+    ? `[★ FIT ${fitPrefix}${fitInfo.score}% · ${combined}]`
+    : `[Fit ${fitPrefix}${fitInfo.score}% · ★${combined}]`;
+  const fitTag = el("span", `tag-fit ${fitTierCls}`, fitLabel);
   fitTag.title = `Acceptance likelihood: ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""} | Combined Sweet-Spot score: ${combined}%${fitInfo.note ? ` — ${fitInfo.note}` : ""}`;
   headMain.appendChild(fitTag);
   if (isSaved) {

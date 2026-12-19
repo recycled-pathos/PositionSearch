@@ -91,6 +91,12 @@
   --tag-applied-border-dark: #45a86d;
   --tag-applied-fg-light: #165432;
   --tag-applied-fg-dark: #8ee6b0;
+  --bg-high-fit-light: #f1fbf3;
+  --bg-high-fit-dark: #132218;
+  --tag-fit-high-bg-light: #156d33;
+  --tag-fit-high-bg-dark: #38c172;
+  --tag-fit-high-fg-light: #ffffff;
+  --tag-fit-high-fg-dark: #0a1b10;
   --tag-student-bg-light: #fcf8e3;
   --tag-student-bg-dark: #2e260f;
   --tag-student-border-light: #a67c00;
@@ -162,6 +168,9 @@
   --tag-applied-bg: var(--tag-applied-bg-light);
   --tag-applied-border: var(--tag-applied-border-light);
   --tag-applied-fg: var(--tag-applied-fg-light);
+  --bg-high-fit: var(--bg-high-fit-light);
+  --tag-fit-high-bg: var(--tag-fit-high-bg-light);
+  --tag-fit-high-fg: var(--tag-fit-high-fg-light);
   --tag-student-bg: var(--tag-student-bg-light);
   --tag-student-border: var(--tag-student-border-light);
   --tag-student-fg: var(--tag-student-fg-light);
@@ -225,6 +234,9 @@
   --tag-applied-bg: var(--tag-applied-bg-dark);
   --tag-applied-border: var(--tag-applied-border-dark);
   --tag-applied-fg: var(--tag-applied-fg-dark);
+  --bg-high-fit: var(--bg-high-fit-dark);
+  --tag-fit-high-bg: var(--tag-fit-high-bg-dark);
+  --tag-fit-high-fg: var(--tag-fit-high-fg-dark);
   --tag-student-bg: var(--tag-student-bg-dark);
   --tag-student-border: var(--tag-student-border-dark);
   --tag-student-fg: var(--tag-student-fg-dark);
@@ -285,6 +297,9 @@
     --tag-applied-bg: light-dark(var(--tag-applied-bg-light), var(--tag-applied-bg-dark));
     --tag-applied-border: light-dark(var(--tag-applied-border-light), var(--tag-applied-border-dark));
     --tag-applied-fg: light-dark(var(--tag-applied-fg-light), var(--tag-applied-fg-dark));
+    --bg-high-fit: light-dark(var(--bg-high-fit-light), var(--bg-high-fit-dark));
+    --tag-fit-high-bg: light-dark(var(--tag-fit-high-bg-light), var(--tag-fit-high-bg-dark));
+    --tag-fit-high-fg: light-dark(var(--tag-fit-high-fg-light), var(--tag-fit-high-fg-dark));
     --tag-student-bg: light-dark(var(--tag-student-bg-light), var(--tag-student-bg-dark));
     --tag-student-border: light-dark(var(--tag-student-border-light), var(--tag-student-border-dark));
     --tag-student-fg: light-dark(var(--tag-student-fg-light), var(--tag-student-fg-dark));
@@ -644,12 +659,18 @@ input[type="search"] {
   border-style: dashed;
 }
 
+.job-row.is-high-fit {
+  background: var(--bg-high-fit);
+  border-color: var(--tag-applied-border);
+  border-left: 4px solid var(--tag-fit-high-bg);
+}
+
 .job-row.is-saved {
-  border-left: 3px solid var(--tag-saved-border);
+  border-left: 4px solid var(--tag-saved-border);
 }
 
 .job-row.is-applied {
-  border-left: 3px solid var(--tag-applied-border);
+  border-left: 4px solid var(--tag-applied-border);
 }
 
 .job-row.is-kbd-focused {
@@ -771,6 +792,20 @@ input[type="search"] {
   margin-right: 5px;
 }
 
+.tag-country,
+.tag-new,
+.tag-ai,
+.tag-fit,
+.tag-proactive,
+.tag-saved,
+.tag-applied,
+.tag-student,
+.tag-borderline {
+  display: inline-block;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
 .tag-ai {
   font-family: "Courier New", Courier, monospace;
   font-size: 0.6875rem;
@@ -790,10 +825,11 @@ input[type="search"] {
 }
 
 .tag-fit-high {
-  background: var(--tag-applied-bg);
-  border-color: var(--tag-applied-border);
-  color: var(--tag-applied-fg);
+  background: var(--tag-fit-high-bg);
+  border-color: var(--tag-fit-high-bg);
+  color: var(--tag-fit-high-fg);
   font-weight: bold;
+  letter-spacing: 0.02em;
 }
 
 .tag-fit-mid {
