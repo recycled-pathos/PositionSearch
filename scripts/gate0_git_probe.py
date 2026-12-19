@@ -59,7 +59,7 @@ def check_git_sync() -> dict[str, object]:
         if WORKTREE_DIR.exists():
             shutil.rmtree(WORKTREE_DIR, ignore_errors=True)
 
-    rc, out, err = _run(["git", "worktree", "add", "--detach", str(WORKTREE_DIR), "origin/agent-data"])
+    rc, out, err = _run(["git", "worktree", "add", "--detach", str(WORKTREE_DIR), "FETCH_HEAD"])
     result["worktree_add_rc"] = rc
     result["worktree_add_msg"] = (out + " " + err).strip()[:300]
     if rc != 0:

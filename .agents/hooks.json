@@ -1,12 +1,19 @@
 {
   "positionsearch-gate0-probe": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ../scripts/gate0_hook_probe.py",
+        "timeout": 5
+      }
+    ],
     "PreToolUse": [
       {
         "matcher": "*",
         "hooks": [
           {
             "type": "command",
-            "command": "python3 scripts/gate0_hook_probe.py",
+            "command": "python3 ../scripts/gate0_hook_probe.py",
             "timeout": 5
           }
         ]

@@ -58,9 +58,12 @@ def _extract_summary(payload: object) -> dict[str, object]:
 
     return {
         "ts": now,
-        "cwd": os.getcwd(),
+        "hook_cwd": os.getcwd(),
+        "agent_cwd": payload.get("cwd"),
         "top_keys": sorted(str(k) for k in payload.keys()),
-        "hook_event": payload.get("hook_event_name") or payload.get("hookEventName") or payload.get("event"),
+        "hook_event": payload.get("hookEventName") or payload.get("hook_event_name") or payload.get("event"),
+        "model_name": payload.get("modelName"),
+        "invocation_num": payload.get("invocationNum"),
         "conv_key": conv_key,
         "conv_prefix": conv_prefix,
         "tool_name_path": tool_name_path,
