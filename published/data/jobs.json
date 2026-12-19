@@ -118,7 +118,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "W2 professorship requiring senior faculty/research track record; German/English."
     },
     {
       "job_id": "19bb897c8c2f7c94",
@@ -163,7 +165,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "W3 professorship in experimental film requiring established senior artistic record."
     },
     {
       "job_id": "2b85ebf2b8e9f5a8",
@@ -206,7 +210,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 32,
+      "fit_note": "Adjunkt faculty role in moving image/digitality; Swedish posting."
     },
     {
       "job_id": "28f2ddb03b08ffce",
@@ -246,7 +252,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "W2 professorship in 3D animation/VFX requiring PhD or 5y industry track record."
     },
     {
       "job_id": "61604b5f6eed98c9",
@@ -284,7 +292,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "W2 professorship in film scenography requiring senior stage/film credentials."
     },
     {
       "job_id": "7ee2a5742f3ef19a",
@@ -326,7 +336,9 @@
       "source": "proactive_discovery",
       "discovery_query": "us-creative-tech-faculty",
       "discovery_rationale": "Exact match for creative coding, sound art, real-time multimedia, physical computing, and critical AI/media arts at UC Santa Cruz.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 66,
+      "fit_note": "Full-time Assistant Teaching Professor in creative coding, Max/MSP & physical computing; English."
     },
     {
       "job_id": "d6639a383a67a2fc",
@@ -368,7 +380,9 @@
       "source": "proactive_discovery",
       "discovery_query": "de-academics-media-art",
       "discovery_rationale": "Active W2 tenure-track professorship at Filmuniversität Babelsberg combining generative AI, VFX, virtual production, and games; missed by monitored scraper due to anti-bot gate.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 22,
+      "fit_note": "W2 professorship in generative AI/VFX requiring senior artistic-academic track record."
     },
     {
       "job_id": "cf3c77282f8ff904",
@@ -415,7 +429,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "W2 professorship in visual storyworlds/AI requiring senior track record."
     },
     {
       "job_id": "0f12b80c3046ad4d",
@@ -459,7 +475,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 54,
+      "fit_note": "Permanent EG 12 Tonmeister/sound engineer role; specialized film audio & German working language."
     },
     {
       "job_id": "6b2b83dee09d7174",
@@ -504,7 +522,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 85,
+      "fit_note": "PhD fellowship in industrial design & AI; English-friendly international research environment."
     },
     {
       "job_id": "8cee6a93b9445143",
@@ -546,7 +566,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "W2 professorship in time-based art requiring senior international exhibition/teaching record."
     },
     {
       "job_id": "775d1c92b0da3882",
@@ -588,7 +610,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 86,
+      "fit_note": "PhD fellowship in artistic research & digital environments; English working language."
     },
     {
       "job_id": "8f02ae8342b947c8",
@@ -630,7 +654,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 82,
+      "fit_note": "PhD fellowship in artistic research at academy/humanities; English working language."
     },
     {
       "job_id": "1bc010437a7f3751",
@@ -672,7 +698,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 74,
+      "fit_note": "EG 13 doctoral researcher in mobile HCI & digital sovereignty; German/English context."
     },
     {
       "job_id": "3a49b2aed960262f",
@@ -715,7 +743,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 28,
+      "fit_note": "Assistant/Associate faculty in digital fashion/apparel; Danish posting & fashion domain."
     },
     {
       "job_id": "28dbf49c159589ac",
@@ -753,7 +783,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 15,
+      "fit_note": "Part-time W2 professorship in film production design/scenography."
     },
     {
       "job_id": "999d415ebcf041fd",
@@ -793,7 +825,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 70,
+      "fit_note": "EG 13 doctoral researcher in interaction design; German/English academic context."
     },
     {
       "job_id": "3055b016973ee6c9",
@@ -833,7 +867,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Head teacher in cinematography; Danish-language program & senior film leadership."
     },
     {
       "job_id": "0109dcbfd9ecf7da",
@@ -875,7 +911,9 @@
       "source": "proactive_discovery",
       "discovery_query": "de-academics-media-art",
       "discovery_rationale": "Permanent W2 professorship bridging sound art/audiovisual media, electroacoustics, audio programming, and Spatial Audio Lab leadership.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 22,
+      "fit_note": "W2 professorship in acoustics/audio DSP requiring senior faculty record."
     },
     {
       "job_id": "d96d863dc42f4386",
@@ -918,7 +956,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Direct match for technical AV lab/workshop support, audio-video production equipment, and creative troubleshooting.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 88,
+      "fit_note": "Full-time Audio Visual Technician supporting electronics, AV & live systems; English."
     },
     {
       "job_id": "f51efe9649c7b5e4",
@@ -964,7 +1004,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "Postdoc in explainable computer vision; requires completed PhD."
     },
     {
       "job_id": "8ed36b73aa52b3d9",
@@ -1007,7 +1049,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 42,
+      "fit_note": "EG 13 production management for digital post-production; film admin & German required."
     },
     {
       "job_id": "aa10e69b03603950",
@@ -1048,7 +1092,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 44,
+      "fit_note": "EG 10 stage/event tech master; requires Meister certification & German working language."
     },
     {
       "job_id": "eac2a9335e8f06d8",
@@ -1091,7 +1137,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 86,
+      "fit_note": "PhD fellowship in digital tools, prototyping & AI-assisted software; English working language."
     },
     {
       "job_id": "7fa83587f0667257",
@@ -1134,7 +1182,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "Tenure-track faculty in film production; requires senior film/MFA faculty record."
     },
     {
       "job_id": "a2bb4f667f765513",
@@ -1175,7 +1225,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "Freelance screenplay project supervision; German working language & screenwriting focus."
     },
     {
       "job_id": "fa84925d638ec180",
@@ -1215,7 +1267,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 38,
+      "fit_note": "Wood workshop specialist at architecture program; Danish posting & carpentry focus."
     },
     {
       "job_id": "0816c698c04faf7d",
@@ -1255,7 +1309,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 38,
+      "fit_note": "Wood workshop specialist/manager; Danish posting & senior carpentry focus."
     },
     {
       "job_id": "d11ea0b16b216335",
@@ -1295,7 +1351,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "EG 14 head of theatre sculpture direction; senior set construction & German."
     },
     {
       "job_id": "753a7ce870a2b991",
@@ -1333,7 +1391,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "W2 professorship in music theory & aural training; specialized musicology."
     },
     {
       "job_id": "8a4a2d0a5f8e49d9",
@@ -1373,7 +1433,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "Full Professor of Theatre; senior performing arts faculty record required."
     },
     {
       "job_id": "39ad975c1d2bb6a8",
@@ -1411,7 +1473,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 68,
+      "fit_note": "EG 13 doctoral researcher in digital sovereignty & design education; German/English."
     },
     {
       "job_id": "87335f8944b34d92",
@@ -1449,7 +1513,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 36,
+      "fit_note": "TV-L E11 senior PHP/Symfony web developer; specialized backend stack & German."
     },
     {
       "job_id": "2922dc0e6d34a903",
@@ -1493,7 +1559,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Strong fit for stage/lighting design, control systems, and technical production workshop management.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 76,
+      "fit_note": "Assistant Head of Lighting & control systems; hands-on technical production, English."
     },
     {
       "job_id": "c9bcff31881a853e",
@@ -1535,7 +1603,9 @@
       "source": "proactive_discovery",
       "discovery_query": "us-creative-tech-faculty",
       "discovery_rationale": "Active Fall 2027 tenure-track digital media faculty call integrating AI/ML, HRI/HCI, UI design, and UX/AR labs.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 50,
+      "fit_note": "Tenure-track Assistant Professor in Digital Media (AI/ML, HRI/HCI); competitive faculty search, English."
     },
     {
       "job_id": "d4b90b7dedb39ca4",
@@ -1578,7 +1648,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Tenure-track faculty in film studies; PhD in film studies typically required."
     },
     {
       "job_id": "6138dda3c7c24d54",
@@ -1616,7 +1688,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "W2 professorship in sculptural & architectural art; senior exhibition record."
     },
     {
       "job_id": "669437f730ee04b1",
@@ -1661,7 +1735,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 65,
+      "fit_note": "50% EG E13 academic staff in Product Design; German working language."
     },
     {
       "job_id": "47466232a57ac8cb",
@@ -1705,7 +1781,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "Associate/Full Professor in real-time embedded AI; requires PhD & senior research record."
     },
     {
       "job_id": "8f2f4f82ce9d192d",
@@ -1749,7 +1827,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "W3 professorship in painting & drawing; senior fine arts track record."
     },
     {
       "job_id": "1e670748823ea67c",
@@ -1792,7 +1872,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 52,
+      "fit_note": "Part-time lecturer in Spatial Ecologies; English posting, architecture/spatial niche."
     },
     {
       "job_id": "8d45d4bbec125c41",
@@ -1836,7 +1918,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 26,
+      "fit_note": "Tenure-track faculty in Mechatronics Engineering; requires PhD in engineering."
     },
     {
       "job_id": "aba48710083b6c99",
@@ -1878,7 +1962,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 78,
+      "fit_note": "PhD fellowship in computer graphics & 3D digital twins; English working language."
     },
     {
       "job_id": "a4f3d07290b2271d",
@@ -1918,7 +2004,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "Permanent Professor of Choreography; senior dance/performing arts record."
     },
     {
       "job_id": "2f337e279555375b",
@@ -1959,7 +2047,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "Permanent Professor of Opera; specialized classical music faculty."
     },
     {
       "job_id": "2b75b9007196069f",
@@ -2000,7 +2090,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Lecturer in film directing/showreel production; German & directing experience."
     },
     {
       "job_id": "6280d7191ce58e25",
@@ -2040,7 +2132,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Full-time lecturer in painting; Finnish posting & traditional painting focus."
     },
     {
       "job_id": "09697a3bb7a52746",
@@ -2080,7 +2174,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 72,
+      "fit_note": "EG 13 research associate in intelligent embedded systems; EE/AI domain, German/English."
     },
     {
       "job_id": "1b1de5c16c04d12d",
@@ -2118,7 +2214,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "External lecturer in architecture/design BA; Danish posting."
     },
     {
       "job_id": "31928d5b1b924170",
@@ -2156,7 +2254,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "W2 professorship in production design/scenography."
     },
     {
       "job_id": "94fa12a165feb8b1",
@@ -2194,7 +2294,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "W2 professorship in production design/scenography."
     },
     {
       "job_id": "0171bafcdd415a88",
@@ -2234,7 +2336,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Vocational carpentry apprenticeship (Ausbildung); entry-level trade training in German."
     },
     {
       "job_id": "e4d6d3518ad9b228",
@@ -2274,7 +2378,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Vocational electronics technician apprenticeship (Ausbildung); German trade program."
     },
     {
       "job_id": "4e51a54c026d657d",
@@ -2314,7 +2420,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 72,
+      "fit_note": "EG 13 doctoral qualification positions at art academy; German/English."
     },
     {
       "job_id": "7e56cd3d88964ef1",
@@ -2357,7 +2465,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Involves exhibition production, AV/media technical coordination, and exhibition design at OCAD University.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 75,
+      "fit_note": "Curatorial Coordinator for gallery exhibition production & AV tech; English."
     },
     {
       "job_id": "8f0446c4b9b4de1d",
@@ -2397,7 +2507,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Involves foundational design teaching, hands-on workshop mentoring, and interdisciplinary architecture/industrial design.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 64,
+      "fit_note": "50% TV-L E13 academic staff in design foundations & material workshops; German working language."
     },
     {
       "job_id": "c5ed53051f6f3359",
@@ -2444,7 +2556,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "W2 professorship in electrical measurement, sensors & ML; requires PhD + industry track."
     },
     {
       "job_id": "1d3dabe4b51c7007",
@@ -2490,7 +2604,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "Tenure-track faculty in embedded systems computer engineering; requires PhD."
     },
     {
       "job_id": "13a4b42f5079fd72",
@@ -2533,7 +2649,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "Tenure-track faculty in analog circuits & electrical engineering; requires PhD."
     },
     {
       "job_id": "5ba400b41613129d",
@@ -2574,7 +2692,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 60,
+      "fit_note": "Permanent EG 10 electrical engineering lab engineer; German working language & power focus."
     },
     {
       "job_id": "1167a01ab30625ba",
@@ -2617,7 +2737,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 66,
+      "fit_note": "Electronic Systems researcher in distributed acoustic sensing; English working language."
     },
     {
       "job_id": "fb02f11a303771e4",
@@ -2655,7 +2777,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 54,
+      "fit_note": "EG 13 research associate in constructive design/architecture; German working language."
     },
     {
       "job_id": "9db478cbd78e1e85",
@@ -2695,7 +2819,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 62,
+      "fit_note": "EG 13 project staff position at art academy; German working language."
     },
     {
       "job_id": "8a6cf727a97cc7fd",
@@ -2735,7 +2861,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 30,
+      "fit_note": "EG 13 research associate in modern art history; art history specialization & German."
     },
     {
       "job_id": "9b442d7fd8260be7",
@@ -2775,7 +2903,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 84,
+      "fit_note": "Research Engineer in Electrical & Information Technology; hands-on hardware/systems, English."
     },
     {
       "job_id": "1696307308a66bfd",
@@ -2815,7 +2945,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Postdoc in AI protein-semiconductor materials; requires completed PhD in bio/materials."
     },
     {
       "job_id": "2375a4c86ce3feda",
@@ -2853,7 +2985,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "W2 guest professorship in orientation/foundations; senior international artist record."
     },
     {
       "job_id": "ae8c45016fdab100",
@@ -2894,7 +3028,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Artistic staff role in information design and visual strategies at Burg Halle Design Faculty.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 56,
+      "fit_note": "50% artistic staff in communication/information design; German working language."
     },
     {
       "job_id": "9fad11e88fdca7cf",
@@ -2943,7 +3079,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 58,
+      "fit_note": "Research associate in remote sensing & CV for urban trees; German working language."
     },
     {
       "job_id": "26e0e8ede941efca",
@@ -2989,7 +3127,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "W2 professorship in electronic medical systems; requires PhD + industry track."
     },
     {
       "job_id": "cddc54e6ae121d86",
@@ -3033,7 +3173,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 68,
+      "fit_note": "EG E13 PhD/research associate in AI sensing & dialogue systems; German/English."
     },
     {
       "job_id": "cff9529f013c204b",
@@ -3076,7 +3218,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "Postdoc in algorithmic management & information systems; requires completed PhD."
     },
     {
       "job_id": "3b93883b632e3767",
@@ -3117,7 +3261,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 46,
+      "fit_note": "PhD in media & communication (children/digital media); social sciences focus, English."
     },
     {
       "job_id": "1b5b654a01a71bd1",
@@ -3157,7 +3303,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 58,
+      "fit_note": "EG 13 EE/CS research assistant in power electronics; German/English."
     },
     {
       "job_id": "3bec9786d03b89b5",
@@ -3197,7 +3345,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 58,
+      "fit_note": "EG 13 EE/CS research assistant in power electronics; German/English."
     },
     {
       "job_id": "b76cdf1b1a9bc6f2",
@@ -3237,7 +3387,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "General tenure-track faculty call; typically requires PhD."
     },
     {
       "job_id": "d663c1b5f331097e",
@@ -3278,7 +3430,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "Associate Dean senior executive leadership role."
     },
     {
       "job_id": "b9a9ea8a9cea182e",
@@ -3319,7 +3473,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 28,
+      "fit_note": "Storage/HPC IT infrastructure specialist; Danish posting & enterprise sysadmin focus."
     },
     {
       "job_id": "084992c9ce1eecef",
@@ -3357,7 +3513,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "W3 professorship in archaeometry & art conservation science; senior PhD record."
     },
     {
       "job_id": "eab07b8dacd4ebaf",
@@ -3397,7 +3555,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 62,
+      "fit_note": "Open initiative call for design/media teaching assignments; German/English."
     },
     {
       "job_id": "40c89b8ddf2d7492",
@@ -3437,7 +3597,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 34,
+      "fit_note": "EG 13 research associate in art & society (German studies); humanities/German focus."
     },
     {
       "job_id": "8c2b6bb5549eac05",
@@ -3471,7 +3633,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "W2 professorship for Horn; classical music specialization."
     },
     {
       "job_id": "09b76243bddcc00b",
@@ -3505,7 +3669,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "Teaching assignment for Jazz Piano; specialized jazz performance."
     },
     {
       "job_id": "0bf2aab2c7eef55c",
@@ -3543,7 +3709,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Tenure-track faculty in architectural science; PhD/architecture record required."
     },
     {
       "job_id": "443fa75acc005f76",
@@ -3581,7 +3749,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 5,
+      "fit_note": "University Rector/President executive leadership role."
     },
     {
       "job_id": "375cd49c86b5541a",
@@ -3619,7 +3789,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "W3 professorship in textile practices; senior fine-arts record."
     },
     {
       "job_id": "5ff1ff0e80a8e404",
@@ -3657,7 +3829,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 52,
+      "fit_note": "PhD fellowship in landscape studies & ecologies; English, landscape/geography focus."
     },
     {
       "job_id": "3285f7c5cacb3e6a",
@@ -3695,7 +3869,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Artistic/design teaching staff role in 3D spatial design at Burg Halle Design Faculty.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 62,
+      "fit_note": "50% artistic staff in 3D design foundations; fabrication overlap, German working language."
     },
     {
       "job_id": "61ada1fa5e31f9b7",
@@ -3733,7 +3909,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "W2 professorship in spatial/urban planning; senior planning credentials."
     },
     {
       "job_id": "ae9f274fb3687cc8",
@@ -3771,7 +3949,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 46,
+      "fit_note": "Part-time TV-L E8 event coordination for FMX conference; German working language."
     },
     {
       "job_id": "673f3d2ddee3f48f",
@@ -3809,7 +3989,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "W2 professorship in physical theatre; senior performing arts specialization."
     },
     {
       "job_id": "be65ca0753d56b95",
@@ -3847,7 +4029,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "General professorship talent pool; requires PhD or senior industry credentials."
     },
     {
       "job_id": "e9d2cc768ae5502f",
@@ -3885,7 +4069,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 46,
+      "fit_note": "EG 11 IT & information security officer in EE/CS; German admin/compliance focus."
     },
     {
       "job_id": "29bd43a5bb5a2a21",
@@ -3930,7 +4116,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "Full Professor in data-intensive systems; senior PhD faculty record."
     },
     {
       "job_id": "5526de5f3ecf522f",
@@ -3971,7 +4159,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Postdoc in causally trustworthy AI; requires completed PhD."
     },
     {
       "job_id": "d2d66761e8382bac",
@@ -4011,7 +4201,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 42,
+      "fit_note": "Video editor/cutter for YouTube tabletop channel; German/local Cologne."
     },
     {
       "job_id": "a04e0f55f8c5e393",
@@ -4052,7 +4244,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 44,
+      "fit_note": "Freelance YouTube video editor/cutter; German working language."
     },
     {
       "job_id": "4e12deb3a323b852",
@@ -4090,7 +4284,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 48,
+      "fit_note": "PhD in media & communication studies (social sciences); English-friendly."
     },
     {
       "job_id": "6dfd1f7d9f1f678b",
@@ -4128,7 +4324,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 36,
+      "fit_note": "EG 11 campus management IT sysadmin; German administrative IT."
     },
     {
       "job_id": "0ba887bb614c2c27",
@@ -4166,7 +4364,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "Tenure-track research chair in concrete/structural engineering; requires PhD."
     },
     {
       "job_id": "f333be2c000eec89",
@@ -4204,7 +4404,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Postdoc in sensory information in artificial biotissue; requires completed PhD."
     },
     {
       "job_id": "21b0bec9b2f10344",
@@ -4244,7 +4446,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 28,
+      "fit_note": "EG 13 computational chemistry of nanomaterials; chemistry specialization."
     },
     {
       "job_id": "d620b78af1313def",
@@ -4282,7 +4486,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "W2 professorship in speech training & voice education; fluent German required."
     },
     {
       "job_id": "0d227e5a9122dc6f",
@@ -4316,7 +4522,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "W2 professorship in musical coaching & rehearsal; performing arts."
     },
     {
       "job_id": "a4e132293db108bb",
@@ -4358,7 +4566,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "Senior Director role in cultural policy & partnerships."
     },
     {
       "job_id": "e53e235e4021f452",
@@ -4399,7 +4609,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "General academic careers overview page (not a single vacancy)."
     },
     {
       "job_id": "55051fd59e4451d7",
@@ -4439,7 +4651,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "Assistant Professor in logistics & supply chain; business/PhD focus."
     },
     {
       "job_id": "6f79c5e47f7c5850",
@@ -4479,7 +4693,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "Postdoc in soft matter formulation chemistry; requires completed PhD."
     },
     {
       "job_id": "c426c6c07714e14a",
@@ -4513,7 +4729,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "EG 13 research associate in artist health & ergonomics; medical/German focus."
     },
     {
       "job_id": "155e46e19da09229",
@@ -4547,7 +4765,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "W2 professorship in jazz saxophone & ensemble directing."
     },
     {
       "job_id": "6178bc29c7dea7f6",
@@ -4589,7 +4809,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 44,
+      "fit_note": "PhD in film studies; humanities/film theory focus, English-friendly."
     },
     {
       "job_id": "7f38438d554c141c",
@@ -4631,7 +4853,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Working student videographer (requires active student enrollment)."
     },
     {
       "job_id": "a75871d53030a27f",
@@ -4671,7 +4895,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 20,
+      "fit_note": "Part-time student worker at MAX IV beamline (requires student status)."
     },
     {
       "job_id": "ce4f3e05081fedfe",
@@ -4709,7 +4935,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Producer intern; Finnish posting & entry-level student internship."
     },
     {
       "job_id": "e47cf3304bb6e0ed",
@@ -4749,7 +4977,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Working student videographer (requires active student enrollment)."
     },
     {
       "job_id": "314b36f9d7e60fa9",
@@ -4791,7 +5021,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 22,
+      "fit_note": "Registrar student advisor; administrative student services role."
     },
     {
       "job_id": "bd05293c1f13e190",
@@ -4829,7 +5061,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "EG 9b routine library staff; German administrative role."
     },
     {
       "job_id": "fa6e1b6fe432da3a",
@@ -4867,7 +5101,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 62,
+      "fit_note": "PhD in physics-enhanced ML for offshore wind digital twins; English, engineering/ML."
     },
     {
       "job_id": "c8c2583be0ee5e06",
@@ -4905,7 +5141,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 66,
+      "fit_note": "PhD in ML for trustworthy distributed systems at Electronic Systems dept; English."
     },
     {
       "job_id": "1bb2204d8ab9e574",
@@ -4943,7 +5181,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 78,
+      "fit_note": "PhD in underwater hyperspectral perception & marine robotics; EE/sensors/imaging, English."
     },
     {
       "job_id": "0f31c7e392461783",
@@ -4983,7 +5223,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "Head of Press & PR; senior German communications administration."
     },
     {
       "job_id": "8023c307c40b2159",
@@ -5021,7 +5263,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 54,
+      "fit_note": "PhD in marine bioacoustics & ecological modeling; acoustics/sensing overlap, biology dept."
     },
     {
       "job_id": "0369d0be3640935e",
@@ -5059,7 +5303,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "EG 13 research associate in landscape architecture; planning/German focus."
     },
     {
       "job_id": "9c3ae567b6073b7c",
@@ -5093,7 +5339,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "EG 13 academic staff in speech training; fluent German/phonetics required."
     },
     {
       "job_id": "e0e024f70553ee2e",
@@ -5127,7 +5375,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "EG 13 PhD in musicology; specialized musicology & German."
     },
     {
       "job_id": "e37eafb5f1fb8be7",
@@ -5165,7 +5415,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 32,
+      "fit_note": "EG 13 research associate in applied mathematics; pure math focus."
     },
     {
       "job_id": "9e718a8a3c98b1c8",
@@ -5205,7 +5457,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "Borderline art-academy academic staff role in aesthetics and artistic research without explicit tech/media focus.",
-      "verified_at": "2026-12-19T18:09:06Z"
+      "verified_at": "2026-12-19T18:09:06Z",
+      "fit_score": 28,
+      "fit_note": "50% TV-L E13 academic staff in philosophical aesthetics; German philosophy focus."
     },
     {
       "job_id": "cde4075c02455a10",
@@ -5243,7 +5497,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "Pedagogical consultant; Danish-language administrative/teaching consultancy."
     },
     {
       "job_id": "82e0da5e8f5376bd",
@@ -5281,7 +5537,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "Study & career guidance counselors; Danish-language student services."
     },
     {
       "job_id": "7ad6f000869ca1b7",
@@ -5319,7 +5577,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "EG 9b marketing & program manager; German admin/marketing role."
     },
     {
       "job_id": "d6f35a745c9b9652",
@@ -5357,7 +5617,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "Internal search for Director, School of Nutrition."
     },
     {
       "job_id": "e65d131ace2b1ec3",
@@ -5395,7 +5657,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 14,
+      "fit_note": "EG 13 graduate funding administration; German administrative bureaucracy."
     },
     {
       "job_id": "b4bf46e4d37fdf1b",
@@ -5433,7 +5697,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 8,
+      "fit_note": "Student wet-lab worker in CAR T-cell biomedical research."
     },
     {
       "job_id": "6f8a2586244128d4",
@@ -5471,7 +5737,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 24,
+      "fit_note": "PhD in Book History; humanities specialization."
     },
     {
       "job_id": "8da5726e62524b3c",
@@ -5509,7 +5777,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 10,
+      "fit_note": "PhD in molecular biology / medical science."
     },
     {
       "job_id": "d6cba708323b95dc",
@@ -5547,7 +5817,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 30,
+      "fit_note": "Project manager for digitalization & processes; German IT/business admin."
     },
     {
       "job_id": "4c170d90d574c986",
@@ -5585,7 +5857,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 16,
+      "fit_note": "Communication & event management internship (student/intern level, German)."
     },
     {
       "job_id": "f407619b3ab4d235",
@@ -5623,7 +5897,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 12,
+      "fit_note": "Student head tutors for orientation (requires active enrollment)."
     },
     {
       "job_id": "356f94031a2ba96c",
@@ -5661,7 +5937,9 @@
       "source": "monitored",
       "discovery_query": null,
       "discovery_rationale": "",
-      "verified_at": ""
+      "verified_at": "",
+      "fit_score": 18,
+      "fit_note": "Vocational IT systems integration apprenticeship (Ausbildung, German)."
     }
   ]
 }
