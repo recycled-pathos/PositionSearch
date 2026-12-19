@@ -18,6 +18,11 @@ on:
         required: false
         default: true
         type: boolean
+      test_discord:
+        description: "Send a test Discord preview (requires DISCORD_WEBHOOK_URL secret)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -135,3 +140,31 @@ jobs:
         if: steps.check_change.outputs.should_deploy == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Notify Discord of new positions
+        if: (steps.check_change.outputs.should_deploy == 'true' && github.event_name != 'push') || (github.event_name == 'workflow_dispatch' && inputs.test_discord == true)
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_MIN_FIT: ${{ vars.DISCORD_MIN_FIT }}
+          SITE_URL: ${{ steps.check_change.outputs.site_url }}
+          TEST_DISCORD: ${{ inputs.test_discord }}
+        run: |
+          if [ -z "$DISCORD_WEBHOOK_URL" ]; then
+            echo "DISCORD_WEBHOOK_URL secret not set; skipping Discord notification."
+            exit 0
+          fi
+          ARGS=(
+            --current-jobs agent_data/published/data/jobs.json
+            --site-url "${SITE_URL}"
+          )
+          if [ -f prev_live_jobs.json ]; then
+            ARGS+=(--previous-jobs prev_live_jobs.json)
+          fi
+          if [[ "$DISCORD_MIN_FIT" =~ ^[0-9]+$ ]]; then
+            ARGS+=(--min-fit "$DISCORD_MIN_FIT")
+          fi
+          if [ "$TEST_DISCORD" = "true" ]; then
+            ARGS+=(--test)
+          fi
+          python -m scraper.notify_discord "${ARGS[@]}"
