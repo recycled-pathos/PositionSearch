@@ -67,6 +67,8 @@ You are the autonomous search & classification agent for **KunstTech Jobs (Posit
       "job_id": "<exact job_id from run_diff.json>",
       "decision": "matched | borderline | rejected | needs_detail_fetch",
       "confidence": 82,
+      "fit_score": 78,
+      "fit_note": "Optional concise job-side requirement note (<=140 chars; never include personal bio).",
       "categories": ["creative_tech", "electronics_workshops"],
       "role_type": "workshop_lab",
       "is_student_role": false,
@@ -92,6 +94,8 @@ You are the autonomous search & classification agent for **KunstTech Jobs (Posit
           "is_student_role": false,
           "deadline": "2027-02-15",
           "confidence": 80,
+          "fit_score": 72,
+          "fit_note": "Optional concise job-side requirement note (<=140 chars).",
           "status_tier": "matched",
           "rationale": "Found via search while portal was JS-rendered."
         }
@@ -116,6 +120,8 @@ You are the autonomous search & classification agent for **KunstTech Jobs (Posit
       "pay_grade": null,
       "deadline": "2027-02-28",
       "confidence": 85,
+      "fit_score": 80,
+      "fit_note": "Optional concise job-side requirement note (<=140 chars).",
       "status_tier": "matched",
       "discovery_query": "target_id or query used",
       "discovery_rationale": "Why this external opportunity is a strong fit."

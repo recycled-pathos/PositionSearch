@@ -88,8 +88,9 @@ const SUPPORTS_UNTIL_FOUND =
 
 const TRIAGE_STORAGE_KEY = "kunsttech-triage-v1";
 const COMPACT_STORAGE_KEY = "kunsttech-compact";
-const PRIMARY_TABS = ["positions", "saved", "applied", "hidden", "universities", "agent"];
+const PRIMARY_TABS = ["positions", "saved", "applied", "hidden", "fitmap", "universities", "agent"];
 const TRIAGE_TABS = new Set(["saved", "applied", "hidden"]);
+const SVG_NS = "http://www.w3.org/2000/svg";
 const UNI_ISSUE_STATUSES = new Set([
   "http_error",
   "js_shell",
@@ -123,6 +124,8 @@ const state = {
   uniTier: "all",
   uniIssuesOnly: false,
   uniFixesOnly: false,
+  fitHideApplied: false,
+  selectedFitJobId: null,
   auditRejQuery: "",
   auditRejUni: "all",
   auditHideNoise: true,
@@ -152,15 +155,18 @@ const els = {
   tabBtnSaved: document.getElementById("tab-btn-saved"),
   tabBtnApplied: document.getElementById("tab-btn-applied"),
   tabBtnHidden: document.getElementById("tab-btn-hidden"),
+  tabBtnFitmap: document.getElementById("tab-btn-fitmap"),
   tabBtnUniversities: document.getElementById("tab-btn-universities"),
   tabBtnAgent: document.getElementById("tab-btn-agent"),
   tabCountPositions: document.getElementById("tab-count-positions"),
   tabCountSaved: document.getElementById("tab-count-saved"),
   tabCountApplied: document.getElementById("tab-count-applied"),
   tabCountHidden: document.getElementById("tab-count-hidden"),
+  tabCountFitmap: document.getElementById("tab-count-fitmap"),
   tabCountUniversities: document.getElementById("tab-count-universities"),
   tabCountAgent: document.getElementById("tab-count-agent"),
   panelPositions: document.getElementById("panel-positions"),
+  panelFitmap: document.getElementById("panel-fitmap"),
   panelUniversities: document.getElementById("panel-universities"),
   panelAgent: document.getElementById("panel-agent"),
   searchInput: document.getElementById("search-input"),
@@ -193,6 +199,23 @@ const els = {
   btnCopyFixes: document.getElementById("btn-copy-fixes"),
   healthSummary: document.getElementById("health-summary"),
   uniTableBody: document.getElementById("uni-table-body"),
+  fitmapSearch: document.getElementById("fitmap-search"),
+  fitmapRole: document.getElementById("fitmap-role"),
+  fitmapSource: document.getElementById("fitmap-source"),
+  fitmapUnseen: document.getElementById("fitmap-unseen"),
+  fitmapUrgent: document.getElementById("fitmap-urgent"),
+  fitmapBorderline: document.getElementById("fitmap-borderline"),
+  fitmapStudents: document.getElementById("fitmap-students"),
+  fitmapHideApplied: document.getElementById("fitmap-hide-applied"),
+  fitmapMeta: document.getElementById("fitmap-meta"),
+  fitmapStage: document.getElementById("fitmap-stage"),
+  fitmapSvg: document.getElementById("fitmap-svg"),
+  fitmapTooltip: document.getElementById("fitmap-tooltip"),
+  fitmapInspector: document.getElementById("fitmap-inspector"),
+  fitmapTopCount: document.getElementById("fitmap-top-count"),
+  fitmapTopEmpty: document.getElementById("fitmap-top-empty"),
+  fitmapTopWrap: document.getElementById("fitmap-top-wrap"),
+  fitmapTopBody: document.getElementById("fitmap-top-body"),
   agentUnavailable: document.getElementById("agent-unavailable"),
   agentSummary: document.getElementById("agent-summary"),
   auditPendingCount: document.getElementById("audit-pending-count"),
@@ -331,6 +354,7 @@ function toggleTriageFlag(bucket, jobId) {
   writeStoredTriage();
   renderHeaderStats();
   renderPositions();
+  if (state.tab === "fitmap") renderFitMap();
 }
 
 function markAllSeen() {
@@ -338,6 +362,7 @@ function markAllSeen() {
   writeStoredTriage();
   renderHeaderStats();
   renderPositions();
+  if (state.tab === "fitmap") renderFitMap();
 }
 
 function exportTriageJson() {
@@ -560,6 +585,14 @@ function syncControlsFromState() {
   els.toggleStudents.checked = state.showStudents;
   els.toggleBorderline.checked = state.showBorderline;
   els.toggleHideExpired.checked = state.hideExpired;
+  if (els.fitmapSearch) els.fitmapSearch.value = state.q;
+  if (els.fitmapRole) els.fitmapRole.value = state.role;
+  if (els.fitmapSource) els.fitmapSource.value = state.source;
+  if (els.fitmapUnseen) els.fitmapUnseen.checked = state.unseenOnly;
+  if (els.fitmapUrgent) els.fitmapUrgent.checked = state.urgentOnly;
+  if (els.fitmapBorderline) els.fitmapBorderline.checked = state.showBorderline;
+  if (els.fitmapStudents) els.fitmapStudents.checked = state.showStudents;
+  if (els.fitmapHideApplied) els.fitmapHideApplied.checked = state.fitHideApplied;
   switchTab(state.tab, false);
 }
 
@@ -590,6 +623,7 @@ function switchTab(tabName, updateUrl = true) {
   state.focusedIndex = -1;
   const isUnis = state.tab === "universities";
   const isAgent = state.tab === "agent";
+  const isFitmap = state.tab === "fitmap";
   const isTriage = TRIAGE_TABS.has(state.tab);
   if (isUnis && state.country !== "all" && !CORE_COUNTRIES.includes(state.country)) {
     state.country = "all";
@@ -600,6 +634,7 @@ function switchTab(tabName, updateUrl = true) {
     [els.tabBtnSaved, "saved"],
     [els.tabBtnApplied, "applied"],
     [els.tabBtnHidden, "hidden"],
+    [els.tabBtnFitmap, "fitmap"],
     [els.tabBtnUniversities, "universities"],
     [els.tabBtnAgent, "agent"],
   ];
@@ -610,11 +645,12 @@ function switchTab(tabName, updateUrl = true) {
     btn.tabIndex = active ? 0 : -1;
   }
 
-  setPanelHidden(els.panelPositions, isUnis || isAgent);
+  setPanelHidden(els.panelPositions, isUnis || isAgent || isFitmap);
+  if (els.panelFitmap) setPanelHidden(els.panelFitmap, !isFitmap);
   setPanelHidden(els.panelUniversities, !isUnis);
   if (els.panelAgent) setPanelHidden(els.panelAgent, !isAgent);
 
-  // Country tabs apply to Open Positions and Universities; Saved/Applied/Hidden/Agent are cross-country
+  // Country tabs apply to Open Positions, Fit Map, and Universities; Saved/Applied/Hidden/Agent are cross-country
   if (els.countryTabs) {
     els.countryTabs.hidden = isTriage || isAgent;
   }
@@ -624,6 +660,9 @@ function switchTab(tabName, updateUrl = true) {
     renderUniversities();
   } else if (isAgent) {
     renderAgentAudit();
+  } else if (isFitmap) {
+    renderCountryTabs();
+    renderFitMap();
   } else {
     renderHeaderStats();
     renderPositions();
@@ -641,6 +680,7 @@ function selectCountry(code, updateUrl = true) {
   );
   renderCountryTabs();
   renderPositions();
+  renderFitMap();
   renderUniversities();
   if (updateUrl) writeStateToUrl();
 }
@@ -1703,12 +1743,462 @@ function renderUniversities() {
   els.uniTableBody.replaceChildren(...rows);
 }
 
+/* ==================== 2D FIT MAP (SVG SCATTER PLOT) ==================== */
+
+let fitTooltipHideTimer = null;
+
+function svgEl(tag, attrs = {}, text = null) {
+  const node = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v !== undefined && v !== null) node.setAttribute(k, String(v));
+  }
+  if (text !== null && text !== undefined) node.textContent = String(text);
+  return node;
+}
+
+function getJobConfidence(job) {
+  if (typeof job.llm_confidence === "number" && Number.isFinite(job.llm_confidence)) {
+    return Math.max(0, Math.min(100, Math.round(job.llm_confidence)));
+  }
+  return Math.max(20, Math.min(95, Math.round((job.det_score || 0) * 6)));
+}
+
+function getJobFitInfo(job) {
+  if (typeof job.fit_score === "number" && Number.isFinite(job.fit_score)) {
+    return {
+      score: Math.max(0, Math.min(100, Math.round(job.fit_score))),
+      estimated: false,
+      note: job.fit_note || "",
+    };
+  }
+  // Generic role-based fallback when a posting has not been fit-scored yet
+  const baseByRole = {
+    workshop_lab: 68,
+    academic_artistic_staff: 64,
+    lecturer: 58,
+    other: 50,
+    professorship: 28,
+    student_assistant: 18,
+  };
+  let est = baseByRole[job.role_type] ?? 48;
+  if (job.status_tier === "borderline") est -= 10;
+  if (Array.isArray(job.categories) && job.categories.includes("electronics_workshops")) est += 8;
+  est = Math.max(5, Math.min(92, est));
+  return {
+    score: est,
+    estimated: true,
+    note: job.fit_note || "Estimated from role type (awaiting agent fit score).",
+  };
+}
+
+function getFitMapJobs() {
+  let jobs = getBaseEligibleJobs(state.country, false).filter((j) => !state.triage.hidden[j.job_id]);
+  if (state.fitHideApplied) {
+    jobs = jobs.filter((j) => !state.triage.applied[j.job_id]);
+  }
+  if (state.role !== "all") jobs = jobs.filter((j) => j.role_type === state.role);
+  if (state.source !== "all") jobs = jobs.filter((j) => (j.source || "monitored") === state.source);
+  if (state.unseenOnly) jobs = jobs.filter((j) => isUnseenJob(j));
+  if (state.urgentOnly) jobs = jobs.filter((j) => isUrgentJob(j));
+  const q = state.q.trim().toLowerCase();
+  if (q) {
+    jobs = jobs.filter((j) => {
+      const hay = `${j.title || ""} ${j.title_en || ""} ${j.summary_en || ""} ${j.university_name || ""} ${j.university_short || ""} ${j.city || ""} ${j.state || ""} ${j.fit_note || ""} ${(j.categories || []).join(" ")}`.toLowerCase();
+      return hay.includes(q);
+    });
+  }
+  return jobs;
+}
+
+function hideFitTooltip() {
+  if (els.fitmapTooltip) {
+    els.fitmapTooltip.hidden = true;
+  }
+  if (els.fitmapSvg) {
+    els.fitmapSvg.querySelectorAll(".fit-point.is-active").forEach((n) => n.classList.remove("is-active"));
+  }
+}
+
+function scheduleHideFitTooltip() {
+  clearTimeout(fitTooltipHideTimer);
+  fitTooltipHideTimer = setTimeout(() => {
+    hideFitTooltip();
+  }, 160);
+}
+
+function showFitTooltip(job, fitInfo, conf, svgX, svgY, pointNode) {
+  if (!els.fitmapTooltip || !els.fitmapStage) return;
+  clearTimeout(fitTooltipHideTimer);
+  if (els.fitmapSvg) {
+    els.fitmapSvg.querySelectorAll(".fit-point.is-active").forEach((n) => n.classList.remove("is-active"));
+  }
+  if (pointNode) pointNode.classList.add("is-active");
+
+  const displayTitle = job.title_en || job.title || "Untitled Position";
+  const c = job.country || "DE";
+  const isSaved = Boolean(state.triage.saved[job.job_id]);
+  const isApplied = Boolean(state.triage.applied[job.job_id]);
+
+  const frag = document.createDocumentFragment();
+  frag.appendChild(el("div", "fitmap-tooltip-title", displayTitle));
+
+  const instParts = [`[${c}] ${job.university_short || job.university_name}`];
+  if (job.role_type && ROLE_LABELS[job.role_type]) instParts.push(ROLE_LABELS[job.role_type]);
+  if (job.pay_grade) instParts.push(job.pay_grade);
+  frag.appendChild(el("div", "", instParts.join(" · ")));
+
+  const scoreLine = `Confidence: ${conf}%  |  Acceptance: ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""}`;
+  frag.appendChild(el("div", "fitmap-tooltip-scores", scoreLine));
+
+  if (job.deadline) {
+    const days = daysUntilDeadline(job.deadline);
+    const dSuffix = days !== null && days >= 0 ? ` (${days}d)` : "";
+    frag.appendChild(el("div", days !== null && days >= 0 && days <= 14 ? "deadline-urgent" : "", `Deadline: ${formatDeadlineDate(job.deadline)}${dSuffix}`));
+  }
+
+  if (fitInfo.note) {
+    frag.appendChild(el("div", "fitmap-tooltip-note", fitInfo.note));
+  }
+
+  const tags = [];
+  if (job.source === "proactive_discovery") tags.push("[Proactive]");
+  if (job.status_tier === "borderline") tags.push("[Borderline]");
+  if (isSaved) tags.push("[Saved]");
+  if (isApplied) tags.push("[Applied]");
+  if (tags.length) {
+    frag.appendChild(el("div", "fitmap-tooltip-note", tags.join(" ")));
+  }
+
+  frag.appendChild(el("div", "fitmap-tooltip-hint", "Click point to open posting · Esc to close"));
+
+  els.fitmapTooltip.replaceChildren(frag);
+  els.fitmapTooltip.hidden = false;
+
+  // Position tooltip relative to SVG stage, flipping automatically so it stays in bounds
+  const stageW = els.fitmapStage.clientWidth || 800;
+  const stageH = els.fitmapStage.clientHeight || 460;
+  const pxX = (svgX / 800) * stageW;
+  const pxY = (svgY / 460) * stageH;
+  const tipW = els.fitmapTooltip.offsetWidth || 280;
+  const tipH = els.fitmapTooltip.offsetHeight || 110;
+
+  let left = pxX + 14;
+  if (left + tipW > stageW - 8) left = pxX - tipW - 14;
+  left = Math.max(8, Math.min(stageW - tipW - 8, left));
+
+  let top = pxY - tipH / 2;
+  top = Math.max(8, Math.min(stageH - tipH - 8, top));
+
+  els.fitmapTooltip.style.left = `${Math.round(left)}px`;
+  els.fitmapTooltip.style.top = `${Math.round(top)}px`;
+}
+
+function renderFitInspector(job, fitInfo, conf) {
+  if (!els.fitmapInspector) return;
+  if (!job) {
+    els.fitmapInspector.textContent = "Hover or focus any point to preview details; click a point to open the official posting.";
+    return;
+  }
+  state.selectedFitJobId = job.job_id;
+  const displayTitle = job.title_en || job.title || "Untitled Position";
+  const c = job.country || "DE";
+  const isSaved = Boolean(state.triage.saved[job.job_id]);
+  const isApplied = Boolean(state.triage.applied[job.job_id]);
+
+  const main = el("div", "fitmap-inspector-main");
+  main.appendChild(el("strong", "", `[${c}] ${displayTitle}`));
+  main.appendChild(document.createTextNode(` — ${job.university_short || job.university_name} · Conf ${conf}% · Fit ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""}`));
+  if (fitInfo.note) {
+    main.appendChild(el("span", "uni-sub", fitInfo.note));
+  }
+
+  const actions = el("div", "fitmap-inspector-actions");
+  const href = safeHttpsUrl(job.url);
+  if (href) {
+    const a = el("a", "", "[Open ↗]");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    actions.appendChild(a);
+  }
+  const saveBtn = el("button", "link-btn", isSaved ? "[★ Saved]" : "[☆ Save]");
+  saveBtn.type = "button";
+  saveBtn.addEventListener("click", () => toggleTriageFlag("saved", job.job_id));
+  actions.appendChild(saveBtn);
+
+  const appBtn = el("button", "link-btn", isApplied ? "[✓ Applied]" : "[Applied]");
+  appBtn.type = "button";
+  appBtn.addEventListener("click", () => toggleTriageFlag("applied", job.job_id));
+  actions.appendChild(appBtn);
+
+  const hideBtn = el("button", "link-btn", "[× Hide]");
+  hideBtn.type = "button";
+  hideBtn.addEventListener("click", () => {
+    state.selectedFitJobId = null;
+    toggleTriageFlag("hidden", job.job_id);
+  });
+  actions.appendChild(hideBtn);
+
+  els.fitmapInspector.replaceChildren(main, actions);
+}
+
+function renderFitMap() {
+  if (!els.fitmapSvg) return;
+  const jobs = getFitMapJobs();
+  if (els.tabCountFitmap) {
+    els.tabCountFitmap.textContent = String(jobs.length);
+  }
+
+  const scoredCount = jobs.filter((j) => typeof j.fit_score === "number").length;
+  const sweetCount = jobs.filter((j) => getJobConfidence(j) >= 65 && getJobFitInfo(j).score >= 55).length;
+  if (els.fitmapMeta) {
+    const scope = state.country === "all" ? "All countries" : COUNTRY_LABELS[state.country];
+    els.fitmapMeta.textContent = `${scope}: ${jobs.length} plotted (${sweetCount} in Sweet Spot · ${scoredCount}/${jobs.length} agent fit-scored)`;
+  }
+
+  hideFitTooltip();
+
+  const W = 800;
+  const H = 460;
+  const padL = 56;
+  const padR = 22;
+  const padT = 20;
+  const padB = 46;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+
+  const toX = (val) => padL + (Math.max(0, Math.min(100, val)) / 100) * plotW;
+  const toY = (val) => padT + ((100 - Math.max(0, Math.min(100, val))) / 100) * plotH;
+
+  const nodes = [];
+  const titleNode = svgEl("title", { id: "fitmap-svg-title" }, "2D Fit Map of Open Positions");
+  const descNode = svgEl(
+    "desc",
+    { id: "fitmap-svg-desc" },
+    "Scatter plot with Field Confidence on the horizontal axis and Likelihood of Acceptance on the vertical axis."
+  );
+  nodes.push(titleNode, descNode);
+
+  // Subtle highlight for top-right Sweet Spot quadrant (X >= 65, Y >= 55)
+  const sweetX = toX(65);
+  const sweetY = toY(55);
+  nodes.push(
+    svgEl("rect", {
+      x: sweetX,
+      y: padT,
+      width: padL + plotW - sweetX,
+      height: sweetY - padT,
+      class: "fit-sweet-bg",
+    })
+  );
+
+  // Grid lines & ticks
+  for (const tick of [0, 25, 50, 75, 100]) {
+    const gx = toX(tick);
+    const gy = toY(tick);
+    if (tick > 0 && tick < 100) {
+      nodes.push(svgEl("line", { x1: gx, y1: padT, x2: gx, y2: padT + plotH, class: "fit-grid-line" }));
+      nodes.push(svgEl("line", { x1: padL, y1: gy, x2: padL + plotW, y2: gy, class: "fit-grid-line" }));
+    }
+    nodes.push(svgEl("text", { x: gx, y: padT + plotH + 16, "text-anchor": "middle", class: "fit-axis-tick" }, `${tick}%`));
+    nodes.push(svgEl("text", { x: padL - 8, y: gy + 3.5, "text-anchor": "end", class: "fit-axis-tick" }, `${tick}%`));
+  }
+
+  // Quadrant divider lines (X=65, Y=55)
+  nodes.push(svgEl("line", { x1: sweetX, y1: padT, x2: sweetX, y2: padT + plotH, class: "fit-quad-line" }));
+  nodes.push(svgEl("line", { x1: padL, y1: sweetY, x2: padL + plotW, y2: sweetY, class: "fit-quad-line" }));
+
+  // Plot border / axes
+  nodes.push(svgEl("rect", { x: padL, y: padT, width: plotW, height: plotH, fill: "none", class: "fit-axis-line" }));
+
+  // Axis labels
+  nodes.push(
+    svgEl("text", { x: padL + plotW / 2, y: H - 8, "text-anchor": "middle", class: "fit-axis-label" }, "FIELD CONFIDENCE / RELEVANCE →")
+  );
+  nodes.push(
+    svgEl(
+      "text",
+      {
+        x: 15,
+        y: padT + plotH / 2,
+        "text-anchor": "middle",
+        transform: `rotate(-90 15 ${padT + plotH / 2})`,
+        class: "fit-axis-label",
+      },
+      "LIKELIHOOD OF ACCEPTANCE →"
+    )
+  );
+
+  // Quadrant labels
+  nodes.push(svgEl("text", { x: padL + plotW - 6, y: padT + 14, "text-anchor": "end", class: "fit-quad-label fit-quad-sweet" }, "SWEET SPOT"));
+  nodes.push(svgEl("text", { x: padL + plotW - 6, y: padT + plotH - 6, "text-anchor": "end", class: "fit-quad-label" }, "STRETCH / REACH"));
+  nodes.push(svgEl("text", { x: padL + 6, y: padT + 14, "text-anchor": "start", class: "fit-quad-label" }, "SAFE / ADJACENT"));
+  nodes.push(svgEl("text", { x: padL + 6, y: padT + plotH - 6, "text-anchor": "start", class: "fit-quad-label" }, "LOW PRIORITY"));
+
+  // Deterministic collision micro-jitter so overlapping (x, y) dots remain individually clickable
+  const cellCounts = new Map();
+  const plotted = jobs.map((job) => {
+    const conf = getJobConfidence(job);
+    const fitInfo = getJobFitInfo(job);
+    const key = `${Math.round(conf / 2)}:${Math.round(fitInfo.score / 2)}`;
+    const idxInCell = cellCounts.get(key) || 0;
+    cellCounts.set(key, idxInCell + 1);
+
+    let jx = conf;
+    let jy = fitInfo.score;
+    if (idxInCell > 0) {
+      const angle = idxInCell * 2.39996; // golden angle radians
+      const radius = Math.min(3.4, 1.3 + Math.sqrt(idxInCell) * 0.9);
+      jx = Math.max(2, Math.min(98, conf + Math.cos(angle) * radius));
+      jy = Math.max(2, Math.min(98, fitInfo.score + Math.sin(angle) * radius));
+    }
+    return { job, conf, fitInfo, sx: toX(jx), sy: toY(jy) };
+  });
+
+  // Draw non-saved points first so Saved & Proactive stand on top
+  plotted.sort((a, b) => {
+    const pa = (state.triage.saved[a.job.job_id] ? 2 : 0) + (a.job.source === "proactive_discovery" ? 1 : 0);
+    const pb = (state.triage.saved[b.job.job_id] ? 2 : 0) + (b.job.source === "proactive_discovery" ? 1 : 0);
+    return pa - pb;
+  });
+
+  let restoredInspector = null;
+
+  for (const item of plotted) {
+    const { job, conf, fitInfo, sx, sy } = item;
+    const href = safeHttpsUrl(job.url);
+    const isSaved = Boolean(state.triage.saved[job.job_id]);
+    const isApplied = Boolean(state.triage.applied[job.job_id]);
+    const isProactive = job.source === "proactive_discovery";
+    const isBorderline = job.status_tier === "borderline";
+    const displayTitle = job.title_en || job.title || "Untitled Position";
+
+    const anchorAttrs = {
+      class: "fit-point",
+      tabindex: "0",
+      "aria-label": `${displayTitle} at ${job.university_short || job.university_name}. Confidence ${conf}%, Acceptance ${fitInfo.score}%.`,
+    };
+    if (href) {
+      anchorAttrs.href = href;
+      anchorAttrs.target = "_blank";
+      anchorAttrs.rel = "noopener noreferrer";
+    }
+    const pointG = svgEl(href ? "a" : "g", anchorAttrs);
+
+    if (isSaved) {
+      pointG.appendChild(svgEl("circle", { cx: sx, cy: sy, r: 9.5, class: "fit-ring-saved" }));
+    }
+
+    const dotClasses = ["fit-dot"];
+    if (isApplied) dotClasses.push("fit-dot-applied");
+    else if (isBorderline) dotClasses.push("fit-dot-borderline");
+    else if (isProactive) dotClasses.push("fit-dot-proactive");
+    else dotClasses.push("fit-dot-monitored");
+    if (fitInfo.estimated) dotClasses.push("fit-dot-estimated");
+
+    if (isProactive) {
+      const r = 6.8;
+      const pts = `${sx},${sy - r} ${sx + r},${sy} ${sx},${sy + r} ${sx - r},${sy}`;
+      pointG.appendChild(svgEl("polygon", { points: pts, class: dotClasses.join(" ") }));
+    } else {
+      pointG.appendChild(svgEl("circle", { cx: sx, cy: sy, r: 6, class: dotClasses.join(" ") }));
+    }
+
+    pointG.addEventListener("mouseenter", () => {
+      showFitTooltip(job, fitInfo, conf, sx, sy, pointG);
+      renderFitInspector(job, fitInfo, conf);
+    });
+    pointG.addEventListener("mouseleave", scheduleHideFitTooltip);
+    pointG.addEventListener("focus", () => {
+      showFitTooltip(job, fitInfo, conf, sx, sy, pointG);
+      renderFitInspector(job, fitInfo, conf);
+    });
+    pointG.addEventListener("blur", scheduleHideFitTooltip);
+
+    nodes.push(pointG);
+
+    if (state.selectedFitJobId && job.job_id === state.selectedFitJobId) {
+      restoredInspector = item;
+    }
+  }
+
+  els.fitmapSvg.replaceChildren(...nodes);
+
+  if (restoredInspector) {
+    renderFitInspector(restoredInspector.job, restoredInspector.fitInfo, restoredInspector.conf);
+  } else {
+    renderFitInspector(null, null, 0);
+  }
+
+  // Render Top Sweet-Spot Table (top 10 by weighted Fit*0.6 + Confidence*0.4)
+  const topRanked = [...plotted]
+    .sort((a, b) => {
+      const scoreA = a.fitInfo.score * 0.6 + a.conf * 0.4;
+      const scoreB = b.fitInfo.score * 0.6 + b.conf * 0.4;
+      if (scoreB !== scoreA) return scoreB - scoreA;
+      return b.fitInfo.score - a.fitInfo.score;
+    })
+    .slice(0, 10);
+
+  if (els.fitmapTopCount) els.fitmapTopCount.textContent = String(topRanked.length);
+  if (els.fitmapTopEmpty && els.fitmapTopWrap && els.fitmapTopBody) {
+    const hasTop = topRanked.length > 0;
+    els.fitmapTopEmpty.hidden = hasTop;
+    els.fitmapTopWrap.hidden = !hasTop;
+    if (hasTop) {
+      els.fitmapTopBody.replaceChildren(
+        ...topRanked.map(({ job, conf, fitInfo }) => {
+          const tr = document.createElement("tr");
+          const titleTh = document.createElement("th");
+          titleTh.scope = "row";
+          const displayTitle = job.title_en || job.title || "Untitled Position";
+          const href = safeHttpsUrl(job.url);
+          if (href) {
+            const a = el("a", "", displayTitle);
+            a.href = href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            titleTh.appendChild(a);
+          } else {
+            titleTh.textContent = displayTitle;
+          }
+          if (job.source === "proactive_discovery") {
+            titleTh.appendChild(el("span", "tag-proactive", "[Proactive]"));
+          }
+          tr.appendChild(titleTh);
+
+          tr.appendChild(el("td", "", `[${job.country || "DE"}] ${job.university_short || job.university_name}`));
+          tr.appendChild(el("td", "num", `${conf}%`));
+          tr.appendChild(el("td", "num", `${fitInfo.score}%${fitInfo.estimated ? "*" : ""}`));
+
+          const dlTd = document.createElement("td");
+          if (job.deadline) {
+            const days = daysUntilDeadline(job.deadline);
+            const suffix = days !== null && days >= 0 ? ` (${days}d)` : "";
+            const sp = el("span", days !== null && days >= 0 && days <= 14 ? "deadline-urgent" : "", `${formatDeadlineDate(job.deadline)}${suffix}`);
+            dlTd.appendChild(sp);
+          } else {
+            dlTd.textContent = "—";
+          }
+          tr.appendChild(dlTd);
+
+          tr.appendChild(el("td", "", fitInfo.note || "—"));
+          return tr;
+        })
+      );
+    } else {
+      els.fitmapTopBody.replaceChildren();
+    }
+  }
+}
+
 function bindEvents() {
   const viewTabs = [
     [els.tabBtnPositions, "positions"],
     [els.tabBtnSaved, "saved"],
     [els.tabBtnApplied, "applied"],
     [els.tabBtnHidden, "hidden"],
+    [els.tabBtnFitmap, "fitmap"],
     [els.tabBtnUniversities, "universities"],
     [els.tabBtnAgent, "agent"],
   ].filter(([btn]) => Boolean(btn));
@@ -1732,6 +2222,9 @@ function bindEvents() {
 
   // Sync active tab when browser Find-in-page reveals a hidden="until-found" panel
   els.panelPositions.addEventListener("beforematch", () => switchTab("positions"));
+  if (els.panelFitmap) {
+    els.panelFitmap.addEventListener("beforematch", () => switchTab("fitmap"));
+  }
   els.panelUniversities.addEventListener("beforematch", () => switchTab("universities"));
   if (els.panelAgent) {
     els.panelAgent.addEventListener("beforematch", () => switchTab("agent"));
@@ -1935,6 +2428,7 @@ function bindEvents() {
     const inInput = tag === "input" || tag === "textarea" || tag === "select";
 
     if (e.key === "Escape") {
+      hideFitTooltip();
       if (inInput && e.target && typeof e.target.blur === "function") {
         e.target.blur();
       } else if (state.focusedIndex !== -1) {
@@ -1954,6 +2448,9 @@ function bindEvents() {
       } else if (state.tab === "agent" && els.auditRejSearch) {
         els.auditRejSearch.focus();
         els.auditRejSearch.select();
+      } else if (state.tab === "fitmap" && els.fitmapSearch) {
+        els.fitmapSearch.focus();
+        els.fitmapSearch.select();
       } else {
         els.searchInput.focus();
         els.searchInput.select();
@@ -1966,7 +2463,7 @@ function bindEvents() {
       return;
     }
 
-    if (state.tab === "universities" || state.tab === "agent" || !state.renderedJobs.length) return;
+    if (state.tab === "universities" || state.tab === "agent" || state.tab === "fitmap" || !state.renderedJobs.length) return;
 
     if (e.key === "j") {
       e.preventDefault();
@@ -2046,6 +2543,91 @@ function bindEvents() {
       renderAgentAudit();
     });
   }
+
+  // Fit Map controls (synced with shared filter state)
+  if (els.fitmapTooltip) {
+    els.fitmapTooltip.addEventListener("mouseenter", () => clearTimeout(fitTooltipHideTimer));
+    els.fitmapTooltip.addEventListener("mouseleave", scheduleHideFitTooltip);
+  }
+
+  if (els.fitmapSearch) {
+    let fitSearchTimer = null;
+    els.fitmapSearch.addEventListener("input", () => {
+      clearTimeout(fitSearchTimer);
+      fitSearchTimer = setTimeout(() => {
+        state.q = els.fitmapSearch.value;
+        els.searchInput.value = state.q;
+        writeStateToUrl();
+        renderFitMap();
+      }, 100);
+    });
+  }
+
+  if (els.fitmapRole) {
+    els.fitmapRole.addEventListener("change", () => {
+      state.role = els.fitmapRole.value;
+      els.filterRole.value = state.role;
+      if (state.role === "student_assistant" && !state.showStudents) {
+        state.showStudents = true;
+        els.toggleStudents.checked = true;
+        if (els.fitmapStudents) els.fitmapStudents.checked = true;
+      }
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapSource) {
+    els.fitmapSource.addEventListener("change", () => {
+      state.source = els.fitmapSource.value;
+      if (els.filterSource) els.filterSource.value = state.source;
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapUnseen) {
+    els.fitmapUnseen.addEventListener("change", () => {
+      state.unseenOnly = els.fitmapUnseen.checked;
+      if (els.toggleUnseen) els.toggleUnseen.checked = state.unseenOnly;
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapUrgent) {
+    els.fitmapUrgent.addEventListener("change", () => {
+      state.urgentOnly = els.fitmapUrgent.checked;
+      if (els.toggleUrgent) els.toggleUrgent.checked = state.urgentOnly;
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapBorderline) {
+    els.fitmapBorderline.addEventListener("change", () => {
+      state.showBorderline = els.fitmapBorderline.checked;
+      els.toggleBorderline.checked = state.showBorderline;
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapStudents) {
+    els.fitmapStudents.addEventListener("change", () => {
+      state.showStudents = els.fitmapStudents.checked;
+      els.toggleStudents.checked = state.showStudents;
+      writeStateToUrl();
+      renderFitMap();
+    });
+  }
+
+  if (els.fitmapHideApplied) {
+    els.fitmapHideApplied.addEventListener("change", () => {
+      state.fitHideApplied = els.fitmapHideApplied.checked;
+      renderFitMap();
+    });
+  }
 }
 
 function createFetchOptions() {
@@ -2088,6 +2670,7 @@ async function init() {
     renderPipelineBanner();
     renderHeaderStats();
     renderPositions();
+    renderFitMap();
     renderUniversities();
     renderAgentAudit();
   } catch (err) {

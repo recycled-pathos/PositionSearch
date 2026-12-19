@@ -57,6 +57,7 @@ _TEXT_FIELDS = (
     "city",
     "state",
     "discovery_rationale",
+    "fit_note",
 )
 
 
@@ -231,6 +232,12 @@ def validate_published_dir(
         dl = job.get("deadline")
         if dl is not None and (not isinstance(dl, str) or not _ISO_DATE_RE.match(dl)):
             errors.append(f"jobs[{idx}] ({jid}) invalid deadline: {dl}")
+
+        fit_score = job.get("fit_score")
+        if fit_score is not None and (
+            isinstance(fit_score, bool) or not isinstance(fit_score, int) or not (0 <= fit_score <= 100)
+        ):
+            errors.append(f"jobs[{idx}] ({jid}) invalid fit_score: {fit_score}")
 
         url = str(job.get("url") or "")
         if source == "proactive_discovery":
