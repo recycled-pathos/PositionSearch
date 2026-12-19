@@ -317,8 +317,8 @@ body {
   background: var(--bg-outer);
   color: var(--fg-primary);
   font-family: Verdana, Geneva, Tahoma, Arial, sans-serif;
-  font-size: 0.75rem;
-  line-height: 1.48;
+  font-size: 0.8125rem;
+  line-height: 1.52;
 }
 
 a:link {
@@ -671,12 +671,12 @@ input[type="search"] {
 }
 
 .job-list.is-compact .job-head {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   margin-bottom: 1px;
 }
 
 .job-list.is-compact .job-meta {
-  line-height: 1.4;
+  line-height: 1.42;
 }
 
 .job-actions {
@@ -736,9 +736,9 @@ input[type="search"] {
   justify-content: space-between;
   align-items: baseline;
   gap: 10px;
-  font-size: 0.8125rem;
+  font-size: 0.875rem;
   line-height: 1.45;
-  margin-bottom: 2px;
+  margin-bottom: 3px;
 }
 
 .job-head-main {
@@ -821,23 +821,44 @@ input[type="search"] {
 
 .job-orig {
   font-family: "Courier New", Courier, monospace;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--fg-subtle);
   font-style: italic;
   margin-bottom: 4px;
 }
 
 .job-summary {
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   color: var(--fg-summary);
   margin: 2px 0 5px;
 }
 
 .job-meta {
   font-family: "Courier New", Courier, monospace;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   color: var(--fg-muted);
   line-height: 1.6;
+}
+
+.meta-cat-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0 2px;
+  margin: 0;
+  font: inherit;
+  color: var(--fg-subtle);
+  cursor: pointer;
+}
+
+.meta-cat-btn:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.meta-cat-btn[aria-pressed="true"] {
+  background: var(--active-bg);
+  color: var(--active-fg);
 }
 
 .deadline-urgent {
