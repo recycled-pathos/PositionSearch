@@ -3,8 +3,9 @@
  * Strictly relative data paths (./data/...) and XSS-safe DOM construction.
  */
 
-const CORE_COUNTRIES = new Set(["DE", "DK", "SE", "NO", "FI", "CA"]);
-const COUNTRY_ORDER = ["all", "DE", "DK", "SE", "NO", "FI", "CA", "OTHER"];
+const CORE_COUNTRIES = ["DE", "DK", "SE", "NO", "FI", "CA"];
+const EXPANSION_COUNTRIES = ["US", "KR"];
+const KNOWN_TAB_COUNTRIES = new Set([...CORE_COUNTRIES, ...EXPANSION_COUNTRIES]);
 
 const COUNTRY_LABELS = {
   all: "All",
@@ -14,14 +15,37 @@ const COUNTRY_LABELS = {
   NO: "Norway",
   FI: "Finland",
   CA: "Canada",
-  OTHER: "Other / Intl",
   US: "United States",
   KR: "South Korea",
+  AT: "Austria",
+  CH: "Switzerland",
+  NL: "Netherlands",
+  GB: "United Kingdom",
+  FR: "France",
+  OTHER: "Other / Intl",
 };
 
 function countryBucket(code) {
   const norm = String(code || "DE").toUpperCase();
-  return CORE_COUNTRIES.has(norm) ? norm : "OTHER";
+  return KNOWN_TAB_COUNTRIES.has(norm) ? norm : "OTHER";
+}
+
+function getVisibleCountryOrder(tab = state.tab) {
+  if (tab === "universities") {
+    return ["all", ...CORE_COUNTRIES];
+  }
+  const activeJobs = getBaseEligibleJobs("all", false);
+  const present = new Set(activeJobs.map((j) => countryBucket(j.country)));
+  const order = ["all", ...CORE_COUNTRIES];
+  for (const code of EXPANSION_COUNTRIES) {
+    if (present.has(code) || state.country === code) {
+      order.push(code);
+    }
+  }
+  if (present.has("OTHER") || state.country === "OTHER") {
+    order.push("OTHER");
+  }
+  return order;
 }
 
 const COUNTRY_LANG = {
@@ -333,10 +357,28 @@ function daysUntilDeadline(deadlineIso) {
   return Math.round((targetUtc - todayUtc) / 86_400_000);
 }
 
-function formatGermanDate(isoDate) {
+function formatDeadlineDate(isoDate) {
   if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) return isoDate || "";
-  const [y, m, d] = isoDate.split("-");
-  return `${d}.${m}.${y}`;
+  return isoDate;
+}
+
+function normalizeTitleForCompare(str) {
+  return String(str || "")
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .replace(/[^a-z0-9äöüßæøå]+/g, " ")
+    .trim();
+}
+
+function shouldShowOriginalTitle(origTitle, translatedTitle, country) {
+  if (!translatedTitle) return false;
+  const normOrig = normalizeTitleForCompare(origTitle);
+  const normEn = normalizeTitleForCompare(translatedTitle);
+  if (!normOrig || !normEn || normOrig === normEn) return false;
+  if (normOrig.startsWith(normEn) || normEn.startsWith(normOrig)) return false;
+  // US, UK, and KR (strictly English-only) postings do not need a duplicate "original" subtitle
+  if (country === "US" || country === "GB" || country === "KR") return false;
+  return true;
 }
 
 const LOCAL_TS_FORMATTER = (() => {
@@ -434,7 +476,9 @@ function initTheme() {
 function readStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const rawCountry = (params.get("country") || "").toUpperCase();
-  if (COUNTRY_ORDER.includes(rawCountry)) state.country = rawCountry;
+  if (rawCountry === "ALL" || rawCountry === "OTHER" || KNOWN_TAB_COUNTRIES.has(rawCountry)) {
+    state.country = rawCountry === "ALL" ? "all" : rawCountry;
+  }
   const rawTab = params.get("tab") || "";
   if (PRIMARY_TABS.includes(rawTab)) state.tab = rawTab;
   if (params.has("q")) state.q = params.get("q") || "";
@@ -500,7 +544,7 @@ function switchTab(tabName, updateUrl = true) {
   state.focusedIndex = -1;
   const isUnis = state.tab === "universities";
   const isTriage = TRIAGE_TABS.has(state.tab);
-  if (isUnis && state.country === "OTHER") {
+  if (isUnis && state.country !== "all" && !CORE_COUNTRIES.includes(state.country)) {
     state.country = "all";
   }
 
@@ -537,7 +581,8 @@ function switchTab(tabName, updateUrl = true) {
 }
 
 function selectCountry(code, updateUrl = true) {
-  state.country = COUNTRY_ORDER.includes(code) ? code : "all";
+  const valid = code === "all" || code === "OTHER" || KNOWN_TAB_COUNTRIES.has(code);
+  state.country = valid ? code : "all";
   state.bundesland = "all";
   populateStateDropdown(
     (state.statusData && state.statusData.universities) || [],
@@ -770,12 +815,9 @@ function renderHeaderStats() {
 
 function renderCountryTabs() {
   if (!els.countryTabs) return;
-  const visibleCountries =
-    state.tab === "universities"
-      ? COUNTRY_ORDER.filter((code) => code !== "OTHER")
-      : COUNTRY_ORDER;
+  const visibleCountries = getVisibleCountryOrder(state.tab);
   const counts = { all: 0 };
-  for (const code of COUNTRY_ORDER) counts[code] = 0;
+  for (const code of visibleCountries) counts[code] = 0;
 
   if (state.tab === "universities") {
     const unis = (state.statusData && state.statusData.universities) || [];
@@ -785,7 +827,7 @@ function renderCountryTabs() {
       if (counts[c] !== undefined) counts[c] += 1;
     }
   } else {
-    const allEligible = getBaseEligibleJobs("all");
+    const allEligible = getBaseEligibleJobs("all", false);
     counts.all = allEligible.length;
     for (const job of allEligible) {
       const c = countryBucket(job.country);
@@ -801,7 +843,7 @@ function renderCountryTabs() {
   visibleCountries.forEach((code, idx) => {
     if (idx > 0) nodes.push(document.createTextNode(" | "));
     const isSelected = state.country === code;
-    const btn = el("button", "tab-btn", `${COUNTRY_LABELS[code]} (${counts[code] || 0})`);
+    const btn = el("button", "tab-btn", `${COUNTRY_LABELS[code] || code} (${counts[code] || 0})`);
     btn.type = "button";
     btn.setAttribute("role", "tab");
     btn.setAttribute("aria-selected", String(isSelected));
@@ -884,9 +926,8 @@ function buildJobRow(job, index) {
 
   const origTitle = (job.title || "Untitled Position").trim();
   const translatedTitle = (job.title_en || "").trim();
-  const hasTranslation =
-    Boolean(translatedTitle) && translatedTitle.toLowerCase() !== origTitle.toLowerCase();
-  const displayTitle = hasTranslation ? translatedTitle : origTitle;
+  const showOrigSub = shouldShowOriginalTitle(origTitle, translatedTitle, jobCountry);
+  const displayTitle = translatedTitle || origTitle;
 
   const href = safeHttpsUrl(job.url);
   if (href) {
@@ -942,7 +983,7 @@ function buildJobRow(job, index) {
   head.appendChild(actions);
   li.appendChild(head);
 
-  if (hasTranslation) {
+  if (showOrigSub) {
     const origDiv = el("div", "job-orig", origTitle);
     const origLang = COUNTRY_LANG[jobCountry];
     if (origLang) origDiv.lang = origLang;
@@ -958,26 +999,24 @@ function buildJobRow(job, index) {
   if (
     job.source === "proactive_discovery" &&
     job.discovery_rationale &&
-    job.discovery_rationale !== summaryText
+    normalizeTitleForCompare(job.discovery_rationale) !== normalizeTitleForCompare(summaryText)
   ) {
-    li.appendChild(el("div", "job-rationale", `Why surfaced: ${job.discovery_rationale}`));
+    li.appendChild(el("div", "job-rationale", `Note: ${job.discovery_rationale}`));
   }
 
   const meta = el("div", "job-meta");
   const loc = job.city ? `${job.university_short || job.university_name} (${job.city})` : (job.university_short || job.university_name);
-  const catTags = (job.categories || []).map((c) => `#${c}`).join(" ");
-  const parts = [
+  const primaryParts = [
     loc,
     ROLE_LABELS[job.role_type] || "Position",
     job.pay_grade || null,
-    catTags || null,
   ].filter(Boolean);
-  meta.appendChild(document.createTextNode(parts.join(" | ")));
+  meta.appendChild(document.createTextNode(primaryParts.join(" · ")));
 
   if (job.deadline) {
-    meta.appendChild(document.createTextNode(" | Deadline: "));
+    meta.appendChild(document.createTextNode(" · Deadline: "));
     const days = daysUntilDeadline(job.deadline);
-    let dlText = formatGermanDate(job.deadline);
+    let dlText = formatDeadlineDate(job.deadline);
     let urgent = false;
     if (days !== null) {
       if (days < 0) dlText += " (expired)";
@@ -994,9 +1033,29 @@ function buildJobRow(job, index) {
     meta.appendChild(dlTime);
   }
 
+  const cats = job.categories || [];
+  if (cats.length) {
+    const catsWrap = el("span", "meta-cats");
+    catsWrap.appendChild(document.createTextNode(" · "));
+    cats.forEach((catId, cIdx) => {
+      if (cIdx > 0) catsWrap.appendChild(document.createTextNode(" "));
+      const catBtn = el("button", "meta-cat-btn", `#${catId}`);
+      catBtn.type = "button";
+      catBtn.setAttribute("aria-pressed", String(state.category === catId));
+      catBtn.title = `Filter by ${CATEGORY_LABELS[catId] || catId}`;
+      catBtn.addEventListener("click", () => {
+        state.category = state.category === catId ? "all" : catId;
+        writeStateToUrl();
+        renderPositions();
+      });
+      catsWrap.appendChild(catBtn);
+    });
+    meta.appendChild(catsWrap);
+  }
+
   if (job.first_seen) {
     const discSpan = el("span", "meta-discovered");
-    discSpan.appendChild(document.createTextNode(" | First discovered: "));
+    discSpan.appendChild(document.createTextNode(" · Seen: "));
     const seenTime = el("time", "", formatTimestamp(job.first_seen));
     seenTime.dateTime = job.first_seen;
     discSpan.appendChild(seenTime);
