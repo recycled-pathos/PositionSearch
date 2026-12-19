@@ -64,7 +64,8 @@ const SUPPORTS_UNTIL_FOUND =
 
 const TRIAGE_STORAGE_KEY = "kunsttech-triage-v1";
 const COMPACT_STORAGE_KEY = "kunsttech-compact";
-const INBOX_VIEWS = ["all", "unseen", "saved", "applied", "hidden"];
+const PRIMARY_TABS = ["positions", "saved", "applied", "hidden", "universities"];
+const TRIAGE_TABS = new Set(["saved", "applied", "hidden"]);
 
 const state = {
   jobsData: null,
@@ -78,7 +79,7 @@ const state = {
   tier: "all",
   bundesland: "all",
   sort: "relevance",
-  inbox: "all",
+  unseenOnly: false,
   urgentOnly: false,
   compact: false,
   showStudents: false,
@@ -108,24 +109,33 @@ const els = {
   themeToggle: document.getElementById("theme-toggle"),
   countryTabs: document.getElementById("country-tabs"),
   tabBtnPositions: document.getElementById("tab-btn-positions"),
+  tabBtnSaved: document.getElementById("tab-btn-saved"),
+  tabBtnApplied: document.getElementById("tab-btn-applied"),
+  tabBtnHidden: document.getElementById("tab-btn-hidden"),
   tabBtnUniversities: document.getElementById("tab-btn-universities"),
   tabCountPositions: document.getElementById("tab-count-positions"),
+  tabCountSaved: document.getElementById("tab-count-saved"),
+  tabCountApplied: document.getElementById("tab-count-applied"),
+  tabCountHidden: document.getElementById("tab-count-hidden"),
   tabCountUniversities: document.getElementById("tab-count-universities"),
   panelPositions: document.getElementById("panel-positions"),
   panelUniversities: document.getElementById("panel-universities"),
   searchInput: document.getElementById("search-input"),
   resetBtn: document.getElementById("reset-filters"),
-  inboxBar: document.getElementById("inbox-bar"),
   categoryPills: document.getElementById("category-pills"),
   filterRole: document.getElementById("filter-role"),
   filterSource: document.getElementById("filter-source"),
   filterTier: document.getElementById("filter-tier"),
   filterState: document.getElementById("filter-state"),
   sortSelect: document.getElementById("sort-select"),
+  toggleUnseen: document.getElementById("toggle-unseen"),
   toggleUrgent: document.getElementById("toggle-urgent"),
   toggleStudents: document.getElementById("toggle-students"),
   toggleBorderline: document.getElementById("toggle-borderline"),
   toggleHideExpired: document.getElementById("toggle-hide-expired"),
+  btnMarkSeen: document.getElementById("btn-mark-seen"),
+  btnTriageExport: document.getElementById("btn-triage-export"),
+  btnTriageImport: document.getElementById("btn-triage-import"),
   triageImportInput: document.getElementById("triage-import-input"),
   seedBanner: document.getElementById("seed-banner"),
   resultsMeta: document.getElementById("results-meta"),
@@ -425,7 +435,8 @@ function readStateFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const rawCountry = (params.get("country") || "").toUpperCase();
   if (COUNTRY_ORDER.includes(rawCountry)) state.country = rawCountry;
-  if (params.get("tab") === "universities") state.tab = "universities";
+  const rawTab = params.get("tab") || "";
+  if (PRIMARY_TABS.includes(rawTab)) state.tab = rawTab;
   if (params.has("q")) state.q = params.get("q") || "";
   if (params.has("cat")) state.category = params.get("cat") || "all";
   if (params.has("role")) state.role = params.get("role") || "all";
@@ -436,10 +447,7 @@ function readStateFromUrl() {
   if (params.has("tier")) state.tier = params.get("tier") || "all";
   if (params.has("state")) state.bundesland = params.get("state") || "all";
   if (params.has("sort")) state.sort = params.get("sort") || "relevance";
-  if (params.has("inbox")) {
-    const inb = params.get("inbox") || "all";
-    if (INBOX_VIEWS.includes(inb)) state.inbox = inb;
-  }
+  if (params.get("unseen") === "1") state.unseenOnly = true;
   if (params.get("urgent") === "1") state.urgentOnly = true;
   if (params.get("students") === "1") state.showStudents = true;
   if (params.get("borderline") === "1") state.showBorderline = true;
@@ -457,6 +465,7 @@ function syncControlsFromState() {
   els.filterTier.value = state.tier;
   els.filterState.value = state.bundesland;
   els.sortSelect.value = state.sort;
+  if (els.toggleUnseen) els.toggleUnseen.checked = state.unseenOnly;
   if (els.toggleUrgent) els.toggleUrgent.checked = state.urgentOnly;
   els.toggleStudents.checked = state.showStudents;
   els.toggleBorderline.checked = state.showBorderline;
@@ -475,7 +484,7 @@ function writeStateToUrl() {
   if (state.tier !== "all") params.set("tier", state.tier);
   if (state.bundesland !== "all") params.set("state", state.bundesland);
   if (state.sort !== "relevance") params.set("sort", state.sort);
-  if (state.inbox !== "all") params.set("inbox", state.inbox);
+  if (state.unseenOnly) params.set("unseen", "1");
   if (state.urgentOnly) params.set("urgent", "1");
   if (state.showStudents) params.set("students", "1");
   if (state.showBorderline) params.set("borderline", "1");
@@ -487,22 +496,43 @@ function writeStateToUrl() {
 }
 
 function switchTab(tabName, updateUrl = true) {
-  state.tab = tabName === "universities" ? "universities" : "positions";
-  const isPos = state.tab === "positions";
-  if (!isPos && state.country === "OTHER") {
+  state.tab = PRIMARY_TABS.includes(tabName) ? tabName : "positions";
+  state.focusedIndex = -1;
+  const isUnis = state.tab === "universities";
+  const isTriage = TRIAGE_TABS.has(state.tab);
+  if (isUnis && state.country === "OTHER") {
     state.country = "all";
   }
 
-  els.tabBtnPositions.setAttribute("aria-selected", String(isPos));
-  els.tabBtnPositions.tabIndex = isPos ? 0 : -1;
-  setPanelHidden(els.panelPositions, !isPos);
+  const tabButtons = [
+    [els.tabBtnPositions, "positions"],
+    [els.tabBtnSaved, "saved"],
+    [els.tabBtnApplied, "applied"],
+    [els.tabBtnHidden, "hidden"],
+    [els.tabBtnUniversities, "universities"],
+  ];
+  for (const [btn, name] of tabButtons) {
+    if (!btn) continue;
+    const active = state.tab === name;
+    btn.setAttribute("aria-selected", String(active));
+    btn.tabIndex = active ? 0 : -1;
+  }
 
-  els.tabBtnUniversities.setAttribute("aria-selected", String(!isPos));
-  els.tabBtnUniversities.tabIndex = isPos ? -1 : 0;
-  setPanelHidden(els.panelUniversities, isPos);
+  setPanelHidden(els.panelPositions, isUnis);
+  setPanelHidden(els.panelUniversities, !isUnis);
 
-  renderCountryTabs();
-  if (!isPos) renderUniversities();
+  // Country tabs apply to Open Positions and Universities; Saved/Applied/Hidden are cross-country
+  if (els.countryTabs) {
+    els.countryTabs.hidden = isTriage;
+  }
+
+  if (isUnis) {
+    renderCountryTabs();
+    renderUniversities();
+  } else {
+    renderHeaderStats();
+    renderPositions();
+  }
   if (updateUrl) writeStateToUrl();
 }
 
@@ -565,28 +595,33 @@ function getBaseEligibleJobs(countryFilter = state.country, includeHidden = fals
       const days = daysUntilDeadline(job.deadline);
       if (days !== null && days < 0) return false;
     }
-    if (!includeHidden && state.inbox !== "hidden" && state.triage.hidden[job.job_id]) {
+    if (!includeHidden && state.triage.hidden[job.job_id]) {
       return false;
     }
     return true;
   });
 }
 
+function getJobsForActiveTab() {
+  const all = (state.jobsData && state.jobsData.jobs) || [];
+  if (state.tab === "saved") {
+    return all.filter((job) => Boolean(state.triage.saved[job.job_id]));
+  }
+  if (state.tab === "applied") {
+    return all.filter((job) => Boolean(state.triage.applied[job.job_id]));
+  }
+  if (state.tab === "hidden") {
+    return all.filter((job) => Boolean(state.triage.hidden[job.job_id]));
+  }
+  return getBaseEligibleJobs(state.country, false);
+}
+
 function getFilteredJobs() {
   const query = state.q.trim().toLowerCase();
-  const base = getBaseEligibleJobs(state.country, state.inbox === "hidden" || state.inbox === "saved" || state.inbox === "applied");
+  const base = getJobsForActiveTab();
   const filtered = base.filter((job) => {
-    const jid = job.job_id;
-    if (state.inbox === "hidden") {
-      if (!state.triage.hidden[jid]) return false;
-    } else if (state.inbox === "saved") {
-      if (!state.triage.saved[jid]) return false;
-    } else if (state.inbox === "applied") {
-      if (!state.triage.applied[jid]) return false;
-    } else if (state.inbox === "unseen") {
-      if (state.triage.hidden[jid] || !isUnseenJob(job)) return false;
-    } else {
-      if (state.triage.hidden[jid]) return false;
+    if (state.unseenOnly && !isUnseenJob(job)) {
+      return false;
     }
     if (state.source !== "all") {
       const src = job.source === "proactive_discovery" ? "proactive_discovery" : "monitored";
@@ -679,11 +714,11 @@ function renderHeaderStats() {
   if (els.statBtnMatched) {
     els.statBtnMatched.setAttribute(
       "aria-pressed",
-      String(state.tab === "positions" && state.inbox === "all" && state.source === "all" && !state.urgentOnly)
+      String(state.tab === "positions" && !state.unseenOnly && state.source === "all" && !state.urgentOnly)
     );
   }
   if (els.statBtnNew) {
-    els.statBtnNew.setAttribute("aria-pressed", String(state.tab === "positions" && state.inbox === "unseen"));
+    els.statBtnNew.setAttribute("aria-pressed", String(state.tab === "positions" && state.unseenOnly));
   }
   if (els.statBtnProactive) {
     els.statBtnProactive.setAttribute(
@@ -693,6 +728,17 @@ function renderHeaderStats() {
   }
   if (els.statBtnUrgent) {
     els.statBtnUrgent.setAttribute("aria-pressed", String(state.tab === "positions" && state.urgentOnly));
+  }
+
+  // Update cross-country Saved / Applied / Hidden tab counters
+  if (els.tabCountSaved) {
+    els.tabCountSaved.textContent = String(jobs.filter((j) => Boolean(state.triage.saved[j.job_id])).length);
+  }
+  if (els.tabCountApplied) {
+    els.tabCountApplied.textContent = String(jobs.filter((j) => Boolean(state.triage.applied[j.job_id])).length);
+  }
+  if (els.tabCountHidden) {
+    els.tabCountHidden.textContent = String(jobs.filter((j) => Boolean(state.triage.hidden[j.job_id])).length);
   }
   const generatedAt = state.jobsData && state.jobsData.generated_at;
   if (generatedAt) {
@@ -784,7 +830,7 @@ function renderCountryTabs() {
 }
 
 function renderCategoryBar() {
-  const baseJobs = getBaseEligibleJobs();
+  const baseJobs = getJobsForActiveTab();
   const counts = { all: baseJobs.length };
   for (const key of Object.keys(CATEGORY_LABELS)) counts[key] = 0;
   for (const job of baseJobs) {
@@ -811,76 +857,6 @@ function renderCategoryBar() {
   els.categoryPills.replaceChildren(...nodes);
 }
 
-function renderInboxBar() {
-  if (!els.inboxBar) return;
-  const allEligible = getBaseEligibleJobs(state.country, true);
-  let visibleCount = 0;
-  let unseenCount = 0;
-  let savedCount = 0;
-  let appliedCount = 0;
-  let hiddenCount = 0;
-
-  for (const job of allEligible) {
-    const jid = job.job_id;
-    const isHid = Boolean(state.triage.hidden[jid]);
-    if (isHid) {
-      hiddenCount += 1;
-    } else {
-      visibleCount += 1;
-      if (isUnseenJob(job)) unseenCount += 1;
-    }
-    if (state.triage.saved[jid]) savedCount += 1;
-    if (state.triage.applied[jid]) appliedCount += 1;
-  }
-
-  const items = [
-    ["all", `All (${visibleCount})`],
-    ["unseen", `Unseen (${unseenCount})`],
-    ["saved", `Saved (${savedCount})`],
-    ["applied", `Applied (${appliedCount})`],
-    ["hidden", `Hidden (${hiddenCount})`],
-  ];
-
-  const nodes = [document.createTextNode("Inbox: [ ")];
-  items.forEach(([id, label], idx) => {
-    if (idx > 0) nodes.push(document.createTextNode(" | "));
-    const btn = el("button", "link-btn", label);
-    btn.type = "button";
-    btn.setAttribute("aria-pressed", String(state.inbox === id));
-    btn.addEventListener("click", () => {
-      state.inbox = id;
-      state.focusedIndex = -1;
-      writeStateToUrl();
-      renderHeaderStats();
-      renderPositions();
-    });
-    nodes.push(btn);
-  });
-  nodes.push(document.createTextNode(" ]"));
-
-  const markBtn = el("button", "link-btn inbox-util-btn", "[Mark all seen]");
-  markBtn.type = "button";
-  markBtn.title = "Mark all currently published jobs as seen";
-  markBtn.addEventListener("click", markAllSeen);
-  nodes.push(markBtn);
-
-  const exportBtn = el("button", "link-btn inbox-util-btn", "[Export]");
-  exportBtn.type = "button";
-  exportBtn.title = "Download your saved/applied/hidden triage state as JSON";
-  exportBtn.addEventListener("click", exportTriageJson);
-  nodes.push(exportBtn);
-
-  const importBtn = el("button", "link-btn inbox-util-btn", "[Import]");
-  importBtn.type = "button";
-  importBtn.title = "Restore saved/applied/hidden triage state from a JSON backup";
-  importBtn.addEventListener("click", () => {
-    if (els.triageImportInput) els.triageImportInput.click();
-  });
-  nodes.push(importBtn);
-
-  els.inboxBar.replaceChildren(...nodes);
-}
-
 function buildJobRow(job, index) {
   const jid = job.job_id;
   const isSaved = Boolean(state.triage.saved[jid]);
@@ -897,12 +873,13 @@ function buildJobRow(job, index) {
   li.dataset.index = String(index);
 
   const head = el("div", "job-head");
+  const headMain = el("div", "job-head-main");
   if (isUnseenJob(job) && !isHidden) {
-    head.appendChild(el("span", "tag-new", "[NEW]"));
+    headMain.appendChild(el("span", "tag-new", "[NEW]"));
   }
   const jobCountry = job.country || "DE";
-  if (state.country === "all" || state.country === "OTHER") {
-    head.appendChild(el("span", "tag-country", `[${jobCountry}]`));
+  if (TRIAGE_TABS.has(state.tab) || state.country === "all" || state.country === "OTHER") {
+    headMain.appendChild(el("span", "tag-country", `[${jobCountry}]`));
   }
 
   const origTitle = (job.title || "Untitled Position").trim();
@@ -917,30 +894,52 @@ function buildJobRow(job, index) {
     link.href = href;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
-    head.appendChild(link);
+    headMain.appendChild(link);
   } else {
-    head.appendChild(el("strong", "", displayTitle));
+    headMain.appendChild(el("strong", "", displayTitle));
   }
 
   if (job.source === "proactive_discovery") {
-    head.appendChild(el("span", "tag-proactive", "[Proactive]"));
+    headMain.appendChild(el("span", "tag-proactive", "[Proactive]"));
   }
   if (job.llm_classified && job.llm_relevant) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
-    head.appendChild(el("span", "tag-ai", label));
+    headMain.appendChild(el("span", "tag-ai", label));
   }
   if (isSaved) {
-    head.appendChild(el("span", "tag-saved", "[SAVED]"));
+    headMain.appendChild(el("span", "tag-saved", "[SAVED]"));
   }
   if (isApplied) {
-    head.appendChild(el("span", "tag-applied", "[APPLIED]"));
+    headMain.appendChild(el("span", "tag-applied", "[APPLIED]"));
   }
   if (job.is_student_role) {
-    head.appendChild(el("span", "tag-student", "[SHK]"));
+    headMain.appendChild(el("span", "tag-student", "[SHK]"));
   }
   if (job.status_tier === "borderline") {
-    head.appendChild(el("span", "tag-borderline", "[broader]"));
+    headMain.appendChild(el("span", "tag-borderline", "[broader]"));
   }
+  head.appendChild(headMain);
+
+  const actions = el("span", "job-actions");
+  const saveBtn = el("button", "job-action-btn", isSaved ? "[★ Saved]" : "[☆ Save]");
+  saveBtn.type = "button";
+  saveBtn.setAttribute("aria-pressed", String(isSaved));
+  saveBtn.addEventListener("click", () => toggleTriageFlag("saved", jid));
+  actions.appendChild(saveBtn);
+
+  const appliedBtn = el("button", "job-action-btn", isApplied ? "[✓ Applied]" : "[Applied]");
+  appliedBtn.type = "button";
+  appliedBtn.setAttribute("aria-pressed", String(isApplied));
+  appliedBtn.addEventListener("click", () => toggleTriageFlag("applied", jid));
+  actions.appendChild(appliedBtn);
+
+  const hideBtn = el("button", "job-action-btn", isHidden ? "[Unhide]" : "[× Hide]");
+  hideBtn.type = "button";
+  hideBtn.setAttribute("aria-pressed", String(isHidden));
+  hideBtn.addEventListener("click", () => toggleTriageFlag("hidden", jid));
+  actions.appendChild(hideBtn);
+
+  head.appendChild(actions);
   li.appendChild(head);
 
   if (hasTranslation) {
@@ -996,32 +995,14 @@ function buildJobRow(job, index) {
   }
 
   if (job.first_seen) {
-    meta.appendChild(document.createTextNode(" | First discovered: "));
+    const discSpan = el("span", "meta-discovered");
+    discSpan.appendChild(document.createTextNode(" | First discovered: "));
     const seenTime = el("time", "", formatTimestamp(job.first_seen));
     seenTime.dateTime = job.first_seen;
-    meta.appendChild(seenTime);
+    discSpan.appendChild(seenTime);
+    meta.appendChild(discSpan);
   }
 
-  const actions = el("span", "job-actions");
-  const saveBtn = el("button", "job-action-btn", isSaved ? "[★ Saved]" : "[☆ Save]");
-  saveBtn.type = "button";
-  saveBtn.setAttribute("aria-pressed", String(isSaved));
-  saveBtn.addEventListener("click", () => toggleTriageFlag("saved", jid));
-  actions.appendChild(saveBtn);
-
-  const appliedBtn = el("button", "job-action-btn", isApplied ? "[✓ Applied]" : "[Applied]");
-  appliedBtn.type = "button";
-  appliedBtn.setAttribute("aria-pressed", String(isApplied));
-  appliedBtn.addEventListener("click", () => toggleTriageFlag("applied", jid));
-  actions.appendChild(appliedBtn);
-
-  const hideBtn = el("button", "job-action-btn", isHidden ? "[Unhide]" : "[× Hide]");
-  hideBtn.type = "button";
-  hideBtn.setAttribute("aria-pressed", String(isHidden));
-  hideBtn.addEventListener("click", () => toggleTriageFlag("hidden", jid));
-  actions.appendChild(hideBtn);
-
-  meta.appendChild(actions);
   li.appendChild(meta);
   return li;
 }
@@ -1045,26 +1026,41 @@ function setKeyboardFocus(nextIndex) {
 
 function renderPositions() {
   renderCountryTabs();
-  renderInboxBar();
   renderCategoryBar();
   const filtered = getFilteredJobs();
   state.renderedJobs = filtered;
   if (state.focusedIndex >= filtered.length) {
     state.focusedIndex = filtered.length - 1;
   }
-  els.tabCountPositions.textContent = String(filtered.length);
-  const countrySuffix = state.country === "all" ? "" : ` in ${COUNTRY_LABELS[state.country]}`;
-  const inboxSuffix = state.inbox === "all" ? "" : ` · ${state.inbox}`;
-  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${countrySuffix}${inboxSuffix} (sorted by ${state.sort}):`;
+  if (state.tab === "positions") {
+    els.tabCountPositions.textContent = String(filtered.length);
+  } else {
+    els.tabCountPositions.textContent = String(getBaseEligibleJobs(state.country, false).length);
+  }
+
+  let scopeSuffix = "";
+  if (state.tab === "saved") scopeSuffix = " (all saved across all countries)";
+  else if (state.tab === "applied") scopeSuffix = " (all applied across all countries)";
+  else if (state.tab === "hidden") scopeSuffix = " (all hidden across all countries)";
+  else if (state.country !== "all") scopeSuffix = ` in ${COUNTRY_LABELS[state.country]}`;
+  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${scopeSuffix} (sorted by ${state.sort}):`;
 
   if (filtered.length === 0) {
     els.jobsList.replaceChildren();
     els.emptyState.hidden = false;
     const totalAll = ((state.jobsData && state.jobsData.jobs) || []).length;
-    els.emptyStateMessage.textContent =
-      totalAll === 0
-        ? " No postings loaded yet. Check the Monitored Universities tab for direct official links."
-        : " Try switching inbox/country tabs, clearing a filter, or enabling broader / student roles.";
+    if (state.tab === "saved") {
+      els.emptyStateMessage.textContent = " No saved positions yet — click [☆ Save] (or press s) on any job.";
+    } else if (state.tab === "applied") {
+      els.emptyStateMessage.textContent = " No applied positions tracked yet — click [Applied] (or press a) on any job.";
+    } else if (state.tab === "hidden") {
+      els.emptyStateMessage.textContent = " No hidden positions.";
+    } else {
+      els.emptyStateMessage.textContent =
+        totalAll === 0
+          ? " No postings loaded yet. Check the Monitored Universities tab for direct official links."
+          : " Try switching country tabs, clearing a filter, or enabling broader / student roles.";
+    }
     return;
   }
 
@@ -1183,8 +1179,11 @@ function renderUniversities() {
 function bindEvents() {
   const viewTabs = [
     [els.tabBtnPositions, "positions"],
+    [els.tabBtnSaved, "saved"],
+    [els.tabBtnApplied, "applied"],
+    [els.tabBtnHidden, "hidden"],
     [els.tabBtnUniversities, "universities"],
-  ];
+  ].filter(([btn]) => Boolean(btn));
 
   viewTabs.forEach(([btn, name], idx) => {
     btn.addEventListener("click", () => switchTab(name));
@@ -1234,7 +1233,7 @@ function bindEvents() {
   if (els.statBtnMatched) {
     els.statBtnMatched.addEventListener("click", () => {
       state.tab = "positions";
-      state.inbox = "all";
+      state.unseenOnly = false;
       state.source = "all";
       state.urgentOnly = false;
       syncControlsFromState();
@@ -1247,7 +1246,7 @@ function bindEvents() {
   if (els.statBtnNew) {
     els.statBtnNew.addEventListener("click", () => {
       state.tab = "positions";
-      state.inbox = state.inbox === "unseen" ? "all" : "unseen";
+      state.unseenOnly = !state.unseenOnly;
       syncControlsFromState();
       writeStateToUrl();
       renderHeaderStats();
@@ -1275,6 +1274,27 @@ function bindEvents() {
       writeStateToUrl();
       renderHeaderStats();
       renderPositions();
+    });
+  }
+
+  if (els.toggleUnseen) {
+    els.toggleUnseen.addEventListener("change", () => {
+      state.unseenOnly = els.toggleUnseen.checked;
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.btnMarkSeen) {
+    els.btnMarkSeen.addEventListener("click", markAllSeen);
+  }
+  if (els.btnTriageExport) {
+    els.btnTriageExport.addEventListener("click", exportTriageJson);
+  }
+  if (els.btnTriageImport) {
+    els.btnTriageImport.addEventListener("click", () => {
+      if (els.triageImportInput) els.triageImportInput.click();
     });
   }
 
@@ -1366,7 +1386,7 @@ function bindEvents() {
     state.tier = "all";
     state.bundesland = "all";
     state.sort = "relevance";
-    state.inbox = "all";
+    state.unseenOnly = false;
     state.urgentOnly = false;
     state.showStudents = false;
     state.showBorderline = false;
@@ -1397,7 +1417,7 @@ function bindEvents() {
 
     if (e.key === "/") {
       e.preventDefault();
-      if (state.tab !== "positions") switchTab("positions");
+      if (state.tab === "universities") switchTab("positions");
       els.searchInput.focus();
       els.searchInput.select();
       return;
@@ -1408,7 +1428,7 @@ function bindEvents() {
       return;
     }
 
-    if (state.tab !== "positions" || !state.renderedJobs.length) return;
+    if (state.tab === "universities" || !state.renderedJobs.length) return;
 
     if (e.key === "j") {
       e.preventDefault();

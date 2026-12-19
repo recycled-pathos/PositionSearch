@@ -592,8 +592,11 @@ input[type="search"] {
   text-decoration: none;
 }
 
-.inbox-util-btn {
-  margin-left: 6px;
+.triage-utils {
+  margin-left: auto;
+  display: inline-flex;
+  gap: 6px;
+  font-family: "Courier New", Courier, monospace;
   font-size: 0.6875rem;
 }
 
@@ -662,7 +665,8 @@ input[type="search"] {
 
 .job-list.is-compact .job-orig,
 .job-list.is-compact .job-summary,
-.job-list.is-compact .job-rationale {
+.job-list.is-compact .job-rationale,
+.job-list.is-compact .meta-discovered {
   display: none;
 }
 
@@ -676,9 +680,10 @@ input[type="search"] {
 }
 
 .job-actions {
+  flex: 0 0 auto;
   display: inline-flex;
   gap: 6px;
-  margin-left: 8px;
+  white-space: nowrap;
   font-family: "Courier New", Courier, monospace;
   font-size: 0.6875rem;
 }
@@ -727,9 +732,18 @@ input[type="search"] {
 }
 
 .job-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
   font-size: 0.8125rem;
   line-height: 1.45;
   margin-bottom: 2px;
+}
+
+.job-head-main {
+  min-width: 0;
+  flex: 1 1 auto;
 }
 
 .job-head a {
