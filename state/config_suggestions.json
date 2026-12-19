@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-12-19T18:08:00Z",
+  "suggestions": [
+    {
+      "university_id": "ca-ecuad",
+      "issue": "Configured jobs_url https://www.ecuad.ca/about/careers-at-ecu returns HTTP 403.",
+      "suggestion": "Update jobs_url to https://ecuad.ca/careers-at-ecu/ (new ECU careers hub linking to Faculty+Staff ATS)."
+    },
+    {
+      "university_id": "se-gu-hdk",
+      "issue": "Configured jobs_url https://www.gu.se/en/work-at-the-university-of-gothenburg returns HTTP 403.",
+      "suggestion": "Use ReachMee feed directly: https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK (or filter for HDK-Valand)."
+    },
+    {
+      "university_id": "udk-berlin",
+      "issue": "Configured jobs_url renders client-side via JS/Stellenticket embed.",
+      "suggestion": "Investigate Stellenticket JSON/RSS endpoint for UdK Berlin (stellenticket.de)."
+    },
+    {
+      "university_id": "adbk-nuernberg",
+      "issue": "HTML crawler picks up 27 non-job navigation/news/gallery links from adbk-nuernberg.de alongside BITE postings.",
+      "suggestion": "Restrict HTML link discovery or switch jobs_url to https://karriere.adbk-nuernberg.de/ (BITE portal)."
+    },
+    {
+      "university_id": "filmuniversitaet-babelsberg",
+      "issue": "Portal returned anti-bot interstitial ('Bitte warten Sie, während Ihre Anfrage geprüft wird …'), causing zero_jobs despite active W2 professorships on academics.de.",
+      "suggestion": "Check if Filmuniversität uses a BITE/Softgarden ATS subdomain directly instead of the main CMS wrapper."
+    }
+  ]
+}

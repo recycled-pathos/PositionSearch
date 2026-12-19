@@ -1,0 +1,1995 @@
+{
+  "updated_at": "2026-12-19T18:09:06Z",
+  "entries": {
+    "4541a30de9426234": {
+      "university_id": "abk-karlsruhe",
+      "url": "https://bewerbermanagement.net/jobposting/ff4879dee7ed1718603055ed1f2b2f276cf28ced0",
+      "index_hash": "c0e93bfed6ae59bb",
+      "content_hash": "c0e93bfed6ae59bb",
+      "decision": "rejected",
+      "reason": "Pure legal/Justiziariat and data protection administrative role with zero art/design/media/workshop scope.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "9e718a8a3c98b1c8": {
+      "university_id": "abk-stuttgart",
+      "url": "https://stelle.pro/jobposting/02bbc20757e542dd81c6acf9fe55c68b88d327470",
+      "index_hash": "09c334bd4964503a",
+      "content_hash": "09c334bd4964503a",
+      "decision": "borderline",
+      "reason": "Borderline art-academy academic staff role in aesthetics and artistic research without explicit tech/media focus.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8f0446c4b9b4de1d": {
+      "university_id": "abk-stuttgart",
+      "url": "https://stelle.pro/jobposting/b28280767c3da1b9a26657fcd055095bdd3e55920",
+      "index_hash": "f400b9ef6864a04d",
+      "content_hash": "f400b9ef6864a04d",
+      "decision": "matched",
+      "reason": "Involves foundational design teaching, hands-on workshop mentoring, and interdisciplinary architecture/industrial design.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a233f779571b65a2": {
+      "university_id": "adbk-muenchen",
+      "url": "https://stelle.pro/jobposting/a1883890b1c286558570a7781f26d66ba84d97930",
+      "index_hash": "8471ad5b649311f0",
+      "content_hash": "8471ad5b649311f0",
+      "decision": "rejected",
+      "reason": "Building facilities HVAC/heating technician role unrelated to media, electronics labs, or creative technology.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f4cf6fd75286a7b2": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://karriere.adbk-nuernberg.de/jobposting/cd4ee1d85cbba68154fe5c883556f718dbc5729e0",
+      "index_hash": "a3671c75307ba20c",
+      "content_hash": "a3671c75307ba20c",
+      "decision": "rejected",
+      "reason": "Pure finance and budget administration leadership role (Leitung Finanzen).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "fc7b0ed7a18076ef": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://karriere.adbk-nuernberg.de/jobposting/d4f50ec283ae233b1e65f39954805f0ddbfdf4170",
+      "index_hash": "044fed19dd1ce886",
+      "content_hash": "044fed19dd1ce886",
+      "decision": "rejected",
+      "reason": "Executive university administration / Chancellor role (Verwaltungsleitung/Kanzler).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d229c1d74b74a1b9": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/stellenausschreibung-adbk-nurnberg/",
+      "index_hash": "3555b9d79680f81b",
+      "content_hash": "3555b9d79680f81b",
+      "decision": "rejected",
+      "reason": "Non-job news stub page listing navigation and upcoming exhibitions.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "512b85f04c485a11": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/architektur/",
+      "index_hash": "656375c4170e8bab",
+      "content_hash": "5f3e3523a81dc7d1",
+      "decision": "rejected",
+      "reason": "Non-job informational page about campus architecture history.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b786c4a792d4ef51": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/chancengleichheit-inklusion-und-diversitat/",
+      "index_hash": "16978fb66929af78",
+      "content_hash": "192b2c724b25bb26",
+      "decision": "rejected",
+      "reason": "Non-job institutional mission page on equality, inclusion, and diversity.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6c7e64e7482006f8": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/einrichtungen/",
+      "index_hash": "e725c292c4e6c1d3",
+      "content_hash": "be31c13a4d17bb08",
+      "decision": "rejected",
+      "reason": "Non-job informational page listing central academy facilities.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "94d74f4c0d243f6a": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/geschichte/",
+      "index_hash": "79f038ace8790021",
+      "content_hash": "f50e432e8f92b323",
+      "decision": "rejected",
+      "reason": "Non-job informational page on the history of AdBK Nürnberg.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "910e558d33c2004b": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/gremien/",
+      "index_hash": "9d35fd7d4abee5fb",
+      "content_hash": "27a3b12c6bc7ebb0",
+      "decision": "rejected",
+      "reason": "Non-job institutional governance and committees directory page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "19be1f40e28c7f6e": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/hochschulverwaltung/",
+      "index_hash": "9bc8dabd68c92679",
+      "content_hash": "433494580c1e1849",
+      "decision": "rejected",
+      "reason": "Non-job administrative staff contact directory page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "aee6e68eb9bf64a0": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/lehrpersonal/",
+      "index_hash": "9a7d7a2eb2863fa8",
+      "content_hash": "8bcb02e99ffb18a3",
+      "decision": "rejected",
+      "reason": "Non-job teaching and workshop staff directory page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "75f413e6e27f61f7": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/professorinnen-und-professoren/",
+      "index_hash": "384c9cdd97069716",
+      "content_hash": "20f72c52b3a17918",
+      "decision": "rejected",
+      "reason": "Non-job faculty professors directory page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "da12d334582b1b7b": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/akademie/selbstverstaendnis/",
+      "index_hash": "8a04beaf56abc22c",
+      "content_hash": "5677b8e77f92a0c9",
+      "decision": "rejected",
+      "reason": "Non-job academy mission statement page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a232fa618c48440b": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/bewerbung/bewerbung-und-aufnahmeverfahren/",
+      "index_hash": "9da6fffadf21f135",
+      "content_hash": "2175ff30101ee790",
+      "decision": "rejected",
+      "reason": "Non-job student admissions and portfolio review page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "311fe0d0bb801548": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/bewerbung/bewerbungstermine/",
+      "index_hash": "9d4ad8f18bf245d6",
+      "content_hash": "e096f8b1194d5928",
+      "decision": "rejected",
+      "reason": "Non-job student application deadlines page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "99a470822bd6d760": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/diskurs/projekte/",
+      "index_hash": "984fe09f3cf5c297",
+      "content_hash": "39bf00430acc640c",
+      "decision": "rejected",
+      "reason": "Non-job projects overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3e9bd0eafcbaf18e": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/diskurs/symposien/",
+      "index_hash": "bdc70a8a564d3bf9",
+      "content_hash": "17fc51a67f425354",
+      "decision": "rejected",
+      "reason": "Non-job symposia archive page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "325128885ba7cdca": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/galerie/",
+      "index_hash": "ac9f0a23b7160dc5",
+      "content_hash": "f542531ddc1eaeb7",
+      "decision": "rejected",
+      "reason": "Non-job academy gallery overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f5ae4fbd32b9067d": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/circus/",
+      "index_hash": "78941a35b9c98904",
+      "content_hash": "78941a35b9c98904",
+      "decision": "rejected",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "baa7a27f8cecb388": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/einblick-in-progress/",
+      "index_hash": "a8eab209761d75cb",
+      "content_hash": "a8eab209761d75cb",
+      "decision": "rejected",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3c245afc89eb86db": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/groundes-a-mythology-of-the-silverlake-lines-of-history/",
+      "index_hash": "9bd3cdc3d8f01100",
+      "content_hash": "9bd3cdc3d8f01100",
+      "decision": "rejected",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "5a8c77dabcd03c9d": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/julie-batteux/",
+      "index_hash": "302d48f525d09b85",
+      "content_hash": "302d48f525d09b85",
+      "decision": "rejected",
+      "reason": "Non-job award/fellowship news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c0bcb7a3434d9b74": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/leonhard-und-ida-wolf-gedachtnispreis-2026/",
+      "index_hash": "5d1b626987da769d",
+      "content_hash": "5d1b626987da769d",
+      "decision": "rejected",
+      "reason": "Non-job prize news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "88269367aec6a18d": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/max-und-rita-korndl-forderpreis-2026/",
+      "index_hash": "1621d08a832d76e9",
+      "content_hash": "1621d08a832d76e9",
+      "decision": "rejected",
+      "reason": "Non-job prize news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "00b776a5827ec66c": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/moglichmacher-2026/",
+      "index_hash": "5bb50a46b71102a9",
+      "content_hash": "5bb50a46b71102a9",
+      "decision": "rejected",
+      "reason": "Non-job award news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "bbf76ad4b02afb40": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/positionierung-der-akademie/",
+      "index_hash": "d1952f1d188b4c50",
+      "content_hash": "d1952f1d188b4c50",
+      "decision": "rejected",
+      "reason": "Non-job institutional press statement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "78a253163967b610": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/rainer-funk/",
+      "index_hash": "c6538e51197ceba5",
+      "content_hash": "c6538e51197ceba5",
+      "decision": "rejected",
+      "reason": "Non-job memorial news post.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e94e225df99a9ea0": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/still-leben/",
+      "index_hash": "47f766c957d0769f",
+      "content_hash": "47f766c957d0769f",
+      "decision": "rejected",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6c24b411b6d3dc00": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/news/torsion/",
+      "index_hash": "a016e932fe69cdd6",
+      "content_hash": "a016e932fe69cdd6",
+      "decision": "rejected",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "157b112fc4e25adc": {
+      "university_id": "adbk-nuernberg",
+      "url": "https://adbk-nuernberg.de/register/adresse/",
+      "index_hash": "9a06036777faf494",
+      "content_hash": "db76325dd92d9af4",
+      "decision": "rejected",
+      "reason": "Non-job campus address and contact page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "998005c4bbb5648b": {
+      "university_id": "alanus-hochschule",
+      "url": "https://www.alanus.edu/aus-der-hochschule/stellenausschreibung-fachbereichsasassistenz-kpt/",
+      "index_hash": "67a9a57b748cbe5a",
+      "content_hash": "5497e2526fe377f3",
+      "decision": "rejected",
+      "reason": "Administrative/secretarial department assistant for BA Art-Pedagogy-Therapy with no media/tech/workshop component.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8c21585f45aae651": {
+      "university_id": "alanus-hochschule",
+      "url": "https://www.alanus.edu/hochschule/",
+      "index_hash": "e735900e1e465db4",
+      "content_hash": "b850a24806ff476d",
+      "decision": "rejected",
+      "reason": "Non-job university profile overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3285f7c5cacb3e6a": {
+      "university_id": "burg-halle",
+      "url": "https://www.burg-halle.de/artikel/a/kuenstlerische-r-mitarbeiterin-w-m-d-x-grundlagen-der-gestaltung-dreidimensionales-gestalten",
+      "index_hash": "b36ddd7f66bef046",
+      "content_hash": "56cf3b8c3a632a59",
+      "decision": "matched",
+      "reason": "Artistic/design teaching staff role in 3D spatial design at Burg Halle Design Faculty.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ae8c45016fdab100": {
+      "university_id": "burg-halle",
+      "url": "https://www.burg-halle.de/artikel/a/kuenstlerischer-mitarbeiterin-w-m-d-x-kommunikationsdesign-informationsdesign",
+      "index_hash": "ad21e8e3ae9d33e5",
+      "content_hash": "fbde8de8fe73b454",
+      "decision": "matched",
+      "reason": "Artistic staff role in information design and visual strategies at Burg Halle Design Faculty.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "7aac53e0cb307569": {
+      "university_id": "ca-auarts",
+      "url": "https://www.dayforcehcm.com/CandidatePortal/en-US/auarts",
+      "index_hash": "2456904384789b59",
+      "content_hash": "2456904384789b59",
+      "decision": "rejected",
+      "reason": "Non-job generic link to the external Dayforce candidate portal.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ce38114ce016be6c": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6186",
+      "index_hash": "02fd5e16ae8112c1",
+      "content_hash": "7af553617414977b",
+      "decision": "rejected",
+      "reason": "Campus security patrol agent role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d96d863dc42f4386": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6203",
+      "index_hash": "789165fc41448cab",
+      "content_hash": "4365a1d04f45e262",
+      "decision": "matched",
+      "reason": "Direct match for technical AV lab/workshop support, audio-video production equipment, and creative troubleshooting.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3d47cc52f4f8d04a": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6275",
+      "index_hash": "a2637de57dfe0be6",
+      "content_hash": "626783b7421877ac",
+      "decision": "rejected",
+      "reason": "Outdoor groundskeeping and snow removal role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "7fc2ba55ca45431f": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6281",
+      "index_hash": "3f881ebc3a669b4f",
+      "content_hash": "df6c54f1cd1973ee",
+      "decision": "rejected",
+      "reason": "Kitchen culinary role (Demi Chef de Partie).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ee754310fc81a8ca": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6296",
+      "index_hash": "c683c9c98f4165be",
+      "content_hash": "553f511d53c4c5d4",
+      "decision": "rejected",
+      "reason": "Custodial and janitorial building services role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b2ee275a03d0bf38": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6298",
+      "index_hash": "7820cc2833ed3730",
+      "content_hash": "827a04bb910cf2dd",
+      "decision": "rejected",
+      "reason": "Hospitality food and beverage management role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d2608ed85e72ecc5": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6301",
+      "index_hash": "4c7e960e0121b89a",
+      "content_hash": "5885cedb7711346a",
+      "decision": "rejected",
+      "reason": "Custodial and janitorial building services role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "2922dc0e6d34a903": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6316",
+      "index_hash": "0db604bcc29a20bf",
+      "content_hash": "a852329871d37a5e",
+      "decision": "matched",
+      "reason": "Strong fit for stage/lighting design, control systems, and technical production workshop management.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c6384e7f24e513d0": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6317",
+      "index_hash": "96421512fdbf9d2e",
+      "content_hash": "3a95f97a98587b19",
+      "decision": "rejected",
+      "reason": "Kitchen dishwashing/stewarding role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c2ca3419080c1440": {
+      "university_id": "ca-banff",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6318",
+      "index_hash": "1e256717e07659a0",
+      "content_hash": "82bc2e815f5208ec",
+      "decision": "rejected",
+      "reason": "Hospitality and conference event management role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ea749464a89c27ab": {
+      "university_id": "ca-concordia",
+      "url": "https://www.concordia.ca/finearts/about/curriculab.html",
+      "index_hash": "ef2af09c7f294c0d",
+      "content_hash": "dd866665d322b22e",
+      "decision": "rejected",
+      "reason": "Non-job internal curriculum development lab information page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8e21846e1167dc77": {
+      "university_id": "ca-concordia",
+      "url": "https://www.concordia.ca/hr/jobs.html",
+      "index_hash": "1ba2bda7c3bbb950",
+      "content_hash": "fe3f24a594c40a19",
+      "decision": "rejected",
+      "reason": "Non-job general HR landing page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "384fd4e3c27b58fc": {
+      "university_id": "ca-concordia",
+      "url": "https://www.concordia.ca/hr/jobs/openings.html",
+      "index_hash": "41000531cadc06fd",
+      "content_hash": "f4f4c69f409e720f",
+      "decision": "rejected",
+      "reason": "Non-job HR job categories overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "85aac0563cbf8a05": {
+      "university_id": "ca-nscad",
+      "url": "https://nscad.ca/wp-content/uploads/2026/11/Vacancy-Notice-for-Winter-2027_-Individual-Course-Appointment_v7.pdf",
+      "index_hash": "f666fa6c426fb1f8",
+      "content_hash": "a49f6b253c73bc52",
+      "decision": "rejected",
+      "reason": "Expired Winter 2027 sessional call (deadline 2026-11-18) for traditional drawing and intermediate studio photography.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "db1ae119d3d096e3": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3868",
+      "index_hash": "f89b444ddd1cc6d1",
+      "content_hash": "1e2a1fe8489ed0ed",
+      "decision": "rejected",
+      "reason": "Commercial revenue diversification and business administration leadership role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "0b92f84d84332db5": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3884",
+      "index_hash": "fa476957aaeabce9",
+      "content_hash": "06d9c13c9ca0a627",
+      "decision": "rejected",
+      "reason": "Legal privacy compliance and records management specialist role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1a678d0009f426a3": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3899",
+      "index_hash": "77abc29245ca074e",
+      "content_hash": "b02afa391216f76b",
+      "decision": "rejected",
+      "reason": "Corporate/institutional PR and marketing communications director role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8baa49447c40db0d": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3901",
+      "index_hash": "5c8526c5740aa247",
+      "content_hash": "39a0b543c3aed65c",
+      "decision": "rejected",
+      "reason": "Student admissions outreach and recruitment coordinator role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4339f11f9139ea35": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3926",
+      "index_hash": "86afbf16c9b33562",
+      "content_hash": "df300323a4ee69a2",
+      "decision": "rejected",
+      "reason": "HR and organizational transformation business analyst role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f3480a681ed90236": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3927",
+      "index_hash": "19805bbcebd6cb8f",
+      "content_hash": "ffb6466e6d8af494",
+      "decision": "rejected",
+      "reason": "HR and organizational development project management role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "7e56cd3d88964ef1": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3933",
+      "index_hash": "eb96ed7aa79138e5",
+      "content_hash": "6f6c58750da2c10f",
+      "decision": "matched",
+      "reason": "Involves exhibition production, AV/media technical coordination, and exhibition design at OCAD University.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f4e17659147d685b": {
+      "university_id": "ca-ocad",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3945",
+      "index_hash": "0fd3b1e15ab08788",
+      "content_hash": "fca0c7b39ef3b14e",
+      "decision": "rejected",
+      "reason": "Pure HR/People & Culture academic coordinator role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "52c99d34f4ecd6f0": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560347",
+      "index_hash": "619d5fa4cb356b76",
+      "content_hash": "619d5fa4cb356b76",
+      "decision": "rejected",
+      "reason": "Tenure-track faculty positions in Social Work.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ce836334aebee84e": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560419",
+      "index_hash": "a7f9f6b6367390fa",
+      "content_hash": "a7f9f6b6367390fa",
+      "decision": "rejected",
+      "reason": "Tenure-track faculty position in Physics Pedagogy.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "170dba734b120ce6": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561005",
+      "index_hash": "ad0cadb82b03dc3a",
+      "content_hash": "ad0cadb82b03dc3a",
+      "decision": "rejected",
+      "reason": "Business school faculty position in Information Technology Management (TRSM).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "bcf97333d9edc4d4": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561490",
+      "index_hash": "3011334c108d1726",
+      "content_hash": "3011334c108d1726",
+      "decision": "rejected",
+      "reason": "Business school faculty position in Information Technology Management (TRSM).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "aae4258b21147eb0": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561829",
+      "index_hash": "4b63db4ec67f55dd",
+      "content_hash": "4b63db4ec67f55dd",
+      "decision": "rejected",
+      "reason": "Business school faculty position in Global Management.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "7cda935626f0daf4": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561830",
+      "index_hash": "cc4f9c92d48b7849",
+      "content_hash": "cc4f9c92d48b7849",
+      "decision": "rejected",
+      "reason": "Business school faculty position in International Business.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6fc573e36eb793bf": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561831",
+      "index_hash": "58dc66d1307ac2ea",
+      "content_hash": "58dc66d1307ac2ea",
+      "decision": "rejected",
+      "reason": "Business school faculty position in Quantitative Methods and Business Analytics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b276f255ecae83b9": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561843",
+      "index_hash": "eb0f79f3a5cc1f99",
+      "content_hash": "eb0f79f3a5cc1f99",
+      "decision": "rejected",
+      "reason": "Faculty position in Law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "5ccdd81cbe0ccf00": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561844",
+      "index_hash": "5bb2d65949a53378",
+      "content_hash": "5bb2d65949a53378",
+      "decision": "rejected",
+      "reason": "Faculty positions in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e6b62ca3ace135c0": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561845",
+      "index_hash": "2a2b1260dec309ca",
+      "content_hash": "2a2b1260dec309ca",
+      "decision": "rejected",
+      "reason": "Faculty position in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ab7b817be2a79631": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561846",
+      "index_hash": "0ef2cd23895ce26d",
+      "content_hash": "0ef2cd23895ce26d",
+      "decision": "rejected",
+      "reason": "Limited-term faculty position in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "94f4165f95f015a1": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562007",
+      "index_hash": "d34664e4a3873681",
+      "content_hash": "d34664e4a3873681",
+      "decision": "rejected",
+      "reason": "Faculty position in Civil Engineering.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "14e91aff9e1985b7": {
+      "university_id": "ca-tmu",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562025",
+      "index_hash": "19fc63e176301d73",
+      "content_hash": "19fc63e176301d73",
+      "decision": "rejected",
+      "reason": "Faculty position in Inorganic Chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6f5b74574c768d79": {
+      "university_id": "ca-york",
+      "url": "https://sfs.yorku.ca/work-study-programs",
+      "index_hash": "17b08ef9c64fa857",
+      "content_hash": "17b08ef9c64fa857",
+      "decision": "rejected",
+      "reason": "Non-job Work Study Program information page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "dd09db2d653c173b": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/hr/viewopportunities/other-job-opportunities/",
+      "index_hash": "66fffd73883d7158",
+      "content_hash": "66fffd73883d7158",
+      "decision": "rejected",
+      "reason": "Non-job careers category index page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f1aaba1548b64098": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/hr/yu-hire-resources-for-external-applicants/",
+      "index_hash": "b18004eecb26b9cc",
+      "content_hash": "b18004eecb26b9cc",
+      "decision": "rejected",
+      "reason": "Non-job applicant resources page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "89292ce2a6f80f96": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accessibility-for-persons-with-disabilities-statement-of-commitment/",
+      "index_hash": "a8e34ec3313366af",
+      "content_hash": "a8e34ec3313366af",
+      "decision": "rejected",
+      "reason": "Non-job accessibility policy page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "90ab38e2e931debe": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities-procedures-on/",
+      "index_hash": "26470ed157b66b26",
+      "content_hash": "26470ed157b66b26",
+      "decision": "rejected",
+      "reason": "Non-job employment accommodation procedures page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "5849eb685ddea9dd": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities/",
+      "index_hash": "cb400a7cdae9d977",
+      "content_hash": "cb400a7cdae9d977",
+      "decision": "rejected",
+      "reason": "Non-job employment accommodation policy page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a62f5389bfbcf472": {
+      "university_id": "ca-york",
+      "url": "https://www.yorku.ca/vpepc/faculty-affairs/faculty-recruitment/",
+      "index_hash": "b27862a3971be170",
+      "content_hash": "b27862a3971be170",
+      "decision": "rejected",
+      "reason": "Non-job faculty recruitment overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "23e6c7749a2c5413": {
+      "university_id": "dk-aau",
+      "url": "https://www.stillinger.aau.dk/phd-stillinger",
+      "index_hash": "a1497f98a3cd00d2",
+      "content_hash": "a1497f98a3cd00d2",
+      "decision": "rejected",
+      "reason": "Non-job PhD positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "62ab6f48f6d0743c": {
+      "university_id": "dk-aau",
+      "url": "https://www.stillinger.aau.dk/teknisk-administrative-stillinger",
+      "index_hash": "c27cde7cc33e1ba1",
+      "content_hash": "c27cde7cc33e1ba1",
+      "decision": "rejected",
+      "reason": "Non-job technical-administrative positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e215416da92bea0e": {
+      "university_id": "dk-aau",
+      "url": "https://www.stillinger.aau.dk/videnskabelige-stillinger",
+      "index_hash": "6a1e6f55d2e84120",
+      "content_hash": "6a1e6f55d2e84120",
+      "decision": "rejected",
+      "reason": "Non-job academic positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ebc211db7449f0dd": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/open-positions/open-application-for-aalto-university",
+      "index_hash": "6c857038e673c36b",
+      "content_hash": "6c857038e673c36b",
+      "decision": "rejected",
+      "reason": "Generic open application form from 2022, not a specific role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d7741345ee84c080": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/for-international-staff",
+      "index_hash": "dcb6b10be306778b",
+      "content_hash": "dcb6b10be306778b",
+      "decision": "rejected",
+      "reason": "Non-job international staff info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "257a2a56a1ebed8e": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/recruiting-at-aalto",
+      "index_hash": "b568b4343204b058",
+      "content_hash": "b568b4343204b058",
+      "decision": "rejected",
+      "reason": "Non-job recruiting overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1e87f19d5af3e0f7": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/working-at-aalto",
+      "index_hash": "d91892c4b988a671",
+      "content_hash": "d91892c4b988a671",
+      "decision": "rejected",
+      "reason": "Non-job working at Aalto info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4974f7eafb1d6fce": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/node/581796",
+      "index_hash": "a318f61e94edb9c7",
+      "content_hash": "a318f61e94edb9c7",
+      "decision": "rejected",
+      "reason": "Non-job recruitment privacy notice.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3f801c4be4c624c5": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/code-of-conduct",
+      "index_hash": "16e79cd0a8bce4ff",
+      "content_hash": "16e79cd0a8bce4ff",
+      "decision": "rejected",
+      "reason": "Non-job Code of Conduct page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a19b604a96dab46e": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/data-protection-and-gdpr",
+      "index_hash": "acf26fa4da20295e",
+      "content_hash": "acf26fa4da20295e",
+      "decision": "rejected",
+      "reason": "Non-job Privacy Policy & GDPR page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "5ec06af9deedba80": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/organisation-and-strategy/equality",
+      "index_hash": "884822f5bc6bbe7f",
+      "content_hash": "884822f5bc6bbe7f",
+      "decision": "rejected",
+      "reason": "Non-job Equality policy page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "fa40ce1537ffec15": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/sustainable-development",
+      "index_hash": "4609310c2a108078",
+      "content_hash": "4609310c2a108078",
+      "decision": "rejected",
+      "reason": "Non-job Sustainable development page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "2c365084c283f403": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/value-base",
+      "index_hash": "e1522eeb6cc701f1",
+      "content_hash": "e1522eeb6cc701f1",
+      "decision": "rejected",
+      "reason": "Non-job Value base page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f273d0dec08227d6": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/node/12754",
+      "index_hash": "939decbc29fc740b",
+      "content_hash": "939decbc29fc740b",
+      "decision": "rejected",
+      "reason": "Non-job open learning info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e42f3901ff8b7a58": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/fi/metropoliasta/kestava-kehitys",
+      "index_hash": "1dc29f3c742c5a15",
+      "content_hash": "1dc29f3c742c5a15",
+      "decision": "rejected",
+      "reason": "Non-job sustainability info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f6b4e26fecf824cc": {
+      "university_id": "fi-tuni",
+      "url": "https://projects.tuni.fi/hiddengems/",
+      "index_hash": "2c33cc2eb7213913",
+      "content_hash": "2c33cc2eb7213913",
+      "decision": "rejected",
+      "reason": "Non-job Hidden Gems external info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a389056b40d5ff77": {
+      "university_id": "fi-tuni",
+      "url": "https://sites.tuni.fi/sportuni-en/",
+      "index_hash": "0d9362740b861f4c",
+      "content_hash": "0d9362740b861f4c",
+      "decision": "rejected",
+      "reason": "Non-job SportUni info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "30d0eb5906c38955": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/about-us/tampere-university/strategy-and-key-information",
+      "index_hash": "6cb2867ee3d87078",
+      "content_hash": "6cb2867ee3d87078",
+      "decision": "rejected",
+      "reason": "Non-job strategy and values page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ae97144dbb2c1837": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university",
+      "index_hash": "8f7395fa17dca397",
+      "content_hash": "8f7395fa17dca397",
+      "decision": "rejected",
+      "reason": "Non-job open positions overview link.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "5092365b59fe0545": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/principles-of-recruitment",
+      "index_hash": "ce19e52dc01635a5",
+      "content_hash": "ce19e52dc01635a5",
+      "decision": "rejected",
+      "reason": "Non-job recruitment principles page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f6c82ca8f27e4337": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/node/37376?channel=main_site",
+      "index_hash": "a37a2ac40cff6a92",
+      "content_hash": "a37a2ac40cff6a92",
+      "decision": "rejected",
+      "reason": "Non-job relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4576b3cacf80e29e": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/node/37384?channel=main_site",
+      "index_hash": "c5472fd4cb570894",
+      "content_hash": "c5472fd4cb570894",
+      "decision": "rejected",
+      "reason": "Non-job family relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6eca49c652281fde": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/node/37385?channel=main_site",
+      "index_hash": "526b8e6dcb311cd6",
+      "content_hash": "526b8e6dcb311cd6",
+      "decision": "rejected",
+      "reason": "Non-job relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ca83b629ac6ebd02": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/node/37421?channel=main_site",
+      "index_hash": "da1911960697968e",
+      "content_hash": "da1911960697968e",
+      "decision": "rejected",
+      "reason": "Non-job career info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "df59ec6f2cd70fc7": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/node/66982?channel=main_site",
+      "index_hash": "57ac52f0994f5bd1",
+      "content_hash": "57ac52f0994f5bd1",
+      "decision": "rejected",
+      "reason": "Non-job sustainability goals page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c7db4393868f9637": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-uas",
+      "index_hash": "3e8e9586347489fe",
+      "content_hash": "3e8e9586347489fe",
+      "decision": "rejected",
+      "reason": "Non-job Open UAS courses page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e07b842335d10943": {
+      "university_id": "fi-tuni",
+      "url": "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-university",
+      "index_hash": "84fe03ffae86847a",
+      "content_hash": "84fe03ffae86847a",
+      "decision": "rejected",
+      "reason": "Non-job Open University courses page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "973e7b2b48504ad5": {
+      "university_id": "haw-hamburg",
+      "url": "https://www.haw-hamburg.de/fileadmin/PS/Prof-Stellenseite/Internet_Besoldungstabelle_W_g%C3%BCltig_ab_01.04.2026.pdf",
+      "index_hash": "4ec83beeb74638f4",
+      "content_hash": "4ec83beeb74638f4",
+      "decision": "rejected",
+      "reason": "Non-job W-salary table PDF.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3ee01a15f72f7dd1": {
+      "university_id": "hs-duesseldorf-pbsa",
+      "url": "https://jobs.hs-duesseldorf.de/Hausmeisterin-wmd-Sanitaer-im-Gebaeudemanagement-de-j502.html",
+      "index_hash": "57ec875daf1dc883",
+      "content_hash": "57ec875daf1dc883",
+      "decision": "rejected",
+      "reason": "Building plumbing caretaker role (Hausmeister Sanitär).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "0a61476e41dbe30d": {
+      "university_id": "hs-duesseldorf-pbsa",
+      "url": "https://jobs.hs-duesseldorf.de/Initiativbewerbung-Aushilfe-Verwaltung-wmd-de-j57.html",
+      "index_hash": "bb896d5e4cefeaee",
+      "content_hash": "bb896d5e4cefeaee",
+      "decision": "rejected",
+      "reason": "Speculative administrative temp pool application.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "2d1ae478de069f36": {
+      "university_id": "hs-duesseldorf-pbsa",
+      "url": "https://jobs.hs-duesseldorf.de/jobalert.html",
+      "index_hash": "0aac67bc20485f72",
+      "content_hash": "0aac67bc20485f72",
+      "decision": "rejected",
+      "reason": "Non-job Job Alert signup page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "42b92cec60e3bb37": {
+      "university_id": "hs-hannover",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000491-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "index_hash": "5f3e081029617c22",
+      "content_hash": "5f3e081029617c22",
+      "decision": "rejected",
+      "reason": "Central equal opportunity officer administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d01af06f5b061a29": {
+      "university_id": "hs-hannover",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000493-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "index_hash": "35fc0be80e05a5ec",
+      "content_hash": "35fc0be80e05a5ec",
+      "decision": "rejected",
+      "reason": "University President executive administration role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1804e18d7b26487d": {
+      "university_id": "hs-hannover",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000499-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "index_hash": "04ed921ea29d23e0",
+      "content_hash": "04ed921ea29d23e0",
+      "decision": "rejected",
+      "reason": "Building HVAC/facilities operations engineer role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "851a8807532c099c": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/fileadmin/Hochschule/Karriere/Infoblatt_Teilzeit_und_Beurlaubung__Stand_2023-01-17_.pdf",
+      "index_hash": "80165d5de8de3de1",
+      "content_hash": "80165d5de8de3de1",
+      "decision": "rejected",
+      "reason": "Non-job HR part-time/leave info PDF.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c511f94678d31a52": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/news/drei-fragen-an-prof-dr-jens-heidrich/",
+      "index_hash": "4f7c56508036f223",
+      "content_hash": "4f7c56508036f223",
+      "decision": "rejected",
+      "reason": "Non-job professor interview news post.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "f20fcc6ebfb326cb": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/news/drei-fragen-an-prof-dr-sabine-landwehr-zloch/",
+      "index_hash": "37b8cb8a29737365",
+      "content_hash": "37b8cb8a29737365",
+      "decision": "rejected",
+      "reason": "Non-job professor interview news post.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6bbb606481e0d370": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/ann-kathrin-kraemer/",
+      "index_hash": "1d3255084b3863c9",
+      "content_hash": "1d3255084b3863c9",
+      "decision": "rejected",
+      "reason": "Non-job HR contact directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "9e34b78c62ec554a": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/david-strecker/",
+      "index_hash": "92ebdeaa18fb6bbf",
+      "content_hash": "92ebdeaa18fb6bbf",
+      "decision": "rejected",
+      "reason": "Non-job appointments officer directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c311ec83ea37645f": {
+      "university_id": "hs-mainz",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/jennifer-antomo/",
+      "index_hash": "d93a63a574015815",
+      "content_hash": "d93a63a574015815",
+      "decision": "rejected",
+      "reason": "Non-job equal opportunity officer directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d8ed76bafcf55850": {
+      "university_id": "htw-berlin",
+      "url": "https://www.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_I_-_Finanzen_und_Personal/TVoeD/202605_Entgelttabelle_ab_Mai_2026.pdf",
+      "index_hash": "f5d44b7f8fa5a038",
+      "content_hash": "f5d44b7f8fa5a038",
+      "decision": "rejected",
+      "reason": "Non-job TVöD salary table PDF.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8c39ea12622c62fa": {
+      "university_id": "htw-berlin",
+      "url": "https://www.htw-berlin.de/karriere/jobs/nebenberufliches-lehrpersonal",
+      "index_hash": "25d13bcb1675a41a",
+      "content_hash": "25d13bcb1675a41a",
+      "decision": "rejected",
+      "reason": "Non-job adjunct lecturers category page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a685e40ac9e5dc30": {
+      "university_id": "htw-berlin",
+      "url": "https://www.htw-berlin.de/karriere/jobs/studentische-hilfskraefte",
+      "index_hash": "5226578128aca464",
+      "content_hash": "5226578128aca464",
+      "decision": "rejected",
+      "reason": "Non-job student assistants category page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "9808c80d83ee7865": {
+      "university_id": "htw-berlin",
+      "url": "https://www.htw-berlin.de/karriere/jobs/verwaltung-technik-und-service",
+      "index_hash": "a6e6c71551115bda",
+      "content_hash": "a6e6c71551115bda",
+      "decision": "rejected",
+      "reason": "Non-job admin/tech/service category page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "7a5d6f5c58624692": {
+      "university_id": "htw-berlin",
+      "url": "https://www.htw-berlin.de/karriere/jobs/wissenschaftliches-personal",
+      "index_hash": "50a646e647eb2ced",
+      "content_hash": "50a646e647eb2ced",
+      "decision": "rejected",
+      "reason": "Non-job academic staff category page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4224acbcb13004cb": {
+      "university_id": "kh-kassel",
+      "url": "https://stellen.uni-kassel.de/jobposting/246d8890c4268dbad91b98720a36ca1680cbf53b0",
+      "index_hash": "02fb0690d47fb8e7",
+      "content_hash": "02fb0690d47fb8e7",
+      "decision": "rejected",
+      "reason": "Central university administration equal opportunity officer role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "30e410f929b05129": {
+      "university_id": "kh-kassel",
+      "url": "https://stellen.uni-kassel.de/jobposting/a8b038d041208d431ee84a3f560e6d39e1742f280",
+      "index_hash": "8391d08bab4fbb5f",
+      "content_hash": "8391d08bab4fbb5f",
+      "decision": "rejected",
+      "reason": "Administrative staff role in Philosophy (Cultures of Sustainability).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "14d12d06593b2938": {
+      "university_id": "kh-kassel",
+      "url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote/hinweise-und-faq-zur-bewerbung-auf-ein-stellenangebot.html",
+      "index_hash": "4aa4d9a39bba7fcb",
+      "content_hash": "4aa4d9a39bba7fcb",
+      "decision": "rejected",
+      "reason": "Non-job application FAQ page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b1ded357f6798451": {
+      "university_id": "kh-kassel",
+      "url": "https://www.uni-kassel.de/hochschulverwaltung/themen/arbeitsplatz-und-personal/ausbildung",
+      "index_hash": "da2e7e72c1113561",
+      "content_hash": "da2e7e72c1113561",
+      "decision": "rejected",
+      "reason": "Non-job apprenticeships overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "11f250bc0cd9c4f2": {
+      "university_id": "kh-kassel",
+      "url": "https://www.uni-kassel.de/intern/interne-stellenangebote/",
+      "index_hash": "c90b568abbba2245",
+      "content_hash": "c90b568abbba2245",
+      "decision": "rejected",
+      "reason": "Non-job internal job board redirect.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b1ef9520a80071b4": {
+      "university_id": "kh-kassel",
+      "url": "https://www.uni-kassel.de/uni/forschung/nachwuchsfoerderung/graduiertenakademie/finanzierung/stipendien",
+      "index_hash": "edcb54870781014f",
+      "content_hash": "edcb54870781014f",
+      "decision": "rejected",
+      "reason": "Non-job scholarships overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "413ad502d67f9c2b": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/310746/stabssjef-for-rektors-stab",
+      "index_hash": "981a53d9324e8235",
+      "content_hash": "981a53d9324e8235",
+      "decision": "rejected",
+      "reason": "Executive Rector's Chief of Staff administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "68b1a4d16a4dd0dd": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311327/eiendoms-campusutvikler",
+      "index_hash": "5b252bbc31eefa47",
+      "content_hash": "5b252bbc31eefa47",
+      "decision": "rejected",
+      "reason": "Campus real estate and property developer role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a7bda7e0d312d08d": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311731/hr-konsulent",
+      "index_hash": "d1690c376239737c",
+      "content_hash": "d1690c376239737c",
+      "decision": "rejected",
+      "reason": "HR consultant administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "529d9fb096395f60": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311836/laerling",
+      "index_hash": "5456d3ba34f1424a",
+      "content_hash": "5456d3ba34f1424a",
+      "decision": "needs_detail_fetch",
+      "reason": "Generic 'Lærling' (Apprentice) title at NTNU without trade/department context; fetch full details to check for electronics/media/workshop role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "cd7c3fcde1f62e5a": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312269/raadgiver-i-forsknings-og-innovasjonsseksjonen",
+      "index_hash": "4aa1ab8e9935a934",
+      "content_hash": "4aa1ab8e9935a934",
+      "decision": "rejected",
+      "reason": "Research and innovation administrative advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "0c50b79408482f37": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312425/oekonomiraadgiver-eu-og-internasjonale-prosjekter",
+      "index_hash": "cf34144c3f1a7a59",
+      "content_hash": "cf34144c3f1a7a59",
+      "decision": "rejected",
+      "reason": "EU grant financial advisor in Faculty of Medicine and Health Sciences.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "90cc4e34e461632b": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312784/bygg-eller-byggteknisk-ingenioer",
+      "index_hash": "95caa2e233b0b0a2",
+      "content_hash": "95caa2e233b0b0a2",
+      "decision": "rejected",
+      "reason": "Civil and structural building engineer role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d546e0ae449a821d": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313100/raadgiver-seniorraadgiver",
+      "index_hash": "af1dadc4318cf0ab",
+      "content_hash": "af1dadc4318cf0ab",
+      "decision": "rejected",
+      "reason": "Security and emergency preparedness advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1d807d6ce54eb378": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313151/seksjonssjef-ntnu-universitetsbiblioteket",
+      "index_hash": "e97789b27a3a6350",
+      "content_hash": "e97789b27a3a6350",
+      "decision": "rejected",
+      "reason": "University library section manager role (data/research support administration).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a7a98ec82862f033": {
+      "university_id": "no-ntnu",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313515/seniorraadgiver-forretningsutvikler",
+      "index_hash": "036e6ddec62c5b2c",
+      "content_hash": "036e6ddec62c5b2c",
+      "decision": "rejected",
+      "reason": "Business developer senior advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a29dc33f9b437132": {
+      "university_id": "no-uib-kmd",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/apprentice-in-vocational-education-and-training-at-uib",
+      "index_hash": "ec9f467668ef6a6f",
+      "content_hash": "ec9f467668ef6a6f",
+      "decision": "rejected",
+      "reason": "Non-job informational page about vocational apprenticeships at UiB.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "b5088e2f85eb121a": {
+      "university_id": "no-uib-kmd",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/how-we-process-your-application",
+      "index_hash": "4881fcab92df3e3d",
+      "content_hash": "4881fcab92df3e3d",
+      "decision": "rejected",
+      "reason": "Non-job application process overview page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "9dda5218fd27711a": {
+      "university_id": "no-uib-kmd",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/technical-and-administrative-positions",
+      "index_hash": "56744caa0b44ab29",
+      "content_hash": "56744caa0b44ab29",
+      "decision": "rejected",
+      "reason": "Non-job technical and administrative jobs category page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "315c9b9ea95e3da5": {
+      "university_id": "no-uib-kmd",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/vacancies",
+      "index_hash": "23a9d6abee687d6a",
+      "content_hash": "23a9d6abee687d6a",
+      "decision": "rejected",
+      "reason": "Non-job Jobbnorge listings redirect page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "597fc589dc9d696a": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1000344/type:job/where:4/apply:1",
+      "index_hash": "ccf7fe93981c75f4",
+      "content_hash": "ccf7fe93981c75f4",
+      "decision": "rejected",
+      "reason": "Medical neuroscience PhD position (Alzheimer's disease).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ff858b3d4a6ef13f": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1001726/type:job/where:4/apply:1",
+      "index_hash": "12b821646369df76",
+      "content_hash": "12b821646369df76",
+      "decision": "rejected",
+      "reason": "PhD positions in Social Work.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ff718a0a0b953e5b": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1002113/type:job/where:4/apply:1",
+      "index_hash": "182675c160b76c62",
+      "content_hash": "182675c160b76c62",
+      "decision": "rejected",
+      "reason": "Doctoral position in medical radiation physics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "fb66e0ad467efc29": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1003349/type:job/where:4/apply:1",
+      "index_hash": "cc70f3a953b7635d",
+      "content_hash": "cc70f3a953b7635d",
+      "decision": "rejected",
+      "reason": "Synchrotron facility machine safety engineer role (MAX IV).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "be339a1757dc1ad3": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:918979/type:job/where:4/apply:1",
+      "index_hash": "1b137123e15f0aab",
+      "content_hash": "1b137123e15f0aab",
+      "decision": "rejected",
+      "reason": "Senior Lecturer in Epidemiology (Faculty of Medicine).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "71c35f66bc4a491e": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:943433/type:job/where:4/apply:1",
+      "index_hash": "8b2d45379b32912a",
+      "content_hash": "8b2d45379b32912a",
+      "decision": "rejected",
+      "reason": "Senior lecturer in Occupational therapy (Faculty of Medicine).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "088ec6e88561dd8e": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:978489/type:job/where:4/apply:1",
+      "index_hash": "c0cdaa682d6735f9",
+      "content_hash": "c0cdaa682d6735f9",
+      "decision": "rejected",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6fe4aef30481bd98": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:978969/type:job/where:4/apply:1",
+      "index_hash": "0c0917bf8e0936cf",
+      "content_hash": "0c0917bf8e0936cf",
+      "decision": "rejected",
+      "reason": "Postdoc in climate modelling of aviation aerosols.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "adc6ade0c004d56a": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:980150/type:job/where:4/apply:1",
+      "index_hash": "034e7228570d5609",
+      "content_hash": "034e7228570d5609",
+      "decision": "rejected",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "fad6eec1baafb919": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:980250/type:job/where:4/apply:1",
+      "index_hash": "87a18618018e5b7b",
+      "content_hash": "87a18618018e5b7b",
+      "decision": "rejected",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "fea7339bb1903f11": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:983590/type:job/where:4/apply:1",
+      "index_hash": "33c6ba3231f01d56",
+      "content_hash": "33c6ba3231f01d56",
+      "decision": "needs_detail_fetch",
+      "reason": "Title mentions communication and sensing at higher frequencies; fetch full details to check for spatial/sensor systems relevance.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "baefd385268b67fe": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986669/type:job/where:4/apply:1",
+      "index_hash": "2976bf13aff1f415",
+      "content_hash": "2976bf13aff1f415",
+      "decision": "rejected",
+      "reason": "Doctoral student in Scandinavian Languages.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "127f297e4e8ec304": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986687/type:job/where:4/apply:1",
+      "index_hash": "47ad6e95558e7156",
+      "content_hash": "47ad6e95558e7156",
+      "decision": "rejected",
+      "reason": "Doctoral student in French or Italian Studies / Language Didactics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1993ce8e6b3fc16d": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986697/type:job/where:4/apply:1",
+      "index_hash": "23f5afbc0326fd97",
+      "content_hash": "23f5afbc0326fd97",
+      "decision": "rejected",
+      "reason": "Doctoral student in English Language and Linguistics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "bf8004bc32d2f2af": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986725/type:job/where:4/apply:1",
+      "index_hash": "6e26263c00869b31",
+      "content_hash": "6e26263c00869b31",
+      "decision": "rejected",
+      "reason": "Doctoral student in Semitic Languages.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4a99d3ca0b74f038": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986731/type:job/where:4/apply:1",
+      "index_hash": "328a2c96b3caba2f",
+      "content_hash": "328a2c96b3caba2f",
+      "decision": "rejected",
+      "reason": "Doctoral student in Linguistics, Phonetics, Japanese, Cognitive Semiotics or Rhetoric.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "99f8e2daa86048fe": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986946/type:job/where:4/apply:1",
+      "index_hash": "b624d0007451fb82",
+      "content_hash": "b624d0007451fb82",
+      "decision": "rejected",
+      "reason": "Doctoral position in Systematic Theology.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "d61241e1b43180f3": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:987629/type:job/where:4/apply:1",
+      "index_hash": "39da352f7de1409c",
+      "content_hash": "39da352f7de1409c",
+      "decision": "rejected",
+      "reason": "Doctoral student in Church History.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "dceb18b9b0405569": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1",
+      "index_hash": "aa5fc2a3b8976ae3",
+      "content_hash": "aa5fc2a3b8976ae3",
+      "decision": "rejected",
+      "reason": "Doctoral students in Economics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "cc42be8da2e9a529": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990028/type:job/where:4/apply:1",
+      "index_hash": "5d4f82b4906c3468",
+      "content_hash": "5d4f82b4906c3468",
+      "decision": "rejected",
+      "reason": "Doctoral student in pure algebra (mathematics).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "045f72c26f609fcd": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990716/type:job/where:4/apply:1",
+      "index_hash": "e54666561549b11c",
+      "content_hash": "e54666561549b11c",
+      "decision": "rejected",
+      "reason": "Postdoctoral position in Mathematics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "264afe87c9fab201": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990917/type:job/where:4/apply:1",
+      "index_hash": "50af25b3740b4fca",
+      "content_hash": "50af25b3740b4fca",
+      "decision": "rejected",
+      "reason": "PhD in Sustainability science (Social Sciences).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3e831acb4a010abb": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990918/type:job/where:4/apply:1",
+      "index_hash": "c8cfebdb7e4be83d",
+      "content_hash": "c8cfebdb7e4be83d",
+      "decision": "rejected",
+      "reason": "PhD in Sustainability science (Social Sciences).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "6bedbf4ab1887f27": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:991488/type:job/where:4/apply:1",
+      "index_hash": "b8985ff306fe41e8",
+      "content_hash": "b8985ff306fe41e8",
+      "decision": "needs_detail_fetch",
+      "reason": "Student assistants at Skissernas Museum (art museum); fetch full details to check for exhibition/media support vs. front-of-house.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "f09d037fe923f67a": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:991864/type:job/where:4/apply:1",
+      "index_hash": "7fcd6c7abc26e2c6",
+      "content_hash": "7fcd6c7abc26e2c6",
+      "decision": "rejected",
+      "reason": "Senior lecturer in commercial and tax law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a730b69b5b475956": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:992452/type:job/where:4/apply:1",
+      "index_hash": "a7860875ce5811ed",
+      "content_hash": "a7860875ce5811ed",
+      "decision": "rejected",
+      "reason": "Doctoral students in Mathematical Statistics.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a2c31293f456e951": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994129/type:job/where:4/apply:1",
+      "index_hash": "0a828bb02644478b",
+      "content_hash": "0a828bb02644478b",
+      "decision": "rejected",
+      "reason": "Materials engineering postdoc on X-ray imaging for battery electrode manufacturing.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "413948872ca34a61": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994294/type:job/where:4/apply:1",
+      "index_hash": "cca6cfd64023384a",
+      "content_hash": "cca6cfd64023384a",
+      "decision": "rejected",
+      "reason": "Doctoral student in organometallic chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "dcb035aa2b074139": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994752/type:job/where:4/apply:1",
+      "index_hash": "a21ae31b6e957d22",
+      "content_hash": "a21ae31b6e957d22",
+      "decision": "rejected",
+      "reason": "Doctoral student in chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "3939f763eef625a3": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:995122/type:job/where:4/apply:1",
+      "index_hash": "86517fe631322aba",
+      "content_hash": "86517fe631322aba",
+      "decision": "needs_detail_fetch",
+      "reason": "Autonomous vehicles and pedestrian safety PhD; fetch full details to check for computer vision, AI sensing, or HMI/HCI scope.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "bcddad471a9d6749": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996121/type:job/where:4/apply:1",
+      "index_hash": "bdee2ffe43e72ba4",
+      "content_hash": "bdee2ffe43e72ba4",
+      "decision": "rejected",
+      "reason": "Doctoral position in Faculty of Medicine.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "03c46078889c1d51": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996470/type:job/where:4/apply:1",
+      "index_hash": "d1103b77cf454d50",
+      "content_hash": "d1103b77cf454d50",
+      "decision": "rejected",
+      "reason": "Doctoral student in Biochemistry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e17880e14fcf7c94": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:997435/type:job/where:4/apply:1",
+      "index_hash": "dc0cec6e62e6c33a",
+      "content_hash": "dc0cec6e62e6c33a",
+      "decision": "rejected",
+      "reason": "Doctoral student in biology.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "0c1a9d88ce93e02e": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1",
+      "index_hash": "4ebb0d964c6b948b",
+      "content_hash": "4ebb0d964c6b948b",
+      "decision": "rejected",
+      "reason": "Postdoc in international law.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "14080bca007be50d": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999008/type:job/where:4/apply:1",
+      "index_hash": "3068408f30793dca",
+      "content_hash": "3068408f30793dca",
+      "decision": "rejected",
+      "reason": "PhD student in Political Science.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "51feae76c3bfca1f": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+      "index_hash": "a3310fcc804c7fa9",
+      "content_hash": "a3310fcc804c7fa9",
+      "decision": "rejected",
+      "reason": "PhD student in Political Science.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "1142e7ec370f44ea": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999226/type:job/where:4/apply:1",
+      "index_hash": "94c5ed040921118c",
+      "content_hash": "94c5ed040921118c",
+      "decision": "rejected",
+      "reason": "Doctoral student in Biotechnology.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8f60d9e1e03f7281": {
+      "university_id": "se-lu-malmo",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999230/type:job/where:4/apply:1",
+      "index_hash": "953a605c23e1e2d7",
+      "content_hash": "953a605c23e1e2d7",
+      "decision": "rejected",
+      "reason": "Doctoral student in Food and Formulation Engineering.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "41460d702377cd42": {
+      "university_id": "se-lu-malmo",
+      "url": "https://www.lunduniversity.lu.se/about-university/work-us/apply-job-lund-university",
+      "index_hash": "142278f2fedd2bb2",
+      "content_hash": "142278f2fedd2bb2",
+      "decision": "rejected",
+      "reason": "Non-job general application instructions page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "bd9f1c705b5b7468": {
+      "university_id": "se-lu-malmo",
+      "url": "https://www.lunduniversity.lu.se/about-university/work-us/working-lund-university",
+      "index_hash": "76dfa4fbd55f0e2d",
+      "content_hash": "76dfa4fbd55f0e2d",
+      "decision": "rejected",
+      "reason": "Non-job working at Lund University info page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e50331e70a97e207": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-chemistry-with-a-specialization-in-biophysical-chemistry_997206/",
+      "index_hash": "920c42f783a54003",
+      "content_hash": "920c42f783a54003",
+      "decision": "rejected",
+      "reason": "PhD position in Biophysical Chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "019da5236fddb688": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-student-_995824/",
+      "index_hash": "7ce92d21a3fc91bd",
+      "content_hash": "7ce92d21a3fc91bd",
+      "decision": "needs_detail_fetch",
+      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "255c357c323d08b9": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-student-_999519/",
+      "index_hash": "8b6276741ebe5620",
+      "content_hash": "8b6276741ebe5620",
+      "decision": "needs_detail_fetch",
+      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": true
+    },
+    "511b553406b77c2e": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-aging-related-inflammation-and-neutrophil-function-norpod-_993828/",
+      "index_hash": "005223391e6e3241",
+      "content_hash": "005223391e6e3241",
+      "decision": "rejected",
+      "reason": "Biomedical postdoc in aging-related inflammation and neutrophil function.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "9a3d5037fdb6c50c": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
+      "index_hash": "9e332b9112ba6d55",
+      "content_hash": "9e332b9112ba6d55",
+      "decision": "rejected",
+      "reason": "Biology postdoc in fungal pathogenicity.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "4f5f14f5ff206c49": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctoral-position-in-mechanism-of-fatty-acid-uptake-and-metabolism-via-direct-membrane-contact-sites_1002946/",
+      "index_hash": "78396bc91b26daea",
+      "content_hash": "78396bc91b26daea",
+      "decision": "rejected",
+      "reason": "Biochemistry postdoc in fatty acid uptake and membrane contact sites.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "8485076228e66fbb": {
+      "university_id": "se-umu-uid",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctoral-position-in-non-canonical-dna-structures_998725/",
+      "index_hash": "4ea1f0ab2a5b1663",
+      "content_hash": "4ea1f0ab2a5b1663",
+      "decision": "rejected",
+      "reason": "Molecular biology postdoc in non-canonical DNA structures.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "e5683a2f9fb041d5": {
+      "university_id": "se-umu-uid",
+      "url": "https://umu.varbi.com/en/what:subscribe/type:checklist/",
+      "index_hash": "e3a6203a5b0b2400",
+      "content_hash": "e3a6203a5b0b2400",
+      "decision": "rejected",
+      "reason": "Non-job job alert subscription page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "a63eecfa27e4be1f": {
+      "university_id": "th-koeln-kisd",
+      "url": "https://www.th-koeln.de/hochschule/tipps-rund-um-ihre-bewerbung_8819.php",
+      "index_hash": "b94e29b9ced31ddd",
+      "content_hash": "b94e29b9ced31ddd",
+      "decision": "rejected",
+      "reason": "Non-job application FAQ page.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "bc38365c5991a1c6": {
+      "university_id": "th-nuernberg",
+      "url": "https://karriere.th-nuernberg.de/informationen-fuer-auslaendische-beschaeftigte/",
+      "index_hash": "cf0d5a923a83c7de",
+      "content_hash": "cf0d5a923a83c7de",
+      "decision": "rejected",
+      "reason": "Non-job information page for international staff.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "72d92afdfb646ae1": {
+      "university_id": "tha-augsburg",
+      "url": "https://karriere.tha.de/Finanzreferent-wmd-befristet-in-Vollzeit-de-j1240.html",
+      "index_hash": "014715a18fcdeca2",
+      "content_hash": "014715a18fcdeca2",
+      "decision": "rejected",
+      "reason": "Finance officer administrative role (Abt. II Finanzen).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ef91a28a1e04ff33": {
+      "university_id": "tha-augsburg",
+      "url": "https://karriere.tha.de/Referatsleitung-Campusmanagementsystem-Services-unbefriste-de-j1222.html",
+      "index_hash": "d5a263731166be0b",
+      "content_hash": "d5a263731166be0b",
+      "decision": "rejected",
+      "reason": "Campus management IT and student affairs administration lead.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "c41b84ee37235b55": {
+      "university_id": "tha-augsburg",
+      "url": "https://karriere.tha.de/Referent-wmd-fuer-Hochschulprojekte-und-Netzwerke-im-Praes-de-j1237.html",
+      "index_hash": "8b1b087ab42c256a",
+      "content_hash": "8b1b087ab42c256a",
+      "decision": "rejected",
+      "reason": "Presidential office university projects and networks coordinator.",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    },
+    "ddc0bf71242ec021": {
+      "university_id": "tha-augsburg",
+      "url": "https://karriere.tha.de/Studentischer-Angestellter-wmd-in-der-Abteilung-Personal-i-de-j1247.html",
+      "index_hash": "408d270d9c671e76",
+      "content_hash": "408d270d9c671e76",
+      "decision": "rejected",
+      "reason": "Student assistant in HR department (Abteilung Personal).",
+      "decided_at": "2026-12-19T18:09:06Z",
+      "needs_detail_fetch": false
+    }
+  }
+}

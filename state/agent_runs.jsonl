@@ -1,0 +1,1 @@
+{"ts": "2026-12-19T18:09:06Z", "run_diff_id": "diff-20261219T175422Z", "model": "Gemini Flash (agent)", "monitored_matched_new": 0, "monitored_rejected_new": 186, "broken_portals_audited": 3, "proactive_added": 4, "proactive_active_total": 4, "total_public_jobs": 139, "web_searches_used": 13, "elapsed_seconds": 175}
