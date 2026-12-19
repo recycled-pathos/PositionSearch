@@ -46,6 +46,9 @@
 
       <div id="view-tabs" class="nav-links" role="tablist" aria-label="Primary views">
         [ <button type="button" id="tab-btn-positions" class="tab-btn" role="tab" aria-selected="true" tabindex="0">Open Positions (<span id="tab-count-positions">0</span>)</button>
+        | <button type="button" id="tab-btn-saved" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Saved (<span id="tab-count-saved">0</span>)</button>
+        | <button type="button" id="tab-btn-applied" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Applied (<span id="tab-count-applied">0</span>)</button>
+        | <button type="button" id="tab-btn-hidden" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Hidden (<span id="tab-count-hidden">0</span>)</button>
         | <button type="button" id="tab-btn-universities" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</button> ]
       </div>
 
@@ -101,14 +104,19 @@
             <button id="reset-filters" class="btn-classic" type="button">Reset</button>
           </div>
 
-          <div id="inbox-bar" class="inbox-bar" role="group" aria-label="Personal triage view"></div>
           <div id="category-pills" class="cat-bar" role="group" aria-label="Filter by topic"></div>
 
           <div class="controls-row">
+            <label class="chk-label" for="toggle-unseen"><input id="toggle-unseen" type="checkbox"> Unseen only</label>
             <label class="chk-label" for="toggle-urgent"><input id="toggle-urgent" type="checkbox"> Closing soon (&le;14d)</label>
             <label class="chk-label" for="toggle-borderline"><input id="toggle-borderline" type="checkbox"> Include broader / borderline matches</label>
             <label class="chk-label" for="toggle-students"><input id="toggle-students" type="checkbox"> Show student / RA / SHK roles</label>
             <label class="chk-label" for="toggle-hide-expired"><input id="toggle-hide-expired" type="checkbox" checked> Hide expired deadlines</label>
+            <span class="triage-utils">
+              <button type="button" id="btn-mark-seen" class="link-btn">[Mark all seen]</button>
+              <button type="button" id="btn-triage-export" class="link-btn">[Export]</button>
+              <button type="button" id="btn-triage-import" class="link-btn">[Import]</button>
+            </span>
           </div>
           <input type="file" id="triage-import-input" accept="application/json" hidden>
         </search>
