@@ -88,12 +88,22 @@ const SUPPORTS_UNTIL_FOUND =
 
 const TRIAGE_STORAGE_KEY = "kunsttech-triage-v1";
 const COMPACT_STORAGE_KEY = "kunsttech-compact";
-const PRIMARY_TABS = ["positions", "saved", "applied", "hidden", "universities"];
+const PRIMARY_TABS = ["positions", "saved", "applied", "hidden", "universities", "agent"];
 const TRIAGE_TABS = new Set(["saved", "applied", "hidden"]);
+const UNI_ISSUE_STATUSES = new Set([
+  "http_error",
+  "js_shell",
+  "site_maintenance",
+  "cached_fallback",
+  "fallback_url_used",
+]);
+const OBVIOUS_NOISE_RE =
+  /\b(non-job|informational page|directory page|navigation|news stub|privacy policy|imprint|impressum|pure hr|hr\/|payroll|accounting|finance|budget administration|drittmittel|legal\/|justiziariat|data protection|chancellor|kanzler|verwaltungsleitung|custodial|cleaning|janitor|janitorial|hvac|heating technician|building facilities|facility management|cafm|canteen|cafeteria|catering|hospitality|housekeeping|security guard|secretarial|receptionist|clinical medicine|nursing|taxation|corporate law)\b/i;
 
 const state = {
   jobsData: null,
   statusData: null,
+  agentLog: null,
   country: "all",
   tab: "positions",
   q: "",
@@ -111,6 +121,11 @@ const state = {
   hideExpired: true,
   uniQuery: "",
   uniTier: "all",
+  uniIssuesOnly: false,
+  uniFixesOnly: false,
+  auditRejQuery: "",
+  auditRejUni: "all",
+  auditHideNoise: true,
   focusedIndex: -1,
   renderedJobs: [],
   triage: { saved: {}, applied: {}, hidden: {}, lastSeenAt: null },
@@ -118,6 +133,7 @@ const state = {
 
 const els = {
   colorSchemeMeta: document.querySelector('meta[name="color-scheme"]'),
+  pipelineBanner: document.getElementById("pipeline-banner"),
   statBtnMatched: document.getElementById("stat-btn-matched"),
   statBtnNew: document.getElementById("stat-btn-new"),
   statBtnProactive: document.getElementById("stat-btn-proactive"),
@@ -137,13 +153,16 @@ const els = {
   tabBtnApplied: document.getElementById("tab-btn-applied"),
   tabBtnHidden: document.getElementById("tab-btn-hidden"),
   tabBtnUniversities: document.getElementById("tab-btn-universities"),
+  tabBtnAgent: document.getElementById("tab-btn-agent"),
   tabCountPositions: document.getElementById("tab-count-positions"),
   tabCountSaved: document.getElementById("tab-count-saved"),
   tabCountApplied: document.getElementById("tab-count-applied"),
   tabCountHidden: document.getElementById("tab-count-hidden"),
   tabCountUniversities: document.getElementById("tab-count-universities"),
+  tabCountAgent: document.getElementById("tab-count-agent"),
   panelPositions: document.getElementById("panel-positions"),
   panelUniversities: document.getElementById("panel-universities"),
+  panelAgent: document.getElementById("panel-agent"),
   searchInput: document.getElementById("search-input"),
   resetBtn: document.getElementById("reset-filters"),
   categoryPills: document.getElementById("category-pills"),
@@ -168,8 +187,35 @@ const els = {
   emptyStateMessage: document.getElementById("empty-state-message"),
   uniSearchInput: document.getElementById("uni-search-input"),
   uniTierFilter: document.getElementById("uni-tier-filter"),
+  uniIssuesOnly: document.getElementById("uni-issues-only"),
+  uniFixesOnly: document.getElementById("uni-fixes-only"),
+  uniFixCount: document.getElementById("uni-fix-count"),
+  btnCopyFixes: document.getElementById("btn-copy-fixes"),
   healthSummary: document.getElementById("health-summary"),
   uniTableBody: document.getElementById("uni-table-body"),
+  agentUnavailable: document.getElementById("agent-unavailable"),
+  agentSummary: document.getElementById("agent-summary"),
+  auditPendingCount: document.getElementById("audit-pending-count"),
+  auditPendingEmpty: document.getElementById("audit-pending-empty"),
+  auditPendingWrap: document.getElementById("audit-pending-wrap"),
+  auditPendingBody: document.getElementById("audit-pending-body"),
+  auditRejCount: document.getElementById("audit-rej-count"),
+  auditRejSearch: document.getElementById("audit-rej-search"),
+  auditRejUni: document.getElementById("audit-rej-uni"),
+  auditHideNoise: document.getElementById("audit-hide-noise"),
+  auditRejMeta: document.getElementById("audit-rej-meta"),
+  auditRejEmpty: document.getElementById("audit-rej-empty"),
+  auditRejWrap: document.getElementById("audit-rej-wrap"),
+  auditRejBody: document.getElementById("audit-rej-body"),
+  auditRunsCount: document.getElementById("audit-runs-count"),
+  auditRunsEmpty: document.getElementById("audit-runs-empty"),
+  auditRunsWrap: document.getElementById("audit-runs-wrap"),
+  auditRunsBody: document.getElementById("audit-runs-body"),
+  auditCovCount: document.getElementById("audit-cov-count"),
+  auditCovMeta: document.getElementById("audit-cov-meta"),
+  auditCovEmpty: document.getElementById("audit-cov-empty"),
+  auditCovWrap: document.getElementById("audit-cov-wrap"),
+  auditCovBody: document.getElementById("audit-cov-body"),
 };
 
 function safeHttpsUrl(url) {
@@ -543,6 +589,7 @@ function switchTab(tabName, updateUrl = true) {
   state.tab = PRIMARY_TABS.includes(tabName) ? tabName : "positions";
   state.focusedIndex = -1;
   const isUnis = state.tab === "universities";
+  const isAgent = state.tab === "agent";
   const isTriage = TRIAGE_TABS.has(state.tab);
   if (isUnis && state.country !== "all" && !CORE_COUNTRIES.includes(state.country)) {
     state.country = "all";
@@ -554,6 +601,7 @@ function switchTab(tabName, updateUrl = true) {
     [els.tabBtnApplied, "applied"],
     [els.tabBtnHidden, "hidden"],
     [els.tabBtnUniversities, "universities"],
+    [els.tabBtnAgent, "agent"],
   ];
   for (const [btn, name] of tabButtons) {
     if (!btn) continue;
@@ -562,17 +610,20 @@ function switchTab(tabName, updateUrl = true) {
     btn.tabIndex = active ? 0 : -1;
   }
 
-  setPanelHidden(els.panelPositions, isUnis);
+  setPanelHidden(els.panelPositions, isUnis || isAgent);
   setPanelHidden(els.panelUniversities, !isUnis);
+  if (els.panelAgent) setPanelHidden(els.panelAgent, !isAgent);
 
-  // Country tabs apply to Open Positions and Universities; Saved/Applied/Hidden are cross-country
+  // Country tabs apply to Open Positions and Universities; Saved/Applied/Hidden/Agent are cross-country
   if (els.countryTabs) {
-    els.countryTabs.hidden = isTriage;
+    els.countryTabs.hidden = isTriage || isAgent;
   }
 
   if (isUnis) {
     renderCountryTabs();
     renderUniversities();
+  } else if (isAgent) {
+    renderAgentAudit();
   } else {
     renderHeaderStats();
     renderPositions();
@@ -1143,6 +1194,393 @@ function renderStatusSpan(status) {
   return el("span", cls, label);
 }
 
+function getSuggestionsList() {
+  const sugg = state.agentLog && state.agentLog.config_suggestions;
+  return sugg && Array.isArray(sugg.items) ? sugg.items : [];
+}
+
+function getSuggestionsByUni() {
+  const map = new Map();
+  for (const item of getSuggestionsList()) {
+    if (!item || !item.university_id) continue;
+    if (!map.has(item.university_id)) map.set(item.university_id, []);
+    map.get(item.university_id).push(item);
+  }
+  return map;
+}
+
+async function copyTextWithFeedback(button, text, copiedLabel = "[Copied!]") {
+  let ok = false;
+  try {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    }
+  } catch {
+    ok = false;
+  }
+  if (!ok) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ok = document.execCommand("copy");
+      ta.remove();
+    } catch {
+      ok = false;
+    }
+  }
+  if (button) {
+    const prev = button.dataset.origLabel || button.textContent;
+    button.dataset.origLabel = prev;
+    button.textContent = ok ? copiedLabel : "[Copy failed]";
+    clearTimeout(Number(button.dataset.copyTimer || 0));
+    const timer = setTimeout(() => {
+      button.textContent = prev;
+    }, 1800);
+    button.dataset.copyTimer = String(timer);
+  }
+}
+
+function formatDurationSeconds(sec) {
+  if (sec === null || sec === undefined || Number.isNaN(Number(sec))) return "—";
+  const total = Math.max(0, Math.round(Number(sec)));
+  const m = Math.floor(total / 60);
+  const s = total % 60;
+  return m > 0 ? `${m}m ${String(s).padStart(2, "0")}s` : `${s}s`;
+}
+
+function formatUrlFallbackLabel(url) {
+  try {
+    const parsed = new URL(url);
+    const segs = parsed.pathname.split("/").filter(Boolean);
+    const tail = segs.length ? segs.slice(-2).join("/") : parsed.hostname;
+    return `${parsed.hostname}/${tail}`.slice(0, 96);
+  } catch {
+    return String(url || "").slice(0, 96);
+  }
+}
+
+function formatFixPrompt(items) {
+  const lines = [
+    "Update config/universities.yaml to fix these agent-detected portal issues:",
+  ];
+  for (const s of items) {
+    lines.push(`- ${s.university_id} (${s.university_short || s.university_id}): ${s.issue} -> ${s.suggestion}`);
+  }
+  return lines.join("\n");
+}
+
+function renderPipelineBanner() {
+  if (!els.pipelineBanner) return;
+  if (state.jobsData && state.jobsData.is_seed) {
+    els.pipelineBanner.hidden = true;
+    return;
+  }
+
+  const nowMs = Date.now();
+  const warnings = [];
+  const log = state.agentLog;
+  if (log && Array.isArray(log.recent_runs) && log.recent_runs.length > 0) {
+    const lastTs = Date.parse(log.recent_runs[0].ts || "");
+    if (!Number.isNaN(lastTs)) {
+      const hoursAgo = (nowMs - lastTs) / 3_600_000;
+      if (hoursAgo > 14) {
+        warnings.push(`Last cloud agent run was ${Math.round(hoursAgo)}h ago (${formatTimestamp(log.recent_runs[0].ts)}) — a scheduled 3x/day slot may have missed.`);
+      }
+    }
+    const fullTs = Date.parse(log.last_full_run_at || "");
+    if (!Number.isNaN(fullTs)) {
+      const fullHours = (nowMs - fullTs) / 3_600_000;
+      if (fullHours > 28) {
+        warnings.push(`Last full monitored-portal triage was ${Math.round(fullHours)}h ago.`);
+      }
+    }
+  } else if (state.jobsData && state.jobsData.generated_at) {
+    const genTs = Date.parse(state.jobsData.generated_at);
+    if (!Number.isNaN(genTs)) {
+      const hoursAgo = (nowMs - genTs) / 3_600_000;
+      if (hoursAgo > 28) {
+        warnings.push(`Data has not refreshed in ${Math.round(hoursAgo)}h (last updated ${formatTimestamp(state.jobsData.generated_at)}).`);
+      }
+    }
+  }
+
+  if (warnings.length === 0) {
+    els.pipelineBanner.hidden = true;
+    return;
+  }
+
+  els.pipelineBanner.hidden = false;
+  const msg = el("span", "", `PIPELINE WARNING: ${warnings.join(" ")}`);
+  const jumpBtn = el("button", "link-btn", "[Open Agent & Audit]");
+  jumpBtn.type = "button";
+  jumpBtn.addEventListener("click", () => switchTab("agent"));
+  els.pipelineBanner.replaceChildren(msg, jumpBtn);
+}
+
+function populateAuditUniDropdown() {
+  if (!els.auditRejUni) return;
+  const rejs = (state.agentLog && state.agentLog.recent_rejections) || [];
+  const uniMap = new Map();
+  for (const r of rejs) {
+    if (!r || !r.university_id) continue;
+    if (!uniMap.has(r.university_id)) {
+      uniMap.set(r.university_id, `${r.university_short || r.university_id} (${r.country || "DE"})`);
+    }
+  }
+  const sorted = [...uniMap.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+  const options = [new Option(`All institutions (${sorted.length})`, "all")];
+  for (const [uid, label] of sorted) {
+    options.push(new Option(label, uid));
+  }
+  els.auditRejUni.replaceChildren(...options);
+  els.auditRejUni.value = uniMap.has(state.auditRejUni) ? state.auditRejUni : "all";
+  state.auditRejUni = els.auditRejUni.value;
+}
+
+function renderAgentAudit() {
+  const log = state.agentLog;
+  const pending = (log && Array.isArray(log.pending_detail_fetch) && log.pending_detail_fetch) || [];
+  const rejections = (log && Array.isArray(log.recent_rejections) && log.recent_rejections) || [];
+  const runs = (log && Array.isArray(log.recent_runs) && log.recent_runs) || [];
+  const suggestions = getSuggestionsList();
+  const covObj = (log && log.discovery_coverage) || {};
+  const targets = Array.isArray(covObj.targets) ? covObj.targets : [];
+
+  if (els.tabCountAgent) {
+    const actionable = pending.length + suggestions.length;
+    els.tabCountAgent.textContent = String(actionable > 0 ? actionable : runs.length);
+  }
+  if (els.agentUnavailable) {
+    els.agentUnavailable.hidden = Boolean(log);
+  }
+
+  if (els.agentSummary) {
+    if (!log) {
+      els.agentSummary.textContent = "";
+    } else {
+      const latest = runs[0];
+      const latestStr = latest
+        ? `${formatTimestamp(latest.ts)} (${latest.run_mode === "full_daily" ? "full" : "proactive"})`
+        : "none";
+      const searchedCount = targets.filter((t) => Boolean(t.last_searched)).length;
+      const readyCount = targets.filter((t) => t.ready !== false).length;
+      const totalRej = Number(log.rejections_total || rejections.length);
+      els.agentSummary.textContent = [
+        `Last run: ${latestStr}`,
+        `Pending deep-fetch: ${pending.length}`,
+        `Rejections logged: ${totalRej}`,
+        `Portal fixes: ${suggestions.length}`,
+        `Discovery coverage: ${searchedCount}/${targets.length} searched (${readyCount} ready)`,
+      ].join(" | ");
+    }
+  }
+
+  // 1. Pending Deep-Fetch Queue
+  if (els.auditPendingCount) els.auditPendingCount.textContent = String(pending.length);
+  if (els.auditPendingEmpty && els.auditPendingWrap && els.auditPendingBody) {
+    const hasPending = pending.length > 0;
+    els.auditPendingEmpty.hidden = hasPending;
+    els.auditPendingWrap.hidden = !hasPending;
+    if (hasPending) {
+      els.auditPendingBody.replaceChildren(
+        ...pending.map((item) => {
+          const tr = document.createElement("tr");
+          const instTh = document.createElement("th");
+          instTh.scope = "row";
+          instTh.appendChild(el("span", "tag-country", `[${item.country || "DE"}]`));
+          instTh.appendChild(document.createTextNode(item.university_short || item.university_id));
+          tr.appendChild(instTh);
+
+          const postTd = el("td", "audit-url-break");
+          const href = safeHttpsUrl(item.url);
+          const label = item.title || formatUrlFallbackLabel(item.url);
+          if (href) {
+            const a = el("a", "", label);
+            a.href = href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            postTd.appendChild(a);
+          } else {
+            postTd.textContent = label;
+          }
+          tr.appendChild(postTd);
+
+          tr.appendChild(el("td", "", item.reason || "—"));
+          tr.appendChild(el("td", "st-muted", formatTimestamp(item.decided_at)));
+          return tr;
+        })
+      );
+    } else {
+      els.auditPendingBody.replaceChildren();
+    }
+  }
+
+  // 2. False-Negative Rejection Audit
+  const q = state.auditRejQuery.trim().toLowerCase();
+  let noiseHidden = 0;
+  const filteredRej = rejections.filter((r) => {
+    if (state.auditRejUni !== "all" && r.university_id !== state.auditRejUni) return false;
+    if (state.auditHideNoise) {
+      const checkText = `${r.title || ""} ${r.reason || ""}`;
+      if (OBVIOUS_NOISE_RE.test(checkText)) {
+        noiseHidden += 1;
+        return false;
+      }
+    }
+    if (q) {
+      const hay = `${r.university_short || ""} ${r.university_id || ""} ${r.country || ""} ${r.title || ""} ${r.url || ""} ${r.reason || ""}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (els.auditRejCount) els.auditRejCount.textContent = String(rejections.length);
+  if (els.auditRejMeta) {
+    const suffix = state.auditHideNoise && noiseHidden > 0
+      ? ` (${noiseHidden} obvious non-job/admin hidden)`
+      : "";
+    els.auditRejMeta.textContent = `Showing ${filteredRej.length} of ${rejections.length} recent rejections${suffix}`;
+  }
+  if (els.auditRejEmpty && els.auditRejWrap && els.auditRejBody) {
+    const hasRej = filteredRej.length > 0;
+    els.auditRejEmpty.hidden = hasRej;
+    els.auditRejWrap.hidden = !hasRej;
+    if (hasRej) {
+      els.auditRejBody.replaceChildren(
+        ...filteredRej.map((r) => {
+          const tr = document.createElement("tr");
+          const instTh = document.createElement("th");
+          instTh.scope = "row";
+          instTh.appendChild(el("span", "tag-country", `[${r.country || "DE"}]`));
+          instTh.appendChild(document.createTextNode(r.university_short || r.university_id));
+          tr.appendChild(instTh);
+
+          const postTd = el("td", "audit-url-break");
+          const href = safeHttpsUrl(r.url);
+          const label = r.title || formatUrlFallbackLabel(r.url);
+          if (href) {
+            const a = el("a", "", label);
+            a.href = href;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            postTd.appendChild(a);
+          } else {
+            postTd.textContent = label;
+          }
+          tr.appendChild(postTd);
+
+          tr.appendChild(el("td", "", r.reason || "—"));
+
+          const fbTd = document.createElement("td");
+          const copyBtn = el("button", "link-btn", "[Copy rubric note]");
+          copyBtn.type = "button";
+          copyBtn.addEventListener("click", () => {
+            const noteText = `False-negative review: [${r.country || "DE"}] ${r.university_short || r.university_id} — "${label}" (${r.url}) was rejected ("${r.reason || ""}"). Adjust AGENTS.md rubric if this role should match.`;
+            copyTextWithFeedback(copyBtn, noteText);
+          });
+          fbTd.appendChild(copyBtn);
+          tr.appendChild(fbTd);
+          return tr;
+        })
+      );
+    } else {
+      els.auditRejBody.replaceChildren();
+    }
+  }
+
+  // 3. Recent Agent Runs
+  if (els.auditRunsCount) els.auditRunsCount.textContent = String(runs.length);
+  if (els.auditRunsEmpty && els.auditRunsWrap && els.auditRunsBody) {
+    const hasRuns = runs.length > 0;
+    els.auditRunsEmpty.hidden = hasRuns;
+    els.auditRunsWrap.hidden = !hasRuns;
+    if (hasRuns) {
+      els.auditRunsBody.replaceChildren(
+        ...runs.map((run) => {
+          const tr = document.createElement("tr");
+          const tsTh = document.createElement("th");
+          tsTh.scope = "row";
+          tsTh.textContent = formatTimestamp(run.ts);
+          tr.appendChild(tsTh);
+
+          const modeTd = document.createElement("td");
+          const isFull = run.run_mode === "full_daily";
+          modeTd.appendChild(el("span", isFull ? "audit-mode-full" : "audit-mode-proactive", isFull ? "full" : "proactive"));
+          tr.appendChild(modeTd);
+
+          tr.appendChild(el("td", "num", `+${run.monitored_matched_new ?? 0}`));
+          tr.appendChild(el("td", "num", `+${run.proactive_added ?? 0}`));
+          tr.appendChild(el("td", "num", run.broken_portals_audited ?? 0));
+          tr.appendChild(el("td", "num", run.monitored_rejected_new ?? 0));
+          tr.appendChild(el("td", "num", run.web_searches_used ?? 0));
+          tr.appendChild(el("td", "num", formatDurationSeconds(run.elapsed_seconds)));
+          tr.appendChild(el("td", "num", run.total_public_jobs ?? 0));
+          return tr;
+        })
+      );
+    } else {
+      els.auditRunsBody.replaceChildren();
+    }
+  }
+
+  // 4. Proactive Discovery Coverage Matrix
+  if (els.auditCovCount) els.auditCovCount.textContent = String(targets.length);
+  if (els.auditCovMeta) {
+    const searched = targets.filter((t) => Boolean(t.last_searched)).length;
+    const ready = targets.filter((t) => t.ready !== false).length;
+    const seenUrls = Number(covObj.seen_external_urls_count || 0);
+    els.auditCovMeta.textContent = targets.length
+      ? `${searched}/${targets.length} targets searched | ${ready} ready for next run | ${seenUrls} external URLs tracked`
+      : "";
+  }
+  if (els.auditCovEmpty && els.auditCovWrap && els.auditCovBody) {
+    const hasCov = targets.length > 0;
+    els.auditCovEmpty.hidden = hasCov;
+    els.auditCovWrap.hidden = !hasCov;
+    if (hasCov) {
+      els.auditCovBody.replaceChildren(
+        ...targets.map((t) => {
+          const tr = document.createElement("tr");
+          const idTh = document.createElement("th");
+          idTh.scope = "row";
+          idTh.appendChild(el("strong", "", t.id));
+          if (t.notes) idTh.appendChild(el("span", "uni-sub", t.notes));
+          tr.appendChild(idTh);
+
+          tr.appendChild(el("td", "", t.country || "OTHER"));
+
+          const tierTd = document.createElement("td");
+          tierTd.textContent = t.priority === "secondary" ? "secondary" : "primary";
+          if (t.english_only) {
+            tierTd.appendChild(el("span", "tag-en-only", "EN only"));
+          }
+          tr.appendChild(tierTd);
+
+          tr.appendChild(el("td", "st-muted", t.last_searched ? formatTimestamp(t.last_searched) : "Never"));
+
+          const stTd = document.createElement("td");
+          if (t.ready !== false) {
+            stTd.appendChild(el("span", "st-ok", "Ready"));
+          } else {
+            const dLeft = Number(t.days_until_ready || 1);
+            stTd.appendChild(el("span", "st-muted", `Cooldown (${dLeft}d)`));
+          }
+          tr.appendChild(stTd);
+          return tr;
+        })
+      );
+    } else {
+      els.auditCovBody.replaceChildren();
+    }
+  }
+}
+
 function renderUniversities() {
   const allUnis = (state.statusData && state.statusData.universities) || [];
   const countryUnis = allUnis.filter((u) => {
@@ -1151,6 +1589,13 @@ function renderUniversities() {
   });
 
   els.tabCountUniversities.textContent = String(countryUnis.length);
+
+  const suggByUni = getSuggestionsByUni();
+  const countryFixCount = countryUnis.filter((u) => suggByUni.has(u.university_id)).length;
+  if (els.uniFixCount) els.uniFixCount.textContent = String(countryFixCount);
+  if (els.btnCopyFixes) {
+    els.btnCopyFixes.hidden = getSuggestionsList().length === 0;
+  }
 
   const counts = {
     ok: 0,
@@ -1179,14 +1624,21 @@ function renderUniversities() {
   if (counts.pending_initial_triage > 0) {
     summaryParts.push(`Queued: ${counts.pending_initial_triage}`);
   }
+  if (countryFixCount > 0) {
+    summaryParts.push(`Fix suggestions: ${countryFixCount}`);
+  }
   els.healthSummary.textContent = summaryParts.join(" | ");
 
   const q = state.uniQuery.trim().toLowerCase();
   const filtered = countryUnis.filter((u) => {
+    const uniFixes = suggByUni.get(u.university_id) || [];
     if (state.uniTier !== "all" && u.tier !== state.uniTier) return false;
+    if (state.uniFixesOnly && uniFixes.length === 0) return false;
+    if (state.uniIssuesOnly && !UNI_ISSUE_STATUSES.has(u.status) && uniFixes.length === 0) return false;
     if (q) {
       const c = u.country || "DE";
-      const hay = `${u.name} ${u.short_name} ${c} ${COUNTRY_LABELS[c] || ""} ${u.city} ${u.state} ${u.focus}`.toLowerCase();
+      const fixHay = uniFixes.map((f) => `${f.issue} ${f.suggestion}`).join(" ");
+      const hay = `${u.name} ${u.short_name} ${c} ${COUNTRY_LABELS[c] || ""} ${u.city} ${u.state} ${u.focus} ${fixHay}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -1195,6 +1647,7 @@ function renderUniversities() {
   const rows = filtered.map((u) => {
     const tr = document.createElement("tr");
     const c = u.country || "DE";
+    const uniFixes = suggByUni.get(u.university_id) || [];
 
     const nameTh = document.createElement("th");
     nameTh.scope = "row";
@@ -1210,6 +1663,21 @@ function renderUniversities() {
     const statusTd = document.createElement("td");
     statusTd.appendChild(renderStatusSpan(u.status));
     if (u.note) statusTd.appendChild(el("span", "uni-sub", u.note));
+    for (const fix of uniFixes) {
+      const fixBox = el("div", "uni-fix-note");
+      fixBox.appendChild(el("span", "uni-fix-label", "[FIX]"));
+      fixBox.appendChild(document.createTextNode(fix.suggestion || fix.issue));
+      if (fix.issue && fix.suggestion) {
+        fixBox.title = fix.issue;
+      }
+      const copyBtn = el("button", "link-btn uni-fix-copy", "[Copy]");
+      copyBtn.type = "button";
+      copyBtn.addEventListener("click", () => {
+        copyTextWithFeedback(copyBtn, formatFixPrompt([fix]), "[Copied]");
+      });
+      fixBox.appendChild(copyBtn);
+      statusTd.appendChild(fixBox);
+    }
     tr.appendChild(statusTd);
 
     tr.appendChild(el("td", "num", u.total_postings_found ?? 0));
@@ -1242,6 +1710,7 @@ function bindEvents() {
     [els.tabBtnApplied, "applied"],
     [els.tabBtnHidden, "hidden"],
     [els.tabBtnUniversities, "universities"],
+    [els.tabBtnAgent, "agent"],
   ].filter(([btn]) => Boolean(btn));
 
   viewTabs.forEach(([btn, name], idx) => {
@@ -1264,6 +1733,9 @@ function bindEvents() {
   // Sync active tab when browser Find-in-page reveals a hidden="until-found" panel
   els.panelPositions.addEventListener("beforematch", () => switchTab("positions"));
   els.panelUniversities.addEventListener("beforematch", () => switchTab("universities"));
+  if (els.panelAgent) {
+    els.panelAgent.addEventListener("beforematch", () => switchTab("agent"));
+  }
 
   let searchTimer = null;
   els.searchInput.addEventListener("input", () => {
@@ -1476,9 +1948,16 @@ function bindEvents() {
 
     if (e.key === "/") {
       e.preventDefault();
-      if (state.tab === "universities") switchTab("positions");
-      els.searchInput.focus();
-      els.searchInput.select();
+      if (state.tab === "universities" && els.uniSearchInput) {
+        els.uniSearchInput.focus();
+        els.uniSearchInput.select();
+      } else if (state.tab === "agent" && els.auditRejSearch) {
+        els.auditRejSearch.focus();
+        els.auditRejSearch.select();
+      } else {
+        els.searchInput.focus();
+        els.searchInput.select();
+      }
       return;
     }
 
@@ -1487,7 +1966,7 @@ function bindEvents() {
       return;
     }
 
-    if (state.tab === "universities" || !state.renderedJobs.length) return;
+    if (state.tab === "universities" || state.tab === "agent" || !state.renderedJobs.length) return;
 
     if (e.key === "j") {
       e.preventDefault();
@@ -1520,6 +1999,53 @@ function bindEvents() {
     state.uniTier = els.uniTierFilter.value;
     renderUniversities();
   });
+
+  if (els.uniIssuesOnly) {
+    els.uniIssuesOnly.addEventListener("change", () => {
+      state.uniIssuesOnly = els.uniIssuesOnly.checked;
+      renderUniversities();
+    });
+  }
+
+  if (els.uniFixesOnly) {
+    els.uniFixesOnly.addEventListener("change", () => {
+      state.uniFixesOnly = els.uniFixesOnly.checked;
+      renderUniversities();
+    });
+  }
+
+  if (els.btnCopyFixes) {
+    els.btnCopyFixes.addEventListener("click", () => {
+      const items = getSuggestionsList();
+      if (!items.length) return;
+      copyTextWithFeedback(els.btnCopyFixes, formatFixPrompt(items));
+    });
+  }
+
+  if (els.auditRejSearch) {
+    let auditTimer = null;
+    els.auditRejSearch.addEventListener("input", () => {
+      clearTimeout(auditTimer);
+      auditTimer = setTimeout(() => {
+        state.auditRejQuery = els.auditRejSearch.value;
+        renderAgentAudit();
+      }, 100);
+    });
+  }
+
+  if (els.auditRejUni) {
+    els.auditRejUni.addEventListener("change", () => {
+      state.auditRejUni = els.auditRejUni.value;
+      renderAgentAudit();
+    });
+  }
+
+  if (els.auditHideNoise) {
+    els.auditHideNoise.addEventListener("change", () => {
+      state.auditHideNoise = els.auditHideNoise.checked;
+      renderAgentAudit();
+    });
+  }
 }
 
 function createFetchOptions() {
@@ -1538,21 +2064,32 @@ async function init() {
   bindEvents();
 
   try {
-    const [jobsRes, statusRes] = await Promise.all([
+    const [jobsRes, statusRes, agentLogRes] = await Promise.all([
       fetch("./data/jobs.json", createFetchOptions()),
       fetch("./data/status.json", createFetchOptions()),
+      fetch("./data/agent_log.json", createFetchOptions()).catch(() => null),
     ]);
     if (!jobsRes.ok || !statusRes.ok) {
       throw new Error(`HTTP ${jobsRes.status}/${statusRes.status}`);
     }
     state.jobsData = await jobsRes.json();
     state.statusData = await statusRes.json();
+    if (agentLogRes && agentLogRes.ok) {
+      try {
+        state.agentLog = await agentLogRes.json();
+      } catch {
+        state.agentLog = null;
+      }
+    }
 
     populateStateDropdown(state.statusData.universities || [], state.jobsData.jobs || []);
+    populateAuditUniDropdown();
     syncControlsFromState();
+    renderPipelineBanner();
     renderHeaderStats();
     renderPositions();
     renderUniversities();
+    renderAgentAudit();
   } catch (err) {
     els.resultsMeta.textContent = "Could not load job data.";
     els.emptyState.hidden = false;

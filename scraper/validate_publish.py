@@ -21,6 +21,7 @@ from urllib.parse import urljoin, urlsplit
 from scraper.safety import USER_AGENT, is_allowed_url, is_safe_proactive_url
 
 MAX_JSON_BYTES = 10 * 1024 * 1024
+MAX_AGENT_LOG_BYTES = 2 * 1024 * 1024
 MAX_TOTAL_PROACTIVE = 60
 MAX_NEW_PROACTIVE_PER_RUN = 16
 MAX_MASS_DELETION_RATIO = 0.60
@@ -302,7 +303,69 @@ def validate_published_dir(
                             f"{prev_monitored_matched} to {monitored_matched} (corroborated removals: {corroborated})"
                         )
 
+    # Optional agent_log.json validation (present on agentic runs)
+    agent_log_path = published_dir / "data" / "agent_log.json"
+    if agent_log_path.is_file():
+        errors.extend(_validate_agent_log(agent_log_path))
+
     return errors
+
+
+def _validate_agent_log(agent_log_path: Path) -> list[str]:
+    errs: list[str] = []
+    if agent_log_path.stat().st_size > MAX_AGENT_LOG_BYTES:
+        errs.append(f"{agent_log_path.name} exceeds {MAX_AGENT_LOG_BYTES} bytes")
+        return errs
+    try:
+        doc = json.loads(agent_log_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        errs.append(f"Invalid JSON in agent_log.json: {exc}")
+        return errs
+    if not isinstance(doc, dict):
+        errs.append("agent_log.json root must be an object")
+        return errs
+    if doc.get("schema_version") != 1:
+        errs.append(f"Unexpected agent_log.json schema_version: {doc.get('schema_version')}")
+    if not doc.get("generated_at"):
+        errs.append("agent_log.json missing generated_at")
+
+    def _check_clean_text(obj: dict[str, Any], fields: tuple[str, ...], label: str) -> None:
+        for fn in fields:
+            val = obj.get(fn)
+            if isinstance(val, str) and _HTML_OR_CTRL_RE.search(val):
+                errs.append(f"agent_log.json {label} unsafe HTML/control chars in {fn}")
+
+    for list_key in ("pending_detail_fetch", "recent_rejections"):
+        items = doc.get(list_key)
+        if items is not None and not isinstance(items, list):
+            errs.append(f"agent_log.json {list_key} must be a list")
+            continue
+        for idx, item in enumerate(items or []):
+            if not isinstance(item, dict):
+                errs.append(f"agent_log.json {list_key}[{idx}] must be an object")
+                continue
+            url = str(item.get("url") or "")
+            if not url.startswith("https://") or _HTML_OR_CTRL_RE.search(url):
+                errs.append(f"agent_log.json {list_key}[{idx}] invalid URL: {url}")
+            _check_clean_text(item, ("university_id", "university_short", "title", "reason", "decided_at"), f"{list_key}[{idx}]")
+
+    sugg = doc.get("config_suggestions")
+    if isinstance(sugg, dict):
+        for idx, item in enumerate(sugg.get("items") or []):
+            if isinstance(item, dict):
+                _check_clean_text(item, ("university_id", "university_short", "issue", "suggestion"), f"config_suggestions[{idx}]")
+
+    cov = doc.get("discovery_coverage")
+    if isinstance(cov, dict):
+        for idx, item in enumerate(cov.get("targets") or []):
+            if isinstance(item, dict):
+                _check_clean_text(item, ("id", "country", "notes", "last_searched"), f"discovery_coverage[{idx}]")
+
+    for idx, run in enumerate(doc.get("recent_runs") or []):
+        if isinstance(run, dict):
+            _check_clean_text(run, ("ts", "run_diff_id", "run_mode", "model"), f"recent_runs[{idx}]")
+
+    return errs
 
 
 def prune_dead_proactive_leads(

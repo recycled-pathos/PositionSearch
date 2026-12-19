@@ -635,6 +635,192 @@ universities:
         raw = " M published/data/jobs.json\x00?? state/agent_decisions.json\x00R  state/new.json\x00state/old.json\x00"
         parsed = mod._parse_porcelain_z(raw)
         self.assertEqual(parsed, ["published/data/jobs.json", "state/agent_decisions.json", "state/new.json"])
+        self.assertIn("published/data/agent_log.json", mod.ALLOWED_PUSH_PATHS)
+
+    def test_publish_exports_and_validates_agent_log_json(self) -> None:
+        from scraper.publish_agent_run import publish_agent_run
+        from scraper.validate_publish import validate_published_dir
+
+        with tempfile.TemporaryDirectory() as td:
+            wt = Path(td)
+            state_dir = wt / "state"
+            pub_data = wt / "published" / "data"
+            state_dir.mkdir(parents=True)
+            pub_data.mkdir(parents=True)
+
+            now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            uni_meta = {
+                "udk-berlin": {
+                    "id": "udk-berlin",
+                    "name": "Universität der Künste Berlin",
+                    "short_name": "UdK Berlin",
+                    "country": "DE",
+                    "city": "Berlin",
+                    "state": "Berlin",
+                    "tier": "public_art_uni",
+                    "focus": "Media Art",
+                    "jobs_url": "https://www.udk-berlin.de/jobs/",
+                    "allowed_domains": ["udk-berlin.de"],
+                }
+            }
+            (state_dir / "pending_fetch_snapshots.json").write_text(
+                json.dumps({
+                    "generated_at": now_iso,
+                    "universities_meta": uni_meta,
+                    "universities": {
+                        "udk-berlin": {
+                            "status": "ok",
+                            "resolved_url": "https://www.udk-berlin.de/jobs/",
+                            "total_candidates": 2,
+                            "url_hashes": {
+                                "https://www.udk-berlin.de/jobs/hr-clerk": "h1",
+                                "https://www.udk-berlin.de/jobs/lab-mystery": "h2",
+                            },
+                        }
+                    },
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "run_diff.json").write_text(
+                json.dumps({
+                    "run_diff_id": "diff-test-agent-log",
+                    "generated_at": now_iso,
+                    "unchanged_university_ids": [],
+                    "deferred_university_ids": [],
+                    "broken_or_suspicious": [],
+                    "changed_universities": [
+                        {
+                            "university_id": "udk-berlin",
+                            "full_text_items": [
+                                {
+                                    "job_id": "rej0000000000001",
+                                    "url": "https://www.udk-berlin.de/jobs/hr-clerk",
+                                    "title": "Sachbearbeitung Personal / HR <script>x</script>",
+                                    "index_hash": "h1",
+                                    "content_hash": "h1",
+                                }
+                            ],
+                            "title_only_items": [
+                                {
+                                    "job_id": "pend000000000002",
+                                    "url": "https://www.udk-berlin.de/jobs/lab-mystery",
+                                    "title": "Technical Assistant (m/w/d)",
+                                    "index_hash": "h2",
+                                    "content_hash": "h2",
+                                }
+                            ],
+                            "removed_urls": [],
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "config_suggestions.json").write_text(
+                json.dumps({
+                    "updated_at": now_iso,
+                    "suggestions": [
+                        {
+                            "university_id": "udk-berlin",
+                            "issue": "JS embed <alert>",
+                            "suggestion": "Check Stellenticket feed",
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "discovery_memory.json").write_text(
+                json.dumps({
+                    "version": 1,
+                    "updated_at": now_iso,
+                    "targets_last_searched": {"de-academics-media-art": now_iso},
+                    "seen_external_urls": ["https://example.org/job/1"],
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "agent_decisions.json").write_text(
+                json.dumps({
+                    "model": "Gemini Flash (agent)",
+                    "web_searches_used": 4,
+                    "elapsed_seconds": 95,
+                    "monitored_decisions": [
+                        {
+                            "job_id": "rej0000000000001",
+                            "decision": "rejected",
+                            "reason": "Pure HR admin role",
+                        },
+                        {
+                            "job_id": "pend000000000002",
+                            "decision": "needs_detail_fetch",
+                            "reason": "Generic technical title; check for workshop/media lab.",
+                        },
+                    ],
+                    "broken_portal_audits": [],
+                    "proactive_leads": [],
+                }),
+                encoding="utf-8",
+            )
+
+            tel1 = publish_agent_run(state_worktree_dir=wt)
+            self.assertEqual(tel1["run_mode"], "full_daily")
+
+            agent_log_path = wt / "published" / "data" / "agent_log.json"
+            self.assertTrue(agent_log_path.is_file())
+            log1 = json.loads(agent_log_path.read_text(encoding="utf-8"))
+            self.assertEqual(log1["schema_version"], 1)
+            self.assertEqual(len(log1["pending_detail_fetch"]), 1)
+            self.assertEqual(log1["pending_detail_fetch"][0]["title"], "Technical Assistant (m/w/d)")
+            self.assertEqual(len(log1["recent_rejections"]), 1)
+            # Sanitized title should not contain raw HTML tags
+            self.assertNotIn("<", log1["recent_rejections"][0]["title"])
+            self.assertEqual(len(log1["config_suggestions"]["items"]), 1)
+            self.assertNotIn("<", log1["config_suggestions"]["items"][0]["issue"])
+            self.assertGreater(len(log1["discovery_coverage"]["targets"]), 0)
+            acad = next(t for t in log1["discovery_coverage"]["targets"] if t["id"] == "de-academics-media-art")
+            self.assertFalse(acad["ready"])
+            self.assertGreaterEqual(acad["days_until_ready"], 1)
+
+            # Second run with same run_diff_id and empty monitored_decisions -> proactive_and_fixes_only
+            (state_dir / "agent_decisions.json").write_text(
+                json.dumps({
+                    "model": "Gemini Flash (agent)",
+                    "web_searches_used": 5,
+                    "elapsed_seconds": 60,
+                    "monitored_decisions": [],
+                    "broken_portal_audits": [],
+                    "proactive_leads": [],
+                }),
+                encoding="utf-8",
+            )
+            tel2 = publish_agent_run(state_worktree_dir=wt)
+            self.assertEqual(tel2["run_mode"], "proactive_and_fixes_only")
+            log2 = json.loads(agent_log_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(log2["recent_runs"]), 2)
+            self.assertEqual(log2["recent_runs"][0]["run_mode"], "proactive_and_fixes_only")
+            self.assertEqual(log2["recent_runs"][1]["run_mode"], "full_daily")
+            self.assertEqual(log2["last_full_run_at"], tel1["ts"])
+
+            # Validate clean published outputs
+            errs = validate_published_dir(wt / "published", allowlist_source=state_dir / "pending_fetch_snapshots.json")
+            self.assertEqual(errs, [])
+
+            # Inject unsafe URL & HTML into agent_log.json -> validator must reject
+            bad_log = dict(log2)
+            bad_log["recent_rejections"] = [
+                {
+                    "job_id": "x",
+                    "university_id": "udk-berlin",
+                    "university_short": "UdK",
+                    "country": "DE",
+                    "title": "<img src=x>",
+                    "url": "javascript:alert(1)",
+                    "reason": "bad",
+                    "decided_at": now_iso,
+                }
+            ]
+            agent_log_path.write_text(json.dumps(bad_log), encoding="utf-8")
+            bad_errs = validate_published_dir(wt / "published", allowlist_source=state_dir / "pending_fetch_snapshots.json")
+            self.assertTrue(any("invalid URL" in e for e in bad_errs), bad_errs)
+            self.assertTrue(any("unsafe HTML/control chars" in e for e in bad_errs), bad_errs)
 
 
 if __name__ == "__main__":

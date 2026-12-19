@@ -956,6 +956,87 @@ table.classic-table th.num {
   color: var(--fg-subtle);
 }
 
+/* Inline Broken-Portal Fix Suggestions & Agent Audit Tab */
+.pipeline-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+.pipeline-banner[hidden] {
+  display: none;
+}
+
+.uni-fix-note {
+  margin-top: 4px;
+  padding: 3px 6px;
+  background: var(--notice-bg);
+  border-left: 2px solid var(--notice-border);
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  color: var(--fg-primary);
+  line-height: 1.45;
+}
+
+.uni-fix-label {
+  font-weight: bold;
+  margin-right: 4px;
+}
+
+.uni-fix-copy {
+  margin-left: 6px;
+}
+
+.audit-section {
+  margin-bottom: 18px;
+}
+
+.audit-heading {
+  margin: 0 0 4px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 3px;
+}
+
+.audit-desc {
+  margin: 0 0 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.75rem;
+  color: var(--fg-subtle);
+}
+
+.audit-mode-full {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: var(--st-ok);
+}
+
+.audit-mode-proactive {
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: var(--tag-proactive-fg);
+}
+
+.tag-en-only {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  background: var(--tag-country-bg);
+  border: 1px solid var(--tag-country-border);
+  color: var(--fg-primary);
+  padding: 0 3px;
+  margin-left: 4px;
+}
+
+.audit-url-break {
+  word-break: break-word;
+}
+
 /* Footer */
 .site-footer {
   margin-top: 14px;
