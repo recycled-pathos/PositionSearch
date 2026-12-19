@@ -1055,17 +1055,14 @@ function buildJobRow(job, index) {
   if (job.source === "proactive_discovery") {
     headMain.appendChild(el("span", "tag-proactive", "[Proactive]"));
   }
-  if (job.llm_classified && job.llm_relevant) {
-    const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
-    headMain.appendChild(el("span", "tag-ai", label));
-  }
+  const conf = getJobConfidence(job);
   const fitTierCls = isHighFit ? "tag-fit-high" : fitInfo.score >= 35 ? "tag-fit-mid" : "tag-fit-low";
   const fitPrefix = fitInfo.estimated ? "~" : "";
   const fitLabel = isHighFit
     ? `[★ FIT ${fitPrefix}${fitInfo.score}% · ${combined}]`
     : `[Fit ${fitPrefix}${fitInfo.score}% · ★${combined}]`;
   const fitTag = el("span", `tag-fit ${fitTierCls}`, fitLabel);
-  fitTag.title = `Acceptance likelihood: ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""} | Combined Sweet-Spot score: ${combined}%${fitInfo.note ? ` — ${fitInfo.note}` : ""}`;
+  fitTag.title = `Relevance (AI): ${conf}% | Acceptance likelihood: ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""} | Combined score: ${combined}%${fitInfo.note ? ` — ${fitInfo.note}` : ""}`;
   headMain.appendChild(fitTag);
   if (isSaved) {
     headMain.appendChild(el("span", "tag-saved", "[SAVED]"));
