@@ -25,7 +25,7 @@ _BOILERPLATE_TEXT_RE = re.compile(
     r"^(impressum|datenschutz|datenschutzhinweise|kontakt|startseite|home|suche|search|"
     r"menü|menu|navigation|sitemap|barrierefreiheit|leichte sprache|gebärdensprache|"
     r"english|deutsch|login|anmelden|abmelden|mehr erfahren|weiterlesen|read more|more|"
-    r"zurück|back|top|nach oben|drucken|print|teilen|share|rss|feed|newsletter|"
+    r"zurück|zurücksetzen|reset|back|top|nach oben|drucken|print|teilen|share|rss|feed|newsletter|"
     r"cookie|einstellungen|akzeptieren|ablehnen|initiativbewerbung|"
     r"hinweise zur bewerbung|bewerbungshinweise|allgemeine hinweise|"
     r"datenschutzinformationen für bewerber|gleichstellung|chancengleichheit|"
@@ -47,6 +47,7 @@ ATS_DETAIL_URL_RE = re.compile(
     r"kuntarekry\.fi/.*/\d+|"
     r"taleo\.net/.*/viewRequisition\?.*rid=\d+|"
     r"preview\.cfm\?posting_id=\d+|"
+    r"/job/view/\d+|"
     r"myworkdayjobs\.com/.*/job/)",
     re.IGNORECASE,
 )
@@ -54,7 +55,7 @@ ATS_DETAIL_URL_RE = re.compile(
 # URL slugs that suggest a candidate job posting or official PDF
 _JOB_URL_HINT_RE = re.compile(
     r"(\.pdf$|/jobposting/|-[a-z]{2}-j\d+\.html\b|/stellenausschreibung|/stellenangebot|"
-    r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job|"
+    r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job|/job/view/\d+|"
     r"ProjectId=\d+|what:job/jobID:\d+|rmpage=job|jobbnorge\.no/.*/(?:job|stilling)/|"
     r"taleo\.net/.*/viewRequisition|preview\.cfm\?posting_id=|"
     r"myworkdayjobs\.com/.*/job/|/vacancies/[^/]+|/open-positions/[^/]+|/careers/[^/]+)",
@@ -64,9 +65,9 @@ _JOB_URL_HINT_RE = re.compile(
 # Strict AGG gender/diversity markers present on nearly all German job postings
 GENDER_MARKER_RE = re.compile(
     r"(\(\s*(?:m|w|d|f|x|gn|divers|\*)\s*[/|,-]\s*(?:m|w|d|f|x|divers|\*)"
-    r"(?:\s*[/|,-]\s*(?:m|w|d|f|x|divers|\*))?\s*\)"
+    r"(?:\s*[/|,-]\s*(?:m|w|d|f|x|divers|\*)){0,3}\s*\)"
     r"|\(\s*all\s+genders\s*\)"
-    r"|\b(?:m/w/d|w/m/d|d/m/w|m\|w\|d|w\|m\|d|m/f/d|f/m/d|m/w/x|w/m/x)\b)",
+    r"|\b(?:m/w/d/x|w/m/d/x|m/w/d|w/m/d|d/m/w|m\|w\|d|w\|m\|d|m/f/d|f/m/d|m/w/x|w/m/x)\b)",
     re.IGNORECASE,
 )
 
@@ -115,7 +116,7 @@ _SKIP_PATH_RE = re.compile(
     r"/campus(?:/|$)|/international-office|/career-service|/career_center|/alumni|"
     r"/bibliothek|/datenbanken|/organisation(?:/|$)|/fachbereiche(?:/|$)|/fachbereich-|"
     r"/fakultaeten(?:/|$)|/fakultaet-|/institute(?:/|$)|/institut-fuer-|/personen(?:/|$)|"
-    r"/lehrende(?:/|$)|/artikel/a/|/projekt/project/|/publikation/|/berufungsmonitor|"
+    r"/lehrende(?:/|$)|/projekt/project/|/publikation/|/berufungsmonitor|"
     r"/laufende-berufungsverfahren|/berufungsverfahren/?$|/benefits/?$|/chancengerechtigkeit/?$|"
     r"/interne-stellenausschreibungen|/job-und-praktikaboerse|/ausbildung-praktikum|"
     r"/berufsausbildungen|/anlaufstellen|/ansprechpartner|/stabsstellen/?$|/forschungsstellen|"
@@ -170,6 +171,35 @@ def _clean_text(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
 
 
+def _is_non_job_title(title: str) -> bool:
+    if _BOILERPLATE_TEXT_RE.match(title):
+        return True
+    if not _NON_JOB_TITLE_PREFIX_RE.match(title):
+        return False
+    # Exact generic hub label "Tutoren (w/m)" is never a specific posting
+    if re.match(r"^tutoren\s*\(w/m\)$", title, re.IGNORECASE):
+        return True
+    # Allow card titles that start with a section prefix (e.g. "Offene Stellen ... (m/w/d)")
+    # when they clearly contain a gender marker for a real vacancy
+    return not bool(GENDER_MARKER_RE.search(title))
+
+
+def _extract_anchor_title(anchor: Tag) -> str:
+    """Extract the cleanest title from an anchor, preferring inner card headings when present."""
+    for selector in ("h1", "h2", "h3", "h4"):
+        heading = anchor.find(selector)
+        if heading:
+            candidate = _clean_text(heading.get_text(" ", strip=True), 260)
+            if len(candidate) >= 10:
+                return candidate
+    card_title = anchor.find(attrs={"class": re.compile(r"\b(card-title|job-title|posting-title)\b", re.I)})
+    if card_title:
+        candidate = _clean_text(card_title.get_text(" ", strip=True), 260)
+        if len(candidate) >= 10:
+            return candidate
+    return _clean_text(anchor.get_text(" ", strip=True), 260)
+
+
 def is_genuine_job_posting(
     title: str,
     url: str,
@@ -193,7 +223,7 @@ def is_genuine_job_posting(
     if _SKIP_PATH_RE.search(path_lower):
         return False
 
-    if _BOILERPLATE_TEXT_RE.match(clean_title) or _NON_JOB_TITLE_PREFIX_RE.match(clean_title):
+    if _is_non_job_title(clean_title):
         return False
 
     if _NEWS_OR_AWARD_TITLE_RE.search(clean_title):
@@ -288,15 +318,23 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
     root: Tag = (
         soup.find("main")
         or soup.find(attrs={"role": "main"})
-        or soup.find(id=re.compile(r"^(main|content|page-content|primary)", re.I))
+        or soup.find(
+            ["div", "section", "article"],
+            id=re.compile(r"^(main|main-content|maincontent|content|page-content|primary)$", re.I),
+        )
         or soup.body
         or soup
     )
 
-    for unwanted in root.find_all(["nav", "footer", "script", "style", "noscript", "svg", "form"]):
+    for unwanted in root.find_all(["nav", "footer", "script", "style", "noscript", "svg"]):
         unwanted.decompose()
     for banner in root.find_all(
-        attrs={"class": re.compile(r"(cookie|consent|breadcrumb|pagination|social-share|skip-link|main-nav|menu)", re.I)}
+        attrs={
+            "class": re.compile(
+                r"(?:^|[\s_-])(cookie|consent|breadcrumb|pagination|social-share|skip-link|main-nav|nav-menu|site-menu|menu_container)(?:$|[\s_-])",
+                re.I,
+            )
+        }
     ):
         banner.decompose()
 
@@ -318,7 +356,7 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
         if valid_url in seen_urls:
             continue
 
-        link_text = _clean_text(anchor.get_text(" ", strip=True), 260)
+        link_text = _extract_anchor_title(anchor)
         container = _find_job_container(anchor)
         container_text = _clean_text(container.get_text(" ", strip=True), 700) if container else link_text
 
@@ -326,15 +364,15 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
         if (
             len(title) < 10
             or _BOILERPLATE_TEXT_RE.match(title)
-            or title.lower() in ("pdf", "download", "details", "ausschreibung", "zur ausschreibung")
+            or title.lower() in ("pdf", "download", "details", "mehr", "ausschreibung", "zur ausschreibung")
         ):
             heading = container.find(["h1", "h2", "h3", "h4", "h5", "strong", "td"]) if container else None
             if heading:
-                candidate_title = _clean_text(heading.get_text(" ", strip=True), 260)
+                candidate_title = re.sub(r"^\+\s*", "", _clean_text(heading.get_text(" ", strip=True), 260))
                 if len(candidate_title) >= 10:
                     title = candidate_title
 
-        if len(title) < 10 or _BOILERPLATE_TEXT_RE.match(title) or _NON_JOB_TITLE_PREFIX_RE.match(title):
+        if len(title) < 10 or _is_non_job_title(title):
             continue
         if _NEWS_OR_AWARD_TITLE_RE.search(title):
             continue

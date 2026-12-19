@@ -393,6 +393,72 @@ class TestAdaptersAndFeeds(unittest.TestCase):
                 f"Nordic ATS job should pass gate: {title} ({url})",
             )
 
+    def test_burg_halle_hfg_karlsruhe_and_root_selector_regressions(self) -> None:
+        # 1. Burg Halle: /artikel/a/... job cards with 4-token (w/m/d/x) and .card-title,
+        #    while exhibition /artikel/a/... links must still be rejected.
+        burg_html = """
+        <html><body>
+          <main>
+            <a class="card-inner" href="/artikel/a/kuenstlerischer-mitarbeiterin-w-m-d-x-kommunikationsdesign-informationsdesign">
+              <div class="card-label">Stellen</div>
+              <div class="card-title">Künstlerische*r Mitarbeiter*in (w/m/d/x) Kommunikationsdesign/Informationsdesign</div>
+            </a>
+            <a class="card-inner" href="/artikel/a/ausstellung-systems-miracles">
+              <div class="card-label">Ausstellung</div>
+              <div class="card-title">Ausstellung Systems &amp; Miracles</div>
+            </a>
+          </main>
+        </body></html>
+        """
+        burg_uni = {
+            "id": "burg-halle",
+            "allowed_domains": ["burg-halle.de"],
+        }
+        burg_jobs = extract_jobs_from_html(
+            burg_html, "https://www.burg-halle.de/institution/stellenausschreibungen", burg_uni
+        )
+        verified_burg = [j for j in burg_jobs if is_genuine_job_posting(j.title, j.url, j.snippet, j.source_kind)]
+        self.assertEqual(len(verified_burg), 1)
+        self.assertEqual(
+            verified_burg[0].title,
+            "Künstlerische*r Mitarbeiter*in (w/m/d/x) Kommunikationsdesign/Informationsdesign",
+        )
+
+        # 2. HfG Karlsruhe: card anchor with category prefix <h5>Offene Stellen</h5> + <h1>title</h1>
+        hfg_html = """
+        <html><body><main>
+          <a class="page-link" href="/aktuelles/stellenausschreibung-akademische-mitarbeit-produktdesign-mwithd-50/">
+            <h5>Offene Stellen 07.12.2026</h5>
+            <h1>Stellenausschreibung: Akademische Mitarbeit Produktdesign (m/w/d) – 50 %</h1>
+          </a>
+        </main></body></html>
+        """
+        hfg_jobs = extract_jobs_from_html(
+            hfg_html, "https://hfg-karlsruhe.de/aktuelles/offene-stellen", {"id": "hfg-karlsruhe", "allowed_domains": ["hfg-karlsruhe.de"]}
+        )
+        verified_hfg = [j for j in hfg_jobs if is_genuine_job_posting(j.title, j.url, j.snippet, j.source_kind)]
+        self.assertEqual(len(verified_hfg), 1)
+        self.assertTrue(verified_hfg[0].title.startswith("Stellenausschreibung: Akademische Mitarbeit"))
+
+        # 3. Root selector must NOT be hijacked by <div id="mainmenu"> or strip <form>-wrapped listings
+        th_html = """
+        <html><body>
+          <div id="mainmenu" class="menu_container"><a href="/home">Startseite</a></div>
+          <form action="/filter">
+            <div class="item">
+              <h2><span class="accordion-icon">+</span> Professur für Kreativtechnologien in 3D Animation und VFX</h2>
+              <div class="tab"><p><a href="https://karriere.th-koeln.de/job/view/1704/professur-fuer-kreativtechnologien">Mehr</a></p></div>
+            </div>
+          </form>
+        </body></html>
+        """
+        th_jobs = extract_jobs_from_html(
+            th_html, "https://www.th-koeln.de/hochschule/stellenangebote_90041.php", {"id": "th-koeln-kisd", "allowed_domains": ["th-koeln.de"]}
+        )
+        verified_th = [j for j in th_jobs if is_genuine_job_posting(j.title, j.url, j.snippet, j.source_kind)]
+        self.assertEqual(len(verified_th), 1)
+        self.assertEqual(verified_th[0].title, "Professur für Kreativtechnologien in 3D Animation und VFX")
+
 
 if __name__ == "__main__":
     unittest.main()
