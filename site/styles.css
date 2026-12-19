@@ -79,6 +79,18 @@
   --tag-proactive-border-dark: #5b8fe6;
   --tag-proactive-fg-light: #153c85;
   --tag-proactive-fg-dark: #a8caff;
+  --tag-saved-bg-light: #fff3cd;
+  --tag-saved-bg-dark: #33290a;
+  --tag-saved-border-light: #9a6d00;
+  --tag-saved-border-dark: #c99722;
+  --tag-saved-fg-light: #6e4b00;
+  --tag-saved-fg-dark: #ffd666;
+  --tag-applied-bg-light: #d7f3e3;
+  --tag-applied-bg-dark: #113022;
+  --tag-applied-border-light: #2b7a4b;
+  --tag-applied-border-dark: #45a86d;
+  --tag-applied-fg-light: #165432;
+  --tag-applied-fg-dark: #8ee6b0;
   --tag-student-bg-light: #fcf8e3;
   --tag-student-bg-dark: #2e260f;
   --tag-student-border-light: #a67c00;
@@ -144,6 +156,12 @@
   --tag-proactive-bg: var(--tag-proactive-bg-light);
   --tag-proactive-border: var(--tag-proactive-border-light);
   --tag-proactive-fg: var(--tag-proactive-fg-light);
+  --tag-saved-bg: var(--tag-saved-bg-light);
+  --tag-saved-border: var(--tag-saved-border-light);
+  --tag-saved-fg: var(--tag-saved-fg-light);
+  --tag-applied-bg: var(--tag-applied-bg-light);
+  --tag-applied-border: var(--tag-applied-border-light);
+  --tag-applied-fg: var(--tag-applied-fg-light);
   --tag-student-bg: var(--tag-student-bg-light);
   --tag-student-border: var(--tag-student-border-light);
   --tag-student-fg: var(--tag-student-fg-light);
@@ -201,6 +219,12 @@
   --tag-proactive-bg: var(--tag-proactive-bg-dark);
   --tag-proactive-border: var(--tag-proactive-border-dark);
   --tag-proactive-fg: var(--tag-proactive-fg-dark);
+  --tag-saved-bg: var(--tag-saved-bg-dark);
+  --tag-saved-border: var(--tag-saved-border-dark);
+  --tag-saved-fg: var(--tag-saved-fg-dark);
+  --tag-applied-bg: var(--tag-applied-bg-dark);
+  --tag-applied-border: var(--tag-applied-border-dark);
+  --tag-applied-fg: var(--tag-applied-fg-dark);
   --tag-student-bg: var(--tag-student-bg-dark);
   --tag-student-border: var(--tag-student-border-dark);
   --tag-student-fg: var(--tag-student-fg-dark);
@@ -255,6 +279,12 @@
     --tag-proactive-bg: light-dark(var(--tag-proactive-bg-light), var(--tag-proactive-bg-dark));
     --tag-proactive-border: light-dark(var(--tag-proactive-border-light), var(--tag-proactive-border-dark));
     --tag-proactive-fg: light-dark(var(--tag-proactive-fg-light), var(--tag-proactive-fg-dark));
+    --tag-saved-bg: light-dark(var(--tag-saved-bg-light), var(--tag-saved-bg-dark));
+    --tag-saved-border: light-dark(var(--tag-saved-border-light), var(--tag-saved-border-dark));
+    --tag-saved-fg: light-dark(var(--tag-saved-fg-light), var(--tag-saved-fg-dark));
+    --tag-applied-bg: light-dark(var(--tag-applied-bg-light), var(--tag-applied-bg-dark));
+    --tag-applied-border: light-dark(var(--tag-applied-border-light), var(--tag-applied-border-dark));
+    --tag-applied-fg: light-dark(var(--tag-applied-fg-light), var(--tag-applied-fg-dark));
     --tag-student-bg: light-dark(var(--tag-student-bg-light), var(--tag-student-bg-dark));
     --tag-student-border: light-dark(var(--tag-student-border-light), var(--tag-student-border-dark));
     --tag-student-fg: light-dark(var(--tag-student-fg-light), var(--tag-student-fg-dark));
@@ -391,6 +421,31 @@ h1 {
   line-height: 1.7;
 }
 
+.stat-link {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0 2px;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.stat-link:hover {
+  text-decoration: underline;
+  color: var(--link);
+}
+
+.stat-link[aria-pressed="true"] {
+  background: var(--active-bg);
+  color: var(--active-fg);
+}
+
+.stat-link[aria-pressed="true"] strong {
+  color: var(--active-fg);
+}
+
 .accent-num {
   color: var(--accent-num);
 }
@@ -516,22 +571,30 @@ input[type="search"] {
   cursor: pointer;
 }
 
+.inbox-bar,
 .cat-bar {
   font-family: "Courier New", Courier, monospace;
   font-size: 0.75rem;
-  margin: 4px 0 7px;
+  margin: 4px 0 6px;
   line-height: 1.8;
 }
 
+.inbox-bar .link-btn,
 .cat-bar .link-btn {
   padding: 1px 4px;
 }
 
+.inbox-bar .link-btn[aria-pressed="true"],
 .cat-bar .link-btn[aria-pressed="true"] {
   background: var(--active-bg);
   color: var(--active-fg);
   border-color: var(--active-bg);
   text-decoration: none;
+}
+
+.inbox-util-btn {
+  margin-left: 6px;
+  font-size: 0.6875rem;
 }
 
 .notice-box {
@@ -576,6 +639,91 @@ input[type="search"] {
 .job-row.is-borderline {
   background: var(--bg-surface-alt);
   border-style: dashed;
+}
+
+.job-row.is-saved {
+  border-left: 3px solid var(--tag-saved-border);
+}
+
+.job-row.is-applied {
+  border-left: 3px solid var(--tag-applied-border);
+}
+
+.job-row.is-kbd-focused {
+  outline: 2px solid var(--border-strong);
+  outline-offset: 1px;
+  background: var(--bg-surface-alt);
+}
+
+.job-list.is-compact .job-row {
+  padding: 4px 8px;
+  margin-bottom: 4px;
+}
+
+.job-list.is-compact .job-orig,
+.job-list.is-compact .job-summary,
+.job-list.is-compact .job-rationale {
+  display: none;
+}
+
+.job-list.is-compact .job-head {
+  font-size: 0.75rem;
+  margin-bottom: 1px;
+}
+
+.job-list.is-compact .job-meta {
+  line-height: 1.4;
+}
+
+.job-actions {
+  display: inline-flex;
+  gap: 6px;
+  margin-left: 8px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+}
+
+.job-action-btn {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0 2px;
+  margin: 0;
+  font: inherit;
+  color: var(--fg-subtle);
+  cursor: pointer;
+}
+
+.job-action-btn:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.job-action-btn[aria-pressed="true"] {
+  font-weight: bold;
+  color: var(--fg-primary);
+}
+
+.tag-saved {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  font-weight: bold;
+  background: var(--tag-saved-bg);
+  border: 1px solid var(--tag-saved-border);
+  color: var(--tag-saved-fg);
+  padding: 0 4px;
+  margin-left: 5px;
+}
+
+.tag-applied {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  font-weight: bold;
+  background: var(--tag-applied-bg);
+  border: 1px solid var(--tag-applied-border);
+  color: var(--tag-applied-fg);
+  padding: 0 4px;
+  margin-left: 5px;
 }
 
 .job-head {
