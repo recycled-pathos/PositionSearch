@@ -21,8 +21,8 @@ from urllib.parse import urljoin, urlsplit
 from scraper.safety import USER_AGENT, is_allowed_url, is_safe_proactive_url
 
 MAX_JSON_BYTES = 10 * 1024 * 1024
-MAX_TOTAL_PROACTIVE = 40
-MAX_NEW_PROACTIVE_PER_RUN = 8
+MAX_TOTAL_PROACTIVE = 60
+MAX_NEW_PROACTIVE_PER_RUN = 16
 MAX_MASS_DELETION_RATIO = 0.60
 MIN_JOBS_FOR_DELETION_GUARD = 10
 

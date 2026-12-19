@@ -498,7 +498,7 @@ universities:
             prev_path = tmp / "prev.json"
             prev_path.write_text(json.dumps({"schema_version": 5, "jobs": prev_jobs}), encoding="utf-8")
 
-            # New output drops 10 of 12 monitored jobs AND injects 10 new proactive leads (>8 cap)
+            # New output drops 10 of 12 monitored jobs AND injects 18 new proactive leads (>16 deploy cap)
             bad_jobs = prev_jobs[:2] + [
                 {
                     "job_id": f"p{i:02d}",
@@ -510,7 +510,7 @@ universities:
                     "categories": ["creative_tech"],
                     "source": "proactive_discovery",
                 }
-                for i in range(10)
+                for i in range(18)
             ]
             (pub / "data" / "jobs.json").write_text(
                 json.dumps({"schema_version": 5, "jobs": bad_jobs}), encoding="utf-8"
