@@ -1,9 +1,9 @@
 {
-  "positionsearch-gate0-probe": {
+  "positionsearch-guard": {
     "PreInvocation": [
       {
         "type": "command",
-        "command": "python3 ../scripts/gate0_hook_probe.py",
+        "command": "python3 ../scripts/budget_hook.py",
         "timeout": 5
       }
     ],
@@ -13,7 +13,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 ../scripts/gate0_hook_probe.py",
+            "command": "python3 ../scripts/budget_hook.py",
             "timeout": 5
           }
         ]

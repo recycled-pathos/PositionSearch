@@ -29,8 +29,8 @@ def generate_atom_feed(
     ET.SubElement(feed, _tag("title")).text = "KunstTech Jobs — Art & Media University Tech Positions"
     ET.SubElement(feed, _tag("subtitle")).text = (
         "New Media Art, Creative Technologies, Electronics Workshops, AI in Art & Tech/Design "
-        "positions across 86 art, design, film, and media universities in Germany, Denmark, Sweden, "
-        "Norway, Finland, and Canada."
+        "positions across 86 monitored art, design, film, and media universities plus proactive "
+        "international discoveries."
     )
     ET.SubElement(feed, _tag("updated")).text = updated_iso
     ET.SubElement(feed, _tag("link"), {"href": safe_site, "rel": "alternate"})
@@ -66,6 +66,8 @@ def generate_atom_feed(
             ET.SubElement(entry, _tag("category"), {"term": str(cat)})
 
         parts: list[str] = []
+        if job.get("source") == "proactive_discovery":
+            parts.append("Proactive discovery")
         if title_en and title_en.lower() != orig_title.lower():
             parts.append(f"Original: {orig_title}")
         if job.get("city"):

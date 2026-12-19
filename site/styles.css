@@ -73,6 +73,12 @@
   --tag-ai-border-dark: #4a8f4a;
   --tag-ai-fg-light: #1e561f;
   --tag-ai-fg-dark: #9be69b;
+  --tag-proactive-bg-light: #e6eefc;
+  --tag-proactive-bg-dark: #18253a;
+  --tag-proactive-border-light: #2b5cb8;
+  --tag-proactive-border-dark: #5b8fe6;
+  --tag-proactive-fg-light: #153c85;
+  --tag-proactive-fg-dark: #a8caff;
   --tag-student-bg-light: #fcf8e3;
   --tag-student-bg-dark: #2e260f;
   --tag-student-border-light: #a67c00;
@@ -135,6 +141,9 @@
   --tag-ai-bg: var(--tag-ai-bg-light);
   --tag-ai-border: var(--tag-ai-border-light);
   --tag-ai-fg: var(--tag-ai-fg-light);
+  --tag-proactive-bg: var(--tag-proactive-bg-light);
+  --tag-proactive-border: var(--tag-proactive-border-light);
+  --tag-proactive-fg: var(--tag-proactive-fg-light);
   --tag-student-bg: var(--tag-student-bg-light);
   --tag-student-border: var(--tag-student-border-light);
   --tag-student-fg: var(--tag-student-fg-light);
@@ -189,6 +198,9 @@
   --tag-ai-bg: var(--tag-ai-bg-dark);
   --tag-ai-border: var(--tag-ai-border-dark);
   --tag-ai-fg: var(--tag-ai-fg-dark);
+  --tag-proactive-bg: var(--tag-proactive-bg-dark);
+  --tag-proactive-border: var(--tag-proactive-border-dark);
+  --tag-proactive-fg: var(--tag-proactive-fg-dark);
   --tag-student-bg: var(--tag-student-bg-dark);
   --tag-student-border: var(--tag-student-border-dark);
   --tag-student-fg: var(--tag-student-fg-dark);
@@ -240,6 +252,9 @@
     --tag-ai-bg: light-dark(var(--tag-ai-bg-light), var(--tag-ai-bg-dark));
     --tag-ai-border: light-dark(var(--tag-ai-border-light), var(--tag-ai-border-dark));
     --tag-ai-fg: light-dark(var(--tag-ai-fg-light), var(--tag-ai-fg-dark));
+    --tag-proactive-bg: light-dark(var(--tag-proactive-bg-light), var(--tag-proactive-bg-dark));
+    --tag-proactive-border: light-dark(var(--tag-proactive-border-light), var(--tag-proactive-border-dark));
+    --tag-proactive-fg: light-dark(var(--tag-proactive-fg-light), var(--tag-proactive-fg-dark));
     --tag-student-bg: light-dark(var(--tag-student-bg-light), var(--tag-student-bg-dark));
     --tag-student-border: light-dark(var(--tag-student-border-light), var(--tag-student-border-dark));
     --tag-student-fg: light-dark(var(--tag-student-fg-light), var(--tag-student-fg-dark));
@@ -602,6 +617,24 @@ input[type="search"] {
   color: var(--tag-ai-fg);
   padding: 0 4px;
   margin-left: 6px;
+}
+
+.tag-proactive {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  font-weight: bold;
+  background: var(--tag-proactive-bg);
+  border: 1px solid var(--tag-proactive-border);
+  color: var(--tag-proactive-fg);
+  padding: 0 4px;
+  margin-left: 6px;
+}
+
+.job-rationale {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  color: var(--fg-subtle);
+  margin: 0 0 4px;
 }
 
 .tag-student {

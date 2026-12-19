@@ -49,6 +49,11 @@ class ScoredJob:
     status_tier: str = "excluded"  # matched | borderline | excluded
     first_seen: str = ""
     last_seen: str = ""
+    # Agentic / proactive discovery metadata (schema v5 additive)
+    source: str = "monitored"  # monitored | proactive_discovery
+    discovery_query: str | None = None
+    discovery_rationale: str = ""
+    verified_at: str = ""
 
     def to_public_dict(self) -> dict[str, Any]:
         data = asdict(self)

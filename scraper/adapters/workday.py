@@ -9,7 +9,7 @@ from typing import Any
 import httpx
 
 from scraper.models import RawJob
-from scraper.safety import USER_AGENT, sanitize_public_url
+from scraper.safety import USER_AGENT, sanitize_public_url, sanitize_text_field
 
 logger = logging.getLogger(__name__)
 
@@ -19,10 +19,41 @@ _WORKDAY_URL_RE = re.compile(
 )
 _WS_RE = re.compile(r"\s+")
 _SKIP_SITE_SEGMENTS = frozenset({"login", "userhome", "wday", "cxs", "en-us", "fr-ca"})
+_CONTEXT_SEARCH_TERMS = ("", "art", "design", "media", "sound", "game", "film", "workshop", "lab", "ai")
 
 
 def _clean(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
+
+
+def _fetch_workday_detail(
+    client: httpx.Client,
+    tenant: str,
+    wd_host: str,
+    site: str,
+    ext_path: str,
+) -> str:
+    """Fetch full Workday CXS job detail description for an unseen posting."""
+    clean_path = ext_path if ext_path.startswith("/") else "/" + ext_path
+    detail_url = f"https://{tenant}.{wd_host}/wday/cxs/{tenant}/{site}{clean_path}"
+    try:
+        resp = client.get(detail_url)
+        if resp.status_code != 200 or len(resp.content) > 1024 * 1024:
+            return ""
+        payload = resp.json()
+    except (httpx.HTTPError, ValueError):
+        return ""
+    if not isinstance(payload, dict):
+        return ""
+    info = payload.get("jobPostingInfo")
+    if not isinstance(info, dict):
+        return ""
+    desc = info.get("jobDescription") or ""
+    deadline = info.get("endDate") or ""
+    parts = [sanitize_text_field(str(desc), max_len=3400)]
+    if deadline:
+        parts.insert(0, f"Application deadline: {str(deadline)[:10]}")
+    return _clean(" — ".join(p for p in parts if p), 3500)
 
 
 def find_workday_sites(html: str, explicit_url: str | None = None) -> list[tuple[str, str, str]]:
@@ -48,20 +79,26 @@ def extract_jobs_from_workday(
     sites: list[tuple[str, str, str]],
     uni_config: dict[str, Any],
     transport: httpx.BaseTransport | None = None,
+    max_pages_per_term: int = 3,
+    max_detail_fetches: int = 0,
+    seen_urls_hint: set[str] | None = None,
 ) -> list[RawJob]:
-    """Query Workday's public CXS JSON endpoint for active university job postings."""
+    """Query Workday's public CXS JSON endpoint (with pagination & optional detail fetch)."""
     if not sites:
         return []
 
     uni_id = uni_config["id"]
     context_required = bool(uni_config.get("context_required", False))
-    search_terms = ["", "art", "design", "media"] if context_required else [""]
+    search_terms = list(_CONTEXT_SEARCH_TERMS) if context_required else [""]
     allowed = list(uni_config.get("allowed_domains") or [])
     if "myworkdayjobs.com" not in allowed:
         allowed.append("myworkdayjobs.com")
 
     jobs: list[RawJob] = []
     seen_urls: set[str] = set()
+    known_urls = seen_urls_hint or set()
+    detail_fetches = 0
+    page_size = 20
 
     with httpx.Client(
         timeout=httpx.Timeout(12.0, connect=6.0),
@@ -77,49 +114,74 @@ def extract_jobs_from_workday(
             api_url = f"https://{tenant}.{wd_host}/wday/cxs/{tenant}/{site}/jobs"
             base_web = f"https://{tenant}.{wd_host}/{site}"
             for term in search_terms:
-                try:
-                    resp = client.post(
-                        api_url,
-                        json={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": term},
-                    )
-                    if resp.status_code != 200:
-                        logger.debug("Workday HTTP %s for %s (%s)", resp.status_code, uni_id, api_url)
+                term_pages = max_pages_per_term if term == "" else 1
+                for page_idx in range(term_pages):
+                    offset = page_idx * page_size
+                    try:
+                        resp = client.post(
+                            api_url,
+                            json={
+                                "appliedFacets": {},
+                                "limit": page_size,
+                                "offset": offset,
+                                "searchText": term,
+                            },
+                        )
+                        if resp.status_code != 200:
+                            logger.debug("Workday HTTP %s for %s (%s)", resp.status_code, uni_id, api_url)
+                            break
+                        payload = resp.json()
+                    except (httpx.HTTPError, ValueError) as exc:
+                        logger.debug("Workday request failed for %s: %s", uni_id, exc)
                         break
-                    payload = resp.json()
-                except (httpx.HTTPError, ValueError) as exc:
-                    logger.debug("Workday request failed for %s: %s", uni_id, exc)
-                    break
 
-                postings = payload.get("jobPostings") if isinstance(payload, dict) else None
-                if not isinstance(postings, list):
-                    break
+                    postings = payload.get("jobPostings") if isinstance(payload, dict) else None
+                    if not isinstance(postings, list) or not postings:
+                        break
 
-                for item in postings:
-                    if not isinstance(item, dict):
-                        continue
-                    title = _clean(str(item.get("title") or ""), 240)
-                    ext_path = str(item.get("externalPath") or "").strip()
-                    if not title or not ext_path:
-                        continue
-                    full_url = f"{base_web}{ext_path if ext_path.startswith('/') else '/' + ext_path}"
-                    valid_url = sanitize_public_url(full_url, allowed)
-                    if not valid_url or valid_url in seen_urls:
-                        continue
-                    seen_urls.add(valid_url)
+                    for item in postings:
+                        if not isinstance(item, dict):
+                            continue
+                        title = _clean(str(item.get("title") or ""), 240)
+                        ext_path = str(item.get("externalPath") or "").strip()
+                        if not title or not ext_path:
+                            continue
+                        full_url = f"{base_web}{ext_path if ext_path.startswith('/') else '/' + ext_path}"
+                        valid_url = sanitize_public_url(full_url, allowed)
+                        if not valid_url or valid_url in seen_urls:
+                            continue
+                        seen_urls.add(valid_url)
 
-                    loc = str(item.get("locationsText") or "").strip()
-                    posted = str(item.get("postedOn") or "").strip()
-                    bullets = item.get("bulletFields") or []
-                    bullet_str = " | ".join(str(b) for b in bullets if b)
-                    snippet_parts = [p for p in [title, loc, bullet_str, posted] if p]
+                        loc = str(item.get("locationsText") or "").strip()
+                        posted = str(item.get("postedOn") or "").strip()
+                        bullets = item.get("bulletFields") or []
+                        bullet_str = " | ".join(str(b) for b in bullets if b)
+                        snippet_parts = [p for p in [title, loc, bullet_str, posted] if p]
+                        snippet = _clean(" — ".join(snippet_parts), 900)
 
-                    jobs.append(RawJob(
-                        university_id=uni_id,
-                        title=title,
-                        url=valid_url,
-                        snippet=_clean(" — ".join(snippet_parts), 900),
-                        published_hint=posted,
-                        source_kind="workday",
-                    ))
+                        if (
+                            max_detail_fetches > 0
+                            and detail_fetches < max_detail_fetches
+                            and valid_url not in known_urls
+                        ):
+                            detail_text = _fetch_workday_detail(client, tenant, wd_host, site, ext_path)
+                            detail_fetches += 1
+                            if detail_text:
+                                snippet = _clean(f"{snippet} — {detail_text}", 3500)
+
+                        jobs.append(RawJob(
+                            university_id=uni_id,
+                            title=title,
+                            url=valid_url,
+                            snippet=snippet,
+                            published_hint=posted,
+                            source_kind="workday",
+                        ))
+
+                    total = payload.get("total") if isinstance(payload, dict) else None
+                    if len(postings) < page_size:
+                        break
+                    if isinstance(total, int) and offset + len(postings) >= total:
+                        break
 
     return jobs

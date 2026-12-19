@@ -1,0 +1,148 @@
+name: Prefetch University Diffs (Stage A)
+
+on:
+  schedule:
+    # Once daily at 09:13 UTC (03:13 CST / 04:13 CDT), ~60-120 min before the 05:15 America/Chicago Cloud Agent.
+    - cron: "13 9 * * *"
+  workflow_dispatch:
+    inputs:
+      run_fallback_now:
+        description: "Force deterministic fallback publish immediately (preserves proactive leads)"
+        required: false
+        default: false
+        type: boolean
+      limit_unis:
+        description: "Optional limit of universities for dry-run testing (0 = all 86)"
+        required: false
+        default: 0
+        type: number
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "agent-data-prefetch"
+  cancel-in-progress: false
+
+jobs:
+  prefetch:
+    runs-on: ubuntu-latest
+    outputs:
+      fallback_ran: ${{ steps.fallback.outputs.fallback_ran }}
+
+    steps:
+      - name: Checkout main (trusted scraper code)
+        uses: actions/checkout@v4
+
+      - name: Checkout agent-data (state branch)
+        uses: actions/checkout@v4
+        with:
+          ref: agent-data
+          path: agent_data
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit & safety tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run Stage-A permissive diff monitor (no LLM)
+        env:
+          INPUT_LIMIT_UNIS: ${{ inputs.limit_unis }}
+        run: |
+          mkdir -p agent_data/state agent_data/published/data
+          ARGS=(
+            --config config/universities.yaml
+            --taxonomy config/taxonomy.yaml
+            --state-dir agent_data/state
+            --published-jobs agent_data/published/data/jobs.json
+          )
+          if [ -n "$INPUT_LIMIT_UNIS" ] && [ "$INPUT_LIMIT_UNIS" -gt 0 ] 2>/dev/null; then
+            ARGS+=(--limit-unis "$INPUT_LIMIT_UNIS")
+          fi
+          python -m scraper.diff_monitor "${ARGS[@]}"
+
+      - name: Check 48h Cloud Agent liveness & run deterministic fallback if stale
+        id: fallback
+        env:
+          PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL }}
+          FORCE_FALLBACK: ${{ inputs.run_fallback_now }}
+        run: |
+          IS_STALE="false"
+          if [ "$FORCE_FALLBACK" = "true" ]; then
+            IS_STALE="true"
+          else
+            set +e
+            python -m scraper.diff_monitor \
+              --check-stale-hours 48 \
+              --published-jobs agent_data/published/data/jobs.json
+            STALE_RC=$?
+            set -e
+            if [ "$STALE_RC" -eq 10 ]; then
+              IS_STALE="true"
+            fi
+          fi
+
+          if [ "$IS_STALE" = "true" ]; then
+            REPO_NAME="${GITHUB_REPOSITORY#*/}"
+            if [ -n "$PAGES_BASE_URL" ]; then
+              SITE_URL="${PAGES_BASE_URL%/}"
+            else
+              SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO_NAME}"
+            fi
+            PREV_ARG=()
+            if [ -f agent_data/published/data/jobs.json ]; then
+              PREV_ARG+=(--previous-file agent_data/published/data/jobs.json)
+            else
+              PREV_ARG+=(--previous-url "${SITE_URL}/data/jobs.json")
+            fi
+            python -m scraper.main \
+              --config config/universities.yaml \
+              --taxonomy config/taxonomy.yaml \
+              --output-dir agent_data/published \
+              --site-url "$SITE_URL" \
+              "${PREV_ARG[@]}" \
+              --no-llm
+            echo "fallback_ran=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "fallback_ran=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit diff snapshot to agent-data
+        env:
+          FALLBACK_RAN: ${{ steps.fallback.outputs.fallback_ran }}
+        run: |
+          cd agent_data
+          git config user.name "PositionSearch Prefetch Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add state/run_diff.json state/pending_fetch_snapshots.json
+          if [ "$FALLBACK_RAN" = "true" ]; then
+            git add published/data/jobs.json published/data/status.json published/feed.xml
+          fi
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit to agent-data."
+            exit 0
+          fi
+
+          MSG="Stage-A prefetch diff snapshot"
+          if [ "$FALLBACK_RAN" = "true" ]; then
+            MSG="Stage-A prefetch diff + 48h deterministic fallback"
+          fi
+          git commit -m "$MSG"
+          git push origin HEAD:refs/heads/agent-data
+
+  deploy_fallback:
+    needs: prefetch
+    if: needs.prefetch.outputs.fallback_ran == 'true'
+    uses: ./.github/workflows/deploy-pages.yml

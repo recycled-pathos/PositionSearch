@@ -1,0 +1,134 @@
+name: Validate & Deploy GitHub Pages
+
+on:
+  schedule:
+    # Runs at 10:55 and 11:55 UTC (~40 min after 05:15 America/Chicago in both CDT and CST).
+    # Skips immediately if live Pages already matches agent-data/published/data/jobs.json.
+    - cron: "55 10,11 * * *"
+  push:
+    branches: ["main"]
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-pages.yml"
+  workflow_call:
+  workflow_dispatch:
+    inputs:
+      force_deploy:
+        description: "Deploy even if published/data/jobs.json timestamp matches live site"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-deploy"
+  cancel-in-progress: false
+
+jobs:
+  validate-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout main (trusted code & site assets)
+        uses: actions/checkout@v4
+
+      - name: Checkout agent-data (data-only branch)
+        uses: actions/checkout@v4
+        with:
+          ref: agent-data
+          path: agent_data
+          fetch-depth: 1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check whether agent-data has unpublished changes
+        id: check_change
+        env:
+          PAGES_BASE_URL: ${{ vars.PAGES_BASE_URL }}
+          EVENT_NAME: ${{ github.event_name }}
+          FORCE_DEPLOY: ${{ inputs.force_deploy }}
+        run: |
+          if [ ! -f agent_data/published/data/jobs.json ]; then
+            echo "No agent_data/published/data/jobs.json yet; skipping deploy."
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          if [ -n "$PAGES_BASE_URL" ]; then
+            SITE_URL="${PAGES_BASE_URL%/}"
+          else
+            SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${REPO_NAME}"
+          fi
+          echo "site_url=${SITE_URL}" >> "$GITHUB_OUTPUT"
+
+          curl -fsSL --max-time 10 "${SITE_URL}/data/jobs.json" -o prev_live_jobs.json || true
+
+          if [ "$EVENT_NAME" = "schedule" ] && [ "$FORCE_DEPLOY" != "true" ] && [ -f prev_live_jobs.json ]; then
+            LIVE_TS=$(python -c 'import json; print(json.load(open("prev_live_jobs.json")).get("generated_at", ""))' 2>/dev/null || true)
+            NEW_TS=$(python -c 'import json; print(json.load(open("agent_data/published/data/jobs.json")).get("generated_at", ""))' 2>/dev/null || true)
+            if [ -n "$LIVE_TS" ] && [ "$LIVE_TS" = "$NEW_TS" ]; then
+              echo "Live Pages already matches generated_at=${NEW_TS}; skipping scheduled deploy."
+              echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+
+          echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+
+      - name: Validate published artifacts & check new proactive URL liveness
+        if: steps.check_change.outputs.should_deploy == 'true'
+        run: |
+          ARGS=(
+            --published-dir agent_data/published
+            --allowlist-source config/universities.yaml
+            --check-proactive-liveness
+          )
+          if [ -f prev_live_jobs.json ]; then
+            ARGS+=(--previous-jobs prev_live_jobs.json)
+          fi
+          if [ -f agent_data/state/run_diff.json ]; then
+            ARGS+=(--run-diff agent_data/state/run_diff.json)
+          fi
+          python -m scraper.validate_publish "${ARGS[@]}"
+
+      - name: Assemble dist directory
+        if: steps.check_change.outputs.should_deploy == 'true'
+        run: |
+          rm -rf dist
+          cp -r site dist
+          mkdir -p dist/data
+          cp agent_data/published/data/jobs.json dist/data/jobs.json
+          cp agent_data/published/data/status.json dist/data/status.json
+          cp agent_data/published/feed.xml dist/feed.xml
+          SHORT_SHA="${GITHUB_SHA::7}"
+          sed -i "s/?v=[0-9a-zA-Z]*/?v=${SHORT_SHA}/g" dist/index.html
+
+      - name: Configure GitHub Pages
+        if: steps.check_change.outputs.should_deploy == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Upload GitHub Pages artifact
+        if: steps.check_change.outputs.should_deploy == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./dist
+
+      - name: Deploy to GitHub Pages
+        if: steps.check_change.outputs.should_deploy == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
