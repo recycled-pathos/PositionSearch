@@ -142,6 +142,7 @@ def cmd_push() -> int:
 
     pub_dir = WORKTREE_DIR / "published"
     run_diff_path = WORKTREE_DIR / "state" / "run_diff.json"
+    pending_path = WORKTREE_DIR / "state" / "pending_fetch_snapshots.json"
 
     # Run independent validator before committing anything
     val_cmd = [
@@ -151,8 +152,12 @@ def cmd_push() -> int:
         "--published-dir",
         str(pub_dir),
     ]
+    if pending_path.is_file():
+        val_cmd.extend(["--allowlist-source", str(pending_path)])
+    elif run_diff_path.is_file():
+        val_cmd.extend(["--allowlist-source", str(run_diff_path)])
     if run_diff_path.is_file():
-        val_cmd.extend(["--allowlist-source", str(run_diff_path), "--run-diff", str(run_diff_path)])
+        val_cmd.extend(["--run-diff", str(run_diff_path)])
 
     rc, out, err = _run(val_cmd, cwd=REPO_ROOT)
     if rc != 0:
