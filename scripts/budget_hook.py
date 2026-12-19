@@ -58,7 +58,8 @@ ALLOWED_STAGING_FILES = frozenset({
     "discovery_memory.json",
     "config_suggestions.json",
 })
-SENSITIVE_PATH_PARTS = (".git", ".env", ".git-credentials", "/proc/")
+SENSITIVE_EXACT_PARTS = frozenset({".git", ".git-credentials"})
+SENSITIVE_PREFIXES = (".env",)
 
 
 def _emit(payload: dict[str, Any]) -> int:
@@ -205,7 +206,11 @@ def _handle_pre_tool_use(payload: dict[str, Any], cfg: dict[str, Any]) -> int:
         raw_path = _extract_path_arg(args)
         if raw_path:
             real_target = os.path.realpath(raw_path)
-            if any(part in real_target.split(os.sep) or part in real_target for part in SENSITIVE_PATH_PARTS):
+            path_parts = Path(real_target).parts
+            if (
+                real_target.startswith("/proc/")
+                or any(p in SENSITIVE_EXACT_PARTS or p.startswith(SENSITIVE_PREFIXES) for p in path_parts)
+            ):
                 return _emit({"decision": "deny", "reason": f"Access to sensitive path blocked: {raw_path}"})
             repo_real = os.path.realpath(str(REPO_ROOT))
             if not (real_target == repo_real or real_target.startswith(repo_real + os.sep)):

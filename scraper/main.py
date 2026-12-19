@@ -23,7 +23,7 @@ from scraper.llm_classifier import (
     is_candidate_for_llm,
 )
 from scraper.models import ScoredJob, UniversityStatus
-from scraper.safety import USER_AGENT, sanitize_public_url
+from scraper.safety import USER_AGENT, sanitize_public_url, sanitize_text_field
 from scraper.scorer import score_posting
 
 logger = logging.getLogger("scraper")
@@ -189,6 +189,24 @@ def write_outputs(
     ]
     proactive_total = sum(1 for j in jobs if j.get("source") == "proactive_discovery")
 
+    sanitized_jobs: list[dict[str, Any]] = []
+    for raw_item in jobs:
+        item = dict(raw_item)
+        for field_name, max_len in (
+            ("title", 280),
+            ("title_en", 180),
+            ("summary_en", 220),
+            ("snippet", 600),
+            ("university_name", 200),
+            ("university_short", 100),
+            ("city", 100),
+            ("state", 100),
+            ("discovery_rationale", 240),
+        ):
+            if isinstance(item.get(field_name), str):
+                item[field_name] = sanitize_text_field(item[field_name], max_len=max_len)
+        sanitized_jobs.append(item)
+
     jobs_payload = {
         "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
@@ -204,7 +222,7 @@ def write_outputs(
         },
         "llm": llm_info,
         "categories": categories_meta,
-        "jobs": sort_jobs(jobs),
+        "jobs": sort_jobs(sanitized_jobs),
     }
 
     status_payload = {

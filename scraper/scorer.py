@@ -8,7 +8,7 @@ from datetime import date
 from urllib.parse import urlsplit
 
 from scraper.models import RawJob, ScoredJob
-from scraper.safety import host_matches_allowlist
+from scraper.safety import host_matches_allowlist, sanitize_text_field
 
 ALLOWED_CATEGORIES = frozenset({
     "new_media_art",
@@ -246,8 +246,8 @@ def compute_status_tier(job: ScoredJob) -> str:
 
 def score_posting(raw_job: RawJob, uni_config: dict, taxonomy: dict) -> ScoredJob:
     """Deterministically score a RawJob using the bilingual taxonomy and institution rules."""
-    title = raw_job.title.strip()
-    snippet = raw_job.snippet.strip()
+    title = sanitize_text_field(raw_job.title, max_len=280)
+    snippet = sanitize_text_field(raw_job.snippet, max_len=4000)
     title_l = title.lower()
     body_l = snippet.lower()
     combined_l = f"{title_l} {body_l}"
