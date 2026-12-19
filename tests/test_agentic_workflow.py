@@ -624,6 +624,18 @@ universities:
             )
             self.assertEqual(json.loads(proc3.stdout)["directive"], "STOP_PROACTIVE")
 
+    def test_sync_state_porcelain_z_preserves_leading_space_paths(self) -> None:
+        import importlib.util
+
+        spec = importlib.util.spec_from_file_location("sync_state", REPO_ROOT / "scripts" / "sync_state.py")
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+
+        raw = " M published/data/jobs.json\x00?? state/agent_decisions.json\x00R  state/new.json\x00state/old.json\x00"
+        parsed = mod._parse_porcelain_z(raw)
+        self.assertEqual(parsed, ["published/data/jobs.json", "state/agent_decisions.json", "state/new.json"])
+
 
 if __name__ == "__main__":
     unittest.main()
