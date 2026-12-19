@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
+import ipaddress
 import logging
 import re
-from urllib.parse import urljoin, urlsplit, urlunsplit
+from typing import Any
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.robotparser import RobotFileParser
-
-import httpx
 
 logger = logging.getLogger(__name__)
 
@@ -36,6 +36,108 @@ BLOCKED_EXTENSIONS = frozenset({
 
 _DISALLOWED_SCHEMES = ("javascript:", "data:", "vbscript:", "mailto:", "tel:", "file:", "ftp:")
 _IPV4_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
+_HTML_TAG_RE = re.compile(r"<[^>]*>")
+_CONTROL_RE = re.compile(r"[\x00-\x1f\x7f]+")
+_WS_RE = re.compile(r"\s+")
+
+URL_SHORTENER_DOMAINS = frozenset({
+    "bit.ly", "bitly.com", "tinyurl.com", "t.co", "goo.gl", "ow.ly",
+    "rb.gy", "is.gd", "buff.ly", "shorturl.at", "cutt.ly", "rebrand.ly",
+    "lnkd.in", "youtu.be",
+})
+
+_RESERVED_HOST_SUFFIXES = (".local", ".internal", ".localhost", ".arpa", ".home", ".lan", ".corp")
+_TRACKING_PARAM_PREFIXES = ("utm_",)
+_TRACKING_PARAMS = frozenset({"fbclid", "gclid", "dclid", "msclkid", "mc_cid", "mc_eid", "ref_src"})
+
+
+def sanitize_text_field(text: Any, max_len: int = 220) -> str:
+    """Strip HTML tags, angle brackets, and control characters from untrusted text (stdlib-only)."""
+    if not isinstance(text, str):
+        return ""
+    cleaned = _HTML_TAG_RE.sub("", text)
+    cleaned = cleaned.replace("<", "").replace(">", "")
+    cleaned = _CONTROL_RE.sub(" ", cleaned)
+    cleaned = _WS_RE.sub(" ", cleaned).strip()
+    return cleaned[:max_len]
+
+
+def _is_ip_literal(host: str) -> bool:
+    stripped = host.strip("[]")
+    if not stripped:
+        return True
+    try:
+        ipaddress.ip_address(stripped)
+        return True
+    except ValueError:
+        return bool(_IPV4_RE.match(stripped))
+
+
+def is_safe_proactive_url(url: str) -> bool:
+    """Validate an externally discovered URL without a fixed university allowlist.
+
+    Enforces HTTPS, default port, public non-IP hostname, no credentials,
+    no blocked binary/media extensions, and no URL shorteners.
+    """
+    if not url or not isinstance(url, str):
+        return False
+    cleaned = url.strip()
+    lower = cleaned.lower()
+    if any(lower.startswith(prefix) for prefix in _DISALLOWED_SCHEMES):
+        return False
+    try:
+        parsed = urlsplit(cleaned)
+    except ValueError:
+        return False
+    if parsed.scheme.lower() != "https":
+        return False
+    if parsed.username is not None or parsed.password is not None:
+        return False
+    try:
+        port = parsed.port
+    except ValueError:
+        return False
+    if port is not None and port != 443:
+        return False
+    host = normalize_domain(parsed.hostname or "")
+    if not host or "." not in host or host == "localhost" or ":" in host:
+        return False
+    if _is_ip_literal(host):
+        return False
+    if any(host.endswith(suffix) for suffix in _RESERVED_HOST_SUFFIXES):
+        return False
+    if host in URL_SHORTENER_DOMAINS or any(host.endswith("." + d) for d in URL_SHORTENER_DOMAINS):
+        return False
+    path_lower = (parsed.path or "").lower()
+    for ext in BLOCKED_EXTENSIONS:
+        if path_lower.endswith(ext):
+            return False
+    return True
+
+
+def sanitize_proactive_url(url: str) -> str | None:
+    """Validate and canonicalize a proactive-discovery HTTPS URL, stripping fragments and tracking params."""
+    if not is_safe_proactive_url(url):
+        return None
+    try:
+        parsed = urlsplit(url.strip())
+    except ValueError:
+        return None
+    kept_qs = [
+        (k, v)
+        for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+        if k.lower() not in _TRACKING_PARAMS
+        and not any(k.lower().startswith(p) for p in _TRACKING_PARAM_PREFIXES)
+    ]
+    clean_query = urlencode(kept_qs, doseq=True)
+    host = normalize_domain(parsed.hostname or "")
+    return urlunsplit((
+        "https",
+        host,
+        parsed.path or "/",
+        clean_query,
+        "",
+    ))
 
 
 def normalize_domain(domain: str) -> str:
@@ -144,7 +246,7 @@ def is_allowed_content_type(header_value: str | None) -> bool:
 class RobotsCache:
     """Per-host robots.txt cache enforcing explicit Disallow directives over HTTPS."""
 
-    def __init__(self, client: httpx.Client | None = None, user_agent: str = USER_AGENT) -> None:
+    def __init__(self, client: Any | None = None, user_agent: str = USER_AGENT) -> None:
         self._client = client
         self._user_agent = user_agent
         self._cache: dict[str, RobotFileParser | None] = {}
@@ -175,6 +277,8 @@ class RobotsCache:
         client = self._client
         close_after = False
         if client is None:
+            import httpx
+
             client = httpx.Client(
                 timeout=httpx.Timeout(5.0, connect=4.0),
                 headers={"User-Agent": self._user_agent},

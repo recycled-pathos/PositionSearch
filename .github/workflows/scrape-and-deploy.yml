@@ -1,11 +1,6 @@
-name: Scrape Art & Media Universities & Deploy Pages
+name: Legacy Manual Scrape & Deploy (Fallback)
 
 on:
-  schedule:
-    # Twice daily at 06:23 and 18:23 UTC (offset from :00 to avoid runner congestion)
-    - cron: "23 6,18 * * *"
-  push:
-    branches: ["main"]
   workflow_dispatch:
     inputs:
       no_llm:

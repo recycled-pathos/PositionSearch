@@ -29,7 +29,9 @@ from scraper.scorer import score_posting
 logger = logging.getLogger("scraper")
 
 TRANSIENT_RETENTION_HOURS = 72
-SCHEMA_VERSION = 4
+PROACTIVE_DATELESS_TTL_DAYS = 28
+SCHEMA_VERSION = 5
+SUPPORTED_PREVIOUS_SCHEMA_VERSIONS = frozenset({4, 5})
 
 
 def utc_now_iso() -> str:
@@ -80,7 +82,7 @@ def load_previous_jobs(previous_file: Path | None, previous_url: str | None) -> 
 
     if not isinstance(payload, dict):
         return {}
-    if payload.get("schema_version") != SCHEMA_VERSION:
+    if payload.get("schema_version") not in SUPPORTED_PREVIOUS_SCHEMA_VERSIONS:
         logger.info("Ignoring prior jobs.json due to schema_version mismatch (clean v%d slate).", SCHEMA_VERSION)
         return {}
 
@@ -109,6 +111,29 @@ def retain_cached_university_jobs(
         deadline = job.get("deadline")
         if deadline and str(deadline) < today_iso:
             continue
+        retained.append(dict(job))
+    return retained
+
+
+def retain_active_proactive_jobs(
+    previous_jobs: dict[str, dict[str, Any]],
+    now_dt: datetime,
+) -> list[dict[str, Any]]:
+    """Preserve non-expired proactive discovery jobs during deterministic fallback runs."""
+    retained: list[dict[str, Any]] = []
+    today_iso = now_dt.date().isoformat()
+    ttl_cutoff = now_dt - timedelta(days=PROACTIVE_DATELESS_TTL_DAYS)
+    for job in previous_jobs.values():
+        if job.get("source") != "proactive_discovery":
+            continue
+        deadline = job.get("deadline")
+        if deadline:
+            if str(deadline) < today_iso:
+                continue
+        else:
+            first_dt = parse_iso_dt(str(job.get("first_seen", "")))
+            if first_dt is not None and first_dt < ttl_cutoff:
+                continue
         retained.append(dict(job))
     return retained
 
@@ -160,7 +185,9 @@ def write_outputs(
         {"code": "NO", "label": "Norway"},
         {"code": "FI", "label": "Finland"},
         {"code": "CA", "label": "Canada"},
+        {"code": "OTHER", "label": "Other / Intl"},
     ]
+    proactive_total = sum(1 for j in jobs if j.get("source") == "proactive_discovery")
 
     jobs_payload = {
         "schema_version": SCHEMA_VERSION,
@@ -173,6 +200,7 @@ def write_outputs(
             "matched_non_student": matched_non_student,
             "matched_student": matched_student,
             "borderline_total": borderline_count,
+            "proactive_total": proactive_total,
         },
         "llm": llm_info,
         "categories": categories_meta,
@@ -191,6 +219,8 @@ def write_outputs(
             "cached_fallback": sum(1 for s in statuses if s["status"] == "cached_fallback"),
             "site_maintenance": sum(1 for s in statuses if s["status"] == "site_maintenance"),
             "http_error": sum(1 for s in statuses if s["status"] == "http_error"),
+            "js_shell": sum(1 for s in statuses if s["status"] == "js_shell"),
+            "pending_initial_triage": sum(1 for s in statuses if s["status"] == "pending_initial_triage"),
             "not_yet_scraped": sum(1 for s in statuses if s["status"] == "not_yet_scraped"),
         },
         "universities": statuses,
@@ -345,6 +375,7 @@ def run_pipeline(
     # Finalize public job list and update per-university match counts
     public_jobs: list[dict[str, Any]] = list(retained_dicts)
     seen_ids: set[str] = {str(j["job_id"]) for j in public_jobs if j.get("job_id")}
+    seen_urls: set[str] = {str(j["url"]) for j in public_jobs if j.get("url")}
 
     for job, _ in all_scored:
         if job.status_tier not in ("matched", "borderline"):
@@ -352,6 +383,7 @@ def run_pipeline(
         if job.job_id in seen_ids:
             continue
         seen_ids.add(job.job_id)
+        seen_urls.add(job.url)
         public_jobs.append(job.to_public_dict())
         st = uni_status_map.get(job.university_id)
         if st:
@@ -359,6 +391,17 @@ def run_pipeline(
                 st.matched_count += 1
             elif job.status_tier == "borderline":
                 st.borderline_count += 1
+
+    # Carry forward active non-expired proactive discovery jobs so deterministic fallback never wipes them
+    for pjob in retain_active_proactive_jobs(previous_jobs, now_dt):
+        pjid = str(pjob.get("job_id") or "")
+        purl = str(pjob.get("url") or "")
+        if not pjid or pjid in seen_ids or (purl and purl in seen_urls):
+            continue
+        seen_ids.add(pjid)
+        if purl:
+            seen_urls.add(purl)
+        public_jobs.append(pjob)
 
     statuses_list = [uni_status_map[u["id"]].to_dict() for u in universities_cfg if u["id"] in uni_status_map]
 

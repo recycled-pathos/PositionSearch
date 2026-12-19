@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "selection_policy": {
+    "primary_targets_per_run": 3,
+    "secondary_targets_per_run": 1,
+    "default_cooldown_days": 7,
+    "secondary_cooldown_days": 14
+  },
+  "targets": [
+    {
+      "id": "de-academics-media-art",
+      "priority": "primary",
+      "country": "DE",
+      "cooldown_days": 7,
+      "language": "de_or_en",
+      "query": "site:academics.de Medienkunst OR \"Creative Technologies\" OR Interaktionsdesign OR Elektronikwerkstatt Stelle 2026 OR 2027",
+      "notes": "German academic job board for art/media/design professorships & research staff."
+    },
+    {
+      "id": "de-zkm-ars-institutes",
+      "priority": "primary",
+      "country": "DE",
+      "cooldown_days": 7,
+      "language": "de_or_en",
+      "query": "site:zkm.de OR site:fraunhofer.de OR site:dfki.de Stellenausschreibung OR \"open position\" Medienkunst OR \"creative coding\" OR \"generative AI\" OR FabLab",
+      "notes": "Major German media-art & interdisciplinary tech research institutes."
+    },
+    {
+      "id": "de-art-workshops-labs",
+      "priority": "primary",
+      "country": "DE",
+      "cooldown_days": 7,
+      "language": "de_or_en",
+      "query": "Stellenausschreibung Werkstattleitung OR Medienlabor OR Elektronikwerkstatt OR Digitalwerkstatt Hochschule Kunst OR Gestaltung",
+      "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards."
+    },
+    {
+      "id": "de-ai-art-design-prof",
+      "priority": "primary",
+      "country": "DE",
+      "cooldown_days": 7,
+      "language": "de_or_en",
+      "query": "Professur OR \"Wissenschaftliche Mitarbeit\" \"Künstliche Intelligenz\" Kunst OR Gestaltung OR Design OR Medienkunst Bewerbungsfrist",
+      "notes": "AI in Art & Design faculty and research calls across Germany."
+    },
+    {
+      "id": "dk-se-nordic-media-art",
+      "priority": "primary",
+      "country": "SE",
+      "cooldown_days": 7,
+      "language": "en_or_local",
+      "query": "(Sweden OR Denmark) university vacancy \"media art\" OR \"interaction design\" OR \"creative technology\" OR \"sound art\" OR \"fabrication lab\" deadline",
+      "notes": "Nordic universities & media labs in Sweden and Denmark."
+    },
+    {
+      "id": "no-fi-nordic-creative-tech",
+      "priority": "primary",
+      "country": "NO",
+      "cooldown_days": 7,
+      "language": "en_or_local",
+      "query": "(Norway OR Finland) university vacancy \"media art\" OR \"creative coding\" OR \"physical computing\" OR \"art and technology\" OR \"workshop technician\" apply",
+      "notes": "Nordic universities & media labs in Norway and Finland."
+    },
+    {
+      "id": "eu-euraxess-art-tech",
+      "priority": "primary",
+      "country": "DE",
+      "cooldown_days": 7,
+      "language": "en",
+      "query": "site:euraxess.ec.europa.eu \"media art\" OR \"creative technology\" OR \"interaction design\" OR \"sound art\" OR \"computational design\" Germany OR Denmark OR Sweden OR Norway OR Finland",
+      "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries."
+    },
+    {
+      "id": "ca-art-tech-faculty-labs",
+      "priority": "primary",
+      "country": "CA",
+      "cooldown_days": 7,
+      "language": "en",
+      "query": "Canada university job \"new media\" OR \"creative technology\" OR \"computation arts\" OR \"physical computing\" OR \"fabrication technician\" OR \"media lab\" apply",
+      "notes": "Canadian universities, Hexagram network, and media-art research labs."
+    },
+    {
+      "id": "us-creative-tech-faculty",
+      "priority": "secondary",
+      "country": "US",
+      "cooldown_days": 14,
+      "language": "en",
+      "query": "site:.edu \"assistant professor\" OR \"lecturer\" OR \"lab manager\" \"creative technology\" OR \"new media art\" OR \"physical computing\" OR \"interaction design\" apply",
+      "notes": "Gradual expansion: US university faculty and media/fabrication lab roles."
+    },
+    {
+      "id": "us-art-ai-fabrication-labs",
+      "priority": "secondary",
+      "country": "US",
+      "cooldown_days": 14,
+      "language": "en",
+      "query": "site:higheredjobs.com OR site:chronicle.com \"new media\" OR \"creative coding\" OR \"digital fabrication\" OR \"art and technology\" OR \"AI art\" faculty OR technician",
+      "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles."
+    },
+    {
+      "id": "kr-english-art-tech-faculty",
+      "priority": "secondary",
+      "country": "KR",
+      "cooldown_days": 14,
+      "language": "en_only",
+      "english_only": true,
+      "query": "(\"South Korea\" OR KAIST OR SNU OR Yonsei OR UNIST OR \"K-Arts\" OR Hongik) \"faculty position\" OR \"postdoc\" OR \"researcher\" \"media art\" OR \"HCI\" OR \"creative technology\" OR \"interaction design\" English",
+      "notes": "Gradual expansion: South Korea — STRICTLY English-language job postings & English-language working roles only."
+    },
+    {
+      "id": "kr-english-ai-design-labs",
+      "priority": "secondary",
+      "country": "KR",
+      "cooldown_days": 14,
+      "language": "en_only",
+      "english_only": true,
+      "query": "site:.ac.kr \"open position\" OR \"recruiting\" OR \"faculty\" \"computational design\" OR \"AI\" \"design\" OR \"interactive media\" OR \"robotics\" English",
+      "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only."
+    }
+  ]
+}

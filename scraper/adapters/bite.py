@@ -137,6 +137,7 @@ def extract_jobs_from_bite(
     max_detail_fetches: int = 15,
     transport: httpx.BaseTransport | None = None,
     extra_keys: list[str] | None = None,
+    seen_urls_hint: set[str] | None = None,
 ) -> list[RawJob]:
     """Query BITE's structured JSON Jobs API v5 for all discovered widgets on a university page.
 
@@ -154,6 +155,7 @@ def extract_jobs_from_bite(
 
     jobs: list[RawJob] = []
     seen_urls: set[str] = set()
+    known_urls = seen_urls_hint or set()
     detail_fetches = 0
 
     with httpx.Client(
@@ -169,6 +171,8 @@ def extract_jobs_from_bite(
         for k in extra_keys or []:
             if k not in api_keys:
                 api_keys.append(k)
+
+        collected: list[tuple[str, str, str, str]] = []
         for key in api_keys:
             try:
                 resp = client.post(
@@ -200,21 +204,26 @@ def extract_jobs_from_bite(
 
                 ends_on = str(item.get("endsOn") or "")[:10]
                 published_hint = f"Bewerbungsfrist: {ends_on}" if _ISO_PREFIX_RE.match(ends_on) else ""
-
                 snippet = _clean_text(str(item.get("description") or ""), 1200)
-                if detail_fetches < max_detail_fetches:
-                    raw_text = _fetch_raw_posting_text(valid_url, effective_domains, client)
-                    detail_fetches += 1
-                    if len(raw_text) > len(snippet):
-                        snippet = raw_text
+                collected.append((title, valid_url, snippet, published_hint))
 
-                jobs.append(RawJob(
-                    university_id=uni_id,
-                    title=title,
-                    url=valid_url,
-                    snippet=snippet,
-                    published_hint=published_hint,
-                    source_kind="bite",
-                ))
+        # Prioritize unseen postings for raw detail fetches so old jobs don't starve new ones
+        collected.sort(key=lambda row: (row[1] in known_urls,))
+
+        for title, valid_url, snippet, published_hint in collected:
+            if detail_fetches < max_detail_fetches and valid_url not in known_urls:
+                raw_text = _fetch_raw_posting_text(valid_url, effective_domains, client)
+                detail_fetches += 1
+                if len(raw_text) > len(snippet):
+                    snippet = raw_text
+
+            jobs.append(RawJob(
+                university_id=uni_id,
+                title=title,
+                url=valid_url,
+                snippet=snippet,
+                published_hint=published_hint,
+                source_kind="bite",
+            ))
 
     return jobs

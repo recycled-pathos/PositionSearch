@@ -3,7 +3,8 @@
  * Strictly relative data paths (./data/...) and XSS-safe DOM construction.
  */
 
-const COUNTRY_ORDER = ["all", "DE", "DK", "SE", "NO", "FI", "CA"];
+const CORE_COUNTRIES = new Set(["DE", "DK", "SE", "NO", "FI", "CA"]);
+const COUNTRY_ORDER = ["all", "DE", "DK", "SE", "NO", "FI", "CA", "OTHER"];
 
 const COUNTRY_LABELS = {
   all: "All",
@@ -13,7 +14,15 @@ const COUNTRY_LABELS = {
   NO: "Norway",
   FI: "Finland",
   CA: "Canada",
+  OTHER: "Other / Intl",
+  US: "United States",
+  KR: "South Korea",
 };
+
+function countryBucket(code) {
+  const norm = String(code || "DE").toUpperCase();
+  return CORE_COUNTRIES.has(norm) ? norm : "OTHER";
+}
 
 const COUNTRY_LANG = {
   DE: "de",
@@ -47,6 +56,7 @@ const TIER_LABELS = {
   private_art_uni: "Private Art",
   fh_design_media: "Design/Media Faculty",
   music_sound_uni: "Music & Sound",
+  proactive_institute: "Proactive / Institute",
 };
 
 const SUPPORTS_UNTIL_FOUND =
@@ -307,6 +317,9 @@ function writeStateToUrl() {
 function switchTab(tabName, updateUrl = true) {
   state.tab = tabName === "universities" ? "universities" : "positions";
   const isPos = state.tab === "positions";
+  if (!isPos && state.country === "OTHER") {
+    state.country = "all";
+  }
 
   els.tabBtnPositions.setAttribute("aria-selected", String(isPos));
   els.tabBtnPositions.tabIndex = isPos ? 0 : -1;
@@ -317,27 +330,38 @@ function switchTab(tabName, updateUrl = true) {
   setPanelHidden(els.panelUniversities, isPos);
 
   renderCountryTabs();
+  if (!isPos) renderUniversities();
   if (updateUrl) writeStateToUrl();
 }
 
 function selectCountry(code, updateUrl = true) {
   state.country = COUNTRY_ORDER.includes(code) ? code : "all";
   state.bundesland = "all";
-  populateStateDropdown((state.statusData && state.statusData.universities) || []);
+  populateStateDropdown(
+    (state.statusData && state.statusData.universities) || [],
+    (state.jobsData && state.jobsData.jobs) || []
+  );
   renderCountryTabs();
   renderPositions();
   renderUniversities();
   if (updateUrl) writeStateToUrl();
 }
 
-function populateStateDropdown(universities) {
-  const scoped = (universities || []).filter((u) => {
-    const c = u.country || "DE";
-    return state.country === "all" || c === state.country;
-  });
-  const states = Array.from(
-    new Set(scoped.map((u) => u.state).filter(Boolean))
-  ).toSorted((a, b) => a.localeCompare(b, "en"));
+function populateStateDropdown(universities, jobs = []) {
+  const scopedStates = [];
+  for (const u of universities || []) {
+    const bucket = countryBucket(u.country);
+    if ((state.country === "all" || bucket === state.country) && u.state) {
+      scopedStates.push(u.state);
+    }
+  }
+  for (const j of jobs || []) {
+    const bucket = countryBucket(j.country);
+    if ((state.country === "all" || bucket === state.country) && j.state) {
+      scopedStates.push(j.state);
+    }
+  }
+  const states = Array.from(new Set(scopedStates)).toSorted((a, b) => a.localeCompare(b, "en"));
 
   const allOpt = el("option", "", "All regions");
   allOpt.value = "all";
@@ -361,8 +385,8 @@ function populateStateDropdown(universities) {
 function getBaseEligibleJobs(countryFilter = state.country) {
   const all = (state.jobsData && state.jobsData.jobs) || [];
   return all.filter((job) => {
-    const jobCountry = job.country || "DE";
-    if (countryFilter !== "all" && jobCountry !== countryFilter) return false;
+    const bucket = countryBucket(job.country);
+    if (countryFilter !== "all" && bucket !== countryFilter) return false;
     if (!state.showBorderline && job.status_tier !== "matched") return false;
     if (!state.showStudents && job.is_student_role) return false;
     if (state.hideExpired && job.deadline) {
@@ -400,6 +424,8 @@ function getFilteredJobs() {
         job.city,
         job.state,
         job.summary_en,
+        job.discovery_rationale,
+        job.source === "proactive_discovery" ? "proactive" : "monitored",
         job.snippet,
         ...(job.matched_keywords || []),
       ]
@@ -459,6 +485,7 @@ function renderHeaderStats() {
 
   const llm = (state.jobsData && state.jobsData.llm) || {};
   const modeMap = {
+    agentic_helium_cloud: llm.model || "Gemini Flash (agent)",
     hybrid_gemini: llm.model || "gemini-3.5-flash-lite",
     hybrid_llm: llm.model || "LLM",
     deterministic_fallback: "deterministic (fallback)",
@@ -470,7 +497,7 @@ function renderHeaderStats() {
   if (state.jobsData && state.jobsData.is_seed) {
     els.seedBanner.hidden = false;
     els.seedBanner.textContent =
-      "Initial repository setup — awaiting the first scheduled GitHub Actions scrape (06:23 & 18:23 UTC).";
+      "Initial repository setup — awaiting the first scheduled overnight scan and cloud agent triage.";
   } else {
     els.seedBanner.hidden = true;
   }
@@ -478,6 +505,10 @@ function renderHeaderStats() {
 
 function renderCountryTabs() {
   if (!els.countryTabs) return;
+  const visibleCountries =
+    state.tab === "universities"
+      ? COUNTRY_ORDER.filter((code) => code !== "OTHER")
+      : COUNTRY_ORDER;
   const counts = { all: 0 };
   for (const code of COUNTRY_ORDER) counts[code] = 0;
 
@@ -485,14 +516,14 @@ function renderCountryTabs() {
     const unis = (state.statusData && state.statusData.universities) || [];
     counts.all = unis.length;
     for (const u of unis) {
-      const c = u.country || "DE";
+      const c = countryBucket(u.country);
       if (counts[c] !== undefined) counts[c] += 1;
     }
   } else {
     const allEligible = getBaseEligibleJobs("all");
     counts.all = allEligible.length;
     for (const job of allEligible) {
-      const c = job.country || "DE";
+      const c = countryBucket(job.country);
       if (counts[c] !== undefined) counts[c] += 1;
     }
   }
@@ -502,7 +533,7 @@ function renderCountryTabs() {
     document.createTextNode(" [ "),
   ];
 
-  COUNTRY_ORDER.forEach((code, idx) => {
+  visibleCountries.forEach((code, idx) => {
     if (idx > 0) nodes.push(document.createTextNode(" | "));
     const isSelected = state.country === code;
     const btn = el("button", "tab-btn", `${COUNTRY_LABELS[code]} (${counts[code] || 0})`);
@@ -514,14 +545,14 @@ function renderCountryTabs() {
     btn.addEventListener("click", () => selectCountry(code));
     btn.addEventListener("keydown", (e) => {
       let nextIdx = -1;
-      if (e.key === "ArrowRight") nextIdx = (idx + 1) % COUNTRY_ORDER.length;
-      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + COUNTRY_ORDER.length) % COUNTRY_ORDER.length;
+      if (e.key === "ArrowRight") nextIdx = (idx + 1) % visibleCountries.length;
+      else if (e.key === "ArrowLeft") nextIdx = (idx - 1 + visibleCountries.length) % visibleCountries.length;
       else if (e.key === "Home") nextIdx = 0;
-      else if (e.key === "End") nextIdx = COUNTRY_ORDER.length - 1;
+      else if (e.key === "End") nextIdx = visibleCountries.length - 1;
       else return;
 
       e.preventDefault();
-      const nextCode = COUNTRY_ORDER[nextIdx];
+      const nextCode = visibleCountries[nextIdx];
       selectCountry(nextCode);
       const nextBtn = els.countryTabs.querySelector(`button[data-country="${nextCode}"]`);
       if (nextBtn) nextBtn.focus();
@@ -569,7 +600,7 @@ function buildJobRow(job) {
     head.appendChild(el("span", "tag-new", "[NEW]"));
   }
   const jobCountry = job.country || "DE";
-  if (state.country === "all") {
+  if (state.country === "all" || state.country === "OTHER") {
     head.appendChild(el("span", "tag-country", `[${jobCountry}]`));
   }
 
@@ -590,6 +621,9 @@ function buildJobRow(job) {
     head.appendChild(el("strong", "", displayTitle));
   }
 
+  if (job.source === "proactive_discovery") {
+    head.appendChild(el("span", "tag-proactive", "[Proactive]"));
+  }
   if (job.llm_classified && job.llm_relevant) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
     head.appendChild(el("span", "tag-ai", label));
@@ -614,6 +648,13 @@ function buildJobRow(job) {
     (job.snippet ? `${job.snippet.slice(0, 220)}${job.snippet.length > 220 ? "…" : ""}` : "");
   if (summaryText) {
     li.appendChild(el("div", "job-summary", summaryText));
+  }
+  if (
+    job.source === "proactive_discovery" &&
+    job.discovery_rationale &&
+    job.discovery_rationale !== summaryText
+  ) {
+    li.appendChild(el("div", "job-rationale", `Why surfaced: ${job.discovery_rationale}`));
   }
 
   const meta = el("div", "job-meta");
@@ -688,6 +729,8 @@ function renderStatusSpan(status) {
     fallback_url_used: ["Fallback URL", "st-warn"],
     cached_fallback: ["Cached (72h)", "st-warn"],
     site_maintenance: ["Maintenance", "st-warn"],
+    js_shell: ["JS Portal", "st-warn"],
+    pending_initial_triage: ["Queued", "st-muted"],
     http_error: ["Fetch Warning", "st-err"],
     not_yet_scraped: ["Pending", "st-muted"],
   };
@@ -710,6 +753,8 @@ function renderUniversities() {
     fallback_url_used: 0,
     cached_fallback: 0,
     site_maintenance: 0,
+    js_shell: 0,
+    pending_initial_triage: 0,
     http_error: 0,
   };
   for (const u of countryUnis) {
@@ -717,14 +762,19 @@ function renderUniversities() {
   }
 
   const scopeLabel = state.country === "all" ? "Total" : COUNTRY_LABELS[state.country];
-  els.healthSummary.textContent = [
+  const summaryParts = [
     `${scopeLabel}: ${countryUnis.length}`,
     `OK: ${counts.ok}`,
     `0 Open: ${counts.zero_jobs}`,
     `Fallback/Cached: ${counts.fallback_url_used + counts.cached_fallback}`,
     `Maintenance: ${counts.site_maintenance}`,
+    `JS Portals: ${counts.js_shell}`,
     `Warnings: ${counts.http_error}`,
-  ].join(" | ");
+  ];
+  if (counts.pending_initial_triage > 0) {
+    summaryParts.push(`Queued: ${counts.pending_initial_triage}`);
+  }
+  els.healthSummary.textContent = summaryParts.join(" | ");
 
   const q = state.uniQuery.trim().toLowerCase();
   const filtered = countryUnis.filter((u) => {
@@ -917,7 +967,7 @@ async function init() {
     state.jobsData = await jobsRes.json();
     state.statusData = await statusRes.json();
 
-    populateStateDropdown(state.statusData.universities || []);
+    populateStateDropdown(state.statusData.universities || [], state.jobsData.jobs || []);
     syncControlsFromState();
     renderHeaderStats();
     renderPositions();
