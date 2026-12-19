@@ -7,13 +7,13 @@
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script';">
-  <script src="./theme-init.js?v=7"></script>
+  <script src="./theme-init.js?v=8"></script>
   <title>PositionSearch</title>
-  <link rel="icon" href="./favicon.ico?v=7" sizes="32x32">
-  <link rel="icon" href="./favicon.svg?v=7" type="image/svg+xml">
+  <link rel="icon" href="./favicon.ico?v=8" sizes="32x32">
+  <link rel="icon" href="./favicon.svg?v=8" type="image/svg+xml">
   <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 86 art, design, film, and media universities in Germany, Denmark, Sweden, Norway, Finland, and Canada.">
   <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs Atom Feed" href="./feed.xml">
-  <link rel="stylesheet" href="./styles.css?v=7">
+  <link rel="stylesheet" href="./styles.css?v=8">
 </head>
 <body>
   <div class="page-wrap" id="top">
@@ -42,6 +42,7 @@
     <hr>
 
     <main id="main-content" tabindex="-1">
+      <div id="pipeline-banner" class="notice-box pipeline-banner" role="status" hidden></div>
       <div id="country-tabs" class="country-tabs" role="tablist" aria-label="Filter by country"></div>
 
       <div id="view-tabs" class="nav-links" role="tablist" aria-label="Primary views">
@@ -49,7 +50,8 @@
         | <button type="button" id="tab-btn-saved" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Saved (<span id="tab-count-saved">0</span>)</button>
         | <button type="button" id="tab-btn-applied" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Applied (<span id="tab-count-applied">0</span>)</button>
         | <button type="button" id="tab-btn-hidden" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Hidden (<span id="tab-count-hidden">0</span>)</button>
-        | <button type="button" id="tab-btn-universities" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</button> ]
+        | <button type="button" id="tab-btn-universities" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</button>
+        | <button type="button" id="tab-btn-agent" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Agent &amp; Audit (<span id="tab-count-agent">0</span>)</button> ]
       </div>
 
       <!-- POSITIONS VIEW -->
@@ -147,6 +149,11 @@
                 <option value="music_sound_uni">Music &amp; Sound Art Institutes</option>
               </select>
             </label>
+            <label class="chk-label" for="uni-issues-only"><input id="uni-issues-only" type="checkbox"> Issues only</label>
+            <label class="chk-label" for="uni-fixes-only"><input id="uni-fixes-only" type="checkbox"> Has fix suggestion (<span id="uni-fix-count">0</span>)</label>
+            <span class="triage-utils">
+              <button type="button" id="btn-copy-fixes" class="link-btn" hidden>[Copy fix prompt]</button>
+            </span>
           </div>
           <div id="health-summary" class="count-line" aria-live="polite"></div>
         </search>
@@ -169,6 +176,120 @@
           </table>
         </div>
       </section>
+
+      <!-- AGENT & AUDIT VIEW -->
+      <section id="panel-agent" role="tabpanel" aria-labelledby="tab-btn-agent" hidden="until-found">
+        <div id="agent-unavailable" class="notice-box" role="status" hidden>
+          Agent audit log (<code>data/agent_log.json</code>) is not published yet — it will populate automatically after the next scheduled cloud agent run.
+        </div>
+
+        <div id="agent-summary" class="count-line" aria-live="polite"></div>
+
+        <!-- 1. Pending Deep-Fetch Queue -->
+        <div class="audit-section">
+          <h2 class="audit-heading">Pending Deep-Fetch Queue (<span id="audit-pending-count">0</span>)</h2>
+          <p class="audit-desc">Ambiguous titles flagged by the agent for full-text scraping on the next daily cycle — inspect early without waiting 24h.</p>
+          <div id="audit-pending-empty" class="empty-box" hidden>No items currently waiting for deep fetch.</div>
+          <div id="audit-pending-wrap" class="table-scroll" tabindex="0" role="region" aria-labelledby="audit-pending-caption">
+            <table class="classic-table">
+              <caption id="audit-pending-caption" class="visually-hidden">Positions queued for next full-text fetch</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Posting</th>
+                  <th scope="col">Agent Note</th>
+                  <th scope="col">Flagged</th>
+                </tr>
+              </thead>
+              <tbody id="audit-pending-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2. False-Negative Rejection Audit -->
+        <div class="audit-section">
+          <h2 class="audit-heading">Rejection Audit &mdash; False-Negative Check (<span id="audit-rej-count">0</span>)</h2>
+          <search class="controls-box" aria-label="Filter rejected postings">
+            <div class="controls-row">
+              <label for="audit-rej-search">Search:
+                <input id="audit-rej-search" type="search" placeholder="title, university, reason, keyword..." autocomplete="off">
+              </label>
+              <label for="audit-rej-uni">Institution:
+                <select id="audit-rej-uni">
+                  <option value="all">All institutions</option>
+                </select>
+              </label>
+              <label class="chk-label" for="audit-hide-noise">
+                <input id="audit-hide-noise" type="checkbox" checked> Hide obvious non-jobs &amp; pure admin
+              </label>
+            </div>
+            <div id="audit-rej-meta" class="count-line" aria-live="polite"></div>
+          </search>
+          <div id="audit-rej-empty" class="empty-box" hidden>No rejected items match the current filter.</div>
+          <div id="audit-rej-wrap" class="table-scroll" tabindex="0" role="region" aria-labelledby="audit-rej-caption">
+            <table class="classic-table">
+              <caption id="audit-rej-caption" class="visually-hidden">Recently rejected postings with agent reasons</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Posting</th>
+                  <th scope="col">Rejection Reason</th>
+                  <th scope="col">Feedback</th>
+                </tr>
+              </thead>
+              <tbody id="audit-rej-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3. Recent 3x/Day Cloud Agent Runs -->
+        <div class="audit-section">
+          <h2 class="audit-heading">Recent Agent Runs (<span id="audit-runs-count">0</span>)</h2>
+          <p class="audit-desc">Telemetry for recent 3&times;/day cloud agent slots (morning full triage + afternoon/evening proactive &amp; broken-portal runs).</p>
+          <div id="audit-runs-empty" class="empty-box" hidden>No agent runs recorded yet.</div>
+          <div id="audit-runs-wrap" class="table-scroll" tabindex="0" role="region" aria-labelledby="audit-runs-caption">
+            <table class="classic-table">
+              <caption id="audit-runs-caption" class="visually-hidden">Recent automated cloud agent runs</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Timestamp</th>
+                  <th scope="col">Mode</th>
+                  <th scope="col" class="num">+Match</th>
+                  <th scope="col" class="num">+Proactive</th>
+                  <th scope="col" class="num">Audited</th>
+                  <th scope="col" class="num">Rejected</th>
+                  <th scope="col" class="num">Searches</th>
+                  <th scope="col" class="num">Duration</th>
+                  <th scope="col" class="num">Public</th>
+                </tr>
+              </thead>
+              <tbody id="audit-runs-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4. Proactive Discovery Coverage Matrix -->
+        <div class="audit-section">
+          <h2 class="audit-heading">Proactive Discovery Coverage (<span id="audit-cov-count">0</span>)</h2>
+          <div id="audit-cov-meta" class="count-line" aria-live="polite"></div>
+          <div id="audit-cov-empty" class="empty-box" hidden>No proactive discovery targets recorded yet.</div>
+          <div id="audit-cov-wrap" class="table-scroll" tabindex="0" role="region" aria-labelledby="audit-cov-caption">
+            <table class="classic-table">
+              <caption id="audit-cov-caption" class="visually-hidden">Proactive web discovery target rotation and cooldown status</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Target</th>
+                  <th scope="col">Region</th>
+                  <th scope="col">Tier</th>
+                  <th scope="col">Last Searched</th>
+                  <th scope="col">Status</th>
+                </tr>
+              </thead>
+              <tbody id="audit-cov-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
     </main>
 
     <hr>
@@ -178,11 +299,12 @@
       Plain HTML/CSS/JS &mdash;
       <a href="./data/jobs.json">jobs.json</a> |
       <a href="./data/status.json">status.json</a> |
+      <a href="./data/agent_log.json">agent_log.json</a> |
       <a href="./feed.xml">feed.xml</a> |
       <a href="#top">Back to top</a>
     </footer>
   </div>
 
-  <script type="module" src="./app.js?v=7"></script>
+  <script type="module" src="./app.js?v=8"></script>
 </body>
 </html>

@@ -2,8 +2,9 @@
 
 Merges state/agent_decisions.json with state/run_diff.json, prior published jobs,
 and state/pending_fetch_snapshots.json to produce:
-  - published/data/jobs.json   (schema_version 5)
+  - published/data/jobs.json      (schema_version 5)
   - published/data/status.json
+  - published/data/agent_log.json (runs, pending detail-fetch, rejections, fix queue, coverage)
   - published/feed.xml
   - updated state/site_snapshots.json (strictly per decided/unchanged items)
   - updated state/seen_ledger.json    (with audit reasons + 90d pruning)
@@ -29,6 +30,11 @@ PROACTIVE_DATELESS_TTL_DAYS = 28
 LEDGER_RETENTION_DAYS = 90
 MAX_NEW_PROACTIVE_PER_RUN = 8
 MAX_TOTAL_PROACTIVE = 60
+MAX_LOG_RECENT_RUNS = 25
+MAX_LOG_PENDING_FETCH = 80
+MAX_LOG_RECENT_REJECTIONS = 250
+MAX_LOG_CONFIG_SUGGESTIONS = 50
+REPO_ROOT = Path(__file__).resolve().parent.parent
 
 ALLOWED_CATEGORIES = frozenset({
     "new_media_art",
@@ -249,6 +255,7 @@ def publish_agent_run(
             decision = "rejected"
 
         reason = sanitize_text_field(dec.get("reason") or "", max_len=240)
+        ledger_title = sanitize_text_field(src_item.get("title") or dec.get("title_en") or "", max_len=200)
         index_hash = str(src_item.get("index_hash") or src_item.get("content_hash") or "")
         content_hash = str(src_item.get("content_hash") or "")
         decided_by_uni.setdefault(uid, set()).add(safe_url)
@@ -257,6 +264,7 @@ def publish_agent_run(
             ledger_entries[jid] = {
                 "university_id": uid,
                 "url": safe_url,
+                "title": ledger_title,
                 "index_hash": index_hash,
                 "content_hash": content_hash,
                 "decision": "needs_detail_fetch",
@@ -269,6 +277,7 @@ def publish_agent_run(
         ledger_entries[jid] = {
             "university_id": uid,
             "url": safe_url,
+            "title": ledger_title,
             "index_hash": index_hash,
             "content_hash": content_hash,
             "decision": decision,
@@ -740,9 +749,30 @@ def publish_agent_run(
         encoding="utf-8",
     )
 
+    # Load prior run history before appending current run telemetry
+    runs_log_path = state_dir / "agent_runs.jsonl"
+    prior_runs: list[dict[str, Any]] = []
+    if runs_log_path.is_file():
+        for raw_line in runs_log_path.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+                if isinstance(rec, dict):
+                    prior_runs.append(rec)
+            except json.JSONDecodeError:
+                continue
+
+    run_diff_id = run_diff.get("run_diff_id")
+    prior_had_diff = bool(run_diff_id) and any(r.get("run_diff_id") == run_diff_id for r in prior_runs)
+    has_monitored_decisions = bool(decisions_doc.get("monitored_decisions"))
+    run_mode = "full_daily" if (has_monitored_decisions or not prior_had_diff) else "proactive_and_fixes_only"
+
     telemetry = {
         "ts": generated_at,
-        "run_diff_id": run_diff.get("run_diff_id"),
+        "run_diff_id": run_diff_id,
+        "run_mode": run_mode,
         "model": llm_info["model"],
         "monitored_matched_new": monitored_matched_new,
         "monitored_rejected_new": monitored_rejected_new,
@@ -753,10 +783,225 @@ def publish_agent_run(
         "web_searches_used": int(decisions_doc.get("web_searches_used") or 0),
         "elapsed_seconds": decisions_doc.get("elapsed_seconds"),
     }
-    with (state_dir / "agent_runs.jsonl").open("a", encoding="utf-8") as fh:
+    with runs_log_path.open("a", encoding="utf-8") as fh:
         fh.write(json.dumps(telemetry, ensure_ascii=False) + "\n")
 
+    agent_log_payload = _build_agent_log_payload(
+        generated_at=generated_at,
+        now_dt=now_dt,
+        all_runs=prior_runs + [telemetry],
+        pruned_ledger=pruned_ledger,
+        universities_meta=universities_meta,
+        state_dir=state_dir,
+        discovery_queue_path=REPO_ROOT / "config" / "discovery_queue.json",
+    )
+    (pub_data_dir / "agent_log.json").write_text(
+        json.dumps(agent_log_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
     return telemetry
+
+
+def _sanitize_audit_url(raw_url: Any) -> str:
+    url = str(raw_url or "").strip()
+    if not url.startswith("https://"):
+        return ""
+    if any(ch in url for ch in ("<", ">", "\r", "\n", "\t", " ")):
+        return ""
+    return url[:600]
+
+
+def _build_agent_log_payload(
+    *,
+    generated_at: str,
+    now_dt: datetime,
+    all_runs: list[dict[str, Any]],
+    pruned_ledger: dict[str, dict[str, Any]],
+    universities_meta: dict[str, dict[str, Any]],
+    state_dir: Path,
+    discovery_queue_path: Path | None = None,
+) -> dict[str, Any]:
+    recent_runs: list[dict[str, Any]] = []
+    last_full_run_at: str | None = None
+    for raw in reversed(all_runs[-MAX_LOG_RECENT_RUNS:]):
+        if not isinstance(raw, dict):
+            continue
+        ts = sanitize_text_field(str(raw.get("ts") or ""), max_len=40)
+        mode_raw = str(raw.get("run_mode") or "")
+        matched_new = int(raw.get("monitored_matched_new") or 0)
+        rejected_new = int(raw.get("monitored_rejected_new") or 0)
+        if mode_raw in ("full_daily", "proactive_and_fixes_only"):
+            mode = mode_raw
+        else:
+            mode = "full_daily" if (matched_new > 0 or rejected_new > 0) else "proactive_and_fixes_only"
+        if mode == "full_daily" and not last_full_run_at and ts:
+            last_full_run_at = ts
+        elapsed = raw.get("elapsed_seconds")
+        elapsed_int = int(elapsed) if isinstance(elapsed, (int, float)) and elapsed >= 0 else None
+        recent_runs.append({
+            "ts": ts,
+            "run_diff_id": sanitize_text_field(str(raw.get("run_diff_id") or ""), max_len=64) or None,
+            "run_mode": mode,
+            "model": sanitize_text_field(str(raw.get("model") or ""), max_len=80),
+            "monitored_matched_new": matched_new,
+            "monitored_rejected_new": rejected_new,
+            "broken_portals_audited": int(raw.get("broken_portals_audited") or 0),
+            "proactive_added": int(raw.get("proactive_added") or 0),
+            "proactive_active_total": int(raw.get("proactive_active_total") or 0),
+            "total_public_jobs": int(raw.get("total_public_jobs") or 0),
+            "web_searches_used": int(raw.get("web_searches_used") or 0),
+            "elapsed_seconds": elapsed_int,
+        })
+
+    if not last_full_run_at:
+        for raw in reversed(all_runs):
+            if not isinstance(raw, dict):
+                continue
+            mode_raw = str(raw.get("run_mode") or "")
+            if mode_raw == "full_daily" or int(raw.get("monitored_matched_new") or 0) > 0 or int(raw.get("monitored_rejected_new") or 0) > 0:
+                ts = sanitize_text_field(str(raw.get("ts") or ""), max_len=40)
+                if ts:
+                    last_full_run_at = ts
+                    break
+
+    pending_fetch: list[dict[str, Any]] = []
+    rejections: list[dict[str, Any]] = []
+    for jid, entry in pruned_ledger.items():
+        if not isinstance(entry, dict):
+            continue
+        decision = str(entry.get("decision") or "")
+        if decision not in ("needs_detail_fetch", "rejected"):
+            continue
+        safe_url = _sanitize_audit_url(entry.get("url"))
+        if not safe_url:
+            continue
+        uid = sanitize_text_field(str(entry.get("university_id") or ""), max_len=80)
+        uni_meta = universities_meta.get(uid) or {}
+        rec = {
+            "job_id": sanitize_text_field(str(jid), max_len=64),
+            "university_id": uid,
+            "university_short": sanitize_text_field(
+                str(uni_meta.get("short_name") or uni_meta.get("name") or uid),
+                max_len=80,
+            ),
+            "country": _normalize_country(uni_meta.get("country"), default="DE"),
+            "title": sanitize_text_field(str(entry.get("title") or ""), max_len=200),
+            "url": safe_url,
+            "reason": sanitize_text_field(str(entry.get("reason") or ""), max_len=240),
+            "decided_at": sanitize_text_field(str(entry.get("decided_at") or ""), max_len=40),
+        }
+        if decision == "needs_detail_fetch":
+            pending_fetch.append(rec)
+        else:
+            rejections.append(rec)
+
+    pending_fetch.sort(key=lambda r: (r["decided_at"], r["university_id"], r["job_id"]), reverse=True)
+    rejections.sort(key=lambda r: (r["decided_at"], r["university_id"], r["job_id"]), reverse=True)
+
+    raw_sugg_doc = _load_json(state_dir / "config_suggestions.json", {})
+    raw_sugg_list = raw_sugg_doc.get("suggestions") if isinstance(raw_sugg_doc, dict) else []
+    sugg_items: list[dict[str, Any]] = []
+    if isinstance(raw_sugg_list, list):
+        for s in raw_sugg_list[:MAX_LOG_CONFIG_SUGGESTIONS]:
+            if not isinstance(s, dict):
+                continue
+            uid = sanitize_text_field(str(s.get("university_id") or ""), max_len=80)
+            issue = sanitize_text_field(str(s.get("issue") or ""), max_len=260)
+            suggestion = sanitize_text_field(str(s.get("suggestion") or ""), max_len=320)
+            if not uid or (not issue and not suggestion):
+                continue
+            uni_meta = universities_meta.get(uid) or {}
+            sugg_items.append({
+                "university_id": uid,
+                "university_short": sanitize_text_field(
+                    str(uni_meta.get("short_name") or uni_meta.get("name") or uid),
+                    max_len=80,
+                ),
+                "country": _normalize_country(uni_meta.get("country"), default="DE"),
+                "issue": issue,
+                "suggestion": suggestion,
+            })
+
+    disc_mem = _load_json(state_dir / "discovery_memory.json", {})
+    targets_last = disc_mem.get("targets_last_searched") if isinstance(disc_mem, dict) else {}
+    if not isinstance(targets_last, dict):
+        targets_last = {}
+    seen_ext = disc_mem.get("seen_external_urls") if isinstance(disc_mem, dict) else []
+    seen_ext_count = len(seen_ext) if isinstance(seen_ext, list) else 0
+
+    queue_doc = _load_json(discovery_queue_path, {}) if discovery_queue_path else {}
+    queue_targets = queue_doc.get("targets") if isinstance(queue_doc, dict) else []
+    if not isinstance(queue_targets, list):
+        queue_targets = []
+    policy = queue_doc.get("selection_policy") if isinstance(queue_doc, dict) else {}
+    default_cd = int((policy or {}).get("default_cooldown_days") or 5)
+
+    coverage_targets: list[dict[str, Any]] = []
+    known_target_ids: set[str] = set()
+    for t in queue_targets:
+        if not isinstance(t, dict) or not t.get("id"):
+            continue
+        tid = sanitize_text_field(str(t["id"]), max_len=80)
+        known_target_ids.add(tid)
+        cd_days = int(t.get("cooldown_days") or default_cd)
+        last_str = sanitize_text_field(str(targets_last.get(tid) or ""), max_len=40) or None
+        ready = True
+        days_left = 0
+        if last_str:
+            last_dt = _parse_iso_dt(last_str)
+            if last_dt is not None:
+                elapsed_days = (now_dt - last_dt).total_seconds() / 86400.0
+                if elapsed_days < cd_days:
+                    ready = False
+                    days_left = max(1, int((cd_days - elapsed_days) + 0.999))
+        coverage_targets.append({
+            "id": tid,
+            "priority": "secondary" if str(t.get("priority") or "") == "secondary" else "primary",
+            "country": sanitize_text_field(str(t.get("country") or "OTHER"), max_len=16),
+            "cooldown_days": cd_days,
+            "english_only": bool(t.get("english_only", False)),
+            "notes": sanitize_text_field(str(t.get("notes") or ""), max_len=200),
+            "last_searched": last_str,
+            "ready": ready,
+            "days_until_ready": days_left,
+        })
+
+    for tid_raw, last_raw in sorted(targets_last.items()):
+        tid = sanitize_text_field(str(tid_raw), max_len=80)
+        if not tid or tid in known_target_ids:
+            continue
+        last_str = sanitize_text_field(str(last_raw or ""), max_len=40) or None
+        coverage_targets.append({
+            "id": tid,
+            "priority": "primary",
+            "country": "OTHER",
+            "cooldown_days": default_cd,
+            "english_only": False,
+            "notes": "",
+            "last_searched": last_str,
+            "ready": True,
+            "days_until_ready": 0,
+        })
+
+    return {
+        "schema_version": 1,
+        "generated_at": generated_at,
+        "last_full_run_at": last_full_run_at,
+        "recent_runs": recent_runs,
+        "pending_detail_fetch": pending_fetch[:MAX_LOG_PENDING_FETCH],
+        "recent_rejections": rejections[:MAX_LOG_RECENT_REJECTIONS],
+        "rejections_total": len(rejections),
+        "config_suggestions": {
+            "updated_at": sanitize_text_field(str(raw_sugg_doc.get("updated_at") or ""), max_len=40) if isinstance(raw_sugg_doc, dict) else "",
+            "items": sugg_items,
+        },
+        "discovery_coverage": {
+            "updated_at": sanitize_text_field(str(disc_mem.get("updated_at") or ""), max_len=40) if isinstance(disc_mem, dict) else "",
+            "seen_external_urls_count": seen_ext_count,
+            "targets": coverage_targets,
+        },
+    }
 
 
 def main(argv: list[str] | None = None) -> int:

@@ -36,6 +36,7 @@ ALLOWED_PUSH_PATHS = frozenset({
     "state/agent_runs.jsonl",
     "published/data/jobs.json",
     "published/data/status.json",
+    "published/data/agent_log.json",
     "published/feed.xml",
 })
 FORBIDDEN_AGENT_PATHS = frozenset({

@@ -114,6 +114,9 @@ jobs:
           mkdir -p dist/data
           cp agent_data/published/data/jobs.json dist/data/jobs.json
           cp agent_data/published/data/status.json dist/data/status.json
+          if [ -f agent_data/published/data/agent_log.json ]; then
+            cp agent_data/published/data/agent_log.json dist/data/agent_log.json
+          fi
           cp agent_data/published/feed.xml dist/feed.xml
           SHORT_SHA="${GITHUB_SHA::7}"
           sed -i "s/?v=[0-9a-zA-Z]*/?v=${SHORT_SHA}/g" dist/index.html
