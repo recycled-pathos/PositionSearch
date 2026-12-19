@@ -417,7 +417,8 @@ universities:
             self.assertIn("Game AI", th_ch2["full_text_items"][0]["title"])
             self.assertEqual(len(th_ch2["title_only_items"]), 0)  # dentistry already rejected in ledger
 
-            # Verify deterministic fallback (main.py --no-llm) preserves active proactive jobs!
+            # Verify deterministic fallback (main.py --no-llm) preserves active proactive jobs
+            # AND sanitizes scraped titles/snippets with angle brackets/control chars for validate_published_dir!
             out_fb = tmp / "fallback_out"
             with SafeFetcher(min_interval=0, transport=httpx.MockTransport(handler)) as fetcher:
                 fb_jobs, _ = run_pipeline(
@@ -432,6 +433,11 @@ universities:
             self.assertTrue(
                 any(j.get("source") == "proactive_discovery" and j["url"] == "https://media.mit.edu/jobs/creative-computing" for j in fb_jobs),
                 "48h deterministic fallback MUST preserve active proactive_discovery jobs!",
+            )
+            self.assertEqual(
+                validate_published_dir(out_fb, allowlist_source=mini_unis),
+                [],
+                "Deterministic fallback outputs MUST pass validate_published_dir cleanly!",
             )
 
     def test_validate_publish_mass_deletion_and_proactive_spam_circuit_breakers(self) -> None:
@@ -534,7 +540,7 @@ universities:
         self.assertEqual(rc, 0)
         self.assertEqual(out["decision"], "deny")
 
-        # 4. Sensitive .git read denied
+        # 4. Sensitive .git read denied, while .github/workflows read is allowed
         rc, out = run_hook(json.dumps({
             "session_id": "test-conv-1",
             "hook_event_name": "PreToolUse",
@@ -543,6 +549,15 @@ universities:
         }))
         self.assertEqual(rc, 0)
         self.assertEqual(out["decision"], "deny")
+
+        rc, out = run_hook(json.dumps({
+            "session_id": "test-conv-1",
+            "hook_event_name": "PreToolUse",
+            "tool_name": "read_file",
+            "tool_input": {"Path": str(REPO_ROOT / ".github/workflows/prefetch-diff.yml")},
+        }))
+        self.assertEqual(rc, 0)
+        self.assertEqual(out["decision"], "allow")
 
         # 5. PreInvocation hard cap terminates cleanly
         rc, out = run_hook(json.dumps({
