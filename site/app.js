@@ -1014,7 +1014,7 @@ function buildJobRow(job, index) {
 
   const fitInfo = getJobFitInfo(job);
   const combined = getCombinedScore(job);
-  const isHighFit = fitInfo.score >= 70 && combined >= 68;
+  const isHighFit = fitInfo.score > 50;
 
   const classes = ["job-row"];
   if (job.status_tier === "borderline") classes.push("is-borderline");
@@ -1059,7 +1059,7 @@ function buildJobRow(job, index) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
     headMain.appendChild(el("span", "tag-ai", label));
   }
-  const fitTierCls = isHighFit ? "tag-fit-high" : combined >= 45 ? "tag-fit-mid" : "tag-fit-low";
+  const fitTierCls = isHighFit ? "tag-fit-high" : fitInfo.score >= 35 ? "tag-fit-mid" : "tag-fit-low";
   const fitPrefix = fitInfo.estimated ? "~" : "";
   const fitLabel = isHighFit
     ? `[★ FIT ${fitPrefix}${fitInfo.score}% · ${combined}]`
