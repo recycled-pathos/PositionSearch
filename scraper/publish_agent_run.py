@@ -125,6 +125,15 @@ def _normalize_confidence(raw: Any, default: int = 70) -> int:
         return default
 
 
+def _normalize_optional_score(raw: Any) -> int | None:
+    if raw is None or isinstance(raw, bool):
+        return None
+    try:
+        return max(0, min(100, int(raw)))
+    except (TypeError, ValueError):
+        return None
+
+
 def _normalize_country(raw: Any, default: str = "OTHER") -> str:
     if isinstance(raw, str):
         code = raw.strip().upper()
@@ -299,6 +308,8 @@ def publish_agent_run(
             role_type = "other"
         is_student = bool(dec.get("is_student_role", role_type == "student_assistant"))
         conf = _normalize_confidence(dec.get("confidence"), default=75 if decision == "matched" else 45)
+        fit_score = _normalize_optional_score(dec.get("fit_score"))
+        fit_note = sanitize_text_field(dec.get("fit_note") or "", max_len=140)
         pay_grade = sanitize_text_field(dec.get("pay_grade") or "", max_len=40) or None
         deadline = _validate_iso_date(dec.get("deadline"))
 
@@ -340,6 +351,8 @@ def publish_agent_run(
             "discovery_query": None,
             "discovery_rationale": reason,
             "verified_at": generated_at,
+            "fit_score": fit_score if fit_score is not None else (_normalize_optional_score(prev_rec.get("fit_score")) if prev_rec else None),
+            "fit_note": fit_note or (sanitize_text_field(prev_rec.get("fit_note") or "", max_len=140) if prev_rec else ""),
         }
 
     # Accept domain-allowlisted discoveries found during broken-portal audits
@@ -406,6 +419,8 @@ def publish_agent_run(
                 "discovery_query": sanitize_text_field(audit.get("query") or "", max_len=160) or None,
                 "discovery_rationale": sanitize_text_field(found.get("rationale") or "Found during broken-portal audit.", max_len=240),
                 "verified_at": generated_at,
+                "fit_score": _normalize_optional_score(found.get("fit_score")),
+                "fit_note": sanitize_text_field(found.get("fit_note") or "", max_len=140),
             }
 
     # Assemble final monitored jobs + update university statuses & site_snapshots.json strictly
@@ -623,6 +638,8 @@ def publish_agent_run(
             "discovery_query": query,
             "discovery_rationale": rationale,
             "verified_at": generated_at,
+            "fit_score": _normalize_optional_score(lead.get("fit_score")),
+            "fit_note": sanitize_text_field(lead.get("fit_note") or "", max_len=140),
         }
         proactive_jobs.append(proactive_rec)
         seen_canonical_urls.add(safe_url)
@@ -642,6 +659,7 @@ def publish_agent_run(
             ("city", 100),
             ("state", 100),
             ("discovery_rationale", 240),
+            ("fit_note", 140),
         ):
             if isinstance(item.get(field_name), str):
                 item[field_name] = sanitize_text_field(item[field_name], max_len=max_len)

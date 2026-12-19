@@ -822,6 +822,117 @@ universities:
             self.assertTrue(any("invalid URL" in e for e in bad_errs), bad_errs)
             self.assertTrue(any("unsafe HTML/control chars" in e for e in bad_errs), bad_errs)
 
+    def test_fit_score_and_fit_note_publish_and_validation(self) -> None:
+        from scraper.publish_agent_run import publish_agent_run
+        from scraper.validate_publish import validate_published_dir
+
+        with tempfile.TemporaryDirectory() as td:
+            wt = Path(td)
+            state_dir = wt / "state"
+            pub_data = wt / "published" / "data"
+            state_dir.mkdir(parents=True)
+            pub_data.mkdir(parents=True)
+
+            now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            (state_dir / "pending_fetch_snapshots.json").write_text(
+                json.dumps({
+                    "generated_at": now_iso,
+                    "universities_meta": {
+                        "udk-berlin": {
+                            "id": "udk-berlin",
+                            "name": "UdK Berlin",
+                            "short_name": "UdK",
+                            "country": "DE",
+                            "city": "Berlin",
+                            "state": "Berlin",
+                            "tier": "public_art_uni",
+                            "focus": "Media Art",
+                            "jobs_url": "https://www.udk-berlin.de/jobs/",
+                            "allowed_domains": ["udk-berlin.de"],
+                        }
+                    },
+                    "universities": {
+                        "udk-berlin": {
+                            "status": "ok",
+                            "resolved_url": "https://www.udk-berlin.de/jobs/",
+                            "total_candidates": 1,
+                            "url_hashes": {"https://www.udk-berlin.de/jobs/lab-lead": "h1"},
+                        }
+                    },
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "run_diff.json").write_text(
+                json.dumps({
+                    "run_diff_id": "diff-fit-test",
+                    "generated_at": now_iso,
+                    "unchanged_university_ids": [],
+                    "deferred_university_ids": [],
+                    "broken_or_suspicious": [],
+                    "changed_universities": [
+                        {
+                            "university_id": "udk-berlin",
+                            "full_text_items": [
+                                {
+                                    "job_id": "fit0000000000001",
+                                    "url": "https://www.udk-berlin.de/jobs/lab-lead",
+                                    "title": "Electronics & Media Workshop Lead",
+                                    "index_hash": "h1",
+                                    "content_hash": "h1",
+                                }
+                            ],
+                            "title_only_items": [],
+                            "removed_urls": [],
+                        }
+                    ],
+                }),
+                encoding="utf-8",
+            )
+            (state_dir / "agent_decisions.json").write_text(
+                json.dumps({
+                    "model": "Gemini Flash (agent)",
+                    "web_searches_used": 0,
+                    "elapsed_seconds": 30,
+                    "monitored_decisions": [
+                        {
+                            "job_id": "fit0000000000001",
+                            "decision": "matched",
+                            "confidence": 92,
+                            "fit_score": 86,
+                            "fit_note": "Electronics/FabLab workshop role <b>E11</b>; English OK",
+                            "categories": ["electronics_workshops"],
+                            "role_type": "workshop_lab",
+                            "is_student_role": False,
+                            "title_en": "Electronics & Media Workshop Lead",
+                            "summary_en": "Manage physical computing & fabrication lab.",
+                            "reason": "Direct fit.",
+                        }
+                    ],
+                    "broken_portal_audits": [],
+                    "proactive_leads": [],
+                }),
+                encoding="utf-8",
+            )
+
+            publish_agent_run(state_worktree_dir=wt)
+            jobs_path = wt / "published" / "data" / "jobs.json"
+            doc = json.loads(jobs_path.read_text(encoding="utf-8"))
+            self.assertEqual(len(doc["jobs"]), 1)
+            self.assertEqual(doc["jobs"][0]["fit_score"], 86)
+            self.assertNotIn("<", doc["jobs"][0]["fit_note"])
+            self.assertEqual(
+                validate_published_dir(wt / "published", allowlist_source=state_dir / "pending_fetch_snapshots.json"),
+                [],
+            )
+
+            # Out-of-range fit_score and raw HTML in fit_note must fail validator
+            doc["jobs"][0]["fit_score"] = 150
+            doc["jobs"][0]["fit_note"] = "<script>bad</script>"
+            jobs_path.write_text(json.dumps(doc), encoding="utf-8")
+            bad_errs = validate_published_dir(wt / "published", allowlist_source=state_dir / "pending_fetch_snapshots.json")
+            self.assertTrue(any("invalid fit_score" in e for e in bad_errs), bad_errs)
+            self.assertTrue(any("fit_note" in e for e in bad_errs), bad_errs)
+
 
 if __name__ == "__main__":
     unittest.main()
