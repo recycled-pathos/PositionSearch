@@ -139,7 +139,7 @@ universities:
     jobs_url: "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/"
     fallback_urls:
       - "https://www.kunstakademie-karlsruhe.de/en/information/vacancies"
-    allowed_domains: ["kunstakademie-karlsruhe.de", "b-ite.com"]
+    allowed_domains: ["kunstakademie-karlsruhe.de", "b-ite.com", "bewerbermanagement.net"]
 
   - id: hfg-karlsruhe
     name: "Staatliche Hochschule für Gestaltung Karlsruhe"
@@ -212,7 +212,9 @@ universities:
     context_required: true
     focus: "Time-Based Media, Fine Arts, Media Workshops"
     homepage: "https://kunsthochschule-mainz.de/"
-    jobs_url: "https://kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/"
+    jobs_url: "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/"
+    fallback_urls:
+      - "https://kunsthochschule-mainz.de/kunsthochschule/service/stellenangebote/"
     allowed_domains: ["kunsthochschule-mainz.de", "uni-mainz.de", "b-ite.com"]
 
   - id: adbk-muenchen
@@ -225,7 +227,7 @@ universities:
     focus: "Fine Arts, Media Workshops, Digital Practices"
     homepage: "https://www.adbk.de/"
     jobs_url: "https://www.adbk.de/de/aktuell/stellenangebote.html"
-    allowed_domains: ["adbk.de", "b-ite.com"]
+    allowed_domains: ["adbk.de", "b-ite.com", "stelle.pro"]
 
   - id: hff-muenchen
     name: "Hochschule für Fernsehen und Film München"
@@ -299,7 +301,7 @@ universities:
     focus: "Media Art & Design, Physical Computing, Prototyping Labs"
     homepage: "https://www.hbksaar.de/"
     jobs_url: "https://www.hbksaar.de/stellenausschreibungen"
-    allowed_domains: ["hbksaar.de", "b-ite.com"]
+    allowed_domains: ["hbksaar.de", "hbksaar.org", "b-ite.com"]
 
   - id: abk-stuttgart
     name: "Staatliche Akademie der Bildenden Künste Stuttgart"
@@ -311,7 +313,7 @@ universities:
     focus: "Fine Arts, Industrial/Comm Design, Digital & Electronics Labs"
     homepage: "https://www.abk-stuttgart.de/"
     jobs_url: "https://www.abk-stuttgart.de/hochschule/stellen/"
-    allowed_domains: ["abk-stuttgart.de", "b-ite.com"]
+    allowed_domains: ["abk-stuttgart.de", "b-ite.com", "stelle.pro"]
 
   - id: bauhaus-weimar
     name: "Bauhaus-Universität Weimar"
@@ -362,7 +364,9 @@ universities:
     focus: "Film & Digital Media Production Technology"
     homepage: "https://www.dffb.de/"
     jobs_url: "https://www.dffb.de/service/jobs/"
-    allowed_domains: ["dffb.de", "b-ite.com"]
+    extra_urls:
+      - "https://dffb.softgarden.io/de/vacancies"
+    allowed_domains: ["dffb.de", "softgarden.io", "b-ite.com"]
 
   - id: ifs-koeln
     name: "ifs Internationale Filmschule Köln"
@@ -465,7 +469,11 @@ universities:
     context_required: true
     focus: "Art & Media Campus Finkenau, Interaction Design, Media Systems"
     homepage: "https://www.haw-hamburg.de/"
-    jobs_url: "https://www.haw-hamburg.de/hochschule/stellenangebote/"
+    jobs_url: "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/"
+    extra_urls:
+      - "https://www.haw-hamburg.de/hochschule/stellenangebote/wissenschaftliches-personal/"
+    fallback_urls:
+      - "https://www.haw-hamburg.de/hochschule/stellenangebote/"
     allowed_domains: ["haw-hamburg.de", "b-ite.com"]
 
   - id: fh-potsdam
@@ -537,7 +545,9 @@ universities:
     context_required: true
     focus: "Media Design, Visual Journalism, Experimental Design"
     homepage: "https://www.hs-hannover.de/"
-    jobs_url: "https://karriere.hs-hannover.de/"
+    jobs_url: "https://karriere.hs-hannover.de/aktuelle-stellenangebote/"
+    fallback_urls:
+      - "https://karriere.hs-hannover.de/"
     allowed_domains: ["hs-hannover.de", "b-ite.com"]
 
   - id: tha-augsburg
@@ -561,7 +571,11 @@ universities:
     context_required: true
     focus: "CGI, Interaction, Film & Animation, Graphic Design"
     homepage: "https://www.th-nuernberg.de/"
-    jobs_url: "https://karriere.th-nuernberg.de/stellenangebote/"
+    jobs_url: "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/"
+    extra_urls:
+      - "https://karriere.th-nuernberg.de/stellenangebote/stellenangebote-beschaeftigte/"
+    fallback_urls:
+      - "https://karriere.th-nuernberg.de/stellenangebote/"
     allowed_domains: ["th-nuernberg.de", "b-ite.com"]
 
   - id: hfu-furtwangen
@@ -573,9 +587,9 @@ universities:
     context_required: true
     focus: "Digital Media, MusicDesign, Games & Immersive Media"
     homepage: "https://www.hs-furtwangen.de/"
-    jobs_url: "https://www.hs-furtwangen.de/stellenangebote"
+    jobs_url: "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote"
     fallback_urls:
-      - "https://www.hs-furtwangen.de/karriere"
+      - "https://www.hs-furtwangen.de/stellenangebote"
     allowed_domains: ["hs-furtwangen.de", "b-ite.com"]
 
   - id: hs-mainz
@@ -587,7 +601,11 @@ universities:
     context_required: true
     focus: "Time-Based Media, Media Design, Communication Design"
     homepage: "https://www.hs-mainz.de/"
-    jobs_url: "https://www.hs-mainz.de/karriere/"
+    jobs_url: "https://www.hs-mainz.de/karriere/professuren/"
+    extra_urls:
+      - "https://www.hs-mainz.de/karriere/wissenschaftliches-personal/"
+    fallback_urls:
+      - "https://www.hs-mainz.de/karriere/"
     allowed_domains: ["hs-mainz.de", "b-ite.com"]
 
   - id: hawk-hildesheim
@@ -639,7 +657,7 @@ universities:
     focus: "Multimedia Composition, Music & Tech Labs (ligeti zentrum)"
     homepage: "https://www.hfmt-hamburg.de/"
     jobs_url: "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen"
-    allowed_domains: ["hfmt-hamburg.de", "b-ite.com"]
+    allowed_domains: ["hfmt-hamburg.de", "b-ite.com", "stelle.pro"]
 
   # =========================================================================
   # DENMARK (DK) — 7 Art, Design, Film & Creative Tech Institutions
@@ -750,7 +768,9 @@ universities:
     context_required: false
     focus: "Fine Art, Visual Communication, Industrial Design, Digital & Craft Workshops"
     homepage: "https://www.konstfack.se/"
-    jobs_url: "https://www.konstfack.se/sv/Aktuellt/Jobba-pa-Konstfack/"
+    jobs_url: "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE"
+    fallback_urls:
+      - "https://www.konstfack.se/sv/Aktuellt/Jobba-pa-Konstfack/"
     allowed_domains: ["konstfack.se", "reachmee.com", "varbi.com"]
 
   - id: se-kkh
@@ -844,7 +864,9 @@ universities:
     context_required: false
     focus: "Fine Art, Design, Performing Arts, Digital & Technical Workshops"
     homepage: "https://khio.no/"
-    jobs_url: "https://khio.no/om-kunsthogskolen-i-oslo/organisasjon"
+    jobs_url: "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1"
+    fallback_urls:
+      - "https://khio.no/om-kunsthogskolen-i-oslo/organisasjon"
     allowed_domains: ["khio.no", "jobbnorge.no"]
 
   - id: no-aho
@@ -954,8 +976,10 @@ universities:
     context_required: true
     focus: "Audiovisual Media Culture, Industrial & Service Design, Art & Tech"
     homepage: "https://www.ulapland.fi/EN"
-    jobs_url: "https://www.ulapland.fi/en/university/work-with-us/"
-    allowed_domains: ["ulapland.fi", "lapinamk.fi", "kuntarekry.fi", "laura.fi", "varbi.com"]
+    jobs_url: "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras"
+    fallback_urls:
+      - "https://www.ulapland.fi/en/university/work-with-us/"
+    allowed_domains: ["ulapland.fi", "lapinamk.fi", "talentadore.com", "kuntarekry.fi", "laura.fi", "varbi.com"]
 
   - id: fi-lab
     name: "LAB University of Applied Sciences – Institute of Design & Fine Arts"
@@ -967,8 +991,10 @@ universities:
     context_required: true
     focus: "Industrial/UX Design, Visual Communication, Fine Arts & Prototyping"
     homepage: "https://lab.fi/en"
-    jobs_url: "https://lab.fi/en/info/open-jobs"
-    allowed_domains: ["lab.fi", "laura.fi", "kuntarekry.fi", "varbi.com"]
+    jobs_url: "https://ats.talentadore.com/positions/33nFJS4/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras"
+    fallback_urls:
+      - "https://lab.fi/en/info/open-jobs"
+    allowed_domains: ["lab.fi", "talentadore.com", "laura.fi", "kuntarekry.fi", "varbi.com"]
 
   - id: fi-metropolia
     name: "Metropolia UAS – Culture, XR Center & Media"

@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup, Tag
 
-from scraper.adapters.bite import extract_jobs_from_bite, find_bite_listings
+from scraper.adapters.bite import extract_jobs_from_bite, find_bite_inline_keys, find_bite_listings
 from scraper.adapters.rss_json import extract_jobs_from_feed
 from scraper.adapters.workday import extract_jobs_from_workday, find_workday_sites
 from scraper.fetch import SafeFetcher
@@ -45,6 +45,9 @@ ATS_DETAIL_URL_RE = re.compile(
     r"(?:rmpage=job&rmjob=\d+|reachmee\.com/.*job_id=\d+)|"
     r"jobbnorge\.no/.*/(?:job|stilling)/\d+|"
     r"kuntarekry\.fi/.*/\d+|"
+    r"talentadore\.com/apply/|"
+    r"softgarden\.io/.*/job/\d+|"
+    r"karriere\.hs-hannover\.de/bewerbung/beschreibung-\d+|"
     r"taleo\.net/.*/viewRequisition\?.*rid=\d+|"
     r"preview\.cfm\?posting_id=\d+|"
     r"/job/view/\d+|"
@@ -57,6 +60,8 @@ _JOB_URL_HINT_RE = re.compile(
     r"(\.pdf$|/jobposting/|-[a-z]{2}-j\d+\.html\b|/stellenausschreibung|/stellenangebot|"
     r"/offene-stelle|stellenticket\.de/.*/offers/|job_id=|tx_job|/job/view/\d+|"
     r"ProjectId=\d+|what:job/jobID:\d+|rmpage=job|jobbnorge\.no/.*/(?:job|stilling)/|"
+    r"talentadore\.com/apply/|softgarden\.io/.*/job/|/bewerbung/beschreibung-\d+|"
+    r"/lediga-tjanster/[^/]+|/ledige-stillinger/[^/]+|"
     r"taleo\.net/.*/viewRequisition|preview\.cfm\?posting_id=|"
     r"myworkdayjobs\.com/.*/job/|/vacancies/[^/]+|/open-positions/[^/]+|/careers/[^/]+)",
     re.IGNORECASE,
@@ -80,7 +85,7 @@ STRONG_ROLE_TITLE_RE = re.compile(
     r"wissenschaftliche\s+mitarbeit|beschäftigte[rn]?|"
     r"lehrkraft|lfba|lehrauftrag|lehrbeauftragte[rn]?|dozent\*?in|dozentin|lecturer|"
     r"sessional\s+(?:instructor|lecturer|faculty)|adjunct|instructor|chargé\s+de\s+cours|"
-    r"lektor|universitetslektor|biträdande\s+lektor|adjunkt|førsteamanuensis|amanuensis|"
+    r"lektor|universitetslektor|biträdande\s+lektor|adjunkt|førsteamanuensis|amanuensis|hovedlærer|underviser|"
     r"lehtori|yliopistonlehtori|tutkija|väitöskirjatutkija|tohtorikoulutettava|"
     r"werkstattleitung|werkstattleiter\*?in|laborleitung|studioleitung|laboringenieur\*?in|"
     r"techniker\*?in|meister\*?in|meister/-in|veranstaltungstechniker\*?in|"
@@ -91,7 +96,7 @@ STRONG_ROLE_TITLE_RE = re.compile(
     r"research\s+associate|research\s+fellow|research\s+assistant|researcher|forskare|"
     r"postdoc|postdoctoral|phd\s+(?:position|fellow|candidate|student)|ph\.d\.-stipendiat|stipendiat|doktorand\*?in|"
     r"curator|director\s+of|head\s+of|coordinator|specialist|engineer|developer|"
-    r"open\s+position|job\s+opening|vacancy|faculty\s+position|tenure-track|tenure\s+track)\b",
+    r"open\s+position|job\s+opening|vacancy|vacancy\s+notice|course\s+appointments?|faculty\s+position|tenure-track|tenure\s+track)\b",
     re.IGNORECASE,
 )
 
@@ -101,7 +106,8 @@ EMPLOYMENT_PROOF_RE = re.compile(
     r"vollzeit|teilzeit|\d{2}\s*%|wochenstunden|kennziffer|bewerbungsfrist|zu\s+besetzen|"
     r"stellenausschreibung|application\s+deadline|closing\s+date|apply\s+(?:now|by)|full-time|part-time|"
     r"tenure-track|permanent|fixed-term|salary|unbefristet|befristet|"
-    r"ansøgningsfrist|søknadsfrist|sista\s+ansökningsdag|ansök\s+senast|haku\s+päättyy|ledig\s+stilling)\b",
+    r"ansøgningsfrist|søknadsfrist|sista\s+ansökningsdag|ansök\s+senast|haku\s+päättyy|ledig\s+stilling|"
+    r"omfattning|anställningsform|visstidsanställning|tidsbegränsad|söker|søger|tiltrædelse|stillingen|fuldtid|deltid|ansøgning|ansökan)\b",
     re.IGNORECASE,
 )
 
@@ -477,49 +483,61 @@ def scrape_university(
     raw_jobs: list[RawJob] = []
     seen_urls: set[str] = set()
 
-    if any(ft in result.content_type for ft in ("xml", "rss", "atom", "json")):
-        raw_jobs = extract_jobs_from_feed(result.text, resolved_url, uni_config)
-        seen_urls = {j.url for j in raw_jobs}
-    elif "html" in result.content_type:
-        html_text = result.text
+    pages_to_parse = [(result, resolved_url)]
+    for extra_url in list(uni_config.get("extra_urls") or []):
+        if extra_url and extra_url != resolved_url:
+            extra_res = fetcher.get(extra_url, allowed_domains)
+            if extra_res.ok:
+                pages_to_parse.append((extra_res, extra_res.url))
 
-        # 1. Structured BITE Bewerbermanager widgets (used by many German art universities)
-        bite_listings = find_bite_listings(html_text)
-        if bite_listings:
-            bite_jobs = extract_jobs_from_bite(
-                bite_listings,
-                uni_config,
-                max_detail_fetches=max_detail_fetches,
-                transport=bite_transport,  # type: ignore[arg-type]
-            )
-            for bj in bite_jobs:
-                if bj.url not in seen_urls:
-                    seen_urls.add(bj.url)
-                    raw_jobs.append(bj)
+    for page_res, page_url in pages_to_parse:
+        if any(ft in page_res.content_type for ft in ("xml", "rss", "atom", "json")):
+            for fj in extract_jobs_from_feed(page_res.text, page_url, uni_config):
+                if fj.url not in seen_urls:
+                    seen_urls.add(fj.url)
+                    raw_jobs.append(fj)
+        elif "html" in page_res.content_type:
+            html_text = page_res.text
 
-        # 1b. Workday CXS JSON boards (used by Aalto & several Canadian universities)
-        workday_sites = find_workday_sites(html_text, explicit_url=uni_config.get("workday_url"))
-        if workday_sites:
-            for wj in extract_jobs_from_workday(workday_sites, uni_config):
-                if wj.url not in seen_urls:
-                    seen_urls.add(wj.url)
-                    raw_jobs.append(wj)
+            # 1. Structured BITE Bewerbermanager widgets (v4/v5 listings, iframes & v1 inline keys)
+            bite_listings = find_bite_listings(html_text)
+            bite_inline_keys = find_bite_inline_keys(html_text)
+            if bite_listings or bite_inline_keys:
+                bite_jobs = extract_jobs_from_bite(
+                    bite_listings,
+                    uni_config,
+                    max_detail_fetches=max_detail_fetches,
+                    transport=bite_transport,  # type: ignore[arg-type]
+                    extra_keys=bite_inline_keys,
+                )
+                for bj in bite_jobs:
+                    if bj.url not in seen_urls:
+                        seen_urls.add(bj.url)
+                        raw_jobs.append(bj)
 
-        # 2. Advertised job RSS/Atom feed
-        alt_feed = find_alternate_feed_url(html_text, resolved_url, allowed_domains)
-        if alt_feed and not raw_jobs:
-            feed_res = fetcher.get(alt_feed, allowed_domains)
-            if feed_res.ok:
-                for fj in extract_jobs_from_feed(feed_res.text, feed_res.url, uni_config):
-                    if fj.url not in seen_urls:
-                        seen_urls.add(fj.url)
-                        raw_jobs.append(fj)
+            # 1b. Workday CXS JSON boards (used by Aalto & several Canadian universities)
+            workday_sites = find_workday_sites(html_text, explicit_url=uni_config.get("workday_url"))
+            if workday_sites:
+                for wj in extract_jobs_from_workday(workday_sites, uni_config):
+                    if wj.url not in seen_urls:
+                        seen_urls.add(wj.url)
+                        raw_jobs.append(wj)
 
-        # 3. Direct HTML / PDF postings on the page
-        for hj in extract_jobs_from_html(html_text, resolved_url, uni_config):
-            if hj.url not in seen_urls:
-                seen_urls.add(hj.url)
-                raw_jobs.append(hj)
+            # 2. Advertised job RSS/Atom feed
+            alt_feed = find_alternate_feed_url(html_text, page_url, allowed_domains)
+            if alt_feed and not raw_jobs:
+                feed_res = fetcher.get(alt_feed, allowed_domains)
+                if feed_res.ok:
+                    for fj in extract_jobs_from_feed(feed_res.text, feed_res.url, uni_config):
+                        if fj.url not in seen_urls:
+                            seen_urls.add(fj.url)
+                            raw_jobs.append(fj)
+
+            # 3. Direct HTML / PDF postings on the page
+            for hj in extract_jobs_from_html(html_text, page_url, uni_config):
+                if hj.url not in seen_urls:
+                    seen_urls.add(hj.url)
+                    raw_jobs.append(hj)
 
     # Bounded depth-1 enrichment for non-BITE/non-Workday short snippets or official job PDFs
     enriched_count = 0

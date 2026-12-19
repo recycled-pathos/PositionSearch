@@ -11,7 +11,7 @@ from pathlib import Path
 
 import httpx
 
-from scraper.adapters.bite import extract_jobs_from_bite, find_bite_listings
+from scraper.adapters.bite import extract_jobs_from_bite, find_bite_inline_keys, find_bite_listings
 from scraper.adapters.html_list import (
     discover_fallback_jobs_url,
     extract_jobs_from_html,
@@ -458,6 +458,40 @@ class TestAdaptersAndFeeds(unittest.TestCase):
         verified_th = [j for j in th_jobs if is_genuine_job_posting(j.title, j.url, j.snippet, j.source_kind)]
         self.assertEqual(len(verified_th), 1)
         self.assertEqual(verified_th[0].title, "Professur für Kreativtechnologien in 3D Animation und VFX")
+
+    def test_bite_iframe_quoted_key_inline_key_and_whitelabel_hosts(self) -> None:
+        iframe_html = '<iframe src="https://cs-assets.b-ite.com/adbk-nuernberg/jobs-api.html"></iframe>'
+        self.assertEqual(find_bite_listings(iframe_html), [("adbk-nuernberg", "main-listing")])
+
+        legacy_html = '<script src="https://static.b-ite.com/js/jobs-api.js"></script><script>init({key:"d32bfbceb27e23e7a39d88817ff746acec914806"})</script>'
+        self.assertEqual(find_bite_inline_keys(legacy_html), ["d32bfbceb27e23e7a39d88817ff746acec914806"])
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            if request.url.host == "cs-assets.b-ite.com":
+                return httpx.Response(200, text='{"key":"755b8eb47beb764e10ba4dd688efc94e895ec49e"}')
+            if request.url.host == "jobs.b-ite.com":
+                return httpx.Response(
+                    200,
+                    json={
+                        "jobPostings": [
+                            {
+                                "title": "Akademische*n Mitarbeiter*in für Grundlagen der Gestaltung (m/w/d)",
+                                "url": "https://stelle.pro/jobposting/b28280767c3da1b9a26657fcd055095bdd3e55920",
+                                "description": "Design & prototyping",
+                            }
+                        ]
+                    },
+                )
+            return httpx.Response(404)
+
+        jobs = extract_jobs_from_bite(
+            [("adbk-nuernberg", "main-listing")],
+            {"id": "abk-stuttgart", "allowed_domains": ["abk-stuttgart.de", "b-ite.com"]},
+            max_detail_fetches=0,
+            transport=httpx.MockTransport(handler),
+        )
+        self.assertEqual(len(jobs), 1)
+        self.assertTrue(jobs[0].url.startswith("https://stelle.pro/jobposting/"))
 
 
 if __name__ == "__main__":

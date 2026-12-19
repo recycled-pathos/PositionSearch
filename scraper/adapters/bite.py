@@ -17,11 +17,24 @@ logger = logging.getLogger(__name__)
 _LISTING_ATTR_RE = re.compile(
     r'data-bite-jobs-api-listing=["\']([a-zA-Z0-9_-]{2,80}):([a-zA-Z0-9_-]{2,80})(?:#[^"\']*)?["\']'
 )
-_API_KEY_RE = re.compile(r'key\s*:\s*["\']([0-9a-f]{32,64})["\']')
+_CS_ASSETS_HTML_RE = re.compile(
+    r'https?://cs-assets\.b-ite\.com/([a-zA-Z0-9_-]{2,80})/jobs-api\.html\b'
+)
+_CS_ASSETS_JS_RE = re.compile(
+    r'https?://cs-assets\.b-ite\.com/([a-zA-Z0-9_-]{2,80})/jobs-api/([a-zA-Z0-9_-]{2,80})\.min\.js\b'
+)
+_API_KEY_RE = re.compile(r'["\']?key["\']?\s*:\s*["\']([0-9a-f]{32,64})["\']')
+_INLINE_KEY_RE = re.compile(
+    r'(?:["\']?key["\']?\s*:\s*|data-bite-key\s*=\s*|data-key\s*=\s*)["\']([0-9a-f]{40})["\']',
+    re.IGNORECASE,
+)
+_BITE_LEGACY_SCRIPT_RE = re.compile(r'static\.b-ite\.com/js/jobs-api\.js', re.IGNORECASE)
+_HEX40_RE = re.compile(r'["\']([0-9a-f]{40})["\']')
 _WS_RE = re.compile(r"\s+")
 _ISO_PREFIX_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 BITE_SEARCH_URL = "https://jobs.b-ite.com/api/v1/postings/search"
+BITE_SHARED_HOSTS = ("b-ite.com", "stelle.pro", "bewerbermanagement.net")
 MAX_LISTING_JS_BYTES = 256 * 1024
 MAX_RAW_POSTING_BYTES = 1024 * 1024
 
@@ -31,7 +44,7 @@ def _clean_text(text: str, max_len: int = 3500) -> str:
 
 
 def find_bite_listings(html: str) -> list[tuple[str, str]]:
-    """Return unique (customer, target) pairs declared via data-bite-jobs-api-listing."""
+    """Return unique (customer, target) pairs from BITE attributes, iframes, or asset scripts."""
     if not html:
         return []
     seen: set[tuple[str, str]] = set()
@@ -41,7 +54,35 @@ def find_bite_listings(html: str) -> list[tuple[str, str]]:
         if pair not in seen:
             seen.add(pair)
             results.append(pair)
+    for customer, target in _CS_ASSETS_JS_RE.findall(html):
+        pair = (customer, target)
+        if pair not in seen:
+            seen.add(pair)
+            results.append(pair)
+    for customer in _CS_ASSETS_HTML_RE.findall(html):
+        pair = (customer, "main-listing")
+        if pair not in seen:
+            seen.add(pair)
+            results.append(pair)
     return results
+
+
+def find_bite_inline_keys(html: str) -> list[str]:
+    """Extract inline 40-hex BITE API keys from pages using legacy static.b-ite.com/js/jobs-api.js."""
+    if not html or not _BITE_LEGACY_SCRIPT_RE.search(html):
+        return []
+    keys: list[str] = []
+    seen: set[str] = set()
+    for key in _INLINE_KEY_RE.findall(html):
+        if key not in seen:
+            seen.add(key)
+            keys.append(key)
+    if not keys:
+        for key in _HEX40_RE.findall(html):
+            if key not in seen:
+                seen.add(key)
+                keys.append(key)
+    return keys[:3]
 
 
 def _fetch_bite_api_keys(
@@ -56,7 +97,11 @@ def _fetch_bite_api_keys(
             resp = client.get(js_url)
             if resp.status_code != 200 or len(resp.content) > MAX_LISTING_JS_BYTES:
                 continue
-            for key in _API_KEY_RE.findall(resp.text):
+            found = _API_KEY_RE.findall(resp.text)
+            if not found:
+                # Some minified BITE bundles hoist the 40-hex key into a variable (`var p="...",createClient({key:p})`)
+                found = _HEX40_RE.findall(resp.text)[:3]
+            for key in found:
                 if key not in seen:
                     seen.add(key)
                     keys.append(key)
@@ -91,19 +136,21 @@ def extract_jobs_from_bite(
     uni_config: dict[str, Any],
     max_detail_fetches: int = 15,
     transport: httpx.BaseTransport | None = None,
+    extra_keys: list[str] | None = None,
 ) -> list[RawJob]:
     """Query BITE's structured JSON Jobs API v5 for all discovered widgets on a university page.
 
     Note: Deliberately ignores BITE's `keywords` field because employers often attach
     school-wide SEO keywords to every posting (even administrative roles).
     """
-    if not listings:
+    if not listings and not extra_keys:
         return []
 
     uni_id = uni_config["id"]
     effective_domains = list(uni_config.get("allowed_domains") or [])
-    if "b-ite.com" not in effective_domains:
-        effective_domains.append("b-ite.com")
+    for shared_host in BITE_SHARED_HOSTS:
+        if shared_host not in effective_domains:
+            effective_domains.append(shared_host)
 
     jobs: list[RawJob] = []
     seen_urls: set[str] = set()
@@ -119,6 +166,9 @@ def extract_jobs_from_bite(
         transport=transport,
     ) as client:
         api_keys = _fetch_bite_api_keys(listings, client)
+        for k in extra_keys or []:
+            if k not in api_keys:
+                api_keys.append(k)
         for key in api_keys:
             try:
                 resp = client.post(

@@ -112,6 +112,11 @@ class TestSafetyValidation(unittest.TestCase):
                     is_allowed_url(fb, allowed),
                     f"fallback_url not allowlisted for {uid}: {fb}",
                 )
+            for ex in uni.get("extra_urls") or []:
+                self.assertTrue(
+                    is_allowed_url(ex, allowed),
+                    f"extra_url not allowlisted for {uid}: {ex}",
+                )
 
         self.assertEqual(country_counts["DE"], 51)
         self.assertGreaterEqual(country_counts["DK"], 6)
