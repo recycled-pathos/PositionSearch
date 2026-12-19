@@ -7,13 +7,13 @@
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script';">
-  <script src="./theme-init.js?v=10"></script>
+  <script src="./theme-init.js?v=11"></script>
   <title>PositionSearch</title>
-  <link rel="icon" href="./favicon.ico?v=10" sizes="32x32">
-  <link rel="icon" href="./favicon.svg?v=10" type="image/svg+xml">
+  <link rel="icon" href="./favicon.ico?v=11" sizes="32x32">
+  <link rel="icon" href="./favicon.svg?v=11" type="image/svg+xml">
   <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 86 art, design, film, and media universities in Germany, Denmark, Sweden, Norway, Finland, and Canada.">
   <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs Atom Feed" href="./feed.xml">
-  <link rel="stylesheet" href="./styles.css?v=10">
+  <link rel="stylesheet" href="./styles.css?v=11">
 </head>
 <body>
   <div class="page-wrap" id="top">
@@ -98,7 +98,9 @@
             </label>
             <label for="sort-select">Sort:
               <select id="sort-select">
-                <option value="relevance">Relevance</option>
+                <option value="relevance">Relevance (AI)</option>
+                <option value="combined">Best match (Fit + AI)</option>
+                <option value="fit">Acceptance likelihood</option>
                 <option value="newest">Newest</option>
                 <option value="deadline">Deadline (soonest)</option>
                 <option value="university">University (A-Z)</option>
@@ -384,6 +386,6 @@
     </footer>
   </div>
 
-  <script type="module" src="./app.js?v=10"></script>
+  <script type="module" src="./app.js?v=11"></script>
 </body>
 </html>
