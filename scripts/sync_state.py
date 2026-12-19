@@ -44,7 +44,7 @@ FORBIDDEN_AGENT_PATHS = frozenset({
 })
 
 
-def _run(args: list[str], cwd: Path | None = None) -> tuple[int, str, str]:
+def _run(args: list[str], cwd: Path | None = None, *, strip_stdout: bool = True) -> tuple[int, str, str]:
     proc = subprocess.run(
         args,
         cwd=str(cwd or REPO_ROOT),
@@ -52,7 +52,8 @@ def _run(args: list[str], cwd: Path | None = None) -> tuple[int, str, str]:
         text=True,
         timeout=45,
     )
-    return proc.returncode, proc.stdout.strip(), proc.stderr.strip()
+    stdout = proc.stdout.strip() if strip_stdout else proc.stdout
+    return proc.returncode, stdout, proc.stderr.strip()
 
 
 def _cleanup_worktree() -> None:
@@ -121,18 +122,31 @@ def cmd_pull() -> int:
     return 0
 
 
+def _parse_porcelain_z(raw_output: str) -> list[str]:
+    """Parse `git status --porcelain -z` output without corrupting leading spaces or filenames."""
+    paths: list[str] = []
+    entries = raw_output.split("\x00")
+    i = 0
+    while i < len(entries):
+        entry = entries[i]
+        i += 1
+        if len(entry) < 4:
+            continue
+        status_xy = entry[:2]
+        path = entry[3:]
+        if status_xy[0] in ("R", "C") or status_xy[1] in ("R", "C"):
+            # In -z mode, rename/copy puts destination first, followed by NUL + source path
+            i += 1
+        if path:
+            paths.append(path)
+    return paths
+
+
 def _changed_paths_in_worktree() -> list[str]:
-    rc, out, _err = _run(["git", "status", "--porcelain"], cwd=WORKTREE_DIR)
+    rc, out, _err = _run(["git", "status", "--porcelain", "-z"], cwd=WORKTREE_DIR, strip_stdout=False)
     if rc != 0:
         return []
-    paths: list[str] = []
-    for line in out.splitlines():
-        if len(line) >= 4:
-            rel = line[3:].strip().strip('"')
-            if " -> " in rel:
-                rel = rel.split(" -> ", 1)[1].strip().strip('"')
-            paths.append(rel)
-    return paths
+    return _parse_porcelain_z(out)
 
 
 def cmd_push() -> int:
