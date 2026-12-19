@@ -109,6 +109,26 @@ def cmd_pull() -> int:
             except json.JSONDecodeError:
                 continue
 
+    site_snaps = (_load_json(state_dir / "site_snapshots.json", {"universities": {}}).get("universities") or {})
+    now_dt = datetime.now(timezone.utc)
+    unaudited_broken: list[dict[str, Any]] = []
+    for item in run_diff.get("broken_or_suspicious") or []:
+        if not isinstance(item, dict) or not item.get("university_id"):
+            continue
+        uid = str(item["university_id"])
+        snap = site_snaps.get(uid) or {}
+        audited_at = str(snap.get("last_audited_at") or "")
+        recently_audited = False
+        if audited_at:
+            try:
+                dt = datetime.fromisoformat(audited_at.replace("Z", "+00:00"))
+                if (now_dt - dt).total_seconds() < 14 * 86400:
+                    recently_audited = True
+            except ValueError:
+                pass
+        if not recently_audited:
+            unaudited_broken.append(item)
+
     summary = {
         "ok": True,
         "worktree": str(WORKTREE_DIR),
@@ -116,7 +136,10 @@ def cmd_pull() -> int:
         "run_diff_id": run_diff_id,
         "run_diff_generated_at": run_diff.get("generated_at"),
         "already_processed": already_processed,
+        "run_mode": "proactive_and_fixes_only" if already_processed else "full_daily",
         "diff_summary": run_diff.get("summary") or {},
+        "unaudited_broken_portals_count": len(unaudited_broken),
+        "unaudited_broken_portals": unaudited_broken[:12],
     }
     print(json.dumps(summary, indent=2))
     return 0

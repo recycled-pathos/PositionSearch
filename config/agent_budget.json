@@ -9,7 +9,7 @@
   "max_proactive_search_turns": 2,
   "max_proactive_searches": 10,
   "max_new_proactive_leads_per_run": 8,
-  "max_total_proactive_leads": 40,
+  "max_total_proactive_leads": 60,
   "max_bucket_a_per_run": 60,
   "max_bucket_b_per_run": 150
 }
