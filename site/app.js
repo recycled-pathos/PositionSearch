@@ -793,6 +793,7 @@ function getFilteredJobs() {
         job.city,
         job.state,
         job.summary_en,
+        job.fit_note,
         job.discovery_rationale,
         job.source === "proactive_discovery" ? "proactive" : "monitored",
         job.snippet,
@@ -807,6 +808,18 @@ function getFilteredJobs() {
   });
 
   return filtered.toSorted((a, b) => {
+    if (state.sort === "combined") {
+      const ca = getCombinedScore(a);
+      const cb = getCombinedScore(b);
+      if (cb !== ca) return cb - ca;
+      return getJobFitInfo(b).score - getJobFitInfo(a).score;
+    }
+    if (state.sort === "fit") {
+      const fa = getJobFitInfo(a).score;
+      const fb = getJobFitInfo(b).score;
+      if (fb !== fa) return fb - fa;
+      return getJobConfidence(b) - getJobConfidence(a);
+    }
     if (state.sort === "newest") {
       return String(b.first_seen || "").localeCompare(String(a.first_seen || ""));
     }
@@ -1041,6 +1054,13 @@ function buildJobRow(job, index) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
     headMain.appendChild(el("span", "tag-ai", label));
   }
+  const fitInfo = getJobFitInfo(job);
+  const combined = getCombinedScore(job);
+  const fitTierCls = combined >= 70 ? "tag-fit-high" : combined >= 45 ? "tag-fit-mid" : "tag-fit-low";
+  const fitPrefix = fitInfo.estimated ? "~" : "";
+  const fitTag = el("span", `tag-fit ${fitTierCls}`, `[Fit ${fitPrefix}${fitInfo.score}% · ★${combined}]`);
+  fitTag.title = `Acceptance likelihood: ${fitInfo.score}%${fitInfo.estimated ? " (est.)" : ""} | Combined Sweet-Spot score: ${combined}%${fitInfo.note ? ` — ${fitInfo.note}` : ""}`;
+  headMain.appendChild(fitTag);
   if (isSaved) {
     headMain.appendChild(el("span", "tag-saved", "[SAVED]"));
   }
@@ -1802,6 +1822,13 @@ function getJobFitInfo(job) {
   };
 }
 
+function getCombinedScore(job) {
+  const conf = getJobConfidence(job);
+  const fit = getJobFitInfo(job).score;
+  if (conf <= 0 || fit <= 0) return 0;
+  return Math.round(Math.pow(fit, 0.6) * Math.pow(conf, 0.4));
+}
+
 function getFitMapJobs() {
   let jobs = getBaseEligibleJobs(state.country, false).filter((j) => !state.triage.hidden[j.job_id]);
   if (!state.fitIncludePhd) {
@@ -2136,11 +2163,11 @@ function renderFitMap() {
     renderFitInspector(null, null, 0);
   }
 
-  // Render Top Sweet-Spot Table (top 10 by weighted Fit*0.6 + Confidence*0.4)
+  // Render Top Sweet-Spot Table (top 10 by combined weighted geometric Sweet-Spot score)
   const topRanked = [...plotted]
     .sort((a, b) => {
-      const scoreA = a.fitInfo.score * 0.6 + a.conf * 0.4;
-      const scoreB = b.fitInfo.score * 0.6 + b.conf * 0.4;
+      const scoreA = getCombinedScore(a.job);
+      const scoreB = getCombinedScore(b.job);
       if (scoreB !== scoreA) return scoreB - scoreA;
       return b.fitInfo.score - a.fitInfo.score;
     })

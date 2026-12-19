@@ -781,6 +781,33 @@ input[type="search"] {
   margin-left: 6px;
 }
 
+.tag-fit {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.6875rem;
+  padding: 0 4px;
+  margin-left: 5px;
+  border: 1px solid var(--tag-border-line);
+}
+
+.tag-fit-high {
+  background: var(--tag-applied-bg);
+  border-color: var(--tag-applied-border);
+  color: var(--tag-applied-fg);
+  font-weight: bold;
+}
+
+.tag-fit-mid {
+  background: var(--tag-student-bg);
+  border-color: var(--tag-student-border);
+  color: var(--tag-student-fg);
+}
+
+.tag-fit-low {
+  background: var(--tag-border-bg);
+  border-color: var(--tag-border-line);
+  color: var(--tag-border-fg);
+}
+
 .tag-proactive {
   font-family: "Courier New", Courier, monospace;
   font-size: 0.6875rem;
