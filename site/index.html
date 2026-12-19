@@ -7,13 +7,13 @@
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script';">
-  <script src="./theme-init.js?v=8"></script>
+  <script src="./theme-init.js?v=9"></script>
   <title>PositionSearch</title>
-  <link rel="icon" href="./favicon.ico?v=8" sizes="32x32">
-  <link rel="icon" href="./favicon.svg?v=8" type="image/svg+xml">
+  <link rel="icon" href="./favicon.ico?v=9" sizes="32x32">
+  <link rel="icon" href="./favicon.svg?v=9" type="image/svg+xml">
   <meta name="description" content="Minimal HTML index of open jobs in New Media Art, Creative Technologies, Electronics Workshops, AI, Sensing & Tech/Design across 86 art, design, film, and media universities in Germany, Denmark, Sweden, Norway, Finland, and Canada.">
   <link rel="alternate" type="application/atom+xml" title="KunstTech Jobs Atom Feed" href="./feed.xml">
-  <link rel="stylesheet" href="./styles.css?v=8">
+  <link rel="stylesheet" href="./styles.css?v=9">
 </head>
 <body>
   <div class="page-wrap" id="top">
@@ -50,6 +50,7 @@
         | <button type="button" id="tab-btn-saved" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Saved (<span id="tab-count-saved">0</span>)</button>
         | <button type="button" id="tab-btn-applied" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Applied (<span id="tab-count-applied">0</span>)</button>
         | <button type="button" id="tab-btn-hidden" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Hidden (<span id="tab-count-hidden">0</span>)</button>
+        | <button type="button" id="tab-btn-fitmap" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Fit Map (<span id="tab-count-fitmap">0</span>)</button>
         | <button type="button" id="tab-btn-universities" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Monitored Universities &amp; Status (<span id="tab-count-universities">86</span>)</button>
         | <button type="button" id="tab-btn-agent" class="tab-btn" role="tab" aria-selected="false" tabindex="-1">Agent &amp; Audit (<span id="tab-count-agent">0</span>)</button> ]
       </div>
@@ -129,6 +130,83 @@
         <div id="empty-state" class="empty-box" hidden>
           <strong>No matching positions.</strong>
           <span id="empty-state-message">Try resetting filters or enabling broader matches.</span>
+        </div>
+      </section>
+
+      <!-- FIT MAP (2D SCATTER) VIEW -->
+      <section id="panel-fitmap" role="tabpanel" aria-labelledby="tab-btn-fitmap" hidden="until-found">
+        <search class="controls-box" aria-label="Filter fit map">
+          <div class="controls-row">
+            <label for="fitmap-search">Search:
+              <input id="fitmap-search" type="search" placeholder="workshop, robotics, Berlin, Canada..." autocomplete="off">
+            </label>
+            <label for="fitmap-role">Role:
+              <select id="fitmap-role">
+                <option value="all">All roles</option>
+                <option value="professorship">Professorship / Faculty</option>
+                <option value="academic_artistic_staff">Artistic / Academic Staff</option>
+                <option value="workshop_lab">Workshop / Lab Tech</option>
+                <option value="lecturer">Lecturer / LfbA</option>
+                <option value="student_assistant">Student / RA / SHK</option>
+                <option value="other">Other</option>
+              </select>
+            </label>
+            <label for="fitmap-source">Source:
+              <select id="fitmap-source">
+                <option value="all">All sources</option>
+                <option value="monitored">Monitored unis</option>
+                <option value="proactive_discovery">Proactive finds</option>
+              </select>
+            </label>
+            <label class="chk-label" for="fitmap-unseen"><input id="fitmap-unseen" type="checkbox"> Unseen only</label>
+            <label class="chk-label" for="fitmap-urgent"><input id="fitmap-urgent" type="checkbox"> Closing &le;14d</label>
+            <label class="chk-label" for="fitmap-borderline"><input id="fitmap-borderline" type="checkbox"> Borderline</label>
+            <label class="chk-label" for="fitmap-students"><input id="fitmap-students" type="checkbox"> Students</label>
+            <label class="chk-label" for="fitmap-hide-applied"><input id="fitmap-hide-applied" type="checkbox"> Hide applied</label>
+          </div>
+          <div id="fitmap-meta" class="count-line" aria-live="polite"></div>
+        </search>
+
+        <div id="fitmap-stage" class="fitmap-stage">
+          <svg id="fitmap-svg" class="fitmap-svg" viewBox="0 0 800 460" role="img" aria-labelledby="fitmap-svg-title fitmap-svg-desc">
+            <title id="fitmap-svg-title">2D Fit Map of Open Positions</title>
+            <desc id="fitmap-svg-desc">Scatter plot with Field Confidence on the horizontal axis and Likelihood of Acceptance on the vertical axis. Hover or focus any point for details; click to open the job posting.</desc>
+          </svg>
+          <div id="fitmap-tooltip" class="fitmap-tooltip" role="tooltip" hidden></div>
+        </div>
+
+        <div class="fitmap-legend" aria-label="Map legend">
+          <span class="legend-item"><span class="legend-swatch swatch-monitored"></span> Monitored</span>
+          <span class="legend-item"><span class="legend-swatch swatch-proactive"></span> Proactive</span>
+          <span class="legend-item"><span class="legend-swatch swatch-borderline"></span> Borderline</span>
+          <span class="legend-item"><span class="legend-swatch swatch-saved"></span> Saved</span>
+          <span class="legend-item"><span class="legend-swatch swatch-applied"></span> Applied</span>
+          <span class="legend-item"><span class="legend-swatch swatch-estimated"></span> Estimated (fallback)</span>
+        </div>
+
+        <div id="fitmap-inspector" class="fitmap-inspector" aria-live="polite">
+          Hover or focus any point to preview details; click a point to open the official posting.
+        </div>
+
+        <div class="audit-section">
+          <h2 class="audit-heading">Top Sweet-Spot Matches (<span id="fitmap-top-count">0</span>)</h2>
+          <div id="fitmap-top-empty" class="empty-box" hidden>No positions match the current filters.</div>
+          <div id="fitmap-top-wrap" class="table-scroll" tabindex="0" role="region" aria-labelledby="fitmap-top-caption">
+            <table class="classic-table">
+              <caption id="fitmap-top-caption" class="visually-hidden">Top ranked positions combining field confidence and acceptance likelihood</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Position</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col" class="num">Conf.</th>
+                  <th scope="col" class="num">Fit</th>
+                  <th scope="col">Deadline</th>
+                  <th scope="col">Requirement Note</th>
+                </tr>
+              </thead>
+              <tbody id="fitmap-top-body"></tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -305,6 +383,6 @@
     </footer>
   </div>
 
-  <script type="module" src="./app.js?v=8"></script>
+  <script type="module" src="./app.js?v=9"></script>
 </body>
 </html>

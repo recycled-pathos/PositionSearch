@@ -54,6 +54,8 @@ class ScoredJob:
     discovery_query: str | None = None
     discovery_rationale: str = ""
     verified_at: str = ""
+    fit_score: int | None = None
+    fit_note: str = ""
 
     def to_public_dict(self) -> dict[str, Any]:
         data = asdict(self)
