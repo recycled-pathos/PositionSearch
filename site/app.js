@@ -62,6 +62,10 @@ const TIER_LABELS = {
 const SUPPORTS_UNTIL_FOUND =
   typeof HTMLElement !== "undefined" && "onbeforematch" in HTMLElement.prototype;
 
+const TRIAGE_STORAGE_KEY = "kunsttech-triage-v1";
+const COMPACT_STORAGE_KEY = "kunsttech-compact";
+const INBOX_VIEWS = ["all", "unseen", "saved", "applied", "hidden"];
+
 const state = {
   jobsData: null,
   statusData: null,
@@ -70,23 +74,37 @@ const state = {
   q: "",
   category: "all",
   role: "all",
+  source: "all",
   tier: "all",
   bundesland: "all",
   sort: "relevance",
+  inbox: "all",
+  urgentOnly: false,
+  compact: false,
   showStudents: false,
   showBorderline: false,
   hideExpired: true,
   uniQuery: "",
   uniTier: "all",
+  focusedIndex: -1,
+  renderedJobs: [],
+  triage: { saved: {}, applied: {}, hidden: {}, lastSeenAt: null },
 };
 
 const els = {
   colorSchemeMeta: document.querySelector('meta[name="color-scheme"]'),
+  statBtnMatched: document.getElementById("stat-btn-matched"),
+  statBtnNew: document.getElementById("stat-btn-new"),
+  statBtnProactive: document.getElementById("stat-btn-proactive"),
+  statBtnUrgent: document.getElementById("stat-btn-urgent"),
   statMatched: document.getElementById("stat-matched"),
   statNew: document.getElementById("stat-new"),
+  statProactive: document.getElementById("stat-proactive"),
+  statUrgent: document.getElementById("stat-urgent"),
   statUnis: document.getElementById("stat-unis"),
   statUpdated: document.getElementById("stat-updated"),
   statClassifier: document.getElementById("stat-classifier"),
+  compactToggle: document.getElementById("compact-toggle"),
   themeToggle: document.getElementById("theme-toggle"),
   countryTabs: document.getElementById("country-tabs"),
   tabBtnPositions: document.getElementById("tab-btn-positions"),
@@ -97,14 +115,18 @@ const els = {
   panelUniversities: document.getElementById("panel-universities"),
   searchInput: document.getElementById("search-input"),
   resetBtn: document.getElementById("reset-filters"),
+  inboxBar: document.getElementById("inbox-bar"),
   categoryPills: document.getElementById("category-pills"),
   filterRole: document.getElementById("filter-role"),
+  filterSource: document.getElementById("filter-source"),
   filterTier: document.getElementById("filter-tier"),
   filterState: document.getElementById("filter-state"),
   sortSelect: document.getElementById("sort-select"),
+  toggleUrgent: document.getElementById("toggle-urgent"),
   toggleStudents: document.getElementById("toggle-students"),
   toggleBorderline: document.getElementById("toggle-borderline"),
   toggleHideExpired: document.getElementById("toggle-hide-expired"),
+  triageImportInput: document.getElementById("triage-import-input"),
   seedBanner: document.getElementById("seed-banner"),
   resultsMeta: document.getElementById("results-meta"),
   jobsList: document.getElementById("jobs-list"),
@@ -152,6 +174,134 @@ function isNewWithin48h(isoString) {
   const ts = Date.parse(isoString);
   if (Number.isNaN(ts)) return false;
   return Date.now() - ts <= 48 * 60 * 60 * 1000;
+}
+
+function isUnseenJob(job) {
+  const firstSeen = job && job.first_seen;
+  if (!firstSeen) return false;
+  if (state.triage && state.triage.lastSeenAt) {
+    const jobTs = Date.parse(firstSeen);
+    const seenTs = Date.parse(state.triage.lastSeenAt);
+    if (!Number.isNaN(jobTs) && !Number.isNaN(seenTs)) {
+      return jobTs > seenTs;
+    }
+  }
+  return isNewWithin48h(firstSeen);
+}
+
+function isUrgentJob(job) {
+  if (!job || !job.deadline) return false;
+  const days = daysUntilDeadline(job.deadline);
+  return days !== null && days >= 0 && days <= 14;
+}
+
+function normalizeTriagePayload(raw) {
+  const cleanMap = (obj) => {
+    const out = {};
+    if (!obj || typeof obj !== "object" || Array.isArray(obj)) return out;
+    for (const [k, v] of Object.entries(obj)) {
+      if (typeof k === "string" && k.length > 0 && k.length <= 64) {
+        out[k] = typeof v === "string" ? v.slice(0, 40) : new Date().toISOString();
+      }
+    }
+    return out;
+  };
+  const lastSeen =
+    raw && typeof raw.lastSeenAt === "string" && !Number.isNaN(Date.parse(raw.lastSeenAt))
+      ? raw.lastSeenAt
+      : null;
+  return {
+    saved: cleanMap(raw && raw.saved),
+    applied: cleanMap(raw && raw.applied),
+    hidden: cleanMap(raw && raw.hidden),
+    lastSeenAt: lastSeen,
+  };
+}
+
+function readStoredTriage() {
+  try {
+    const raw = localStorage.getItem(TRIAGE_STORAGE_KEY);
+    return raw ? normalizeTriagePayload(JSON.parse(raw)) : normalizeTriagePayload(null);
+  } catch {
+    return normalizeTriagePayload(null);
+  }
+}
+
+function writeStoredTriage() {
+  try {
+    localStorage.setItem(TRIAGE_STORAGE_KEY, JSON.stringify(state.triage));
+  } catch {
+    /* Storage blocked; triage state still works in-memory for this session. */
+  }
+}
+
+function toggleTriageFlag(bucket, jobId) {
+  if (!jobId || !state.triage[bucket]) return;
+  const nowIso = new Date().toISOString();
+  if (state.triage[bucket][jobId]) {
+    delete state.triage[bucket][jobId];
+  } else {
+    state.triage[bucket][jobId] = nowIso;
+    if (bucket === "hidden") {
+      delete state.triage.saved[jobId];
+    } else if (bucket === "saved" || bucket === "applied") {
+      delete state.triage.hidden[jobId];
+    }
+  }
+  writeStoredTriage();
+  renderHeaderStats();
+  renderPositions();
+}
+
+function markAllSeen() {
+  state.triage.lastSeenAt = new Date().toISOString();
+  writeStoredTriage();
+  renderHeaderStats();
+  renderPositions();
+}
+
+function exportTriageJson() {
+  const payload = JSON.stringify(
+    {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      ...state.triage,
+    },
+    null,
+    2
+  );
+  const blob = new Blob([payload], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `kunsttech-triage-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function readStoredCompact() {
+  try {
+    return localStorage.getItem(COMPACT_STORAGE_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
+function applyCompact(compact) {
+  state.compact = Boolean(compact);
+  els.jobsList.classList.toggle("is-compact", state.compact);
+  if (els.compactToggle) {
+    els.compactToggle.setAttribute("aria-pressed", String(state.compact));
+    els.compactToggle.textContent = state.compact ? "[Full]" : "[Compact]";
+  }
+  try {
+    if (state.compact) localStorage.setItem(COMPACT_STORAGE_KEY, "1");
+    else localStorage.removeItem(COMPACT_STORAGE_KEY);
+  } catch {
+    /* ignore */
+  }
 }
 
 function daysUntilDeadline(deadlineIso) {
@@ -260,6 +410,14 @@ function initTheme() {
     if (event.key === "kunsttech-invert" || event.key === null) {
       applyInvert(event.newValue === "1");
     }
+    if (event.key === COMPACT_STORAGE_KEY || event.key === null) {
+      applyCompact(readStoredCompact());
+    }
+    if (event.key === TRIAGE_STORAGE_KEY || event.key === null) {
+      state.triage = readStoredTriage();
+      renderHeaderStats();
+      renderPositions();
+    }
   });
 }
 
@@ -271,9 +429,18 @@ function readStateFromUrl() {
   if (params.has("q")) state.q = params.get("q") || "";
   if (params.has("cat")) state.category = params.get("cat") || "all";
   if (params.has("role")) state.role = params.get("role") || "all";
+  if (params.has("source")) {
+    const src = params.get("source") || "all";
+    if (src === "monitored" || src === "proactive_discovery") state.source = src;
+  }
   if (params.has("tier")) state.tier = params.get("tier") || "all";
   if (params.has("state")) state.bundesland = params.get("state") || "all";
   if (params.has("sort")) state.sort = params.get("sort") || "relevance";
+  if (params.has("inbox")) {
+    const inb = params.get("inbox") || "all";
+    if (INBOX_VIEWS.includes(inb)) state.inbox = inb;
+  }
+  if (params.get("urgent") === "1") state.urgentOnly = true;
   if (params.get("students") === "1") state.showStudents = true;
   if (params.get("borderline") === "1") state.showBorderline = true;
   if (params.get("expired") === "1") state.hideExpired = false;
@@ -286,9 +453,11 @@ function readStateFromUrl() {
 function syncControlsFromState() {
   els.searchInput.value = state.q;
   els.filterRole.value = state.role;
+  if (els.filterSource) els.filterSource.value = state.source;
   els.filterTier.value = state.tier;
   els.filterState.value = state.bundesland;
   els.sortSelect.value = state.sort;
+  if (els.toggleUrgent) els.toggleUrgent.checked = state.urgentOnly;
   els.toggleStudents.checked = state.showStudents;
   els.toggleBorderline.checked = state.showBorderline;
   els.toggleHideExpired.checked = state.hideExpired;
@@ -302,9 +471,12 @@ function writeStateToUrl() {
   if (state.q.trim()) params.set("q", state.q.trim());
   if (state.category !== "all") params.set("cat", state.category);
   if (state.role !== "all") params.set("role", state.role);
+  if (state.source !== "all") params.set("source", state.source);
   if (state.tier !== "all") params.set("tier", state.tier);
   if (state.bundesland !== "all") params.set("state", state.bundesland);
   if (state.sort !== "relevance") params.set("sort", state.sort);
+  if (state.inbox !== "all") params.set("inbox", state.inbox);
+  if (state.urgentOnly) params.set("urgent", "1");
   if (state.showStudents) params.set("students", "1");
   if (state.showBorderline) params.set("borderline", "1");
   if (!state.hideExpired) params.set("expired", "1");
@@ -382,7 +554,7 @@ function populateStateDropdown(universities, jobs = []) {
   }
 }
 
-function getBaseEligibleJobs(countryFilter = state.country) {
+function getBaseEligibleJobs(countryFilter = state.country, includeHidden = false) {
   const all = (state.jobsData && state.jobsData.jobs) || [];
   return all.filter((job) => {
     const bucket = countryBucket(job.country);
@@ -393,13 +565,36 @@ function getBaseEligibleJobs(countryFilter = state.country) {
       const days = daysUntilDeadline(job.deadline);
       if (days !== null && days < 0) return false;
     }
+    if (!includeHidden && state.inbox !== "hidden" && state.triage.hidden[job.job_id]) {
+      return false;
+    }
     return true;
   });
 }
 
 function getFilteredJobs() {
   const query = state.q.trim().toLowerCase();
-  const filtered = getBaseEligibleJobs().filter((job) => {
+  const base = getBaseEligibleJobs(state.country, state.inbox === "hidden" || state.inbox === "saved" || state.inbox === "applied");
+  const filtered = base.filter((job) => {
+    const jid = job.job_id;
+    if (state.inbox === "hidden") {
+      if (!state.triage.hidden[jid]) return false;
+    } else if (state.inbox === "saved") {
+      if (!state.triage.saved[jid]) return false;
+    } else if (state.inbox === "applied") {
+      if (!state.triage.applied[jid]) return false;
+    } else if (state.inbox === "unseen") {
+      if (state.triage.hidden[jid] || !isUnseenJob(job)) return false;
+    } else {
+      if (state.triage.hidden[jid]) return false;
+    }
+    if (state.source !== "all") {
+      const src = job.source === "proactive_discovery" ? "proactive_discovery" : "monitored";
+      if (src !== state.source) return false;
+    }
+    if (state.urgentOnly && !isUrgentJob(job)) {
+      return false;
+    }
     if (state.category !== "all" && !(job.categories || []).includes(state.category)) {
       return false;
     }
@@ -463,18 +658,42 @@ function renderHeaderStats() {
   const jobs = (state.jobsData && state.jobsData.jobs) || [];
   const activeMatched = jobs.filter((j) => {
     if (j.status_tier !== "matched" || j.is_student_role) return false;
+    if (state.triage.hidden[j.job_id]) return false;
     if (j.deadline) {
       const days = daysUntilDeadline(j.deadline);
       if (days !== null && days < 0) return false;
     }
     return true;
   });
-  const newCount = activeMatched.filter((j) => isNewWithin48h(j.first_seen)).length;
+  const newCount = activeMatched.filter((j) => isUnseenJob(j)).length;
+  const proactiveCount = activeMatched.filter((j) => j.source === "proactive_discovery").length;
+  const urgentCount = activeMatched.filter((j) => isUrgentJob(j)).length;
 
   const unis = (state.statusData && state.statusData.universities) || [];
   els.statMatched.textContent = String(activeMatched.length);
   els.statNew.textContent = String(newCount);
+  if (els.statProactive) els.statProactive.textContent = String(proactiveCount);
+  if (els.statUrgent) els.statUrgent.textContent = String(urgentCount);
   els.statUnis.textContent = String(unis.length || (state.jobsData && state.jobsData.institution_count) || 86);
+
+  if (els.statBtnMatched) {
+    els.statBtnMatched.setAttribute(
+      "aria-pressed",
+      String(state.tab === "positions" && state.inbox === "all" && state.source === "all" && !state.urgentOnly)
+    );
+  }
+  if (els.statBtnNew) {
+    els.statBtnNew.setAttribute("aria-pressed", String(state.tab === "positions" && state.inbox === "unseen"));
+  }
+  if (els.statBtnProactive) {
+    els.statBtnProactive.setAttribute(
+      "aria-pressed",
+      String(state.tab === "positions" && state.source === "proactive_discovery")
+    );
+  }
+  if (els.statBtnUrgent) {
+    els.statBtnUrgent.setAttribute("aria-pressed", String(state.tab === "positions" && state.urgentOnly));
+  }
   const generatedAt = state.jobsData && state.jobsData.generated_at;
   if (generatedAt) {
     els.statUpdated.dateTime = generatedAt;
@@ -592,11 +811,93 @@ function renderCategoryBar() {
   els.categoryPills.replaceChildren(...nodes);
 }
 
-function buildJobRow(job) {
-  const li = el("li", `job-row${job.status_tier === "borderline" ? " is-borderline" : ""}`);
+function renderInboxBar() {
+  if (!els.inboxBar) return;
+  const allEligible = getBaseEligibleJobs(state.country, true);
+  let visibleCount = 0;
+  let unseenCount = 0;
+  let savedCount = 0;
+  let appliedCount = 0;
+  let hiddenCount = 0;
+
+  for (const job of allEligible) {
+    const jid = job.job_id;
+    const isHid = Boolean(state.triage.hidden[jid]);
+    if (isHid) {
+      hiddenCount += 1;
+    } else {
+      visibleCount += 1;
+      if (isUnseenJob(job)) unseenCount += 1;
+    }
+    if (state.triage.saved[jid]) savedCount += 1;
+    if (state.triage.applied[jid]) appliedCount += 1;
+  }
+
+  const items = [
+    ["all", `All (${visibleCount})`],
+    ["unseen", `Unseen (${unseenCount})`],
+    ["saved", `Saved (${savedCount})`],
+    ["applied", `Applied (${appliedCount})`],
+    ["hidden", `Hidden (${hiddenCount})`],
+  ];
+
+  const nodes = [document.createTextNode("Inbox: [ ")];
+  items.forEach(([id, label], idx) => {
+    if (idx > 0) nodes.push(document.createTextNode(" | "));
+    const btn = el("button", "link-btn", label);
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", String(state.inbox === id));
+    btn.addEventListener("click", () => {
+      state.inbox = id;
+      state.focusedIndex = -1;
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+    nodes.push(btn);
+  });
+  nodes.push(document.createTextNode(" ]"));
+
+  const markBtn = el("button", "link-btn inbox-util-btn", "[Mark all seen]");
+  markBtn.type = "button";
+  markBtn.title = "Mark all currently published jobs as seen";
+  markBtn.addEventListener("click", markAllSeen);
+  nodes.push(markBtn);
+
+  const exportBtn = el("button", "link-btn inbox-util-btn", "[Export]");
+  exportBtn.type = "button";
+  exportBtn.title = "Download your saved/applied/hidden triage state as JSON";
+  exportBtn.addEventListener("click", exportTriageJson);
+  nodes.push(exportBtn);
+
+  const importBtn = el("button", "link-btn inbox-util-btn", "[Import]");
+  importBtn.type = "button";
+  importBtn.title = "Restore saved/applied/hidden triage state from a JSON backup";
+  importBtn.addEventListener("click", () => {
+    if (els.triageImportInput) els.triageImportInput.click();
+  });
+  nodes.push(importBtn);
+
+  els.inboxBar.replaceChildren(...nodes);
+}
+
+function buildJobRow(job, index) {
+  const jid = job.job_id;
+  const isSaved = Boolean(state.triage.saved[jid]);
+  const isApplied = Boolean(state.triage.applied[jid]);
+  const isHidden = Boolean(state.triage.hidden[jid]);
+
+  const classes = ["job-row"];
+  if (job.status_tier === "borderline") classes.push("is-borderline");
+  if (isSaved) classes.push("is-saved");
+  if (isApplied) classes.push("is-applied");
+  if (index === state.focusedIndex) classes.push("is-kbd-focused");
+  const li = el("li", classes.join(" "));
+  li.dataset.jobId = jid || "";
+  li.dataset.index = String(index);
 
   const head = el("div", "job-head");
-  if (isNewWithin48h(job.first_seen)) {
+  if (isUnseenJob(job) && !isHidden) {
     head.appendChild(el("span", "tag-new", "[NEW]"));
   }
   const jobCountry = job.country || "DE";
@@ -627,6 +928,12 @@ function buildJobRow(job) {
   if (job.llm_classified && job.llm_relevant) {
     const label = job.llm_confidence ? `[AI ${job.llm_confidence}%]` : "[AI]";
     head.appendChild(el("span", "tag-ai", label));
+  }
+  if (isSaved) {
+    head.appendChild(el("span", "tag-saved", "[SAVED]"));
+  }
+  if (isApplied) {
+    head.appendChild(el("span", "tag-applied", "[APPLIED]"));
   }
   if (job.is_student_role) {
     head.appendChild(el("span", "tag-student", "[SHK]"));
@@ -695,17 +1002,60 @@ function buildJobRow(job) {
     meta.appendChild(seenTime);
   }
 
+  const actions = el("span", "job-actions");
+  const saveBtn = el("button", "job-action-btn", isSaved ? "[★ Saved]" : "[☆ Save]");
+  saveBtn.type = "button";
+  saveBtn.setAttribute("aria-pressed", String(isSaved));
+  saveBtn.addEventListener("click", () => toggleTriageFlag("saved", jid));
+  actions.appendChild(saveBtn);
+
+  const appliedBtn = el("button", "job-action-btn", isApplied ? "[✓ Applied]" : "[Applied]");
+  appliedBtn.type = "button";
+  appliedBtn.setAttribute("aria-pressed", String(isApplied));
+  appliedBtn.addEventListener("click", () => toggleTriageFlag("applied", jid));
+  actions.appendChild(appliedBtn);
+
+  const hideBtn = el("button", "job-action-btn", isHidden ? "[Unhide]" : "[× Hide]");
+  hideBtn.type = "button";
+  hideBtn.setAttribute("aria-pressed", String(isHidden));
+  hideBtn.addEventListener("click", () => toggleTriageFlag("hidden", jid));
+  actions.appendChild(hideBtn);
+
+  meta.appendChild(actions);
   li.appendChild(meta);
   return li;
 }
 
+function setKeyboardFocus(nextIndex) {
+  if (!state.renderedJobs.length) {
+    state.focusedIndex = -1;
+    return;
+  }
+  const clamped = Math.max(0, Math.min(state.renderedJobs.length - 1, nextIndex));
+  state.focusedIndex = clamped;
+  const rows = els.jobsList.querySelectorAll(".job-row");
+  rows.forEach((row, idx) => {
+    const active = idx === clamped;
+    row.classList.toggle("is-kbd-focused", active);
+    if (active) {
+      row.scrollIntoView({ block: "nearest" });
+    }
+  });
+}
+
 function renderPositions() {
   renderCountryTabs();
+  renderInboxBar();
   renderCategoryBar();
   const filtered = getFilteredJobs();
+  state.renderedJobs = filtered;
+  if (state.focusedIndex >= filtered.length) {
+    state.focusedIndex = filtered.length - 1;
+  }
   els.tabCountPositions.textContent = String(filtered.length);
   const countrySuffix = state.country === "all" ? "" : ` in ${COUNTRY_LABELS[state.country]}`;
-  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${countrySuffix} (sorted by ${state.sort}):`;
+  const inboxSuffix = state.inbox === "all" ? "" : ` · ${state.inbox}`;
+  els.resultsMeta.textContent = `Showing ${filtered.length} position${filtered.length === 1 ? "" : "s"}${countrySuffix}${inboxSuffix} (sorted by ${state.sort}):`;
 
   if (filtered.length === 0) {
     els.jobsList.replaceChildren();
@@ -714,12 +1064,12 @@ function renderPositions() {
     els.emptyStateMessage.textContent =
       totalAll === 0
         ? " No postings loaded yet. Check the Monitored Universities tab for direct official links."
-        : " Try switching country tabs, clearing a filter, or enabling broader / student roles.";
+        : " Try switching inbox/country tabs, clearing a filter, or enabling broader / student roles.";
     return;
   }
 
   els.emptyState.hidden = true;
-  els.jobsList.replaceChildren(...filtered.map(buildJobRow));
+  els.jobsList.replaceChildren(...filtered.map((job, idx) => buildJobRow(job, idx)));
 }
 
 function renderStatusSpan(status) {
@@ -877,6 +1227,97 @@ function bindEvents() {
     renderPositions();
   });
 
+  if (els.compactToggle) {
+    els.compactToggle.addEventListener("click", () => applyCompact(!state.compact));
+  }
+
+  if (els.statBtnMatched) {
+    els.statBtnMatched.addEventListener("click", () => {
+      state.tab = "positions";
+      state.inbox = "all";
+      state.source = "all";
+      state.urgentOnly = false;
+      syncControlsFromState();
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.statBtnNew) {
+    els.statBtnNew.addEventListener("click", () => {
+      state.tab = "positions";
+      state.inbox = state.inbox === "unseen" ? "all" : "unseen";
+      syncControlsFromState();
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.statBtnProactive) {
+    els.statBtnProactive.addEventListener("click", () => {
+      state.tab = "positions";
+      state.source = state.source === "proactive_discovery" ? "all" : "proactive_discovery";
+      syncControlsFromState();
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.statBtnUrgent) {
+    els.statBtnUrgent.addEventListener("click", () => {
+      state.tab = "positions";
+      state.urgentOnly = !state.urgentOnly;
+      if (state.urgentOnly) state.sort = "deadline";
+      syncControlsFromState();
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.filterSource) {
+    els.filterSource.addEventListener("change", () => {
+      state.source = els.filterSource.value;
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.toggleUrgent) {
+    els.toggleUrgent.addEventListener("change", () => {
+      state.urgentOnly = els.toggleUrgent.checked;
+      if (state.urgentOnly && state.sort === "relevance") {
+        state.sort = "deadline";
+        els.sortSelect.value = "deadline";
+      }
+      writeStateToUrl();
+      renderHeaderStats();
+      renderPositions();
+    });
+  }
+
+  if (els.triageImportInput) {
+    els.triageImportInput.addEventListener("change", async () => {
+      const file = els.triageImportInput.files && els.triageImportInput.files[0];
+      els.triageImportInput.value = "";
+      if (!file) return;
+      try {
+        const text = await file.text();
+        const parsed = JSON.parse(text);
+        state.triage = normalizeTriagePayload(parsed);
+        writeStoredTriage();
+        renderHeaderStats();
+        renderPositions();
+      } catch {
+        els.resultsMeta.textContent = "Could not import triage JSON (invalid file format).";
+      }
+    });
+  }
+
   els.filterTier.addEventListener("change", () => {
     state.tier = els.filterTier.value;
     writeStateToUrl();
@@ -921,15 +1362,74 @@ function bindEvents() {
     state.q = "";
     state.category = "all";
     state.role = "all";
+    state.source = "all";
     state.tier = "all";
     state.bundesland = "all";
     state.sort = "relevance";
+    state.inbox = "all";
+    state.urgentOnly = false;
     state.showStudents = false;
     state.showBorderline = false;
     state.hideExpired = true;
+    state.focusedIndex = -1;
     syncControlsFromState();
     writeStateToUrl();
+    renderHeaderStats();
     renderPositions();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : "";
+    const inInput = tag === "input" || tag === "textarea" || tag === "select";
+
+    if (e.key === "Escape") {
+      if (inInput && e.target && typeof e.target.blur === "function") {
+        e.target.blur();
+      } else if (state.focusedIndex !== -1) {
+        state.focusedIndex = -1;
+        els.jobsList.querySelectorAll(".is-kbd-focused").forEach((n) => n.classList.remove("is-kbd-focused"));
+      }
+      return;
+    }
+
+    if (inInput) return;
+
+    if (e.key === "/") {
+      e.preventDefault();
+      if (state.tab !== "positions") switchTab("positions");
+      els.searchInput.focus();
+      els.searchInput.select();
+      return;
+    }
+
+    if (e.key === "c") {
+      applyCompact(!state.compact);
+      return;
+    }
+
+    if (state.tab !== "positions" || !state.renderedJobs.length) return;
+
+    if (e.key === "j") {
+      e.preventDefault();
+      setKeyboardFocus(state.focusedIndex < 0 ? 0 : state.focusedIndex + 1);
+    } else if (e.key === "k") {
+      e.preventDefault();
+      setKeyboardFocus(state.focusedIndex <= 0 ? 0 : state.focusedIndex - 1);
+    } else if (state.focusedIndex >= 0 && state.focusedIndex < state.renderedJobs.length) {
+      const focusedJob = state.renderedJobs[state.focusedIndex];
+      if (!focusedJob) return;
+      if (e.key === "o") {
+        const href = safeHttpsUrl(focusedJob.url);
+        if (href) window.open(href, "_blank", "noopener,noreferrer");
+      } else if (e.key === "s") {
+        toggleTriageFlag("saved", focusedJob.job_id);
+      } else if (e.key === "a") {
+        toggleTriageFlag("applied", focusedJob.job_id);
+      } else if (e.key === "x") {
+        toggleTriageFlag("hidden", focusedJob.job_id);
+      }
+    }
   });
 
   els.uniSearchInput.addEventListener("input", () => {
@@ -953,6 +1453,8 @@ function createFetchOptions() {
 
 async function init() {
   initTheme();
+  state.triage = readStoredTriage();
+  applyCompact(readStoredCompact());
   readStateFromUrl();
   bindEvents();
 

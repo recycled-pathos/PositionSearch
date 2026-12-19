@@ -25,13 +25,16 @@
       </div>
       <p class="tagline">Index of open positions in New Media Art, Creative Technologies, Electronics &amp; Tech Workshops, AI, Sensing &amp; Design across 86 art, design, film &amp; media universities in Germany, Denmark, Sweden, Norway, Finland &amp; Canada.</p>
       <div class="meta-bar">
-        MATCHED: <strong id="stat-matched">—</strong>
-        | NEW (48H): <strong id="stat-new" class="accent-num">—</strong>
+        <button type="button" id="stat-btn-matched" class="stat-link" title="Show all matched positions">MATCHED: <strong id="stat-matched">—</strong></button>
+        | <button type="button" id="stat-btn-new" class="stat-link" title="Show unseen / new positions">NEW: <strong id="stat-new" class="accent-num">—</strong></button>
+        | <button type="button" id="stat-btn-proactive" class="stat-link" title="Show proactive discoveries only">PROACTIVE: <strong id="stat-proactive">—</strong></button>
+        | <button type="button" id="stat-btn-urgent" class="stat-link" title="Show deadlines closing within 14 days">CLOSING &le;14D: <strong id="stat-urgent" class="accent-num">—</strong></button>
         | SOURCES: <strong id="stat-unis">86</strong>
         | UPDATED: <time id="stat-updated">—</time>
         | AI: <span id="stat-classifier">—</span>
         | <a href="./feed.xml">[RSS/Atom]</a>
         <a href="./data/jobs.json">[jobs.json]</a>
+        <button type="button" id="compact-toggle" class="link-btn" aria-pressed="false">[Compact]</button>
         <button type="button" id="theme-toggle" class="link-btn" aria-pressed="false">[Invert]</button>
       </div>
     </header>
@@ -64,6 +67,13 @@
                 <option value="other">Other</option>
               </select>
             </label>
+            <label for="filter-source">Source:
+              <select id="filter-source">
+                <option value="all">All sources</option>
+                <option value="monitored">Monitored unis</option>
+                <option value="proactive_discovery">Proactive finds</option>
+              </select>
+            </label>
             <label for="filter-tier">Tier:
               <select id="filter-tier">
                 <option value="all">All institutions</option>
@@ -91,13 +101,16 @@
             <button id="reset-filters" class="btn-classic" type="button">Reset</button>
           </div>
 
+          <div id="inbox-bar" class="inbox-bar" role="group" aria-label="Personal triage view"></div>
           <div id="category-pills" class="cat-bar" role="group" aria-label="Filter by topic"></div>
 
           <div class="controls-row">
+            <label class="chk-label" for="toggle-urgent"><input id="toggle-urgent" type="checkbox"> Closing soon (&le;14d)</label>
             <label class="chk-label" for="toggle-borderline"><input id="toggle-borderline" type="checkbox"> Include broader / borderline matches</label>
             <label class="chk-label" for="toggle-students"><input id="toggle-students" type="checkbox"> Show student / RA / SHK roles</label>
             <label class="chk-label" for="toggle-hide-expired"><input id="toggle-hide-expired" type="checkbox" checked> Hide expired deadlines</label>
           </div>
+          <input type="file" id="triage-import-input" accept="application/json" hidden>
         </search>
 
         <div id="seed-banner" class="notice-box" role="status" hidden></div>
@@ -153,6 +166,7 @@
     <hr>
     <footer class="site-footer">
       Monitored daily via GitHub Actions pre-fetch + 3&times;/day Antigravity Cloud Agent portal audits &amp; proactive discovery. Zero trackers, zero external fonts, strict URL &amp; CI validation.<br>
+      Keys: <code>/</code> search &middot; <code>j</code>/<code>k</code> move &middot; <code>o</code> open &middot; <code>s</code> save &middot; <code>a</code> applied &middot; <code>x</code> hide &middot; <code>c</code> compact &middot; <code>Esc</code> clear<br>
       Plain HTML/CSS/JS &mdash;
       <a href="./data/jobs.json">jobs.json</a> |
       <a href="./data/status.json">status.json</a> |
