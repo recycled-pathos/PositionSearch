@@ -265,6 +265,7 @@ universities:
     focus: "Fine Arts, Interaction/Graphic Design, Digital Workshops"
     homepage: "https://adbk-nuernberg.de/"
     jobs_url: "https://adbk-nuernberg.de/akademie/stellenanzeigen/"
+    bite_listings: ["adbk-nuernberg:main-listing"]
     allowed_domains: ["adbk-nuernberg.de", "b-ite.com"]
 
   - id: hfg-offenbach
@@ -289,6 +290,7 @@ universities:
     focus: "Creative Technologies (M.A.), Sound, Digital Production"
     homepage: "https://www.filmuniversitaet.de/"
     jobs_url: "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen"
+    bite_listings: ["filmuniversitaet-babelsberg:main-listing"]
     allowed_domains: ["filmuniversitaet.de", "b-ite.com"]
 
   - id: hbksaar
@@ -822,7 +824,8 @@ universities:
     context_required: true
     focus: "Fine Art, Design, Film, Photography, Applied IT & Interaction"
     homepage: "https://www.gu.se/en"
-    jobs_url: "https://www.gu.se/en/work-at-the-university-of-gothenburg"
+    jobs_url: "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK"
+    fallback_urls: ["https://www.gu.se/en/work-at-the-university-of-gothenburg"]
     allowed_domains: ["gu.se", "reachmee.com", "varbi.com"]
 
   - id: se-umu-uid
@@ -1049,8 +1052,8 @@ universities:
     tier: "public_art_uni"
     context_required: false
     focus: "Interaction Design, New Media & Sound Arts, 3D/Animation, Wearables & Fabrication Labs"
-    homepage: "https://www.ecuad.ca/"
-    jobs_url: "https://www.ecuad.ca/about/careers-at-ecu"
+    homepage: "https://ecuad.ca/"
+    jobs_url: "https://ecuad.ca/careers-at-ecu/"
     allowed_domains: ["ecuad.ca", "myworkdayjobs.com", "dayforcehcm.com", "ultipro.ca"]
 
   - id: ca-nscad
