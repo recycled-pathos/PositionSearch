@@ -3,9 +3,22 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-20T04:11:34Z</updated>
+  <updated>2026-12-20T11:13:05Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:df19374fb5b644e9</id>
+    <title>[AT · Mozarteum Salzburg] Senior Artist in Product/Process Documentation, New Formats &amp; Media Workshop Supervision</title>
+    <link href="https://jobs.zeit.de/jobs/senior-artist-im-bereich-produkt-und-prozessdokumentation-und-neue-formate-und-medienwerkstattbetreuung-w-m-d-universitaet-mozarteum-salzburg-1113341" rel="alternate" />
+    <updated>2026-12-20T11:13:05Z</updated>
+    <author>
+      <name>Universität Mozarteum Salzburg</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Senior Artist im Bereich Produkt- und Prozessdokumentation und neue Formate und Medienwerkstattbetreuung (w/m/d) | Location: Salzburg | Pay grade: B1 | Part-time (2-year) Senior Artist role combining BA/MA Technik und Design teaching and media workshop supervision at Mozarteum Salzburg.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:f6baefca91adc493</id>
     <title>[DE · Barkhausen Institut] Workshop and Electronics Lab Specialist (f/m/d)</title>
@@ -923,17 +936,5 @@
     <category term="creative_tech" />
     <category term="tech_and_design" />
     <summary>Original: Assistant professor in Logistics and supply chain management with a focus on digitalisation of sustainable distribution, warehousing and materials handling (PA2026/3217) | Location: Malmö / Lund | Assistant professor role focusing on the digitalisation of sustainable distribution, warehousing, and materials handling.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:f51efe9649c7b5e4</id>
-    <title>[DK · ITU Copenhagen] Postdoctoral Researcher in Explainable and Human-Centered Computer Vision</title>
-    <link href="https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&amp;ProjectId=181926&amp;DepartmentId=3439&amp;MediaId=5" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>IT University of Copenhagen (ITU)</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <summary>Original: Postdoctoral Researcher in Explainable and Human-Centered Computer Vision at IT University of Copenhagen | Location: Copenhagen | Postdoc position focusing on explainable and human-centered computer vision at the IT University of Copenhagen.</summary>
   </entry>
 </feed>

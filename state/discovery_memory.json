@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T04:11:00Z",
+  "updated_at": "2026-12-20T11:12:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-19T18:07:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -9,7 +9,11 @@
     "de-art-workshops-labs": "2026-12-20T04:11:00Z",
     "de-academics-ai-sensing": "2026-12-20T04:11:00Z",
     "no-media-art-sound-labs": "2026-12-20T04:11:00Z",
-    "us-fabrication-media-labs": "2026-12-20T04:11:00Z"
+    "us-fabrication-media-labs": "2026-12-20T04:11:00Z",
+    "de-zeit-art-media-prof": "2026-12-20T11:12:30Z",
+    "fi-media-art-ai-fabrication": "2026-12-20T11:12:30Z",
+    "ca-media-workshops-technicians": "2026-12-20T11:12:30Z",
+    "kr-english-art-tech-faculty": "2026-12-20T11:12:30Z"
   },
   "seen_external_urls": [
     "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
@@ -28,6 +32,8 @@
     "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312942",
     "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/311364",
     "https://careers.umass.edu/jobs/technical-assistant-iii-makerspace-supervisor-amherst-massachusetts-united-states-7f942bfa-db5a-4a63-beaf-b2b0c9154690",
-    "https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0"
+    "https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0",
+    "https://jobs.zeit.de/jobs/senior-artist-im-bereich-produkt-und-prozessdokumentation-und-neue-formate-und-medienwerkstattbetreuung-w-m-d-universitaet-mozarteum-salzburg-1113341",
+    "https://www.aalto.fi/en/open-positions/assistantassociate-professor-furniture-design"
   ]
 }

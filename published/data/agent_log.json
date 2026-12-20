@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T04:11:34Z",
+  "generated_at": "2026-12-20T11:13:05Z",
   "last_full_run_at": "2026-12-19T18:09:06Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-20T11:13:05Z",
+      "run_diff_id": "diff-20261219T175422Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 3,
+      "proactive_added": 2,
+      "proactive_active_total": 13,
+      "total_public_jobs": 148,
+      "web_searches_used": 13,
+      "elapsed_seconds": 100
+    },
     {
       "ts": "2026-12-20T04:11:34Z",
       "run_diff_id": "diff-20261219T175422Z",
@@ -1958,7 +1972,7 @@
   ],
   "rejections_total": 186,
   "config_suggestions": {
-    "updated_at": "2026-12-20T04:11:00Z",
+    "updated_at": "2026-12-20T11:12:30Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2015,12 +2029,33 @@
         "country": "NO",
         "issue": "Configured jobs_url https://www.aho.no/english/about/vacancies/ returns HTTP 403.",
         "suggestion": "Query Jobbnorge directly for AHO (Arkitektur- og designhøgskolen i Oslo), since jobbnorge.no is already in allowed_domains."
+      },
+      {
+        "university_id": "se-beckmans",
+        "university_short": "Beckmans",
+        "country": "SE",
+        "issue": "Configured jobs_url https://www.beckmans.se/om-beckmans/lediga-tjanster returns HTTP 429.",
+        "suggestion": "Beckmans launched a new Sanity-based website; update jobs_url to https://beckmans.se/sv/studenter-och-personal/lediga-tjanster (currently lists no open vacancies)."
+      },
+      {
+        "university_id": "staedelschule-frankfurt",
+        "university_short": "Städelschule",
+        "country": "DE",
+        "issue": "Configured jobs_url https://staedelschule.de/de/aktuelles/stellenangebote renders listings client-side via JS/ATS iframe.",
+        "suggestion": "Inspect the embedded BITE/ATS iframe URL referenced on https://staedelschule.de/en/aktuelles/stellenangebote and configure direct ATS polling."
+      },
+      {
+        "university_id": "fh-muenster-msd",
+        "university_short": "FH Münster / MSD",
+        "country": "DE",
+        "issue": "Configured jobs_url https://www.fh-muenster.de/karriere/index.php redirects and renders listings client-side via BITE JS.",
+        "suggestion": "Add karriere.fh-muenster.de (BITE portal) to allowed_domains and poll its BITE feed alongside https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen."
       }
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-20T04:11:00Z",
-    "seen_external_urls_count": 17,
+    "updated_at": "2026-12-20T11:12:30Z",
+    "seen_external_urls_count": 19,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -2051,9 +2086,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-20T11:12:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "de-zkm-fraunhofer-dfki",
@@ -2161,9 +2196,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Finnish universities and media/fabrication labs.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-20T11:12:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "eu-euraxess-art-tech",
@@ -2205,9 +2240,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-20T11:12:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "ca-hexagram-research-labs",
@@ -2271,9 +2306,9 @@
         "cooldown_days": 7,
         "english_only": true,
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-20T11:12:30Z",
+        "ready": false,
+        "days_until_ready": 7
       },
       {
         "id": "kr-english-ai-design-labs",

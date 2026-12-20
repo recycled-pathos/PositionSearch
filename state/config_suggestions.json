@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:11:00Z",
+  "updated_at": "2026-12-20T11:12:30Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -40,6 +40,21 @@
       "university_id": "no-aho",
       "issue": "Configured jobs_url https://www.aho.no/english/about/vacancies/ returns HTTP 403.",
       "suggestion": "Query Jobbnorge directly for AHO (Arkitektur- og designhøgskolen i Oslo), since jobbnorge.no is already in allowed_domains."
+    },
+    {
+      "university_id": "se-beckmans",
+      "issue": "Configured jobs_url https://www.beckmans.se/om-beckmans/lediga-tjanster returns HTTP 429.",
+      "suggestion": "Beckmans launched a new Sanity-based website; update jobs_url to https://beckmans.se/sv/studenter-och-personal/lediga-tjanster (currently lists no open vacancies)."
+    },
+    {
+      "university_id": "staedelschule-frankfurt",
+      "issue": "Configured jobs_url https://staedelschule.de/de/aktuelles/stellenangebote renders listings client-side via JS/ATS iframe.",
+      "suggestion": "Inspect the embedded BITE/ATS iframe URL referenced on https://staedelschule.de/en/aktuelles/stellenangebote and configure direct ATS polling."
+    },
+    {
+      "university_id": "fh-muenster-msd",
+      "issue": "Configured jobs_url https://www.fh-muenster.de/karriere/index.php redirects and renders listings client-side via BITE JS.",
+      "suggestion": "Add karriere.fh-muenster.de (BITE portal) to allowed_domains and poll its BITE feed alongside https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen."
     }
   ]
 }
