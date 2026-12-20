@@ -1,77 +1,708 @@
 {
   "model": "Gemini Flash (agent)",
-  "web_searches_used": 13,
-  "elapsed_seconds": 100,
-  "monitored_decisions": [],
-  "broken_portal_audits": [
+  "web_searches_used": 9,
+  "elapsed_seconds": 150,
+  "monitored_decisions": [
     {
-      "university_id": "se-beckmans",
-      "query": "site:beckmans.se OR site:varbi.com Beckmans Designhogskola lediga jobb OR tjanster 2026 OR 2027",
-      "discovered_jobs": []
+      "job_id": "4541a30de9426234",
+      "decision": "rejected",
+      "reason": "Legal counsel staff position (Justiziariat) with no art, media, design, or technology focus."
     },
     {
-      "university_id": "staedelschule-frankfurt",
-      "query": "site:staedelschule.de OR site:b-ite.com Staedelschule Stellenausschreibung OR Stellenangebote 2026 OR 2027",
-      "discovered_jobs": []
+      "job_id": "9e718a8a3c98b1c8",
+      "decision": "rejected",
+      "reason": "Pure philosophy/aesthetics academic staff role without media art, creative technology, design, or lab/workshop focus."
     },
     {
-      "university_id": "fh-muenster-msd",
-      "query": "site:fh-muenster.de OR site:b-ite.com FH Muenster MSD Design OR Medien OR Werkstatt Stellenangebot 2026 OR 2027",
-      "discovered_jobs": []
-    }
-  ],
-  "proactive_leads": [
-    {
-      "institution_name": "Universität Mozarteum Salzburg",
-      "institution_short": "Mozarteum Salzburg",
-      "country": "AT",
-      "city": "Salzburg",
-      "state": "Salzburg",
-      "tier": "public_art_uni",
-      "title": "Senior Artist im Bereich Produkt- und Prozessdokumentation und neue Formate und Medienwerkstattbetreuung (w/m/d)",
-      "title_en": "Senior Artist in Product/Process Documentation, New Formats & Media Workshop Supervision",
-      "url": "https://jobs.zeit.de/jobs/senior-artist-im-bereich-produkt-und-prozessdokumentation-und-neue-formate-und-medienwerkstattbetreuung-w-m-d-universitaet-mozarteum-salzburg-1113341",
-      "summary_en": "Part-time (2-year) Senior Artist role combining BA/MA Technik und Design teaching and media workshop supervision at Mozarteum Salzburg.",
+      "job_id": "8f0446c4b9b4de1d",
+      "decision": "borderline",
+      "confidence": 55,
+      "fit_score": 62,
+      "fit_note": "50% TV-L E13 academic staff in Foundations of Design; German working language.",
       "categories": [
-        "electronics_workshops",
-        "tech_and_design",
+        "tech_and_design"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-L E13",
+      "deadline": "2027-01-08",
+      "title_en": "Academic Staff Member for Foundations of Design (d/f/m)",
+      "summary_en": "Part-time (50%) TV-L E13 academic staff position in Foundations of Design at ABK Stuttgart.",
+      "reason": "Design foundations academic staff role at an art academy; included via recall-first under tech_and_design."
+    },
+    {
+      "job_id": "a233f779571b65a2",
+      "decision": "rejected",
+      "reason": "Building facilities HVAC technician (Haustechnik) unrelated to media, electronics labs, or creative technology."
+    },
+    {
+      "job_id": "f4cf6fd75286a7b2",
+      "decision": "rejected",
+      "reason": "Pure finance department leadership role with no art, media, or technology focus."
+    },
+    {
+      "job_id": "fc7b0ed7a18076ef",
+      "decision": "rejected",
+      "reason": "Senior university administrative leadership (Kanzler/in) role outside creative tech or research."
+    },
+    {
+      "job_id": "a4e132293db108bb",
+      "decision": "rejected",
+      "reason": "Senior cultural policy and government relations director role unrelated to creative technology or studio practice."
+    },
+    {
+      "job_id": "314b36f9d7e60fa9",
+      "decision": "rejected",
+      "reason": "Administrative student advising role in the Registrar's Office with no media, design, or lab component."
+    },
+    {
+      "job_id": "ff546575857eec69",
+      "decision": "rejected",
+      "reason": "Non-job informational page describing the film academy."
+    },
+    {
+      "job_id": "8da4bd635b47d03c",
+      "decision": "rejected",
+      "reason": "Non-job institutional facts and figures page."
+    },
+    {
+      "job_id": "05dac0ecfd7e93dc",
+      "decision": "rejected",
+      "reason": "Non-job student bulletin board (Schwarzes Brett) aggregating informal film crew classifieds."
+    },
+    {
+      "job_id": "56aef37c3d6b0849",
+      "decision": "rejected",
+      "reason": "Non-job ATS job-alert subscription page."
+    },
+    {
+      "job_id": "c0a52c1da84a3d82",
+      "decision": "rejected",
+      "reason": "Non-job HR-Manager job-agent subscription page."
+    },
+    {
+      "job_id": "a0956008c8a02957",
+      "decision": "rejected",
+      "reason": "Non-job institutional 'About the school' page."
+    },
+    {
+      "job_id": "3055b016973ee6c9",
+      "decision": "borderline",
+      "confidence": 52,
+      "fit_score": 25,
+      "fit_note": "Head teacher in cinematography; requires established cinematographer practice and Danish language.",
+      "categories": [
+        "new_media_art",
+        "tech_and_design"
+      ],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Head Teacher for the Cinematography Programme",
+      "summary_en": "Full-time head teacher leading artistic direction and teaching in the Cinematography programme at Den Danske Filmskole.",
+      "reason": "Visual/time-based media teaching role at a film and games academy; included via recall-first."
+    },
+    {
+      "job_id": "5633251cfb2d40ac",
+      "decision": "borderline",
+      "confidence": 45,
+      "fit_score": 20,
+      "fit_note": "Part-time teacher in documentary directing; requires directing track record and Danish language.",
+      "categories": [
+        "new_media_art"
+      ],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Subject Teacher for the Documentary Directing Programme",
+      "summary_en": "Part-time subject teacher co-leading curriculum and artistic practice in Documentary Directing at Den Danske Filmskole.",
+      "reason": "Film/time-based media teaching role at a film and games academy; included via recall-first."
+    },
+    {
+      "job_id": "f407619b3ab4d235",
+      "decision": "rejected",
+      "reason": "Internal ITU student orientation tutor role unrelated to research, teaching, or media/tech labs."
+    },
+    {
+      "job_id": "7f6417eb2df1eb96",
+      "decision": "rejected",
+      "reason": "Pure theoretical computer science PhD in formal compiler verification with no art, media, AI, or hardware/sensing angle."
+    },
+    {
+      "job_id": "cff9529f013c204b",
+      "decision": "rejected",
+      "reason": "Information systems and organizational management postdoc studying workplace stress, outside art/design/creative tech."
+    },
+    {
+      "job_id": "f51efe9649c7b5e4",
+      "decision": "matched",
+      "confidence": 75,
+      "fit_score": 30,
+      "fit_note": "2-year postdoc in explainable computer vision & HCI (Python/PyTorch); requires PhD, English.",
+      "categories": [
+        "ai_in_art",
         "creative_tech"
       ],
       "role_type": "academic_artistic_staff",
       "is_student_role": false,
-      "pay_grade": "B1",
+      "pay_grade": null,
       "deadline": null,
-      "confidence": 90,
-      "fit_score": 64,
-      "fit_note": "Part-time Senior Artist teaching & media workshop lead (B1); German & design portfolio.",
-      "status_tier": "matched",
-      "discovery_query": "de-zeit-art-media-prof",
-      "discovery_rationale": "Direct match combining media workshop supervision and BA/MA Technik und Design teaching at an art university."
+      "title_en": "Postdoctoral Researcher in Explainable and Human-Centered Computer Vision",
+      "summary_en": "Two-year postdoc at ITU Copenhagen combining deep learning computer vision, explainable AI, affective computing, and HCI.",
+      "reason": "Strong overlap with computer vision, human-centered AI, affective computing, and HCI."
     },
     {
-      "institution_name": "Aalto University",
-      "institution_short": "Aalto University",
-      "country": "FI",
-      "city": "Espoo",
-      "state": "Uusimaa",
-      "tier": "public_art_uni",
-      "title": "Assistant/Associate Professor Furniture Design",
-      "title_en": "Assistant/Associate Professor in Furniture Design",
-      "url": "https://www.aalto.fi/en/open-positions/assistantassociate-professor-furniture-design",
-      "summary_en": "Tenure-track Assistant/Associate Professor in Furniture Design within Aalto ARTS; English working language.",
+      "job_id": "cde4075c02455a10",
+      "decision": "rejected",
+      "reason": "Administrative pedagogical/LMS consultant role (Danish) without creative tech or research focus."
+    },
+    {
+      "job_id": "4bc10084c6932888",
+      "decision": "rejected",
+      "reason": "Software engineering PhD in program verification for dynamic language features, unrelated to creative tech or AI/sensing."
+    },
+    {
+      "job_id": "87a9d1bf9fd1cf68",
+      "decision": "rejected",
+      "reason": "Theoretical computer science faculty role (complexity, cryptography, formal methods) unrelated to creative tech or design."
+    },
+    {
+      "job_id": "82e0da5e8f5376bd",
+      "decision": "rejected",
+      "reason": "Student study and career counseling administrative staff role."
+    },
+    {
+      "job_id": "b9a9ea8a9cea182e",
+      "decision": "rejected",
+      "reason": "Enterprise IT datacenter/storage sysadmin role with no art, media, or prototyping lab focus."
+    },
+    {
+      "job_id": "29bd43a5bb5a2a21",
+      "decision": "rejected",
+      "reason": "Senior Full Professor in database systems (SIGMOD/VLDB) unrelated to media art, design, or creative tech."
+    },
+    {
+      "job_id": "f8c455d48b9e0b31",
+      "decision": "rejected",
+      "reason": "Non-job HR-Manager job-agent subscription page."
+    },
+    {
+      "job_id": "4e4a91fcfac01d89",
+      "decision": "rejected",
+      "reason": "Non-job 'About ITU' navigation page."
+    },
+    {
+      "job_id": "b5b91b5d32ed4ac7",
+      "decision": "rejected",
+      "reason": "Non-job broken/not-found navigation link."
+    },
+    {
+      "job_id": "0816c698c04faf7d",
+      "decision": "matched",
+      "confidence": 78,
+      "fit_score": 45,
+      "fit_note": "Full-time wood workshop specialist (teknologiinstruktør) alongside metal/digital fab; Danish working language.",
       "categories": [
+        "electronics_workshops",
+        "tech_and_design"
+      ],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-03",
+      "title_en": "Wood Workshop Specialist (Technology Instructor) – Holmen",
+      "summary_en": "Full-time technology instructor managing and teaching in the wood workshop alongside metal and digital fabrication at Royal Danish Academy.",
+      "reason": "Design/architecture fabrication workshop technology instructor role working alongside digital fabrication and metal labs."
+    },
+    {
+      "job_id": "fa84925d638ec180",
+      "decision": "matched",
+      "confidence": 74,
+      "fit_score": 42,
+      "fit_note": "Part-time (21h/wk) wood workshop specialist for architecture school in Kalundborg; Danish language.",
+      "categories": [
+        "electronics_workshops",
+        "tech_and_design"
+      ],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-03",
+      "title_en": "Wood Workshop Specialist (Technology Instructor) – Kalundborg",
+      "summary_en": "Part-time (21h/week) technology instructor running the architecture prototyping and wood workshop in Kalundborg.",
+      "reason": "Prototyping and workshop technology instructor role supporting experimental design and architecture education."
+    },
+    {
+      "job_id": "1e670748823ea67c",
+      "decision": "borderline",
+      "confidence": 52,
+      "fit_score": 28,
+      "fit_note": "Part-time lecturer in Spatial Ecologies; requires Cand.Arch & 5+ yrs practice, English.",
+      "categories": [
+        "tech_and_design"
+      ],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-04",
+      "title_en": "Part-time Lecturer for Spatial Ecologies – Kalundborg",
+      "summary_en": "Part-time lecturer in the Spatial Ecologies Master's programme in architecture at Royal Danish Academy in Kalundborg.",
+      "reason": "Spatial design/ecologies teaching role in English; included via recall-first under tech_and_design."
+    },
+    {
+      "job_id": "3a49b2aed960262f",
+      "decision": "matched",
+      "confidence": 78,
+      "fit_score": 36,
+      "fit_note": "4-yr part-time lecturer in digital fashion (3D simulation, digital fab, 3D scanning, AI); Danish language.",
+      "categories": [
+        "tech_and_design",
+        "ai_in_art",
+        "electronics_workshops"
+      ],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-03",
+      "title_en": "Teaching Assistant/Associate Professor in Digital Garment & Fashion Design",
+      "summary_en": "Four-year part-time teaching role in digital design methods including 3D simulation, digital fabrication, 3D scanning, and AI.",
+      "reason": "Explicit focus on digital fabrication, 3D simulation, 3D scanning, AI, and connecting workshops with design."
+    },
+    {
+      "job_id": "1b1de5c16c04d12d",
+      "decision": "rejected",
+      "reason": "External lecturer in architectural culture/history requiring Cand.Arch degree without media, tech, or workshop focus."
+    },
+    {
+      "job_id": "7a0be2d3cb8b7537",
+      "decision": "rejected",
+      "reason": "Non-job institutional Vision and Strategy page."
+    },
+    {
+      "job_id": "6280d7191ce58e25",
+      "decision": "rejected",
+      "reason": "Traditional painting lecturer requiring Finnish proficiency without media art, tech, or workshop angle."
+    },
+    {
+      "job_id": "a4f3d07290b2271d",
+      "decision": "rejected",
+      "reason": "Senior Professor of Choreography role outside media art, creative technology, or workshop/lab domains."
+    },
+    {
+      "job_id": "ce4f3e05081fedfe",
+      "decision": "rejected",
+      "reason": "Exhibition production intern requiring cultural production studies and fluent Finnish."
+    },
+    {
+      "job_id": "2f337e279555375b",
+      "decision": "rejected",
+      "reason": "Senior Professor of Opera role outside media art, creative technology, or workshop/lab domains."
+    },
+    {
+      "job_id": "f7a757a527117972",
+      "decision": "rejected",
+      "reason": "Pure HR and payroll/contracts administration role."
+    },
+    {
+      "job_id": "ae9f274fb3687cc8",
+      "decision": "rejected",
+      "reason": "Event coordination and commercial exhibitor administration for FMX conference without technical or creative production duties."
+    },
+    {
+      "job_id": "87335f8944b34d92",
+      "decision": "rejected",
+      "reason": "Standard backend PHP/Symfony web developer role without creative technology, media art, or lab/AV duties."
+    },
+    {
+      "job_id": "a2bb4f667f765513",
+      "decision": "rejected",
+      "reason": "Administrative teaching/schedule coordination for Screenwriting department."
+    },
+    {
+      "job_id": "b28bfe632e5a30a6",
+      "decision": "matched",
+      "confidence": 95,
+      "fit_score": 28,
+      "fit_note": "Permanent W2 professorship in acoustics, audio DSP (Python) & audio electronics; requires PhD & German.",
+      "categories": [
+        "creative_tech",
+        "new_media_art",
+        "electronics_workshops"
+      ],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": "W2",
+      "deadline": "2027-01-13",
+      "title_en": "W2 Professorship 'Future of Sound – Acoustics and Audio Technology'",
+      "summary_en": "Permanent W2 professorship covering acoustics, electroacoustics, audio programming (Python), DSP, audio electronics, and Spatial Audio Lab.",
+      "reason": "Direct fit across audio technology, DSP, audio electronics, Python audio programming, and Spatial Audio Lab."
+    },
+    {
+      "job_id": "9c3ae567b6073b7c",
+      "decision": "rejected",
+      "reason": "Speech and vocal coaching academic staff role in Acting (B.A. Schauspiel), unrelated to media tech or sound engineering."
+    },
+    {
+      "job_id": "cf3c77282f8ff904",
+      "decision": "matched",
+      "confidence": 92,
+      "fit_score": 40,
+      "fit_note": "Tenure-track W2 professorship in generative AI, VFX & realtime visual worlds; early-career artistic-research welcome, German.",
+      "categories": [
+        "ai_in_art",
+        "creative_tech",
+        "new_media_art"
+      ],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": "W2",
+      "deadline": "2027-01-13",
+      "title_en": "W2 Tenure-Track Professorship 'Visual Storyworlds'",
+      "summary_en": "Tenure-track W2 professorship focusing on generative AI image/video systems, VFX, virtual production, and interactive/realtime media.",
+      "reason": "Direct match for generative AI in moving image, VFX/virtual production, and interactive/realtime visual media."
+    },
+    {
+      "job_id": "1cc93b50cd2d7636",
+      "decision": "rejected",
+      "reason": "Library science / cataloging staff role (EG 9b) without creative technology or lab/workshop focus."
+    },
+    {
+      "job_id": "1013ab531586c8cb",
+      "decision": "rejected",
+      "reason": "Facilities mailroom staff position (EG 4 TV-L)."
+    },
+    {
+      "job_id": "8d38224cbf3caca7",
+      "decision": "rejected",
+      "reason": "Pure HR administration clerk role (contracts and absences)."
+    },
+    {
+      "job_id": "c426c6c07714e14a",
+      "decision": "rejected",
+      "reason": "Psychology/sports-medicine research associate in artists' health (MRT/fNIRS) outside media art, creative tech, or electronics labs."
+    },
+    {
+      "job_id": "b7435f94d106a236",
+      "decision": "rejected",
+      "reason": "Internal student-only social media/journalism assistant role (EG 3 TV-L)."
+    },
+    {
+      "job_id": "356f94031a2ba96c",
+      "decision": "rejected",
+      "reason": "Entry-level IT support apprenticeship (Ausbildung) in central IT services."
+    },
+    {
+      "job_id": "0d227e5a9122dc6f",
+      "decision": "rejected",
+      "reason": "Musical theatre vocal coaching and piano accompaniment professorship with no technology/media angle."
+    },
+    {
+      "job_id": "155e46e19da09229",
+      "decision": "rejected",
+      "reason": "Instrumental Jazz Saxophone professorship without creative technology or media art focus."
+    },
+    {
+      "job_id": "673f3d2ddee3f48f",
+      "decision": "rejected",
+      "reason": "Physical Theatre performing arts professorship unrelated to creative technology, media art, or workshops."
+    },
+    {
+      "job_id": "7957eac00c0abf88",
+      "decision": "rejected",
+      "reason": "Non-job privacy notice PDF for faculty applications."
+    },
+    {
+      "job_id": "66fa2f4f868a6076",
+      "decision": "rejected",
+      "reason": "Administrative clerk role in Student Affairs (also past 2026-12-18 deadline)."
+    },
+    {
+      "job_id": "cac02756814f57a5",
+      "decision": "rejected",
+      "reason": "Non-job login-gated student portal link."
+    },
+    {
+      "job_id": "d220ea45594b05ce",
+      "decision": "rejected",
+      "reason": "Non-job prospective student degree admissions form."
+    },
+    {
+      "job_id": "8f2f4f82ce9d192d",
+      "decision": "rejected",
+      "reason": "Fine art painting and drawing W3 professorship without media art, creative tech, or workshop focus."
+    },
+    {
+      "job_id": "4224acbcb13004cb",
+      "decision": "rejected",
+      "reason": "Central university administration Equal Opportunities Officer role."
+    },
+    {
+      "job_id": "30e410f929b05129",
+      "decision": "rejected",
+      "reason": "Administrative staff role in the Institute for Philosophy."
+    },
+    {
+      "job_id": "85dea534698c075a",
+      "decision": "rejected",
+      "reason": "Associate Professor in History unrelated to media art, creative technology, or workshops."
+    },
+    {
+      "job_id": "361bc8c1f8a9636d",
+      "decision": "rejected",
+      "reason": "Biomedical/microbiology PhD in magnetic bead diagnostics."
+    },
+    {
+      "job_id": "af9aa053e7e68a1f",
+      "decision": "rejected",
+      "reason": "Pure HR Director leadership role."
+    },
+    {
+      "job_id": "ac5686b81f3ac24a",
+      "decision": "rejected",
+      "reason": "Applied soil ecology PhD unrelated to art, design, media, or creative tech."
+    },
+    {
+      "job_id": "a808be4c7863be2e",
+      "decision": "rejected",
+      "reason": "Cleaning / janitorial staff role (Renholder)."
+    },
+    {
+      "job_id": "e6d21ca77d700cb5",
+      "decision": "rejected",
+      "reason": "Social work PhD unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "affd6f28c55ab91d",
+      "decision": "rejected",
+      "reason": "Economics PhD positions unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "122ded42a5c7a236",
+      "decision": "rejected",
+      "reason": "Social work / crime prevention PhD unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "d78012b17d2703ae",
+      "decision": "rejected",
+      "reason": "Political science PhD unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "60550621095f1ced",
+      "decision": "rejected",
+      "reason": "Economics PhD positions (Swedish) unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "0071b83cf57e63d5",
+      "decision": "rejected",
+      "reason": "Political science postdoc unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "1dfbf0e9d5a6308c",
+      "decision": "rejected",
+      "reason": "Marine biogeochemistry postdoc unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "06a3e3bbc8a9273d",
+      "decision": "rejected",
+      "reason": "Political science postdoc unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "ef12bac1ac348d81",
+      "decision": "rejected",
+      "reason": "Clinical medicine/epidemiology postdoc."
+    },
+    {
+      "job_id": "3d8082e72e82537f",
+      "decision": "rejected",
+      "reason": "Clinical psychiatric epidemiology postdoc."
+    },
+    {
+      "job_id": "753c1f63d3ded710",
+      "decision": "rejected",
+      "reason": "Clinical medicine (osteoporosis) postdoc."
+    },
+    {
+      "job_id": "9606693c2afd17d7",
+      "decision": "rejected",
+      "reason": "Clinical speech-language pathology faculty role."
+    },
+    {
+      "job_id": "8ece5dba8da9db1c",
+      "decision": "rejected",
+      "reason": "Dental/clinical medicine PhD."
+    },
+    {
+      "job_id": "b70b6df8908d7a6d",
+      "decision": "needs_detail_fetch",
+      "reason": "Title-only PhD in Language Technology; fetch full posting to check generative AI / multimodal / creative-tech overlap."
+    },
+    {
+      "job_id": "f30b6948ce6b6b0f",
+      "decision": "rejected",
+      "reason": "General statistician support role without art, design, or creative tech focus."
+    },
+    {
+      "job_id": "2fe52c6d6302eb6d",
+      "decision": "rejected",
+      "reason": "Scandinavian linguistics PhD unrelated to creative tech or media art."
+    },
+    {
+      "job_id": "9fdc3b04e538279a",
+      "decision": "rejected",
+      "reason": "Multilingualism/linguistics PhD unrelated to creative tech or media art."
+    },
+    {
+      "job_id": "8edcc22f3fe5b197",
+      "decision": "rejected",
+      "reason": "Biochemistry/molecular biology postdoc."
+    },
+    {
+      "job_id": "a6eed95617507379",
+      "decision": "rejected",
+      "reason": "History PhD unrelated to art, design, or creative technology."
+    },
+    {
+      "job_id": "be3559550b321738",
+      "decision": "rejected",
+      "reason": "Clinical/preclinical medical imaging PhD (PET/SPECT/MRI/CT)."
+    }
+  ],
+  "broken_portal_audits": [],
+  "proactive_leads": [
+    {
+      "institution_name": "University of Southern Denmark (SDU Robotics)",
+      "institution_short": "SDU Robotics",
+      "country": "DK",
+      "city": "Odense",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Research Assistant Positions within Biomedical Sensing for Medical Robots at SDU Robotics",
+      "title_en": "Research Assistant in Biomedical Sensing & Mechatronics for Medical Robots",
+      "url": "https://euraxess.ec.europa.eu/jobs/487017",
+      "summary_en": "1-year research assistant position developing analog/digital electronics, sensor prototypes, embedded systems, and Python signal processing at SDU Robotics.",
+      "categories": [
+        "electronics_workshops",
+        "ai_in_art"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-18",
+      "confidence": 82,
+      "fit_score": 76,
+      "fit_note": "1-year research assistant in sensor prototyping, analog/digital electronics & embedded Python; MSc required, English.",
+      "status_tier": "matched",
+      "discovery_query": "eu-euraxess-ai-sensing-robotics",
+      "discovery_rationale": "Strong match for analog/digital electronics, embedded systems, sensor prototyping, Python signal processing, and robotics."
+    },
+    {
+      "institution_name": "Luleå University of Technology (Robotics & AI Group)",
+      "institution_short": "LTU Robotics",
+      "country": "SE",
+      "city": "Luleå",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Postdoc position in Robotics and Artificial Intelligence",
+      "title_en": "Postdoctoral Researcher in Robotics, Sensor Systems, and AI",
+      "url": "https://euraxess.ec.europa.eu/jobs/487422",
+      "summary_en": "2-year postdoc developing cold-hardened sensor payloads (lidar, radar, thermal/event cameras) and autonomous drone perception in C++/Python/ROS.",
+      "categories": [
+        "electronics_workshops",
+        "ai_in_art"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-15",
+      "confidence": 74,
+      "fit_score": 26,
+      "fit_note": "2-year postdoc in Arctic drone sensing & autonomy (C++/Python/ROS); requires PhD, English working language.",
+      "status_tier": "matched",
+      "discovery_query": "eu-euraxess-ai-sensing-robotics",
+      "discovery_rationale": "Matches sensor integration, spatial/remote sensing, robotics, and AI perception in Sweden."
+    },
+    {
+      "institution_name": "Fraunhofer-Institut für Angewandte Festkörperphysik IAF",
+      "institution_short": "Fraunhofer IAF",
+      "country": "DE",
+      "city": "Freiburg / Heilbronn",
+      "state": "Baden-Württemberg",
+      "tier": "proactive_institute",
+      "title": "Gruppenleitung für innovativen Schaltungsentwurf mit KI",
+      "title_en": "Group Lead for Innovative AI-Assisted Circuit Design",
+      "url": "https://jobs.fraunhofer.de/job/Freiburg-Gruppenleitung-f%C3%BCr-innovativen-Schaltungsentwurf-mit-KI-79108/1449273933/",
+      "summary_en": "TVöD group lead position at Fraunhofer IAF developing AI-assisted CMOS digital circuit design flows for robotics, automotive, and space.",
+      "categories": [
+        "electronics_workshops",
+        "ai_in_art"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TVöD",
+      "deadline": null,
+      "confidence": 65,
+      "fit_score": 30,
+      "fit_note": "Group lead in AI-assisted CMOS circuit design (TVöD); Master's (PhD preferred) & leadership/acquisition, DE/EN.",
+      "status_tier": "borderline",
+      "discovery_query": "de-zkm-fraunhofer-dfki",
+      "discovery_rationale": "Electronics hardware design combined with AI at Fraunhofer IAF (borderline due to specialized CMOS IC focus)."
+    },
+    {
+      "institution_name": "Vanderbilt University – Huang College of Art, Architecture and Design",
+      "institution_short": "Vanderbilt SF",
+      "country": "US",
+      "city": "San Francisco",
+      "state": "CA",
+      "tier": "proactive_institute",
+      "title": "Multiple Faculty Positions in Art at The Jen-Hsun and Lori Huang College of Art, Architecture and Design",
+      "title_en": "Associate/Full Professor of Practice in Art (New Media & Digital Fabrication)",
+      "url": "https://apply.interfolio.com/198908",
+      "summary_en": "Three-year renewable Professor of Practice faculty roles in San Francisco covering digital fabrication, sculpture/installation, sound, and time-based/new media art.",
+      "categories": [
+        "new_media_art",
+        "electronics_workshops",
         "tech_and_design"
       ],
       "role_type": "professorship",
       "is_student_role": false,
-      "pay_grade": "EUR 5500-7100/mo",
-      "deadline": "2027-03-15",
-      "confidence": 55,
-      "fit_score": 38,
-      "fit_note": "Tenure-track Assistant/Associate Professor in Furniture Design; English; senior design record.",
-      "status_tier": "borderline",
-      "discovery_query": "fi-media-art-ai-fabrication",
-      "discovery_rationale": "Tenure-track design & fabrication faculty position at Aalto ARTS with English working language (recall-first borderline)."
+      "pay_grade": "$125,000-$200,000",
+      "deadline": "2027-01-08",
+      "confidence": 85,
+      "fit_score": 46,
+      "fit_note": "3-yr Assoc/Full Prof of Practice in studio/new media/digital fabrication; MFA/PhD & strong exhibition/teaching record.",
+      "status_tier": "matched",
+      "discovery_query": "us-sound-xr-game-art",
+      "discovery_rationale": "Explicitly includes time-based/digital/new media art, sound, sculpture/installation, and digital fabrication in San Francisco."
+    },
+    {
+      "institution_name": "Texas A&M University – College of Performance, Visualization & Fine Arts",
+      "institution_short": "Texas A&M PVFA",
+      "country": "US",
+      "city": "College Station",
+      "state": "TX",
+      "tier": "proactive_institute",
+      "title": "Tenure-Track: Assistant Professor of Art & Design in Intelligent Systems and Computational Design",
+      "title_en": "Assistant Professor of Art & Design in Intelligent Systems & Computational Design",
+      "url": "https://apply.interfolio.com/195034",
+      "summary_en": "Tenure-track Assistant Professor blending intelligent systems, AI, creative coding, computational design, and digital fabrication / hybrid physical-digital works.",
+      "categories": [
+        "ai_in_art",
+        "creative_tech",
+        "tech_and_design",
+        "new_media_art"
+      ],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "confidence": 92,
+      "fit_score": 66,
+      "fit_note": "Tenure-track Asst Prof in AI, computational design & digital fabrication; terminal degree (MFA/MDes/PhD), English.",
+      "status_tier": "matched",
+      "discovery_query": "us-sound-xr-game-art",
+      "discovery_rationale": "Core fit across AI in art, creative coding, computational design, digital fabrication, and interactive installations."
     }
   ]
 }

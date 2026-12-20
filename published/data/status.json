@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T11:13:05Z",
+  "generated_at": "2026-12-20T19:13:58Z",
   "is_seed": false,
   "institution_count": 86,
   "llm": {
     "enabled": true,
     "mode": "agentic_helium_cloud",
     "model": "Gemini Flash (agent)",
-    "calls_made": 13,
-    "cache_hits": 3,
-    "note": "Cloud agent run (diff-20261219T175422Z); 13 proactive lead(s) active."
+    "calls_made": 9,
+    "cache_hits": 10,
+    "note": "Cloud agent run (diff-20261220T151335Z); 18 proactive lead(s) active."
   },
   "summary": {
-    "ok": 10,
-    "zero_jobs": 7,
+    "ok": 27,
+    "zero_jobs": 6,
     "fallback_url_used": 0,
-    "cached_fallback": 2,
+    "cached_fallback": 0,
     "site_maintenance": 0,
-    "http_error": 5,
+    "http_error": 2,
     "js_shell": 3,
-    "pending_initial_triage": 59,
+    "pending_initial_triage": 48,
     "not_yet_scraped": 0
   },
   "universities": [
@@ -37,7 +37,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -53,9 +53,9 @@
       "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
       "status": "ok",
       "total_postings_found": 2,
-      "matched_count": 1,
+      "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -73,7 +73,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -88,10 +88,10 @@
       "jobs_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
       "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
       "status": "ok",
-      "total_postings_found": 29,
+      "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -109,7 +109,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -127,7 +127,7 @@
       "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -145,7 +145,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -163,7 +163,7 @@
       "total_postings_found": 10,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -181,7 +181,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -193,13 +193,13 @@
       "state": "British Columbia",
       "tier": "public_art_uni",
       "focus": "Interaction Design, New Media & Sound Arts, 3D/Animation, Wearables & Fabrication Labs",
-      "jobs_url": "https://www.ecuad.ca/about/careers-at-ecu",
-      "resolved_url": "https://www.ecuad.ca/about/careers-at-ecu",
+      "jobs_url": "https://ecuad.ca/careers-at-ecu/",
+      "resolved_url": "https://ecuad.ca/careers-at-ecu/",
       "status": "http_error",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "HTTP 403"
     },
     {
@@ -217,7 +217,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -231,12 +231,12 @@
       "focus": "Digital Futures, Integrated Media, Experimental Animation, Physical Computing & Labs",
       "jobs_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 10,
-      "matched_count": 2,
-      "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 1,
+      "borderline_count": 0,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dffb-berlin",
@@ -249,12 +249,12 @@
       "focus": "Film & Digital Media Production Technology",
       "jobs_url": "https://www.dffb.de/service/jobs/",
       "resolved_url": "https://www.dffb.de/service/jobs/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dk-aarch",
@@ -267,12 +267,12 @@
       "focus": "Architecture, Robotics & Digital Fabrication Labs",
       "jobs_url": "https://aarch.varbi.com/",
       "resolved_url": "https://aarch.varbi.com/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dk-designskolen-kolding",
@@ -285,12 +285,12 @@
       "focus": "Communication, Industrial & Play Design, Labs",
       "jobs_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
       "resolved_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dk-filmskolen",
@@ -303,12 +303,12 @@
       "focus": "Film, Animation, Sound, Games (DADIU) & Interactive Production",
       "jobs_url": "https://www.filmskolen.dk/ledige-stillinger",
       "resolved_url": "https://www.filmskolen.dk/ledige-stillinger",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 2,
-      "matched_count": 1,
-      "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 0,
+      "borderline_count": 2,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dk-itu",
@@ -321,12 +321,12 @@
       "focus": "Digital Design, Games, Creative AI, Interaction & Robotics",
       "jobs_url": "https://en.itu.dk/about-itu/vacancies",
       "resolved_url": "https://en.itu.dk/about-itu/vacancies",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 13,
-      "matched_count": 4,
-      "borderline_count": 3,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 1,
+      "borderline_count": 0,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "dk-kunstakademiet",
@@ -343,7 +343,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -357,12 +357,12 @@
       "focus": "Design, Architecture, Digital Fabrication, Interaction & Game Design",
       "jobs_url": "https://royaldanishacademy.com/vacancies",
       "resolved_url": "https://royaldanishacademy.com/en/vacancies",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 6,
-      "matched_count": 5,
-      "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 3,
+      "borderline_count": 1,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "fi-uniarts",
@@ -375,12 +375,12 @@
       "focus": "Fine Arts, Time & Space Arts, Sound Design, Lighting & Music Tech",
       "jobs_url": "https://www.uniarts.fi/en/mista-meilla-on-kyse/open-positions/",
       "resolved_url": "https://www.uniarts.fi/en/open-positions/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 4,
-      "matched_count": 4,
+      "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "filmakademie-bw",
@@ -393,11 +393,11 @@
       "focus": "Technical Directing, Interactive Media, XR, Real-Time & AI",
       "jobs_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
       "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
-      "status": "zero_jobs",
-      "total_postings_found": 0,
-      "matched_count": 3,
+      "status": "ok",
+      "total_postings_found": 4,
+      "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -411,12 +411,12 @@
       "focus": "Creative Technologies (M.A.), Sound, Digital Production",
       "jobs_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
       "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
       "matched_count": 2,
-      "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 0,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "folkwang-essen",
@@ -429,12 +429,12 @@
       "focus": "Industrial/Communication Design, Media, Electronic Music (ICEM)",
       "jobs_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
       "resolved_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
-      "status": "pending_initial_triage",
-      "total_postings_found": 73,
-      "matched_count": 4,
-      "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "status": "ok",
+      "total_postings_found": 9,
+      "matched_count": 0,
+      "borderline_count": 0,
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "hbk-braunschweig",
@@ -447,12 +447,12 @@
       "focus": "Fine Arts, Digital Media, Sound, Transformation Design",
       "jobs_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
       "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "hbk-essen",
@@ -465,12 +465,12 @@
       "focus": "Digital Media, Game Art, Photography, Sculpture",
       "jobs_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
       "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "hbksaar",
@@ -483,12 +483,12 @@
       "focus": "Media Art & Design, Physical Computing, Prototyping Labs",
       "jobs_url": "https://www.hbksaar.de/stellenausschreibungen",
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 1,
-      "matched_count": 1,
+      "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "hdm-stuttgart",
@@ -502,10 +502,10 @@
       "jobs_url": "https://www.hdm-stuttgart.de/karriere/stellenangebote",
       "resolved_url": "https://hdm-stuttgart.de/karriere/stellenangebote",
       "status": "pending_initial_triage",
-      "total_postings_found": 9,
+      "total_postings_found": 8,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -523,7 +523,7 @@
       "total_postings_found": 3,
       "matched_count": 3,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -541,7 +541,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -556,10 +556,10 @@
       "jobs_url": "https://www.hff-muc.de/de_DE/jobs",
       "resolved_url": "https://www.hff-muc.de/de_DE/jobs",
       "status": "pending_initial_triage",
-      "total_postings_found": 4,
+      "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -577,7 +577,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -595,7 +595,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -613,7 +613,7 @@
       "total_postings_found": 16,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -631,7 +631,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -645,12 +645,12 @@
       "focus": "Music Informatics, Electroacoustic Composition, Sound Art",
       "jobs_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
-      "status": "cached_fallback",
-      "total_postings_found": 0,
+      "status": "pending_initial_triage",
+      "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "HTTP error: timed out; retained 1 cached posting(s)."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": "Queued for next agent triage batch."
     },
     {
       "university_id": "hfmt-hamburg",
@@ -667,7 +667,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -682,10 +682,10 @@
       "jobs_url": "https://www.hgb-leipzig.de/hochschule/stellen",
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
       "status": "pending_initial_triage",
-      "total_postings_found": 4,
+      "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 2,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -703,7 +703,7 @@
       "total_postings_found": 68,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -718,10 +718,10 @@
       "jobs_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "status": "pending_initial_triage",
-      "total_postings_found": 18,
-      "matched_count": 8,
+      "total_postings_found": 15,
+      "matched_count": 7,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -739,7 +739,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -754,10 +754,10 @@
       "jobs_url": "https://www.khm.de/jobs/",
       "resolved_url": "https://www.khm.de/jobs/",
       "status": "pending_initial_triage",
-      "total_postings_found": 6,
+      "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -775,7 +775,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -793,7 +793,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -807,12 +807,12 @@
       "focus": "New Media, Crossmedia, Creative Coding & VR",
       "jobs_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
       "resolved_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
-      "status": "http_error",
+      "status": "zero_jobs",
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "HTTP error: timed out"
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "muthesius-kiel",
@@ -829,7 +829,7 @@
       "total_postings_found": 16,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -843,12 +843,12 @@
       "focus": "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs",
       "jobs_url": "https://www.aho.no/english/about/vacancies/",
       "resolved_url": "https://www.aho.no/english/about/vacancies/",
-      "status": "cached_fallback",
-      "total_postings_found": 0,
+      "status": "pending_initial_triage",
+      "total_postings_found": 4,
       "matched_count": 3,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "HTTP 403; retained 3 cached posting(s)."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": "Queued for next agent triage batch."
     },
     {
       "university_id": "no-khio",
@@ -865,7 +865,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -883,7 +883,7 @@
       "total_postings_found": 23,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -901,7 +901,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "HTTP 429"
     },
     {
@@ -915,12 +915,12 @@
       "focus": "Fine Art, Media & Sound Labs, Digital Fabrication Workshops",
       "jobs_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
-      "status": "zero_jobs",
-      "total_postings_found": 0,
+      "status": "pending_initial_triage",
+      "total_postings_found": 12,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": ""
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": "Queued for next agent triage batch."
     },
     {
       "university_id": "se-konstfack",
@@ -937,7 +937,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -955,7 +955,7 @@
       "total_postings_found": 7,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -973,7 +973,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -991,7 +991,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1009,7 +1009,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1027,7 +1027,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -1045,7 +1045,7 @@
       "total_postings_found": 27,
       "matched_count": 8,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1063,7 +1063,7 @@
       "total_postings_found": 8,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1081,7 +1081,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1099,7 +1099,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1117,7 +1117,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1135,7 +1135,7 @@
       "total_postings_found": 20,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1153,7 +1153,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -1171,7 +1171,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1189,7 +1189,7 @@
       "total_postings_found": 13,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1207,7 +1207,7 @@
       "total_postings_found": 23,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1222,10 +1222,10 @@
       "jobs_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
       "resolved_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
       "status": "pending_initial_triage",
-      "total_postings_found": 11,
-      "matched_count": 1,
+      "total_postings_found": 6,
+      "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1243,7 +1243,7 @@
       "total_postings_found": 3,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1261,7 +1261,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1276,10 +1276,10 @@
       "jobs_url": "https://h-da.de/stellen",
       "resolved_url": "https://h-da.de/stellen",
       "status": "pending_initial_triage",
-      "total_postings_found": 2,
+      "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1297,7 +1297,7 @@
       "total_postings_found": 10,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1315,7 +1315,7 @@
       "total_postings_found": 6,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1333,7 +1333,7 @@
       "total_postings_found": 9,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1351,7 +1351,7 @@
       "total_postings_found": 6,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1365,12 +1365,12 @@
       "focus": "Visual Arts, New Media, Games, Visual Communication",
       "jobs_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote",
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
-      "status": "pending_initial_triage",
-      "total_postings_found": 44,
+      "status": "ok",
+      "total_postings_found": 39,
       "matched_count": 9,
       "borderline_count": 3,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "kh-mainz",
@@ -1387,7 +1387,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1400,13 +1400,13 @@
       "tier": "film_design_uni",
       "focus": "Film, Game School (Hamar), VR/AR, Animation & Sound",
       "jobs_url": "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/",
-      "resolved_url": "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/",
-      "status": "http_error",
-      "total_postings_found": 0,
+      "resolved_url": "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/",
+      "status": "ok",
+      "total_postings_found": 7,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "HTTP 403"
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "no-ntnu",
@@ -1423,7 +1423,7 @@
       "total_postings_found": 94,
       "matched_count": 5,
       "borderline_count": 3,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1441,7 +1441,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": ""
     },
     {
@@ -1459,7 +1459,7 @@
       "total_postings_found": 6,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1471,14 +1471,14 @@
       "state": "Västra Götaland",
       "tier": "fh_design_media",
       "focus": "Fine Art, Design, Film, Photography, Applied IT & Interaction",
-      "jobs_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
-      "resolved_url": "https://www.gu.se/en/work-at-the-university-of-gothenburg",
-      "status": "http_error",
-      "total_postings_found": 0,
+      "jobs_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
+      "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
+      "status": "ok",
+      "total_postings_found": 49,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
-      "note": "HTTP 403"
+      "checked_at": "2026-12-20T19:13:58Z",
+      "note": ""
     },
     {
       "university_id": "se-lu-malmo",
@@ -1495,7 +1495,7 @@
       "total_postings_found": 109,
       "matched_count": 10,
       "borderline_count": 2,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1513,7 +1513,7 @@
       "total_postings_found": 20,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1531,7 +1531,7 @@
       "total_postings_found": 15,
       "matched_count": 8,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1546,10 +1546,10 @@
       "jobs_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
       "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
       "status": "pending_initial_triage",
-      "total_postings_found": 5,
+      "total_postings_found": 4,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1567,7 +1567,7 @@
       "total_postings_found": 10,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-20T11:13:05Z",
+      "checked_at": "2026-12-20T19:13:58Z",
       "note": "Queued for next agent triage batch."
     }
   ]
