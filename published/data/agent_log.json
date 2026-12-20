@@ -1,0 +1,2335 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-20T04:11:34Z",
+  "last_full_run_at": "2026-12-19T18:09:06Z",
+  "recent_runs": [
+    {
+      "ts": "2026-12-20T04:11:34Z",
+      "run_diff_id": "diff-20261219T175422Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 3,
+      "proactive_added": 7,
+      "proactive_active_total": 11,
+      "total_public_jobs": 146,
+      "web_searches_used": 12,
+      "elapsed_seconds": 90
+    },
+    {
+      "ts": "2026-12-19T18:09:06Z",
+      "run_diff_id": "diff-20261219T175422Z",
+      "run_mode": "full_daily",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 186,
+      "broken_portals_audited": 3,
+      "proactive_added": 4,
+      "proactive_active_total": 4,
+      "total_public_jobs": 139,
+      "web_searches_used": 13,
+      "elapsed_seconds": 175
+    }
+  ],
+  "pending_detail_fetch": [
+    {
+      "job_id": "255c357c323d08b9",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-student-_999519/",
+      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "019da5236fddb688",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-student-_995824/",
+      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "fea7339bb1903f11",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:983590/type:job/where:4/apply:1",
+      "reason": "Title mentions communication and sensing at higher frequencies; fetch full details to check for spatial/sensor systems relevance.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6bedbf4ab1887f27",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:991488/type:job/where:4/apply:1",
+      "reason": "Student assistants at Skissernas Museum (art museum); fetch full details to check for exhibition/media support vs. front-of-house.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3939f763eef625a3",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:995122/type:job/where:4/apply:1",
+      "reason": "Autonomous vehicles and pedestrian safety PhD; fetch full details to check for computer vision, AI sensing, or HMI/HCI scope.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "529d9fb096395f60",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311836/laerling",
+      "reason": "Generic 'Lærling' (Apprentice) title at NTNU without trade/department context; fetch full details to check for electronics/media/workshop role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    }
+  ],
+  "recent_rejections": [
+    {
+      "job_id": "ef91a28a1e04ff33",
+      "university_id": "tha-augsburg",
+      "university_short": "TH Augsburg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.tha.de/Referatsleitung-Campusmanagementsystem-Services-unbefriste-de-j1222.html",
+      "reason": "Campus management IT and student affairs administration lead.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ddc0bf71242ec021",
+      "university_id": "tha-augsburg",
+      "university_short": "TH Augsburg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.tha.de/Studentischer-Angestellter-wmd-in-der-Abteilung-Personal-i-de-j1247.html",
+      "reason": "Student assistant in HR department (Abteilung Personal).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c41b84ee37235b55",
+      "university_id": "tha-augsburg",
+      "university_short": "TH Augsburg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.tha.de/Referent-wmd-fuer-Hochschulprojekte-und-Netzwerke-im-Praes-de-j1237.html",
+      "reason": "Presidential office university projects and networks coordinator.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "72d92afdfb646ae1",
+      "university_id": "tha-augsburg",
+      "university_short": "TH Augsburg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.tha.de/Finanzreferent-wmd-befristet-in-Vollzeit-de-j1240.html",
+      "reason": "Finance officer administrative role (Abt. II Finanzen).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bc38365c5991a1c6",
+      "university_id": "th-nuernberg",
+      "university_short": "TH Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.th-nuernberg.de/informationen-fuer-auslaendische-beschaeftigte/",
+      "reason": "Non-job information page for international staff.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a63eecfa27e4be1f",
+      "university_id": "th-koeln-kisd",
+      "university_short": "TH Köln / KISD",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.th-koeln.de/hochschule/tipps-rund-um-ihre-bewerbung_8819.php",
+      "reason": "Non-job application FAQ page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e5683a2f9fb041d5",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://umu.varbi.com/en/what:subscribe/type:checklist/",
+      "reason": "Non-job job alert subscription page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e50331e70a97e207",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/phd-position-in-chemistry-with-a-specialization-in-biophysical-chemistry_997206/",
+      "reason": "PhD position in Biophysical Chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "9a3d5037fdb6c50c",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-fungal-pathogenicity-through-the-norpod-program_993941/",
+      "reason": "Biology postdoc in fungal pathogenicity.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8485076228e66fbb",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctoral-position-in-non-canonical-dna-structures_998725/",
+      "reason": "Molecular biology postdoc in non-canonical DNA structures.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "511b553406b77c2e",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctor-in-aging-related-inflammation-and-neutrophil-function-norpod-_993828/",
+      "reason": "Biomedical postdoc in aging-related inflammation and neutrophil function.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4f5f14f5ff206c49",
+      "university_id": "se-umu-uid",
+      "university_short": "Umeå / UID",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.umu.se/en/work-with-us/open-positions/postdoctoral-position-in-mechanism-of-fatty-acid-uptake-and-metabolism-via-direct-membrane-contact-sites_1002946/",
+      "reason": "Biochemistry postdoc in fatty acid uptake and membrane contact sites.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ff858b3d4a6ef13f",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1001726/type:job/where:4/apply:1",
+      "reason": "PhD positions in Social Work.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ff718a0a0b953e5b",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1002113/type:job/where:4/apply:1",
+      "reason": "Doctoral position in medical radiation physics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "fb66e0ad467efc29",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1003349/type:job/where:4/apply:1",
+      "reason": "Synchrotron facility machine safety engineer role (MAX IV).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "fad6eec1baafb919",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:980250/type:job/where:4/apply:1",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f09d037fe923f67a",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:991864/type:job/where:4/apply:1",
+      "reason": "Senior lecturer in commercial and tax law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e17880e14fcf7c94",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:997435/type:job/where:4/apply:1",
+      "reason": "Doctoral student in biology.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "dceb18b9b0405569",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1",
+      "reason": "Doctoral students in Economics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "dcb035aa2b074139",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994752/type:job/where:4/apply:1",
+      "reason": "Doctoral student in chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d61241e1b43180f3",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:987629/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Church History.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "cc42be8da2e9a529",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990028/type:job/where:4/apply:1",
+      "reason": "Doctoral student in pure algebra (mathematics).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bf8004bc32d2f2af",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986725/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Semitic Languages.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "be339a1757dc1ad3",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:918979/type:job/where:4/apply:1",
+      "reason": "Senior Lecturer in Epidemiology (Faculty of Medicine).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bd9f1c705b5b7468",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.lunduniversity.lu.se/about-university/work-us/working-lund-university",
+      "reason": "Non-job working at Lund University info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bcddad471a9d6749",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996121/type:job/where:4/apply:1",
+      "reason": "Doctoral position in Faculty of Medicine.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "baefd385268b67fe",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986669/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Scandinavian Languages.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "adc6ade0c004d56a",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:980150/type:job/where:4/apply:1",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a730b69b5b475956",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:992452/type:job/where:4/apply:1",
+      "reason": "Doctoral students in Mathematical Statistics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a2c31293f456e951",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994129/type:job/where:4/apply:1",
+      "reason": "Materials engineering postdoc on X-ray imaging for battery electrode manufacturing.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "99f8e2daa86048fe",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986946/type:job/where:4/apply:1",
+      "reason": "Doctoral position in Systematic Theology.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8f60d9e1e03f7281",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999230/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Food and Formulation Engineering.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "71c35f66bc4a491e",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:943433/type:job/where:4/apply:1",
+      "reason": "Senior lecturer in Occupational therapy (Faculty of Medicine).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6fe4aef30481bd98",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:978969/type:job/where:4/apply:1",
+      "reason": "Postdoc in climate modelling of aviation aerosols.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "597fc589dc9d696a",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1000344/type:job/where:4/apply:1",
+      "reason": "Medical neuroscience PhD position (Alzheimer's disease).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "51feae76c3bfca1f",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+      "reason": "PhD student in Political Science.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4a99d3ca0b74f038",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986731/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Linguistics, Phonetics, Japanese, Cognitive Semiotics or Rhetoric.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "41460d702377cd42",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://www.lunduniversity.lu.se/about-university/work-us/apply-job-lund-university",
+      "reason": "Non-job general application instructions page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "413948872ca34a61",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994294/type:job/where:4/apply:1",
+      "reason": "Doctoral student in organometallic chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3e831acb4a010abb",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990918/type:job/where:4/apply:1",
+      "reason": "PhD in Sustainability science (Social Sciences).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "264afe87c9fab201",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990917/type:job/where:4/apply:1",
+      "reason": "PhD in Sustainability science (Social Sciences).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1993ce8e6b3fc16d",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986697/type:job/where:4/apply:1",
+      "reason": "Doctoral student in English Language and Linguistics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "14080bca007be50d",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999008/type:job/where:4/apply:1",
+      "reason": "PhD student in Political Science.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "127f297e4e8ec304",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986687/type:job/where:4/apply:1",
+      "reason": "Doctoral student in French or Italian Studies / Language Didactics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1142e7ec370f44ea",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:999226/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Biotechnology.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "0c1a9d88ce93e02e",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1",
+      "reason": "Postdoc in international law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "088ec6e88561dd8e",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:978489/type:job/where:4/apply:1",
+      "reason": "PhD in Sociology of Law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "045f72c26f609fcd",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:990716/type:job/where:4/apply:1",
+      "reason": "Postdoctoral position in Mathematics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "03c46078889c1d51",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996470/type:job/where:4/apply:1",
+      "reason": "Doctoral student in Biochemistry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b5088e2f85eb121a",
+      "university_id": "no-uib-kmd",
+      "university_short": "UiB / KMD Bergen",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/how-we-process-your-application",
+      "reason": "Non-job application process overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a29dc33f9b437132",
+      "university_id": "no-uib-kmd",
+      "university_short": "UiB / KMD Bergen",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/apprentice-in-vocational-education-and-training-at-uib",
+      "reason": "Non-job informational page about vocational apprenticeships at UiB.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "9dda5218fd27711a",
+      "university_id": "no-uib-kmd",
+      "university_short": "UiB / KMD Bergen",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/technical-and-administrative-positions",
+      "reason": "Non-job technical and administrative jobs category page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "315c9b9ea95e3da5",
+      "university_id": "no-uib-kmd",
+      "university_short": "UiB / KMD Bergen",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.uib.no/en/about-uib/career-at-uib/vacancies",
+      "reason": "Non-job Jobbnorge listings redirect page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d546e0ae449a821d",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313100/raadgiver-seniorraadgiver",
+      "reason": "Security and emergency preparedness advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "cd7c3fcde1f62e5a",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312269/raadgiver-i-forsknings-og-innovasjonsseksjonen",
+      "reason": "Research and innovation administrative advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a7bda7e0d312d08d",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311731/hr-konsulent",
+      "reason": "HR consultant administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a7a98ec82862f033",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313515/seniorraadgiver-forretningsutvikler",
+      "reason": "Business developer senior advisor role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "90cc4e34e461632b",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312784/bygg-eller-byggteknisk-ingenioer",
+      "reason": "Civil and structural building engineer role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "68b1a4d16a4dd0dd",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/311327/eiendoms-campusutvikler",
+      "reason": "Campus real estate and property developer role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "413ad502d67f9c2b",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/310746/stabssjef-for-rektors-stab",
+      "reason": "Executive Rector's Chief of Staff administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1d807d6ce54eb378",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313151/seksjonssjef-ntnu-universitetsbiblioteket",
+      "reason": "University library section manager role (data/research support administration).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "0c50b79408482f37",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312425/oekonomiraadgiver-eu-og-internasjonale-prosjekter",
+      "reason": "EU grant financial advisor in Faculty of Medicine and Health Sciences.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b1ef9520a80071b4",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.uni-kassel.de/uni/forschung/nachwuchsfoerderung/graduiertenakademie/finanzierung/stipendien",
+      "reason": "Non-job scholarships overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b1ded357f6798451",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.uni-kassel.de/hochschulverwaltung/themen/arbeitsplatz-und-personal/ausbildung",
+      "reason": "Non-job apprenticeships overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4224acbcb13004cb",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://stellen.uni-kassel.de/jobposting/246d8890c4268dbad91b98720a36ca1680cbf53b0",
+      "reason": "Central university administration equal opportunity officer role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "30e410f929b05129",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://stellen.uni-kassel.de/jobposting/a8b038d041208d431ee84a3f560e6d39e1742f280",
+      "reason": "Administrative staff role in Philosophy (Cultures of Sustainability).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "14d12d06593b2938",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote/hinweise-und-faq-zur-bewerbung-auf-ein-stellenangebot.html",
+      "reason": "Non-job application FAQ page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "11f250bc0cd9c4f2",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.uni-kassel.de/intern/interne-stellenangebote/",
+      "reason": "Non-job internal job board redirect.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d8ed76bafcf55850",
+      "university_id": "htw-berlin",
+      "university_short": "HTW Berlin",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_I_-_Finanzen_und_Personal/TVoeD/202605_Entgelttabelle_ab_Mai_2026.pdf",
+      "reason": "Non-job TVöD salary table PDF.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a685e40ac9e5dc30",
+      "university_id": "htw-berlin",
+      "university_short": "HTW Berlin",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.htw-berlin.de/karriere/jobs/studentische-hilfskraefte",
+      "reason": "Non-job student assistants category page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "9808c80d83ee7865",
+      "university_id": "htw-berlin",
+      "university_short": "HTW Berlin",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.htw-berlin.de/karriere/jobs/verwaltung-technik-und-service",
+      "reason": "Non-job admin/tech/service category page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8c39ea12622c62fa",
+      "university_id": "htw-berlin",
+      "university_short": "HTW Berlin",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.htw-berlin.de/karriere/jobs/nebenberufliches-lehrpersonal",
+      "reason": "Non-job adjunct lecturers category page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "7a5d6f5c58624692",
+      "university_id": "htw-berlin",
+      "university_short": "HTW Berlin",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.htw-berlin.de/karriere/jobs/wissenschaftliches-personal",
+      "reason": "Non-job academic staff category page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f20fcc6ebfb326cb",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/news/drei-fragen-an-prof-dr-sabine-landwehr-zloch/",
+      "reason": "Non-job professor interview news post.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c511f94678d31a52",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/news/drei-fragen-an-prof-dr-jens-heidrich/",
+      "reason": "Non-job professor interview news post.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c311ec83ea37645f",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/jennifer-antomo/",
+      "reason": "Non-job equal opportunity officer directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "9e34b78c62ec554a",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/david-strecker/",
+      "reason": "Non-job appointments officer directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "851a8807532c099c",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/fileadmin/Hochschule/Karriere/Infoblatt_Teilzeit_und_Beurlaubung__Stand_2023-01-17_.pdf",
+      "reason": "Non-job HR part-time/leave info PDF.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6bbb606481e0d370",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.hs-mainz.de/personenverzeichnis/ann-kathrin-kraemer/",
+      "reason": "Non-job HR contact directory entry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d01af06f5b061a29",
+      "university_id": "hs-hannover",
+      "university_short": "HsH Hannover",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000493-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "reason": "University President executive administration role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "42b92cec60e3bb37",
+      "university_id": "hs-hannover",
+      "university_short": "HsH Hannover",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000491-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "reason": "Central equal opportunity officer administrative role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1804e18d7b26487d",
+      "university_id": "hs-hannover",
+      "university_short": "HsH Hannover",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000499-10057.html?gruppe_id=0&anstellungsart_id=-1",
+      "reason": "Building HVAC/facilities operations engineer role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3ee01a15f72f7dd1",
+      "university_id": "hs-duesseldorf-pbsa",
+      "university_short": "HSD / PBSA",
+      "country": "DE",
+      "title": "",
+      "url": "https://jobs.hs-duesseldorf.de/Hausmeisterin-wmd-Sanitaer-im-Gebaeudemanagement-de-j502.html",
+      "reason": "Building plumbing caretaker role (Hausmeister Sanitär).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "2d1ae478de069f36",
+      "university_id": "hs-duesseldorf-pbsa",
+      "university_short": "HSD / PBSA",
+      "country": "DE",
+      "title": "",
+      "url": "https://jobs.hs-duesseldorf.de/jobalert.html",
+      "reason": "Non-job Job Alert signup page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "0a61476e41dbe30d",
+      "university_id": "hs-duesseldorf-pbsa",
+      "university_short": "HSD / PBSA",
+      "country": "DE",
+      "title": "",
+      "url": "https://jobs.hs-duesseldorf.de/Initiativbewerbung-Aushilfe-Verwaltung-wmd-de-j57.html",
+      "reason": "Speculative administrative temp pool application.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "973e7b2b48504ad5",
+      "university_id": "haw-hamburg",
+      "university_short": "HAW Hamburg",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.haw-hamburg.de/fileadmin/PS/Prof-Stellenseite/Internet_Besoldungstabelle_W_g%C3%BCltig_ab_01.04.2026.pdf",
+      "reason": "Non-job W-salary table PDF.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f6c82ca8f27e4337",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/node/37376?channel=main_site",
+      "reason": "Non-job relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f6b4e26fecf824cc",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://projects.tuni.fi/hiddengems/",
+      "reason": "Non-job Hidden Gems external info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e07b842335d10943",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-university",
+      "reason": "Non-job Open University courses page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "df59ec6f2cd70fc7",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/node/66982?channel=main_site",
+      "reason": "Non-job sustainability goals page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ca83b629ac6ebd02",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/node/37421?channel=main_site",
+      "reason": "Non-job career info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c7db4393868f9637",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-uas",
+      "reason": "Non-job Open UAS courses page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ae97144dbb2c1837",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university",
+      "reason": "Non-job open positions overview link.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a389056b40d5ff77",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://sites.tuni.fi/sportuni-en/",
+      "reason": "Non-job SportUni info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6eca49c652281fde",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/node/37385?channel=main_site",
+      "reason": "Non-job relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "5092365b59fe0545",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/principles-of-recruitment",
+      "reason": "Non-job recruitment principles page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4576b3cacf80e29e",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/node/37384?channel=main_site",
+      "reason": "Non-job family relocation info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "30d0eb5906c38955",
+      "university_id": "fi-tuni",
+      "university_short": "Tampere Univ.",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.tuni.fi/en/about-us/tampere-university/strategy-and-key-information",
+      "reason": "Non-job strategy and values page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "fa40ce1537ffec15",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/sustainable-development",
+      "reason": "Non-job Sustainable development page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f273d0dec08227d6",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/node/12754",
+      "reason": "Non-job open learning info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e42f3901ff8b7a58",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/fi/metropoliasta/kestava-kehitys",
+      "reason": "Non-job sustainability info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a19b604a96dab46e",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/about-us/data-protection-and-gdpr",
+      "reason": "Non-job Privacy Policy & GDPR page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "5ec06af9deedba80",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/about-us/organisation-and-strategy/equality",
+      "reason": "Non-job Equality policy page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3f801c4be4c624c5",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/about-us/code-of-conduct",
+      "reason": "Non-job Code of Conduct page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "2c365084c283f403",
+      "university_id": "fi-metropolia",
+      "university_short": "Metropolia",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.metropolia.fi/en/about-us/value-base",
+      "reason": "Non-job Value base page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ebc211db7449f0dd",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.aalto.fi/en/open-positions/open-application-for-aalto-university",
+      "reason": "Generic open application form from 2022, not a specific role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d7741345ee84c080",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/for-international-staff",
+      "reason": "Non-job international staff info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4974f7eafb1d6fce",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.aalto.fi/en/node/581796",
+      "reason": "Non-job recruitment privacy notice.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "257a2a56a1ebed8e",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/recruiting-at-aalto",
+      "reason": "Non-job recruiting overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1e87f19d5af3e0f7",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "",
+      "url": "https://www.aalto.fi/en/careers-at-aalto/working-at-aalto",
+      "reason": "Non-job working at Aalto info page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e215416da92bea0e",
+      "university_id": "dk-aau",
+      "university_short": "AAU Aalborg",
+      "country": "DK",
+      "title": "",
+      "url": "https://www.stillinger.aau.dk/videnskabelige-stillinger",
+      "reason": "Non-job academic positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "62ab6f48f6d0743c",
+      "university_id": "dk-aau",
+      "university_short": "AAU Aalborg",
+      "country": "DK",
+      "title": "",
+      "url": "https://www.stillinger.aau.dk/teknisk-administrative-stillinger",
+      "reason": "Non-job technical-administrative positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "23e6c7749a2c5413",
+      "university_id": "dk-aau",
+      "university_short": "AAU Aalborg",
+      "country": "DK",
+      "title": "",
+      "url": "https://www.stillinger.aau.dk/phd-stillinger",
+      "reason": "Non-job PhD positions category link.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f1aaba1548b64098",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/hr/yu-hire-resources-for-external-applicants/",
+      "reason": "Non-job applicant resources page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "dd09db2d653c173b",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/hr/viewopportunities/other-job-opportunities/",
+      "reason": "Non-job careers category index page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a62f5389bfbcf472",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/vpepc/faculty-affairs/faculty-recruitment/",
+      "reason": "Non-job faculty recruitment overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "90ab38e2e931debe",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities-procedures-on/",
+      "reason": "Non-job employment accommodation procedures page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "89292ce2a6f80f96",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accessibility-for-persons-with-disabilities-statement-of-commitment/",
+      "reason": "Non-job accessibility policy page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6f5b74574c768d79",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://sfs.yorku.ca/work-study-programs",
+      "reason": "Non-job Work Study Program information page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "5849eb685ddea9dd",
+      "university_id": "ca-york",
+      "university_short": "York / AMPD",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities/",
+      "reason": "Non-job employment accommodation policy page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e6b62ca3ace135c0",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561845",
+      "reason": "Faculty position in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ce836334aebee84e",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560419",
+      "reason": "Tenure-track faculty position in Physics Pedagogy.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bcf97333d9edc4d4",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561490",
+      "reason": "Business school faculty position in Information Technology Management (TRSM).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b276f255ecae83b9",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561843",
+      "reason": "Faculty position in Law.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ab7b817be2a79631",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561846",
+      "reason": "Limited-term faculty position in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "aae4258b21147eb0",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561829",
+      "reason": "Business school faculty position in Global Management.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "94f4165f95f015a1",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562007",
+      "reason": "Faculty position in Civil Engineering.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "7cda935626f0daf4",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561830",
+      "reason": "Business school faculty position in International Business.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6fc573e36eb793bf",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561831",
+      "reason": "Business school faculty position in Quantitative Methods and Business Analytics.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "5ccdd81cbe0ccf00",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561844",
+      "reason": "Faculty positions in Nursing.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "52c99d34f4ecd6f0",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560347",
+      "reason": "Tenure-track faculty positions in Social Work.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "170dba734b120ce6",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561005",
+      "reason": "Business school faculty position in Information Technology Management (TRSM).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "14e91aff9e1985b7",
+      "university_id": "ca-tmu",
+      "university_short": "TMU Creative",
+      "country": "CA",
+      "title": "",
+      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562025",
+      "reason": "Faculty position in Inorganic Chemistry.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f4e17659147d685b",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3945",
+      "reason": "Pure HR/People & Culture academic coordinator role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f3480a681ed90236",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3927",
+      "reason": "HR and organizational development project management role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "db1ae119d3d096e3",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3868",
+      "reason": "Commercial revenue diversification and business administration leadership role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8baa49447c40db0d",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3901",
+      "reason": "Student admissions outreach and recruitment coordinator role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4339f11f9139ea35",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3926",
+      "reason": "HR and organizational transformation business analyst role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "1a678d0009f426a3",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3899",
+      "reason": "Corporate/institutional PR and marketing communications director role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "0b92f84d84332db5",
+      "university_id": "ca-ocad",
+      "university_short": "OCAD U",
+      "country": "CA",
+      "title": "",
+      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3884",
+      "reason": "Legal privacy compliance and records management specialist role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "85aac0563cbf8a05",
+      "university_id": "ca-nscad",
+      "university_short": "NSCAD",
+      "country": "CA",
+      "title": "",
+      "url": "https://nscad.ca/wp-content/uploads/2026/11/Vacancy-Notice-for-Winter-2027_-Individual-Course-Appointment_v7.pdf",
+      "reason": "Expired Winter 2027 sessional call (deadline 2026-11-18) for traditional drawing and intermediate studio photography.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ea749464a89c27ab",
+      "university_id": "ca-concordia",
+      "university_short": "Concordia",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.concordia.ca/finearts/about/curriculab.html",
+      "reason": "Non-job internal curriculum development lab information page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8e21846e1167dc77",
+      "university_id": "ca-concordia",
+      "university_short": "Concordia",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.concordia.ca/hr/jobs.html",
+      "reason": "Non-job general HR landing page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "384fd4e3c27b58fc",
+      "university_id": "ca-concordia",
+      "university_short": "Concordia",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.concordia.ca/hr/jobs/openings.html",
+      "reason": "Non-job HR job categories overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ee754310fc81a8ca",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6296",
+      "reason": "Custodial and janitorial building services role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d2608ed85e72ecc5",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6301",
+      "reason": "Custodial and janitorial building services role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "ce38114ce016be6c",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6186",
+      "reason": "Campus security patrol agent role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c6384e7f24e513d0",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6317",
+      "reason": "Kitchen dishwashing/stewarding role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c2ca3419080c1440",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6318",
+      "reason": "Hospitality and conference event management role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b2ee275a03d0bf38",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6298",
+      "reason": "Hospitality food and beverage management role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "7fc2ba55ca45431f",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6281",
+      "reason": "Kitchen culinary role (Demi Chef de Partie).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3d47cc52f4f8d04a",
+      "university_id": "ca-banff",
+      "university_short": "Banff Centre",
+      "country": "CA",
+      "title": "",
+      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6275",
+      "reason": "Outdoor groundskeeping and snow removal role.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "7aac53e0cb307569",
+      "university_id": "ca-auarts",
+      "university_short": "AUArts",
+      "country": "CA",
+      "title": "",
+      "url": "https://www.dayforcehcm.com/CandidatePortal/en-US/auarts",
+      "reason": "Non-job generic link to the external Dayforce candidate portal.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "998005c4bbb5648b",
+      "university_id": "alanus-hochschule",
+      "university_short": "Alanus",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.alanus.edu/aus-der-hochschule/stellenausschreibung-fachbereichsasassistenz-kpt/",
+      "reason": "Administrative/secretarial department assistant for BA Art-Pedagogy-Therapy with no media/tech/workshop component.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "8c21585f45aae651",
+      "university_id": "alanus-hochschule",
+      "university_short": "Alanus",
+      "country": "DE",
+      "title": "",
+      "url": "https://www.alanus.edu/hochschule/",
+      "reason": "Non-job university profile overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "fc7b0ed7a18076ef",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.adbk-nuernberg.de/jobposting/d4f50ec283ae233b1e65f39954805f0ddbfdf4170",
+      "reason": "Executive university administration / Chancellor role (Verwaltungsleitung/Kanzler).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f5ae4fbd32b9067d",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/circus/",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "f4cf6fd75286a7b2",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://karriere.adbk-nuernberg.de/jobposting/cd4ee1d85cbba68154fe5c883556f718dbc5729e0",
+      "reason": "Pure finance and budget administration leadership role (Leitung Finanzen).",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "e94e225df99a9ea0",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/still-leben/",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "da12d334582b1b7b",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/selbstverstaendnis/",
+      "reason": "Non-job academy mission statement page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "d229c1d74b74a1b9",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/stellenausschreibung-adbk-nurnberg/",
+      "reason": "Non-job news stub page listing navigation and upcoming exhibitions.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "c0bcb7a3434d9b74",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/leonhard-und-ida-wolf-gedachtnispreis-2026/",
+      "reason": "Non-job prize news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "bbf76ad4b02afb40",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/positionierung-der-akademie/",
+      "reason": "Non-job institutional press statement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "baa7a27f8cecb388",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/einblick-in-progress/",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "b786c4a792d4ef51",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/chancengleichheit-inklusion-und-diversitat/",
+      "reason": "Non-job institutional mission page on equality, inclusion, and diversity.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "aee6e68eb9bf64a0",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/lehrpersonal/",
+      "reason": "Non-job teaching and workshop staff directory page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a232fa618c48440b",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/bewerbung/bewerbung-und-aufnahmeverfahren/",
+      "reason": "Non-job student admissions and portfolio review page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "99a470822bd6d760",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/diskurs/projekte/",
+      "reason": "Non-job projects overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "94d74f4c0d243f6a",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/geschichte/",
+      "reason": "Non-job informational page on the history of AdBK Nürnberg.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "910e558d33c2004b",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/gremien/",
+      "reason": "Non-job institutional governance and committees directory page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "88269367aec6a18d",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/max-und-rita-korndl-forderpreis-2026/",
+      "reason": "Non-job prize news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "78a253163967b610",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/rainer-funk/",
+      "reason": "Non-job memorial news post.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "75f413e6e27f61f7",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/professorinnen-und-professoren/",
+      "reason": "Non-job faculty professors directory page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6c7e64e7482006f8",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/einrichtungen/",
+      "reason": "Non-job informational page listing central academy facilities.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "6c24b411b6d3dc00",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/torsion/",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "5a8c77dabcd03c9d",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/julie-batteux/",
+      "reason": "Non-job award/fellowship news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "512b85f04c485a11",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/architektur/",
+      "reason": "Non-job informational page about campus architecture history.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3e9bd0eafcbaf18e",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/diskurs/symposien/",
+      "reason": "Non-job symposia archive page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "3c245afc89eb86db",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/groundes-a-mythology-of-the-silverlake-lines-of-history/",
+      "reason": "Non-job exhibition news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "325128885ba7cdca",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/galerie/",
+      "reason": "Non-job academy gallery overview page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "311fe0d0bb801548",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/bewerbung/bewerbungstermine/",
+      "reason": "Non-job student application deadlines page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "19be1f40e28c7f6e",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/akademie/hochschulverwaltung/",
+      "reason": "Non-job administrative staff contact directory page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "157b112fc4e25adc",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/register/adresse/",
+      "reason": "Non-job campus address and contact page.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "00b776a5827ec66c",
+      "university_id": "adbk-nuernberg",
+      "university_short": "AdBK Nürnberg",
+      "country": "DE",
+      "title": "",
+      "url": "https://adbk-nuernberg.de/news/moglichmacher-2026/",
+      "reason": "Non-job award news announcement.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "a233f779571b65a2",
+      "university_id": "adbk-muenchen",
+      "university_short": "AdBK München",
+      "country": "DE",
+      "title": "",
+      "url": "https://stelle.pro/jobposting/a1883890b1c286558570a7781f26d66ba84d97930",
+      "reason": "Building facilities HVAC/heating technician role unrelated to media, electronics labs, or creative technology.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    },
+    {
+      "job_id": "4541a30de9426234",
+      "university_id": "abk-karlsruhe",
+      "university_short": "ABK Karlsruhe",
+      "country": "DE",
+      "title": "",
+      "url": "https://bewerbermanagement.net/jobposting/ff4879dee7ed1718603055ed1f2b2f276cf28ced0",
+      "reason": "Pure legal/Justiziariat and data protection administrative role with zero art/design/media/workshop scope.",
+      "decided_at": "2026-12-19T18:09:06Z"
+    }
+  ],
+  "rejections_total": 186,
+  "config_suggestions": {
+    "updated_at": "2026-12-20T04:11:00Z",
+    "items": [
+      {
+        "university_id": "ca-ecuad",
+        "university_short": "Emily Carr",
+        "country": "CA",
+        "issue": "Configured jobs_url https://www.ecuad.ca/about/careers-at-ecu returns HTTP 403.",
+        "suggestion": "Update jobs_url to https://ecuad.ca/careers-at-ecu/ (new ECU careers hub linking to Faculty+Staff ATS)."
+      },
+      {
+        "university_id": "se-gu-hdk",
+        "university_short": "GU / HDK-Valand",
+        "country": "SE",
+        "issue": "Configured jobs_url https://www.gu.se/en/work-at-the-university-of-gothenburg returns HTTP 403.",
+        "suggestion": "Use ReachMee feed directly: https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK (or filter for HDK-Valand)."
+      },
+      {
+        "university_id": "udk-berlin",
+        "university_short": "UdK Berlin",
+        "country": "DE",
+        "issue": "Configured jobs_url renders client-side via JS/Stellenticket embed.",
+        "suggestion": "Investigate Stellenticket JSON/RSS endpoint for UdK Berlin (stellenticket.de)."
+      },
+      {
+        "university_id": "adbk-nuernberg",
+        "university_short": "AdBK Nürnberg",
+        "country": "DE",
+        "issue": "HTML crawler picks up 27 non-job navigation/news/gallery links from adbk-nuernberg.de alongside BITE postings.",
+        "suggestion": "Restrict HTML link discovery or switch jobs_url to https://karriere.adbk-nuernberg.de/ (BITE portal)."
+      },
+      {
+        "university_id": "filmuniversitaet-babelsberg",
+        "university_short": "Filmuni Babelsberg",
+        "country": "DE",
+        "issue": "Portal returned anti-bot interstitial ('Bitte warten Sie, während Ihre Anfrage geprüft wird …'), causing zero_jobs despite active W2 professorships on academics.de.",
+        "suggestion": "Check if Filmuniversität uses a BITE/Softgarden ATS subdomain directly instead of the main CMS wrapper."
+      },
+      {
+        "university_id": "hfm-karlsruhe",
+        "university_short": "HfM Karlsruhe",
+        "country": "DE",
+        "issue": "Configured jobs_url https://hfm-karlsruhe.de/hochschule/stellenausschreibungen timed out during scrape.",
+        "suggestion": "Page exists (also mirrored at https://hfm-karlsruhe.de/en/university/job-openings) with direct PDF postings under /sites/default/files/field/media_file/; increase request timeout or retry count."
+      },
+      {
+        "university_id": "merz-akademie",
+        "university_short": "Merz Akademie",
+        "country": "DE",
+        "issue": "Configured jobs_url https://pinnwand.merz-akademie.de/stellenangebote/ timed out during scrape.",
+        "suggestion": "Merz Akademie reported a ransomware cyberattack on 2026-11-04 affecting IT systems; monitor recovery or check https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/ as fallback."
+      },
+      {
+        "university_id": "no-aho",
+        "university_short": "AHO Oslo",
+        "country": "NO",
+        "issue": "Configured jobs_url https://www.aho.no/english/about/vacancies/ returns HTTP 403.",
+        "suggestion": "Query Jobbnorge directly for AHO (Arkitektur- og designhøgskolen i Oslo), since jobbnorge.no is already in allowed_domains."
+      }
+    ]
+  },
+  "discovery_coverage": {
+    "updated_at": "2026-12-20T04:11:00Z",
+    "seen_external_urls_count": 17,
+    "targets": [
+      {
+        "id": "de-academics-media-art",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "German academic job board for art/media/design professorships & research staff.",
+        "last_searched": "2026-12-19T18:07:30Z",
+        "ready": false,
+        "days_until_ready": 5
+      },
+      {
+        "id": "de-academics-ai-sensing",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
+        "last_searched": "2026-12-20T04:11:00Z",
+        "ready": false,
+        "days_until_ready": 5
+      },
+      {
+        "id": "de-zeit-art-media-prof",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-zkm-fraunhofer-dfki",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Major German media-art & interdisciplinary tech research institutes.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-art-workshops-labs",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
+        "last_searched": "2026-12-20T04:11:00Z",
+        "ready": false,
+        "days_until_ready": 5
+      },
+      {
+        "id": "de-sound-stage-av-tech",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-game-xr-vfx-film",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Game art/design, XR/VR/AR, realtime graphics, and VFX roles in Germany.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-interamt-public-media-labs",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-art-science-speculative",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Art & Science, speculative design, biomedia, and artistic research positions in Germany.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "dk-media-art-design-labs",
+        "priority": "primary",
+        "country": "DK",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Danish art/design/IT universities and media labs.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "se-media-art-interaction-labs",
+        "priority": "primary",
+        "country": "SE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "no-media-art-sound-labs",
+        "priority": "primary",
+        "country": "NO",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
+        "last_searched": "2026-12-20T04:11:00Z",
+        "ready": false,
+        "days_until_ready": 5
+      },
+      {
+        "id": "fi-media-art-ai-fabrication",
+        "priority": "primary",
+        "country": "FI",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Finnish universities and media/fabrication labs.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "eu-euraxess-art-tech",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "eu-euraxess-ai-sensing-robotics",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "EURAXESS AI/sensing/robotics interdisciplinary research calls in core European countries.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "ca-art-tech-faculty",
+        "priority": "primary",
+        "country": "CA",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "ca-media-workshops-technicians",
+        "priority": "primary",
+        "country": "CA",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "ca-hexagram-research-labs",
+        "priority": "primary",
+        "country": "CA",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Canadian research-creation networks and interdisciplinary media labs.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "us-creative-tech-faculty",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 7,
+        "english_only": false,
+        "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
+        "last_searched": "2026-12-19T18:07:30Z",
+        "ready": false,
+        "days_until_ready": 7
+      },
+      {
+        "id": "us-fabrication-media-labs",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 7,
+        "english_only": false,
+        "notes": "Gradual expansion: US university fabrication, electronics, and media lab lead roles.",
+        "last_searched": "2026-12-20T04:11:00Z",
+        "ready": false,
+        "days_until_ready": 7
+      },
+      {
+        "id": "us-art-ai-hci-boards",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 7,
+        "english_only": false,
+        "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "us-sound-xr-game-art",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 7,
+        "english_only": false,
+        "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "kr-english-art-tech-faculty",
+        "priority": "secondary",
+        "country": "KR",
+        "cooldown_days": 7,
+        "english_only": true,
+        "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "kr-english-ai-design-labs",
+        "priority": "secondary",
+        "country": "KR",
+        "cooldown_days": 7,
+        "english_only": true,
+        "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "kr-english-global-boards",
+        "priority": "secondary",
+        "country": "KR",
+        "cooldown_days": 7,
+        "english_only": true,
+        "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "kr-english-sound-game-xr",
+        "priority": "secondary",
+        "country": "KR",
+        "cooldown_days": 7,
+        "english_only": true,
+        "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-zkm-ars-institutes",
+        "priority": "primary",
+        "country": "OTHER",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "",
+        "last_searched": "2026-12-19T18:07:30Z",
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "dk-se-nordic-media-art",
+        "priority": "primary",
+        "country": "OTHER",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "",
+        "last_searched": "2026-12-19T18:07:30Z",
+        "ready": true,
+        "days_until_ready": 0
+      }
+    ]
+  }
+}

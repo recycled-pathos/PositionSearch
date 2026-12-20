@@ -3,9 +3,67 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-19T18:09:06Z</updated>
+  <updated>2026-12-20T04:11:34Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:f6baefca91adc493</id>
+    <title>[DE · Barkhausen Institut] Workshop and Electronics Lab Specialist (f/m/d)</title>
+    <link href="https://tu-dresden.stellenticket.de/stellenangebote/209083" rel="alternate" />
+    <updated>2026-12-20T04:11:34Z</updated>
+    <author>
+      <name>Barkhausen Institut gGmbH</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: „Fachkraft Werkstatt und Elektronik-Labor” (m/w/d) | Location: Dresden | Pay grade: TV-L E9b | 75% specialist role managing the workshop and electronics lab (laser cutter, CNC, 3D printing, prototyping) for networked robotics and IoT demos.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:6f0e02343d43afad</id>
+    <title>[US · UMass Amherst] Technical Assistant III (Makerspace Supervisor)</title>
+    <link href="https://careers.umass.edu/jobs/technical-assistant-iii-makerspace-supervisor-amherst-massachusetts-united-states-7f942bfa-db5a-4a63-beaf-b2b0c9154690" rel="alternate" />
+    <updated>2026-12-20T04:11:34Z</updated>
+    <author>
+      <name>University of Massachusetts Amherst</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Amherst | Pay grade: USA/MTA Grade 15 | Deadline: 2027-02-13 | Part-time makerspace supervisor leading workshops, 3D printing, laser cutting, electronics, CNC/wood/metal operations, and student staff supervision.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:52146ce3bf71469d</id>
+    <title>[US · UMass Amherst] Technical Specialist I (Fabrication Technician)</title>
+    <link href="https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0" rel="alternate" />
+    <updated>2026-12-20T04:11:34Z</updated>
+    <author>
+      <name>University of Massachusetts Amherst</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Amherst | Pay grade: USA/MTA Grade 15 | Deadline: 2027-02-13 | Part-time makerspace fabrication technician training users on CNC mills, lathes, wood/metal tools, maintaining equipment, and supervising student staff.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:3dba0cb7885815b7</id>
+    <title>[NO · NTNU] PhD Candidate in Material Appearance Modelling</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312942" rel="alternate" />
+    <updated>2026-12-20T04:11:34Z</updated>
+    <author>
+      <name>Norwegian University of Science and Technology (NTNU)</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Gjøvik | Pay grade: NOK 580,000/year | Deadline: 2027-01-24 | 3-year MSCA PhD fellowship at NTNU Colourlab developing machine learning models of material appearance (colour, gloss, texture) for cultural heritage and digital media.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:b8afb9c1ac87cb6d</id>
+    <title>[DE · HSBI] Research &amp; Teaching Staff in Electronics</title>
+    <link href="https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-im-bereich-elektronik-hochschule-bielefeld-1113398" rel="alternate" />
+    <updated>2026-12-20T04:11:34Z</updated>
+    <author>
+      <name>Hochschule Bielefeld</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Wissenschaftliche:r Mitarbeiter:in im Bereich Elektronik | Location: Bielefeld | Pay grade: TV-L E13 | Deadline: 2027-01-12 | Permanent TV-L E13 academic staff position maintaining and developing the electronics lab, building demonstrators, and supporting student lab courses.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:7ee2a5742f3ef19a</id>
     <title>[US · UC Santa Cruz] Assistant Teaching Professor of Sound and Media Art</title>
@@ -877,72 +935,5 @@
     <category term="creative_tech" />
     <category term="ai_in_art" />
     <summary>Original: Postdoctoral Researcher in Explainable and Human-Centered Computer Vision at IT University of Copenhagen | Location: Copenhagen | Postdoc position focusing on explainable and human-centered computer vision at the IT University of Copenhagen.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:b28bfe632e5a30a6</id>
-    <title>[DE · Filmuni Babelsberg] W2 Professorship in Future of Sound – Acoustics and Audio Technology</title>
-    <link href="https://karriere.filmuniversitaet.de/jobposting/7381ea070804f2f1477f43a65e1d9197206f48660" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: W2 -Professur „Future of Sound – Acoustics and Audio Technology” | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Professorship focusing on acoustics, audio technology, and the future of sound within audiovisual media at Filmuniversität Babelsberg.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:9fad11e88fdca7cf</id>
-    <title>[DE · HAWK Hildesheim] Research Associate in Remote Sensing Monitoring of Urban Tree Populations</title>
-    <link href="https://bewerbung.hawk.de/jobposting/52515896acab064991ab11354710e50dca749c340" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>HAWK Hildesheim/Holzminden/Göttingen – Fakultät Gestaltung</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="tech_and_design" />
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Bereich fernerkundliches Monitoring urbaner Baumbestände | Location: Hildesheim | Deadline: 2027-01-15 | Research associate position focusing on remote sensing and computer vision for urban tree monitoring in climate resilience projects.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:19bb897c8c2f7c94</id>
-    <title>[DE · KHM Köln] Professor for Experimental Film, Moving Image</title>
-    <link href="https://jobs.khm.de/jobposting/879258177a75dcf4b899e2b6fd620e5cd53034b40" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Kunsthochschule für Medien Köln</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Professorship in experimental film and moving image, engaging with media arts and interdisciplinary practice at KHM Cologne.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:47466232a57ac8cb</id>
-    <title>[NO · NTNU Trondheim] Associate Professor/Professor in Real-Time Embedded AI Systems</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/job/311721/associate-professor-professor-in-real-time-embedded-ai-systems" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
-    <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
-    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <category term="ai_in_art" />
-    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | Professorship for exploring innovative visual storyworlds and realtime/AI-supported media at Filmuniversität Babelsberg.</summary>
   </entry>
 </feed>

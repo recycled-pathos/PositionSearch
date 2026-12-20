@@ -1,11 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T18:08:00Z",
+  "updated_at": "2026-12-20T04:11:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-19T18:07:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
-    "us-creative-tech-faculty": "2026-12-19T18:07:30Z"
+    "us-creative-tech-faculty": "2026-12-19T18:07:30Z",
+    "de-art-workshops-labs": "2026-12-20T04:11:00Z",
+    "de-academics-ai-sensing": "2026-12-20T04:11:00Z",
+    "no-media-art-sound-labs": "2026-12-20T04:11:00Z",
+    "us-fabrication-media-labs": "2026-12-20T04:11:00Z"
   },
   "seen_external_urls": [
     "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
@@ -17,6 +21,13 @@
     "https://nordmedianetwork.org/latest/vacant-positions/doctoral-student-in-media-and-communication-studies-the-future-of-work-with-ai-infused-platforms-in-digital-and-creative-industries/",
     "https://nordmedianetwork.org/latest/vacant-positions/phd-fellowship-in-applied-information-technology-emerging-ai-xr-technologies-as-mediators-and-co-creators-of-human-experiences/",
     "https://nordmedianetwork.org/latest/vacant-positions/phd-fellow-in-spatial-computing-and-virtual-productions/",
-    "https://nordmedianetwork.org/latest/vacant-positions/phd-fellowship-in-applied-information-technology-ai-creative-solutions-in-health/"
+    "https://nordmedianetwork.org/latest/vacant-positions/phd-fellowship-in-applied-information-technology-ai-creative-solutions-in-health/",
+    "https://tu-dresden.stellenticket.de/stellenangebote/209083",
+    "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-im-bereich-elektronik-hochschule-bielefeld-1113398",
+    "https://www.academics.de/jobs/professur-wirtschaftsinformatik-und-datenbanken-mit-dem-schwerpunkt-it-venture-design-digital-enterprise-und-innovativer-lehre-in-makerspace-settings-w2-hochschule-duesseldorf-duesseldorf-1112280",
+    "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312942",
+    "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/311364",
+    "https://careers.umass.edu/jobs/technical-assistant-iii-makerspace-supervisor-amherst-massachusetts-united-states-7f942bfa-db5a-4a63-beaf-b2b0c9154690",
+    "https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0"
   ]
 }

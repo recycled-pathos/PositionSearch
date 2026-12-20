@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:08:00Z",
+  "updated_at": "2026-12-20T04:11:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -25,6 +25,21 @@
       "university_id": "filmuniversitaet-babelsberg",
       "issue": "Portal returned anti-bot interstitial ('Bitte warten Sie, während Ihre Anfrage geprüft wird …'), causing zero_jobs despite active W2 professorships on academics.de.",
       "suggestion": "Check if Filmuniversität uses a BITE/Softgarden ATS subdomain directly instead of the main CMS wrapper."
+    },
+    {
+      "university_id": "hfm-karlsruhe",
+      "issue": "Configured jobs_url https://hfm-karlsruhe.de/hochschule/stellenausschreibungen timed out during scrape.",
+      "suggestion": "Page exists (also mirrored at https://hfm-karlsruhe.de/en/university/job-openings) with direct PDF postings under /sites/default/files/field/media_file/; increase request timeout or retry count."
+    },
+    {
+      "university_id": "merz-akademie",
+      "issue": "Configured jobs_url https://pinnwand.merz-akademie.de/stellenangebote/ timed out during scrape.",
+      "suggestion": "Merz Akademie reported a ransomware cyberattack on 2026-11-04 affecting IT systems; monitor recovery or check https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/ as fallback."
+    },
+    {
+      "university_id": "no-aho",
+      "issue": "Configured jobs_url https://www.aho.no/english/about/vacancies/ returns HTTP 403.",
+      "suggestion": "Query Jobbnorge directly for AHO (Arkitektur- og designhøgskolen i Oslo), since jobbnorge.no is already in allowed_domains."
     }
   ]
 }

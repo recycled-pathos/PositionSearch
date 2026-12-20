@@ -1,1161 +1,205 @@
 {
   "model": "Gemini Flash (agent)",
-  "web_searches_used": 13,
-  "elapsed_seconds": 175,
-  "monitored_decisions": [
-    {
-      "job_id": "4541a30de9426234",
-      "decision": "rejected",
-      "reason": "Pure legal/Justiziariat and data protection administrative role with zero art/design/media/workshop scope."
-    },
-    {
-      "job_id": "9e718a8a3c98b1c8",
-      "decision": "borderline",
-      "confidence": 42,
-      "categories": ["tech_and_design"],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "TV-L E13",
-      "deadline": "2027-01-07",
-      "title_en": "Academic Staff Member in Philosophical Aesthetics",
-      "summary_en": "Part-time (50%) academic staff position in philosophical aesthetics and artistic action theory at ABK Stuttgart.",
-      "reason": "Borderline art-academy academic staff role in aesthetics and artistic research without explicit tech/media focus."
-    },
-    {
-      "job_id": "8f0446c4b9b4de1d",
-      "decision": "matched",
-      "confidence": 68,
-      "categories": ["tech_and_design"],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "TV-L E13",
-      "deadline": "2027-01-08",
-      "title_en": "Academic Staff Member in Foundations of Design",
-      "summary_en": "Part-time (50%) artistic-academic role teaching design foundations, material workshops, and interdisciplinary art/design at ABK Stuttgart.",
-      "reason": "Involves foundational design teaching, hands-on workshop mentoring, and interdisciplinary architecture/industrial design."
-    },
-    {
-      "job_id": "a233f779571b65a2",
-      "decision": "rejected",
-      "reason": "Building facilities HVAC/heating technician role unrelated to media, electronics labs, or creative technology."
-    },
-    {
-      "job_id": "f4cf6fd75286a7b2",
-      "decision": "rejected",
-      "reason": "Pure finance and budget administration leadership role (Leitung Finanzen)."
-    },
-    {
-      "job_id": "fc7b0ed7a18076ef",
-      "decision": "rejected",
-      "reason": "Executive university administration / Chancellor role (Verwaltungsleitung/Kanzler)."
-    },
-    {
-      "job_id": "d229c1d74b74a1b9",
-      "decision": "rejected",
-      "reason": "Non-job news stub page listing navigation and upcoming exhibitions."
-    },
-    {
-      "job_id": "512b85f04c485a11",
-      "decision": "rejected",
-      "reason": "Non-job informational page about campus architecture history."
-    },
-    {
-      "job_id": "b786c4a792d4ef51",
-      "decision": "rejected",
-      "reason": "Non-job institutional mission page on equality, inclusion, and diversity."
-    },
-    {
-      "job_id": "6c7e64e7482006f8",
-      "decision": "rejected",
-      "reason": "Non-job informational page listing central academy facilities."
-    },
-    {
-      "job_id": "94d74f4c0d243f6a",
-      "decision": "rejected",
-      "reason": "Non-job informational page on the history of AdBK Nürnberg."
-    },
-    {
-      "job_id": "910e558d33c2004b",
-      "decision": "rejected",
-      "reason": "Non-job institutional governance and committees directory page."
-    },
-    {
-      "job_id": "19be1f40e28c7f6e",
-      "decision": "rejected",
-      "reason": "Non-job administrative staff contact directory page."
-    },
-    {
-      "job_id": "aee6e68eb9bf64a0",
-      "decision": "rejected",
-      "reason": "Non-job teaching and workshop staff directory page."
-    },
-    {
-      "job_id": "75f413e6e27f61f7",
-      "decision": "rejected",
-      "reason": "Non-job faculty professors directory page."
-    },
-    {
-      "job_id": "da12d334582b1b7b",
-      "decision": "rejected",
-      "reason": "Non-job academy mission statement page."
-    },
-    {
-      "job_id": "a232fa618c48440b",
-      "decision": "rejected",
-      "reason": "Non-job student admissions and portfolio review page."
-    },
-    {
-      "job_id": "311fe0d0bb801548",
-      "decision": "rejected",
-      "reason": "Non-job student application deadlines page."
-    },
-    {
-      "job_id": "99a470822bd6d760",
-      "decision": "rejected",
-      "reason": "Non-job projects overview page."
-    },
-    {
-      "job_id": "3e9bd0eafcbaf18e",
-      "decision": "rejected",
-      "reason": "Non-job symposia archive page."
-    },
-    {
-      "job_id": "325128885ba7cdca",
-      "decision": "rejected",
-      "reason": "Non-job academy gallery overview page."
-    },
-    {
-      "job_id": "f5ae4fbd32b9067d",
-      "decision": "rejected",
-      "reason": "Non-job exhibition news announcement."
-    },
-    {
-      "job_id": "baa7a27f8cecb388",
-      "decision": "rejected",
-      "reason": "Non-job exhibition news announcement."
-    },
-    {
-      "job_id": "3c245afc89eb86db",
-      "decision": "rejected",
-      "reason": "Non-job exhibition news announcement."
-    },
-    {
-      "job_id": "5a8c77dabcd03c9d",
-      "decision": "rejected",
-      "reason": "Non-job award/fellowship news announcement."
-    },
-    {
-      "job_id": "c0bcb7a3434d9b74",
-      "decision": "rejected",
-      "reason": "Non-job prize news announcement."
-    },
-    {
-      "job_id": "88269367aec6a18d",
-      "decision": "rejected",
-      "reason": "Non-job prize news announcement."
-    },
-    {
-      "job_id": "00b776a5827ec66c",
-      "decision": "rejected",
-      "reason": "Non-job award news announcement."
-    },
-    {
-      "job_id": "bbf76ad4b02afb40",
-      "decision": "rejected",
-      "reason": "Non-job institutional press statement."
-    },
-    {
-      "job_id": "78a253163967b610",
-      "decision": "rejected",
-      "reason": "Non-job memorial news post."
-    },
-    {
-      "job_id": "e94e225df99a9ea0",
-      "decision": "rejected",
-      "reason": "Non-job exhibition news announcement."
-    },
-    {
-      "job_id": "6c24b411b6d3dc00",
-      "decision": "rejected",
-      "reason": "Non-job exhibition news announcement."
-    },
-    {
-      "job_id": "157b112fc4e25adc",
-      "decision": "rejected",
-      "reason": "Non-job campus address and contact page."
-    },
-    {
-      "job_id": "998005c4bbb5648b",
-      "decision": "rejected",
-      "reason": "Administrative/secretarial department assistant for BA Art-Pedagogy-Therapy with no media/tech/workshop component."
-    },
-    {
-      "job_id": "8c21585f45aae651",
-      "decision": "rejected",
-      "reason": "Non-job university profile overview page."
-    },
-    {
-      "job_id": "3285f7c5cacb3e6a",
-      "decision": "matched",
-      "confidence": 60,
-      "categories": ["tech_and_design"],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": null,
-      "deadline": "2027-01-03",
-      "title_en": "Artistic Staff Member in Design Foundations / 3D Design",
-      "summary_en": "Part-time (50%, 1-year) artistic staff position teaching 3D design and foundations of form at Burg Halle Faculty of Design.",
-      "reason": "Artistic/design teaching staff role in 3D spatial design at Burg Halle Design Faculty."
-    },
-    {
-      "job_id": "ae8c45016fdab100",
-      "decision": "matched",
-      "confidence": 64,
-      "categories": ["tech_and_design"],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": null,
-      "deadline": "2027-01-17",
-      "title_en": "Artistic Staff Member in Communication Design / Information Design",
-      "summary_en": "Part-time (50%, 3-year) artistic staff role in Communication Design and Information Design (BA/MA) at Burg Halle.",
-      "reason": "Artistic staff role in information design and visual strategies at Burg Halle Design Faculty."
-    },
-    {
-      "job_id": "7aac53e0cb307569",
-      "decision": "rejected",
-      "reason": "Non-job generic link to the external Dayforce candidate portal."
-    },
-    {
-      "job_id": "ce38114ce016be6c",
-      "decision": "rejected",
-      "reason": "Campus security patrol agent role."
-    },
-    {
-      "job_id": "d96d863dc42f4386",
-      "decision": "matched",
-      "confidence": 88,
-      "categories": ["electronics_workshops", "creative_tech"],
-      "role_type": "workshop_lab",
-      "is_student_role": false,
-      "pay_grade": "CAD 44345-46571",
-      "deadline": null,
-      "title_en": "Audio Visual Technician",
-      "summary_en": "Full-time salaried Audio Visual Technician supporting AV systems, electronics, audio/video recording, and production at Banff Centre.",
-      "reason": "Direct match for technical AV lab/workshop support, audio-video production equipment, and creative troubleshooting."
-    },
-    {
-      "job_id": "3d47cc52f4f8d04a",
-      "decision": "rejected",
-      "reason": "Outdoor groundskeeping and snow removal role."
-    },
-    {
-      "job_id": "7fc2ba55ca45431f",
-      "decision": "rejected",
-      "reason": "Kitchen culinary role (Demi Chef de Partie)."
-    },
-    {
-      "job_id": "ee754310fc81a8ca",
-      "decision": "rejected",
-      "reason": "Custodial and janitorial building services role."
-    },
-    {
-      "job_id": "b2ee275a03d0bf38",
-      "decision": "rejected",
-      "reason": "Hospitality food and beverage management role."
-    },
-    {
-      "job_id": "d2608ed85e72ecc5",
-      "decision": "rejected",
-      "reason": "Custodial and janitorial building services role."
-    },
-    {
-      "job_id": "2922dc0e6d34a903",
-      "decision": "matched",
-      "confidence": 82,
-      "categories": ["electronics_workshops", "tech_and_design"],
-      "role_type": "workshop_lab",
-      "is_student_role": false,
-      "pay_grade": null,
-      "deadline": null,
-      "title_en": "Assistant Head of Lighting",
-      "summary_en": "Technical production and lighting design role maintaining fixtures, dimmers, control systems, and rigging for Performing Arts at Banff Centre.",
-      "reason": "Strong fit for stage/lighting design, control systems, and technical production workshop management."
-    },
-    {
-      "job_id": "c6384e7f24e513d0",
-      "decision": "rejected",
-      "reason": "Kitchen dishwashing/stewarding role."
-    },
-    {
-      "job_id": "c2ca3419080c1440",
-      "decision": "rejected",
-      "reason": "Hospitality and conference event management role."
-    },
-    {
-      "job_id": "ea749464a89c27ab",
-      "decision": "rejected",
-      "reason": "Non-job internal curriculum development lab information page."
-    },
-    {
-      "job_id": "8e21846e1167dc77",
-      "decision": "rejected",
-      "reason": "Non-job general HR landing page."
-    },
-    {
-      "job_id": "384fd4e3c27b58fc",
-      "decision": "rejected",
-      "reason": "Non-job HR job categories overview page."
-    },
-    {
-      "job_id": "85aac0563cbf8a05",
-      "decision": "rejected",
-      "reason": "Expired Winter 2027 sessional call (deadline 2026-11-18) for traditional drawing and intermediate studio photography."
-    },
-    {
-      "job_id": "db1ae119d3d096e3",
-      "decision": "rejected",
-      "reason": "Commercial revenue diversification and business administration leadership role."
-    },
-    {
-      "job_id": "0b92f84d84332db5",
-      "decision": "rejected",
-      "reason": "Legal privacy compliance and records management specialist role."
-    },
-    {
-      "job_id": "1a678d0009f426a3",
-      "decision": "rejected",
-      "reason": "Corporate/institutional PR and marketing communications director role."
-    },
-    {
-      "job_id": "8baa49447c40db0d",
-      "decision": "rejected",
-      "reason": "Student admissions outreach and recruitment coordinator role."
-    },
-    {
-      "job_id": "4339f11f9139ea35",
-      "decision": "rejected",
-      "reason": "HR and organizational transformation business analyst role."
-    },
-    {
-      "job_id": "f3480a681ed90236",
-      "decision": "rejected",
-      "reason": "HR and organizational development project management role."
-    },
-    {
-      "job_id": "7e56cd3d88964ef1",
-      "decision": "matched",
-      "confidence": 68,
-      "categories": ["tech_and_design", "new_media_art"],
-      "role_type": "other",
-      "is_student_role": false,
-      "pay_grade": null,
-      "deadline": null,
-      "title_en": "Curatorial Coordinator (Onsite Galleries)",
-      "summary_en": "Contract Curatorial Coordinator at OCAD U Onsite Galleries coordinating exhibition production, AV technicians, installation, and exhibition design.",
-      "reason": "Involves exhibition production, AV/media technical coordination, and exhibition design at OCAD University."
-    },
-    {
-      "job_id": "f4e17659147d685b",
-      "decision": "rejected",
-      "reason": "Pure HR/People & Culture academic coordinator role."
-    },
-    {
-      "job_id": "52c99d34f4ecd6f0",
-      "decision": "rejected",
-      "reason": "Tenure-track faculty positions in Social Work."
-    },
-    {
-      "job_id": "ce836334aebee84e",
-      "decision": "rejected",
-      "reason": "Tenure-track faculty position in Physics Pedagogy."
-    },
-    {
-      "job_id": "170dba734b120ce6",
-      "decision": "rejected",
-      "reason": "Business school faculty position in Information Technology Management (TRSM)."
-    },
-    {
-      "job_id": "bcf97333d9edc4d4",
-      "decision": "rejected",
-      "reason": "Business school faculty position in Information Technology Management (TRSM)."
-    },
-    {
-      "job_id": "aae4258b21147eb0",
-      "decision": "rejected",
-      "reason": "Business school faculty position in Global Management."
-    },
-    {
-      "job_id": "7cda935626f0daf4",
-      "decision": "rejected",
-      "reason": "Business school faculty position in International Business."
-    },
-    {
-      "job_id": "6fc573e36eb793bf",
-      "decision": "rejected",
-      "reason": "Business school faculty position in Quantitative Methods and Business Analytics."
-    },
-    {
-      "job_id": "b276f255ecae83b9",
-      "decision": "rejected",
-      "reason": "Faculty position in Law."
-    },
-    {
-      "job_id": "5ccdd81cbe0ccf00",
-      "decision": "rejected",
-      "reason": "Faculty positions in Nursing."
-    },
-    {
-      "job_id": "e6b62ca3ace135c0",
-      "decision": "rejected",
-      "reason": "Faculty position in Nursing."
-    },
-    {
-      "job_id": "ab7b817be2a79631",
-      "decision": "rejected",
-      "reason": "Limited-term faculty position in Nursing."
-    },
-    {
-      "job_id": "94f4165f95f015a1",
-      "decision": "rejected",
-      "reason": "Faculty position in Civil Engineering."
-    },
-    {
-      "job_id": "14e91aff9e1985b7",
-      "decision": "rejected",
-      "reason": "Faculty position in Inorganic Chemistry."
-    },
-    {
-      "job_id": "6f5b74574c768d79",
-      "decision": "rejected",
-      "reason": "Non-job Work Study Program information page."
-    },
-    {
-      "job_id": "dd09db2d653c173b",
-      "decision": "rejected",
-      "reason": "Non-job careers category index page."
-    },
-    {
-      "job_id": "f1aaba1548b64098",
-      "decision": "rejected",
-      "reason": "Non-job applicant resources page."
-    },
-    {
-      "job_id": "89292ce2a6f80f96",
-      "decision": "rejected",
-      "reason": "Non-job accessibility policy page."
-    },
-    {
-      "job_id": "90ab38e2e931debe",
-      "decision": "rejected",
-      "reason": "Non-job employment accommodation procedures page."
-    },
-    {
-      "job_id": "5849eb685ddea9dd",
-      "decision": "rejected",
-      "reason": "Non-job employment accommodation policy page."
-    },
-    {
-      "job_id": "a62f5389bfbcf472",
-      "decision": "rejected",
-      "reason": "Non-job faculty recruitment overview page."
-    },
-    {
-      "job_id": "23e6c7749a2c5413",
-      "decision": "rejected",
-      "reason": "Non-job PhD positions category link."
-    },
-    {
-      "job_id": "62ab6f48f6d0743c",
-      "decision": "rejected",
-      "reason": "Non-job technical-administrative positions category link."
-    },
-    {
-      "job_id": "e215416da92bea0e",
-      "decision": "rejected",
-      "reason": "Non-job academic positions category link."
-    },
-    {
-      "job_id": "ebc211db7449f0dd",
-      "decision": "rejected",
-      "reason": "Generic open application form from 2022, not a specific role."
-    },
-    {
-      "job_id": "d7741345ee84c080",
-      "decision": "rejected",
-      "reason": "Non-job international staff info page."
-    },
-    {
-      "job_id": "257a2a56a1ebed8e",
-      "decision": "rejected",
-      "reason": "Non-job recruiting overview page."
-    },
-    {
-      "job_id": "1e87f19d5af3e0f7",
-      "decision": "rejected",
-      "reason": "Non-job working at Aalto info page."
-    },
-    {
-      "job_id": "4974f7eafb1d6fce",
-      "decision": "rejected",
-      "reason": "Non-job recruitment privacy notice."
-    },
-    {
-      "job_id": "3f801c4be4c624c5",
-      "decision": "rejected",
-      "reason": "Non-job Code of Conduct page."
-    },
-    {
-      "job_id": "a19b604a96dab46e",
-      "decision": "rejected",
-      "reason": "Non-job Privacy Policy & GDPR page."
-    },
-    {
-      "job_id": "5ec06af9deedba80",
-      "decision": "rejected",
-      "reason": "Non-job Equality policy page."
-    },
-    {
-      "job_id": "fa40ce1537ffec15",
-      "decision": "rejected",
-      "reason": "Non-job Sustainable development page."
-    },
-    {
-      "job_id": "2c365084c283f403",
-      "decision": "rejected",
-      "reason": "Non-job Value base page."
-    },
-    {
-      "job_id": "f273d0dec08227d6",
-      "decision": "rejected",
-      "reason": "Non-job open learning info page."
-    },
-    {
-      "job_id": "e42f3901ff8b7a58",
-      "decision": "rejected",
-      "reason": "Non-job sustainability info page."
-    },
-    {
-      "job_id": "f6b4e26fecf824cc",
-      "decision": "rejected",
-      "reason": "Non-job Hidden Gems external info page."
-    },
-    {
-      "job_id": "a389056b40d5ff77",
-      "decision": "rejected",
-      "reason": "Non-job SportUni info page."
-    },
-    {
-      "job_id": "30d0eb5906c38955",
-      "decision": "rejected",
-      "reason": "Non-job strategy and values page."
-    },
-    {
-      "job_id": "ae97144dbb2c1837",
-      "decision": "rejected",
-      "reason": "Non-job open positions overview link."
-    },
-    {
-      "job_id": "5092365b59fe0545",
-      "decision": "rejected",
-      "reason": "Non-job recruitment principles page."
-    },
-    {
-      "job_id": "f6c82ca8f27e4337",
-      "decision": "rejected",
-      "reason": "Non-job relocation info page."
-    },
-    {
-      "job_id": "4576b3cacf80e29e",
-      "decision": "rejected",
-      "reason": "Non-job family relocation info page."
-    },
-    {
-      "job_id": "6eca49c652281fde",
-      "decision": "rejected",
-      "reason": "Non-job relocation info page."
-    },
-    {
-      "job_id": "ca83b629ac6ebd02",
-      "decision": "rejected",
-      "reason": "Non-job career info page."
-    },
-    {
-      "job_id": "df59ec6f2cd70fc7",
-      "decision": "rejected",
-      "reason": "Non-job sustainability goals page."
-    },
-    {
-      "job_id": "c7db4393868f9637",
-      "decision": "rejected",
-      "reason": "Non-job Open UAS courses page."
-    },
-    {
-      "job_id": "e07b842335d10943",
-      "decision": "rejected",
-      "reason": "Non-job Open University courses page."
-    },
-    {
-      "job_id": "973e7b2b48504ad5",
-      "decision": "rejected",
-      "reason": "Non-job W-salary table PDF."
-    },
-    {
-      "job_id": "3ee01a15f72f7dd1",
-      "decision": "rejected",
-      "reason": "Building plumbing caretaker role (Hausmeister Sanitär)."
-    },
-    {
-      "job_id": "0a61476e41dbe30d",
-      "decision": "rejected",
-      "reason": "Speculative administrative temp pool application."
-    },
-    {
-      "job_id": "2d1ae478de069f36",
-      "decision": "rejected",
-      "reason": "Non-job Job Alert signup page."
-    },
-    {
-      "job_id": "42b92cec60e3bb37",
-      "decision": "rejected",
-      "reason": "Central equal opportunity officer administrative role."
-    },
-    {
-      "job_id": "d01af06f5b061a29",
-      "decision": "rejected",
-      "reason": "University President executive administration role."
-    },
-    {
-      "job_id": "1804e18d7b26487d",
-      "decision": "rejected",
-      "reason": "Building HVAC/facilities operations engineer role."
-    },
-    {
-      "job_id": "851a8807532c099c",
-      "decision": "rejected",
-      "reason": "Non-job HR part-time/leave info PDF."
-    },
-    {
-      "job_id": "c511f94678d31a52",
-      "decision": "rejected",
-      "reason": "Non-job professor interview news post."
-    },
-    {
-      "job_id": "f20fcc6ebfb326cb",
-      "decision": "rejected",
-      "reason": "Non-job professor interview news post."
-    },
-    {
-      "job_id": "6bbb606481e0d370",
-      "decision": "rejected",
-      "reason": "Non-job HR contact directory entry."
-    },
-    {
-      "job_id": "9e34b78c62ec554a",
-      "decision": "rejected",
-      "reason": "Non-job appointments officer directory entry."
-    },
-    {
-      "job_id": "c311ec83ea37645f",
-      "decision": "rejected",
-      "reason": "Non-job equal opportunity officer directory entry."
-    },
-    {
-      "job_id": "d8ed76bafcf55850",
-      "decision": "rejected",
-      "reason": "Non-job TVöD salary table PDF."
-    },
-    {
-      "job_id": "8c39ea12622c62fa",
-      "decision": "rejected",
-      "reason": "Non-job adjunct lecturers category page."
-    },
-    {
-      "job_id": "a685e40ac9e5dc30",
-      "decision": "rejected",
-      "reason": "Non-job student assistants category page."
-    },
-    {
-      "job_id": "9808c80d83ee7865",
-      "decision": "rejected",
-      "reason": "Non-job admin/tech/service category page."
-    },
-    {
-      "job_id": "7a5d6f5c58624692",
-      "decision": "rejected",
-      "reason": "Non-job academic staff category page."
-    },
-    {
-      "job_id": "4224acbcb13004cb",
-      "decision": "rejected",
-      "reason": "Central university administration equal opportunity officer role."
-    },
-    {
-      "job_id": "30e410f929b05129",
-      "decision": "rejected",
-      "reason": "Administrative staff role in Philosophy (Cultures of Sustainability)."
-    },
-    {
-      "job_id": "14d12d06593b2938",
-      "decision": "rejected",
-      "reason": "Non-job application FAQ page."
-    },
-    {
-      "job_id": "b1ded357f6798451",
-      "decision": "rejected",
-      "reason": "Non-job apprenticeships overview page."
-    },
-    {
-      "job_id": "11f250bc0cd9c4f2",
-      "decision": "rejected",
-      "reason": "Non-job internal job board redirect."
-    },
-    {
-      "job_id": "b1ef9520a80071b4",
-      "decision": "rejected",
-      "reason": "Non-job scholarships overview page."
-    },
-    {
-      "job_id": "413ad502d67f9c2b",
-      "decision": "rejected",
-      "reason": "Executive Rector's Chief of Staff administrative role."
-    },
-    {
-      "job_id": "68b1a4d16a4dd0dd",
-      "decision": "rejected",
-      "reason": "Campus real estate and property developer role."
-    },
-    {
-      "job_id": "a7bda7e0d312d08d",
-      "decision": "rejected",
-      "reason": "HR consultant administrative role."
-    },
-    {
-      "job_id": "529d9fb096395f60",
-      "decision": "needs_detail_fetch",
-      "reason": "Generic 'Lærling' (Apprentice) title at NTNU without trade/department context; fetch full details to check for electronics/media/workshop role."
-    },
-    {
-      "job_id": "cd7c3fcde1f62e5a",
-      "decision": "rejected",
-      "reason": "Research and innovation administrative advisor role."
-    },
-    {
-      "job_id": "0c50b79408482f37",
-      "decision": "rejected",
-      "reason": "EU grant financial advisor in Faculty of Medicine and Health Sciences."
-    },
-    {
-      "job_id": "90cc4e34e461632b",
-      "decision": "rejected",
-      "reason": "Civil and structural building engineer role."
-    },
-    {
-      "job_id": "d546e0ae449a821d",
-      "decision": "rejected",
-      "reason": "Security and emergency preparedness advisor role."
-    },
-    {
-      "job_id": "1d807d6ce54eb378",
-      "decision": "rejected",
-      "reason": "University library section manager role (data/research support administration)."
-    },
-    {
-      "job_id": "a7a98ec82862f033",
-      "decision": "rejected",
-      "reason": "Business developer senior advisor role."
-    },
-    {
-      "job_id": "a29dc33f9b437132",
-      "decision": "rejected",
-      "reason": "Non-job informational page about vocational apprenticeships at UiB."
-    },
-    {
-      "job_id": "b5088e2f85eb121a",
-      "decision": "rejected",
-      "reason": "Non-job application process overview page."
-    },
-    {
-      "job_id": "9dda5218fd27711a",
-      "decision": "rejected",
-      "reason": "Non-job technical and administrative jobs category page."
-    },
-    {
-      "job_id": "315c9b9ea95e3da5",
-      "decision": "rejected",
-      "reason": "Non-job Jobbnorge listings redirect page."
-    },
-    {
-      "job_id": "597fc589dc9d696a",
-      "decision": "rejected",
-      "reason": "Medical neuroscience PhD position (Alzheimer's disease)."
-    },
-    {
-      "job_id": "ff858b3d4a6ef13f",
-      "decision": "rejected",
-      "reason": "PhD positions in Social Work."
-    },
-    {
-      "job_id": "ff718a0a0b953e5b",
-      "decision": "rejected",
-      "reason": "Doctoral position in medical radiation physics."
-    },
-    {
-      "job_id": "fb66e0ad467efc29",
-      "decision": "rejected",
-      "reason": "Synchrotron facility machine safety engineer role (MAX IV)."
-    },
-    {
-      "job_id": "be339a1757dc1ad3",
-      "decision": "rejected",
-      "reason": "Senior Lecturer in Epidemiology (Faculty of Medicine)."
-    },
-    {
-      "job_id": "71c35f66bc4a491e",
-      "decision": "rejected",
-      "reason": "Senior lecturer in Occupational therapy (Faculty of Medicine)."
-    },
-    {
-      "job_id": "088ec6e88561dd8e",
-      "decision": "rejected",
-      "reason": "PhD in Sociology of Law."
-    },
-    {
-      "job_id": "6fe4aef30481bd98",
-      "decision": "rejected",
-      "reason": "Postdoc in climate modelling of aviation aerosols."
-    },
-    {
-      "job_id": "adc6ade0c004d56a",
-      "decision": "rejected",
-      "reason": "PhD in Sociology of Law."
-    },
-    {
-      "job_id": "fad6eec1baafb919",
-      "decision": "rejected",
-      "reason": "PhD in Sociology of Law."
-    },
-    {
-      "job_id": "fea7339bb1903f11",
-      "decision": "needs_detail_fetch",
-      "reason": "Title mentions communication and sensing at higher frequencies; fetch full details to check for spatial/sensor systems relevance."
-    },
-    {
-      "job_id": "baefd385268b67fe",
-      "decision": "rejected",
-      "reason": "Doctoral student in Scandinavian Languages."
-    },
-    {
-      "job_id": "127f297e4e8ec304",
-      "decision": "rejected",
-      "reason": "Doctoral student in French or Italian Studies / Language Didactics."
-    },
-    {
-      "job_id": "1993ce8e6b3fc16d",
-      "decision": "rejected",
-      "reason": "Doctoral student in English Language and Linguistics."
-    },
-    {
-      "job_id": "bf8004bc32d2f2af",
-      "decision": "rejected",
-      "reason": "Doctoral student in Semitic Languages."
-    },
-    {
-      "job_id": "4a99d3ca0b74f038",
-      "decision": "rejected",
-      "reason": "Doctoral student in Linguistics, Phonetics, Japanese, Cognitive Semiotics or Rhetoric."
-    },
-    {
-      "job_id": "99f8e2daa86048fe",
-      "decision": "rejected",
-      "reason": "Doctoral position in Systematic Theology."
-    },
-    {
-      "job_id": "d61241e1b43180f3",
-      "decision": "rejected",
-      "reason": "Doctoral student in Church History."
-    },
-    {
-      "job_id": "dceb18b9b0405569",
-      "decision": "rejected",
-      "reason": "Doctoral students in Economics."
-    },
-    {
-      "job_id": "cc42be8da2e9a529",
-      "decision": "rejected",
-      "reason": "Doctoral student in pure algebra (mathematics)."
-    },
-    {
-      "job_id": "045f72c26f609fcd",
-      "decision": "rejected",
-      "reason": "Postdoctoral position in Mathematics."
-    },
-    {
-      "job_id": "264afe87c9fab201",
-      "decision": "rejected",
-      "reason": "PhD in Sustainability science (Social Sciences)."
-    },
-    {
-      "job_id": "3e831acb4a010abb",
-      "decision": "rejected",
-      "reason": "PhD in Sustainability science (Social Sciences)."
-    },
-    {
-      "job_id": "6bedbf4ab1887f27",
-      "decision": "needs_detail_fetch",
-      "reason": "Student assistants at Skissernas Museum (art museum); fetch full details to check for exhibition/media support vs. front-of-house."
-    },
-    {
-      "job_id": "f09d037fe923f67a",
-      "decision": "rejected",
-      "reason": "Senior lecturer in commercial and tax law."
-    },
-    {
-      "job_id": "a730b69b5b475956",
-      "decision": "rejected",
-      "reason": "Doctoral students in Mathematical Statistics."
-    },
-    {
-      "job_id": "a2c31293f456e951",
-      "decision": "rejected",
-      "reason": "Materials engineering postdoc on X-ray imaging for battery electrode manufacturing."
-    },
-    {
-      "job_id": "413948872ca34a61",
-      "decision": "rejected",
-      "reason": "Doctoral student in organometallic chemistry."
-    },
-    {
-      "job_id": "dcb035aa2b074139",
-      "decision": "rejected",
-      "reason": "Doctoral student in chemistry."
-    },
-    {
-      "job_id": "3939f763eef625a3",
-      "decision": "needs_detail_fetch",
-      "reason": "Autonomous vehicles and pedestrian safety PhD; fetch full details to check for computer vision, AI sensing, or HMI/HCI scope."
-    },
-    {
-      "job_id": "bcddad471a9d6749",
-      "decision": "rejected",
-      "reason": "Doctoral position in Faculty of Medicine."
-    },
-    {
-      "job_id": "03c46078889c1d51",
-      "decision": "rejected",
-      "reason": "Doctoral student in Biochemistry."
-    },
-    {
-      "job_id": "e17880e14fcf7c94",
-      "decision": "rejected",
-      "reason": "Doctoral student in biology."
-    },
-    {
-      "job_id": "0c1a9d88ce93e02e",
-      "decision": "rejected",
-      "reason": "Postdoc in international law."
-    },
-    {
-      "job_id": "14080bca007be50d",
-      "decision": "rejected",
-      "reason": "PhD student in Political Science."
-    },
-    {
-      "job_id": "51feae76c3bfca1f",
-      "decision": "rejected",
-      "reason": "PhD student in Political Science."
-    },
-    {
-      "job_id": "1142e7ec370f44ea",
-      "decision": "rejected",
-      "reason": "Doctoral student in Biotechnology."
-    },
-    {
-      "job_id": "8f60d9e1e03f7281",
-      "decision": "rejected",
-      "reason": "Doctoral student in Food and Formulation Engineering."
-    },
-    {
-      "job_id": "41460d702377cd42",
-      "decision": "rejected",
-      "reason": "Non-job general application instructions page."
-    },
-    {
-      "job_id": "bd9f1c705b5b7468",
-      "decision": "rejected",
-      "reason": "Non-job working at Lund University info page."
-    },
-    {
-      "job_id": "e50331e70a97e207",
-      "decision": "rejected",
-      "reason": "PhD position in Biophysical Chemistry."
-    },
-    {
-      "job_id": "019da5236fddb688",
-      "decision": "needs_detail_fetch",
-      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI."
-    },
-    {
-      "job_id": "255c357c323d08b9",
-      "decision": "needs_detail_fetch",
-      "reason": "Generic 'PhD-student' title at Umeå University without department context; fetch details to check for UID/Art/HCI."
-    },
-    {
-      "job_id": "511b553406b77c2e",
-      "decision": "rejected",
-      "reason": "Biomedical postdoc in aging-related inflammation and neutrophil function."
-    },
-    {
-      "job_id": "9a3d5037fdb6c50c",
-      "decision": "rejected",
-      "reason": "Biology postdoc in fungal pathogenicity."
-    },
-    {
-      "job_id": "4f5f14f5ff206c49",
-      "decision": "rejected",
-      "reason": "Biochemistry postdoc in fatty acid uptake and membrane contact sites."
-    },
-    {
-      "job_id": "8485076228e66fbb",
-      "decision": "rejected",
-      "reason": "Molecular biology postdoc in non-canonical DNA structures."
-    },
-    {
-      "job_id": "e5683a2f9fb041d5",
-      "decision": "rejected",
-      "reason": "Non-job job alert subscription page."
-    },
-    {
-      "job_id": "a63eecfa27e4be1f",
-      "decision": "rejected",
-      "reason": "Non-job application FAQ page."
-    },
-    {
-      "job_id": "bc38365c5991a1c6",
-      "decision": "rejected",
-      "reason": "Non-job information page for international staff."
-    },
-    {
-      "job_id": "72d92afdfb646ae1",
-      "decision": "rejected",
-      "reason": "Finance officer administrative role (Abt. II Finanzen)."
-    },
-    {
-      "job_id": "ef91a28a1e04ff33",
-      "decision": "rejected",
-      "reason": "Campus management IT and student affairs administration lead."
-    },
-    {
-      "job_id": "c41b84ee37235b55",
-      "decision": "rejected",
-      "reason": "Presidential office university projects and networks coordinator."
-    },
-    {
-      "job_id": "ddc0bf71242ec021",
-      "decision": "rejected",
-      "reason": "Student assistant in HR department (Abteilung Personal)."
-    }
-  ],
+  "web_searches_used": 12,
+  "elapsed_seconds": 90,
+  "monitored_decisions": [],
   "broken_portal_audits": [
     {
-      "university_id": "udk-berlin",
-      "query": "UdK Berlin Stellenausschreibung Professur Mitarbeiter Werkstatt site:udk-berlin.de / site:stellenticket.de",
+      "university_id": "hfm-karlsruhe",
+      "query": "site:hfm-karlsruhe.de OR site:b-ite.com HfM Karlsruhe Stellenausschreibung OR Stellenangebote OR Karriere 2026 OR 2027",
       "discovered_jobs": []
     },
     {
-      "university_id": "ca-ecuad",
-      "query": "Emily Carr University career faculty staff job site:ecuad.ca OR site:dayforcehcm.com OR site:myworkdayjobs.com",
+      "university_id": "merz-akademie",
+      "query": "site:merz-akademie.de OR site:b-ite.com Merz Akademie Stellenangebote OR Stellenausschreibung 2026 OR 2027",
       "discovered_jobs": []
     },
     {
-      "university_id": "se-gu-hdk",
-      "query": "Gothenburg University HDK-Valand vacancy position site:gu.se OR site:varbi.com OR site:reachmee.com",
+      "university_id": "no-aho",
+      "query": "site:aho.no OR site:jobbnorge.no Arkitektur- og designhogskolen Oslo AHO vacancies OR ledig stilling 2026 OR 2027",
       "discovered_jobs": []
     }
   ],
   "proactive_leads": [
     {
-      "institution_name": "Filmuniversität Babelsberg KONRAD WOLF",
-      "institution_short": "Filmuniversität Babelsberg",
+      "institution_name": "Barkhausen Institut gGmbH",
+      "institution_short": "Barkhausen Institut",
       "country": "DE",
-      "city": "Potsdam",
-      "state": "Brandenburg",
-      "tier": "film_design_uni",
-      "title": "W2-Professur \"Visual Storyworlds\"",
-      "title_en": "W2 Professorship in Visual Storyworlds (Generative AI & VFX)",
-      "url": "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
-      "summary_en": "Tenure-track W2 professorship focusing on generative AI image/video production, VFX, virtual production, and interactive media storytelling.",
-      "categories": ["ai_in_art", "creative_tech", "new_media_art"],
-      "role_type": "professorship",
-      "is_student_role": false,
-      "pay_grade": "W2",
-      "deadline": "2027-01-13",
-      "confidence": 92,
-      "status_tier": "matched",
-      "discovery_query": "de-academics-media-art",
-      "discovery_rationale": "Active W2 tenure-track professorship at Filmuniversität Babelsberg combining generative AI, VFX, virtual production, and games; missed by monitored scraper due to anti-bot gate."
-    },
-    {
-      "institution_name": "Filmuniversität Babelsberg KONRAD WOLF",
-      "institution_short": "Filmuniversität Babelsberg",
-      "country": "DE",
-      "city": "Potsdam",
-      "state": "Brandenburg",
-      "tier": "film_design_uni",
-      "title": "W2-Professur \"Future of Sound – Acoustics and Audio Technology\"",
-      "title_en": "W2 Professorship in Future of Sound – Acoustics and Audio Technology",
-      "url": "https://www.academics.de/jobs/w2-professur-future-of-sound-acoustics-and-audio-technology-filmuniversitaet-babelsberg-konrad-wolf-1112704",
-      "summary_en": "Permanent W2 professorship teaching acoustics, electroacoustics, Python audio programming, DSP, and leading the Spatial Audio Lab for audiovisual media.",
-      "categories": ["creative_tech", "electronics_workshops", "new_media_art"],
-      "role_type": "professorship",
-      "is_student_role": false,
-      "pay_grade": "W2",
-      "deadline": "2027-01-13",
-      "confidence": 90,
-      "status_tier": "matched",
-      "discovery_query": "de-academics-media-art",
-      "discovery_rationale": "Permanent W2 professorship bridging sound art/audiovisual media, electroacoustics, audio programming, and Spatial Audio Lab leadership."
-    },
-    {
-      "institution_name": "University of California, Santa Cruz",
-      "institution_short": "UC Santa Cruz",
-      "country": "US",
-      "city": "Santa Cruz",
-      "state": "California",
+      "city": "Dresden",
+      "state": "Sachsen",
       "tier": "proactive_institute",
-      "title": "Assistant Teaching Professor of Sound and Media Art (JPF02127)",
-      "title_en": "Assistant Teaching Professor of Sound and Media Art",
-      "url": "https://recruit.ucsc.edu/JPF02127",
-      "summary_en": "Full-time Assistant Teaching Professor in UCSC Music & Creative Technologies teaching creative coding, Max/MSP, SuperCollider, physical computing, and sound/media art.",
-      "categories": ["new_media_art", "creative_tech", "ai_in_art"],
-      "role_type": "professorship",
+      "title": "„Fachkraft Werkstatt und Elektronik-Labor” (m/w/d)",
+      "title_en": "Workshop and Electronics Lab Specialist (f/m/d)",
+      "url": "https://tu-dresden.stellenticket.de/stellenangebote/209083",
+      "summary_en": "75% specialist role managing the workshop and electronics lab (laser cutter, CNC, 3D printing, prototyping) for networked robotics and IoT demos.",
+      "categories": [
+        "electronics_workshops",
+        "creative_tech"
+      ],
+      "role_type": "workshop_lab",
       "is_student_role": false,
-      "pay_grade": "USD 89,400-116,500",
-      "deadline": "2027-06-30",
-      "confidence": 94,
-      "status_tier": "matched",
-      "discovery_query": "us-creative-tech-faculty",
-      "discovery_rationale": "Exact match for creative coding, sound art, real-time multimedia, physical computing, and critical AI/media arts at UC Santa Cruz."
-    },
-    {
-      "institution_name": "University of Houston",
-      "institution_short": "Univ. of Houston",
-      "country": "US",
-      "city": "Houston",
-      "state": "Texas",
-      "tier": "proactive_institute",
-      "title": "Assistant Professor - Digital Media",
-      "title_en": "Tenure-Track Assistant Professor in Digital Media",
-      "url": "https://careers.uh.edu/jobs/assistant-professor-digital-media-houston-texas-united-states",
-      "summary_en": "Tenure-track Assistant Professor in Digital Media covering AI/ML, human-computer/robot interaction, data visualization, and UX/UI design (review open until filled).",
-      "categories": ["creative_tech", "ai_in_art", "tech_and_design"],
-      "role_type": "professorship",
-      "is_student_role": false,
-      "pay_grade": null,
+      "pay_grade": "TV-L E9b",
       "deadline": null,
-      "confidence": 82,
+      "confidence": 92,
+      "fit_score": 62,
+      "fit_note": "Workshop/electronics lab role (TV-L E9b); B.Sc./tech background; fluent German & English required.",
       "status_tier": "matched",
-      "discovery_query": "us-creative-tech-faculty",
-      "discovery_rationale": "Active Fall 2027 tenure-track digital media faculty call integrating AI/ML, HRI/HCI, UI design, and UX/AR labs."
+      "discovery_query": "de-art-workshops-labs",
+      "discovery_rationale": "Direct workshop and electronics lab role covering laser cutting, CNC, 3D printing, and robotics prototyping."
+    },
+    {
+      "institution_name": "Hochschule Bielefeld",
+      "institution_short": "HSBI",
+      "country": "DE",
+      "city": "Bielefeld",
+      "state": "Nordrhein-Westfalen",
+      "tier": "fh_design_media",
+      "title": "Wissenschaftliche:r Mitarbeiter:in im Bereich Elektronik",
+      "title_en": "Research & Teaching Staff in Electronics",
+      "url": "https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-im-bereich-elektronik-hochschule-bielefeld-1113398",
+      "summary_en": "Permanent TV-L E13 academic staff position maintaining and developing the electronics lab, building demonstrators, and supporting student lab courses.",
+      "categories": [
+        "electronics_workshops"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-L E13",
+      "deadline": "2027-01-12",
+      "confidence": 78,
+      "fit_score": 62,
+      "fit_note": "Permanent TV-L E13 academic/lab staff; EE degree & circuit prototyping; good German required.",
+      "status_tier": "matched",
+      "discovery_query": "de-art-workshops-labs",
+      "discovery_rationale": "Permanent academic staff position focused on electronics lab development, circuit design, and hardware prototyping."
+    },
+    {
+      "institution_name": "Hochschule Düsseldorf",
+      "institution_short": "HS Düsseldorf",
+      "country": "DE",
+      "city": "Düsseldorf",
+      "state": "Nordrhein-Westfalen",
+      "tier": "fh_design_media",
+      "title": "Professur \"Wirtschaftsinformatik und Datenbanken mit dem Schwerpunkt IT-Venture-Design, Digital Enterprise und innovativer Lehre in Makerspace-Settings (W2)\"",
+      "title_en": "W2 Professorship in Business Informatics, IT-Venture-Design and Makerspace Teaching",
+      "url": "https://www.academics.de/jobs/professur-wirtschaftsinformatik-und-datenbanken-mit-dem-schwerpunkt-it-venture-design-digital-enterprise-und-innovativer-lehre-in-makerspace-settings-w2-hochschule-duesseldorf-duesseldorf-1112280",
+      "summary_en": "Permanent W2 professorship combining Smart Systems Studio, IT venture design, and interdisciplinary Maker Education across eight university makerspaces.",
+      "categories": [
+        "electronics_workshops",
+        "tech_and_design"
+      ],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": "W2",
+      "deadline": "2027-01-04",
+      "confidence": 55,
+      "fit_score": 15,
+      "fit_note": "W2 professorship requiring PhD, multi-year industry experience, and C1 German/English.",
+      "status_tier": "borderline",
+      "discovery_query": "de-academics-ai-sensing",
+      "discovery_rationale": "Borderline fit due to Smart Systems Studio and interdisciplinary Makerspace teaching focus despite business-informatics core."
+    },
+    {
+      "institution_name": "Norwegian University of Science and Technology (NTNU)",
+      "institution_short": "NTNU",
+      "country": "NO",
+      "city": "Gjøvik",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "PhD Candidate in Material Appearance Modelling",
+      "title_en": "PhD Candidate in Material Appearance Modelling",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312942",
+      "summary_en": "3-year MSCA PhD fellowship at NTNU Colourlab developing machine learning models of material appearance (colour, gloss, texture) for cultural heritage and digital media.",
+      "categories": [
+        "ai_in_art",
+        "creative_tech"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "NOK 580,000/year",
+      "deadline": "2027-01-24",
+      "confidence": 85,
+      "fit_score": 78,
+      "fit_note": "3-year MSCA PhD fellowship in AI/graphics/material appearance; Master's required; English.",
+      "status_tier": "matched",
+      "discovery_query": "no-media-art-sound-labs",
+      "discovery_rationale": "Interdisciplinary MSCA PhD combining computer graphics, AI, visual perception, and cultural heritage media reproduction."
+    },
+    {
+      "institution_name": "UiT The Arctic University of Norway",
+      "institution_short": "UiT",
+      "country": "NO",
+      "city": "Narvik",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "PhD Fellow in Multimodal AI for Intelligent Infrastructure",
+      "title_en": "PhD Fellow in Multimodal AI for Intelligent Infrastructure",
+      "url": "https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/311364",
+      "summary_en": "3-year PhD fellowship developing multimodal AI and sensor-data fusion methods combining images, time series, and distributed sensing systems.",
+      "categories": [
+        "ai_in_art",
+        "electronics_workshops"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "NOK 580,000/year",
+      "deadline": "2027-01-25",
+      "confidence": 65,
+      "fit_score": 72,
+      "fit_note": "3-year PhD fellowship in multimodal AI & sensor fusion; Master's required; English.",
+      "status_tier": "borderline",
+      "discovery_query": "no-media-art-sound-labs",
+      "discovery_rationale": "PhD research bridging multimodal AI/ML with distributed sensing, computer vision, and environmental monitoring."
+    },
+    {
+      "institution_name": "University of Massachusetts Amherst",
+      "institution_short": "UMass Amherst",
+      "country": "US",
+      "city": "Amherst",
+      "state": "MA",
+      "tier": "proactive_institute",
+      "title": "Technical Assistant III (Makerspace Supervisor)",
+      "title_en": "Technical Assistant III (Makerspace Supervisor)",
+      "url": "https://careers.umass.edu/jobs/technical-assistant-iii-makerspace-supervisor-amherst-massachusetts-united-states-7f942bfa-db5a-4a63-beaf-b2b0c9154690",
+      "summary_en": "Part-time makerspace supervisor leading workshops, 3D printing, laser cutting, electronics, CNC/wood/metal operations, and student staff supervision.",
+      "categories": [
+        "electronics_workshops",
+        "creative_tech"
+      ],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": "USA/MTA Grade 15",
+      "deadline": "2027-02-13",
+      "confidence": 92,
+      "fit_score": 86,
+      "fit_note": "Part-time (18.75h/wk) makerspace supervisor (3D print, laser, electronics, programming, CNC).",
+      "status_tier": "matched",
+      "discovery_query": "us-fabrication-media-labs",
+      "discovery_rationale": "Direct university makerspace supervisor role covering 3D printing, laser cutting, electronics, programming, and CNC."
+    },
+    {
+      "institution_name": "University of Massachusetts Amherst",
+      "institution_short": "UMass Amherst",
+      "country": "US",
+      "city": "Amherst",
+      "state": "MA",
+      "tier": "proactive_institute",
+      "title": "Technical Specialist I (Fabrication Technician)",
+      "title_en": "Technical Specialist I (Fabrication Technician)",
+      "url": "https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0",
+      "summary_en": "Part-time makerspace fabrication technician training users on CNC mills, lathes, wood/metal tools, maintaining equipment, and supervising student staff.",
+      "categories": [
+        "electronics_workshops"
+      ],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": "USA/MTA Grade 15",
+      "deadline": "2027-02-13",
+      "confidence": 88,
+      "fit_score": 80,
+      "fit_note": "Part-time (18.75h/wk) makerspace fabrication technician (CNC, wood/metal); 2+ yrs shop exp.",
+      "status_tier": "matched",
+      "discovery_query": "us-fabrication-media-labs",
+      "discovery_rationale": "Direct university makerspace fabrication technician role covering CNC machining, prototyping, and safety training."
     }
   ]
 }
