@@ -138,8 +138,14 @@ def _parse_json_feed(
             continue
         title = str(item.get("title") or item.get("name") or "").strip()
         href = str(item.get("url") or item.get("link") or item.get("applyUrl") or "").strip()
-        desc = str(item.get("description") or item.get("summary") or item.get("text") or "")
-        pub = str(item.get("date") or item.get("published") or item.get("deadline") or "")
+        desc = str(item.get("description") or item.get("summary") or item.get("text") or "").strip()
+        dept = str(item.get("department") or "").strip()
+        pub = str(item.get("date") or item.get("published") or item.get("deadline") or "").strip()
+        # Enrich generic Jobbnorge-style titles (e.g. "PhD Research Fellowship") with concise subtitle
+        if title and desc and len(title) <= 45 and len(desc) <= 120 and desc.lower() not in title.lower():
+            title = f"{title}: {desc}"
+        snippet_parts = [p for p in (dept, desc, f"Deadline: {pub}" if item.get("deadline") else "") if p]
+        snippet_text = " | ".join(dict.fromkeys(snippet_parts))
         valid_url = resolve_and_validate_link(href, base_url, allowed_domains)
         if title and valid_url and valid_url not in seen_urls:
             seen_urls.add(valid_url)
@@ -147,7 +153,7 @@ def _parse_json_feed(
                 university_id=uni_id,
                 title=_WS_RE.sub(" ", title)[:240],
                 url=valid_url,
-                snippet=_strip_html(desc, 1200),
+                snippet=_strip_html(snippet_text, 1200),
                 published_hint=pub,
                 source_kind="rss",
             ))

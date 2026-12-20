@@ -17,6 +17,8 @@ universities:
     jobs_url: "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/"
     fallback_urls:
       - "https://www.udk-berlin.de/universitaet/stellenausschreibungen/"
+    bite_listings:
+      - "universitaet-kuenste-berlin:main-listing"
     allowed_domains: ["udk-berlin.de", "b-ite.com", "stellenticket.de"]
 
   - id: kh-berlin
@@ -101,6 +103,8 @@ universities:
     focus: "Fine Arts, Film, Architecture & Digital Practices"
     homepage: "https://staedelschule.de/"
     jobs_url: "https://staedelschule.de/de/aktuelles/stellenangebote"
+    fallback_urls:
+      - "https://staedelschule.de/en/aktuelles/stellenangebote"
     allowed_domains: ["staedelschule.de", "b-ite.com"]
 
   - id: burg-halle
@@ -406,8 +410,9 @@ universities:
     context_required: false
     focus: "New Media, Crossmedia, Creative Coding & VR"
     homepage: "https://www.merz-akademie.de/"
-    jobs_url: "https://pinnwand.merz-akademie.de/stellenangebote/"
+    jobs_url: "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/"
     fallback_urls:
+      - "https://pinnwand.merz-akademie.de/stellenangebote/"
       - "https://pinnwand.merz-akademie.de/"
     allowed_domains: ["merz-akademie.de", "b-ite.com"]
 
@@ -535,7 +540,9 @@ universities:
     context_required: true
     focus: "Communication, Media & Product Design"
     homepage: "https://www.fh-muenster.de/"
-    jobs_url: "https://www.fh-muenster.de/karriere/index.php"
+    jobs_url: "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen"
+    fallback_urls:
+      - "https://www.fh-muenster.de/de/karriere/"
     allowed_domains: ["fh-muenster.de", "b-ite.com"]
 
   - id: hs-hannover
@@ -635,6 +642,8 @@ universities:
     focus: "Music Informatics, Electroacoustic Composition, Sound Art"
     homepage: "https://hfm-karlsruhe.de/"
     jobs_url: "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen"
+    fallback_urls:
+      - "https://hfm-karlsruhe.de/en/university/job-openings"
     allowed_domains: ["hfm-karlsruhe.de", "b-ite.com"]
 
   - id: rsh-duesseldorf
@@ -810,8 +819,8 @@ universities:
     tier: "private_art_uni"
     context_required: false
     focus: "Visual Communication, Product & Fashion Design"
-    homepage: "https://www.beckmans.se/"
-    jobs_url: "https://www.beckmans.se/om-beckmans/lediga-tjanster"
+    homepage: "https://beckmans.se/"
+    jobs_url: "https://beckmans.se/sv/studenter-och-personal/lediga-tjanster"
     allowed_domains: ["beckmans.se", "varbi.com"]
 
   - id: se-gu-hdk
@@ -882,8 +891,9 @@ universities:
     context_required: false
     focus: "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs"
     homepage: "https://www.aho.no/english/"
-    jobs_url: "https://www.aho.no/english/about/vacancies/"
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=1646"
     fallback_urls:
+      - "https://www.aho.no/english/about/vacancies/"
       - "https://www.aho.no/om/ledige-stillinger/"
     allowed_domains: ["aho.no", "jobbnorge.no"]
 
@@ -936,7 +946,7 @@ universities:
     context_required: true
     focus: "Film, Game School (Hamar), VR/AR, Animation & Sound"
     homepage: "https://www.inn.no/english/"
-    jobs_url: "https://www.inn.no/english/about-inn-university/work-at-inn-university/vacant-positions/"
+    jobs_url: "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/"
     allowed_domains: ["inn.no", "jobbnorge.no"]
 
   # =========================================================================
