@@ -3,9 +3,33 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-20T19:13:58Z</updated>
+  <updated>2026-12-21T03:03:01Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:34b2bd46e22f6fc8</id>
+    <title>[DK · Aarhus Univ. ECE] PhD in Physical AI &amp; Robot Learning</title>
+    <link href="https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-robot-learning" rel="alternate" />
+    <updated>2026-12-21T03:03:01Z</updated>
+    <author>
+      <name>Aarhus University (Department of Electrical and Computer Engineering)</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Aarhus | Deadline: 2027-01-31 | Three-year PhD fellowship at Aarhus University's A3 Lab developing vision-language-action models, sim-to-real transfer, and tactile/force robotics.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:9c6111650343cb64</id>
+    <title>[CA · AUArts Calgary] Assistant Professor, Creative Industries (Permanent Faculty)</title>
+    <link href="https://jobs.dayforcehcm.com/en-US/auarts/CANDIDATEPORTAL/jobs/2134" rel="alternate" />
+    <updated>2026-12-21T03:03:01Z</updated>
+    <author>
+      <name>Alberta University of the Arts (AUArts)</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Assistant Professor Creative Industries (Permanent Faculty) | Location: Calgary | Deadline: 2027-01-08 | Permanent full-time Assistant Professor at AUArts teaching multidisciplinary studio and digital lab courses in the new Bachelor of Creative Industries.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:c167eb082275003d</id>
     <title>[US · Texas A&amp;M PVFA] Assistant Professor of Art &amp; Design in Intelligent Systems &amp; Computational Design</title>
@@ -932,28 +956,5 @@
     <category term="creative_tech" />
     <category term="electronics_workshops" />
     <summary>Original: Tonmeister/in (m/w/d) | Location: München | Pay grade: EG 12 | Deadline: 2026-12-27 | Permanent sound engineer (Tonmeister) position supporting film production and technology at HFF Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:aa10e69b03603950</id>
-    <title>[DE · HfM Karlsruhe] Master of Event Technology (Stage Focus)</title>
-    <link href="https://hfm-karlsruhe.de/sites/default/files/field/media_file/2026-12/261215_Stellenausschreibung_Veranstaltungstechniker_2027.pdf" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Original: = Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf] | Location: Karlsruhe | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time position for an event technology master focusing on stage operations at the Karlsruhe University of Music.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:3b93883b632e3767</id>
-    <title>[SE · Lund / Malmö Art] Doctoral Student in Media and Communication (Children and Digital Media)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454) | Location: Malmö / Lund | PhD research position examining children and digital media within the Faculty of Social Sciences.</summary>
   </entry>
 </feed>

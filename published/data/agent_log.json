@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:13:58Z",
+  "generated_at": "2026-12-21T03:03:01Z",
   "last_full_run_at": "2026-12-20T19:13:58Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-21T03:03:01Z",
+      "run_diff_id": "diff-20261220T151335Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 4,
+      "proactive_active_total": 22,
+      "total_public_jobs": 132,
+      "web_searches_used": 9,
+      "elapsed_seconds": 65
+    },
     {
       "ts": "2026-12-20T19:13:58Z",
       "run_diff_id": "diff-20261220T151335Z",
@@ -2718,8 +2732,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-20T19:13:00Z",
-    "seen_external_urls_count": 24,
+    "updated_at": "2026-12-21T03:02:30Z",
+    "seen_external_urls_count": 28,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -2783,9 +2797,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T03:02:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "de-game-xr-vfx-film",
@@ -2827,9 +2841,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Danish art/design/IT universities and media labs.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T03:02:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "se-media-art-interaction-labs",
@@ -2893,9 +2907,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T03:02:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "ca-media-workshops-technicians",
@@ -2981,9 +2995,9 @@
         "cooldown_days": 7,
         "english_only": true,
         "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T03:02:30Z",
+        "ready": false,
+        "days_until_ready": 7
       },
       {
         "id": "kr-english-global-boards",

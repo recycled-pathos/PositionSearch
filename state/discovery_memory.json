@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T19:13:00Z",
+  "updated_at": "2026-12-21T03:02:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-19T18:07:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -17,7 +17,11 @@
     "de-zkm-fraunhofer-dfki": "2026-12-20T19:12:00Z",
     "se-media-art-interaction-labs": "2026-12-20T19:12:00Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-20T19:12:00Z",
-    "us-sound-xr-game-art": "2026-12-20T19:12:00Z"
+    "us-sound-xr-game-art": "2026-12-20T19:12:00Z",
+    "dk-media-art-design-labs": "2026-12-21T03:02:30Z",
+    "ca-art-tech-faculty": "2026-12-21T03:02:30Z",
+    "de-sound-stage-av-tech": "2026-12-21T03:02:30Z",
+    "kr-english-ai-design-labs": "2026-12-21T03:02:30Z"
   },
   "seen_external_urls": [
     "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
@@ -43,6 +47,10 @@
     "https://euraxess.ec.europa.eu/jobs/487422",
     "https://jobs.fraunhofer.de/job/Freiburg-Gruppenleitung-f%C3%BCr-innovativen-Schaltungsentwurf-mit-KI-79108/1449273933/",
     "https://apply.interfolio.com/198908",
-    "https://apply.interfolio.com/195034"
+    "https://apply.interfolio.com/195034",
+    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-robot-learning",
+    "https://fa-eosd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/4413",
+    "https://jobs.dayforcehcm.com/en-US/auarts/CANDIDATEPORTAL/jobs/2134",
+    "https://sail.kaist.ac.kr/en/open-positions"
   ]
 }

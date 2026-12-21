@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:13:58Z",
+  "updated_at": "2026-12-21T03:03:01Z",
   "universities": {
     "abk-karlsruhe": {
       "main_text_hash": "ded14f0088779264",
@@ -14,7 +14,7 @@
       "resolved_url": "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "abk-stuttgart": {
       "main_text_hash": "bf35264857d750ad",
@@ -40,7 +40,7 @@
       "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "adbk-muenchen": {
       "main_text_hash": "37e924fa0b25c786",
@@ -53,7 +53,7 @@
       "resolved_url": "https://www.adbk.de/de/aktuell/stellenangebote.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "adbk-nuernberg": {
       "main_text_hash": "7370b1251927d2cd",
@@ -213,7 +213,7 @@
       "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "alanus-hochschule": {
       "main_text_hash": "8c4fa75545377087",
@@ -267,7 +267,7 @@
       "resolved_url": "https://www.alanus.edu/karriere/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "burg-halle": {
       "main_text_hash": "b54ada318d41ee82",
@@ -302,7 +302,7 @@
       "resolved_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-auarts": {
       "main_text_hash": "92ca97668a13b8db",
@@ -335,7 +335,7 @@
       "resolved_url": "https://www.auarts.ca/about-auarts/careers-at-auarts",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-banff": {
       "main_text_hash": "40509065bfc2f75f",
@@ -393,7 +393,7 @@
       "resolved_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-concordia": {
       "main_text_hash": "2f768eb500881d89",
@@ -424,14 +424,14 @@
       "resolved_url": "https://www.concordia.ca/finearts/about/jobs.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-ecuad": {
       "url_hashes": {},
       "resolved_url": "https://ecuad.ca/careers-at-ecu/",
       "status": "http_error",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "ca-nscad": {
@@ -454,7 +454,7 @@
       "resolved_url": "https://nscad.ca/careers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-ocad": {
       "url_hashes": {
@@ -472,7 +472,7 @@
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "967a88bc51f2e33c",
       "main_lines": [
         "Search Results",
@@ -539,7 +539,7 @@
       "resolved_url": "https://www.dffb.de/service/jobs/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "0e40b378bf0ca458",
       "main_lines": [
         "Auf unse­rem Job­por­tal fin­det ihr alle Infor­ma­tio­nen zu offe­nen Stel­len an der DFFB:",
@@ -563,7 +563,7 @@
       "resolved_url": "https://aarch.varbi.com/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "3db9a1f058304b5a",
       "main_lines": [
         "Ledige stillinger hos Arkitektskolen Aarhus",
@@ -587,7 +587,7 @@
       "resolved_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "a1461886f2223b20",
       "main_lines": [
         "Job på Designskolen Kolding",
@@ -615,7 +615,7 @@
       "resolved_url": "https://www.filmskolen.dk/ledige-stillinger",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "94ee8b33b542624a",
       "main_lines": [
         "Vil du gerne arbejde på Filmskolen i et hyggeligt og inspirerende miljø på Holmen, hvor kreativitet og kunstnerisk faglighed vægtes højt?",
@@ -644,7 +644,7 @@
       "resolved_url": "https://en.itu.dk/about-itu/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "4875a8c747a47615",
       "main_lines": [
         "/ Vacancies",
@@ -700,7 +700,7 @@
       "resolved_url": "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger",
       "status": "zero_jobs",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "dk-royal-academy": {
       "url_hashes": {
@@ -714,7 +714,7 @@
       "resolved_url": "https://royaldanishacademy.com/en/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "0cfbc822e7de72ab",
       "main_lines": [
         "We wish to attract and retain the most talented and best qualified staff. The Royal Danish Academy is an international workplace, which stimulates innovation, originality and the desire to experiment. We support the development opportunities of each of our staff members through an educational enviro",
@@ -738,7 +738,7 @@
       "resolved_url": "https://www.uniarts.fi/en/open-positions/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "95e00b4d4efd0812",
       "main_lines": [
         "4 open positions",
@@ -766,7 +766,7 @@
       "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "6c97b70c9a2c4b43",
       "main_lines": [
         "Stellenausschreibungen",
@@ -803,7 +803,7 @@
       "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "4425ffe62841de6a",
       "main_lines": [
         "Stellenausschreibungen",
@@ -826,7 +826,7 @@
       "resolved_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "7b5d95388ccceb78",
       "main_lines": [
         "Über Folkwang",
@@ -960,7 +960,7 @@
       "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "4edab0c67e8f322a",
       "main_lines": [
         "Personaldezernat",
@@ -984,7 +984,7 @@
       "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "ab5ce2c019adee21",
       "main_lines": [
         "Beratungs­termin vereinbaren",
@@ -1002,7 +1002,7 @@
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "main_text_hash": "2d70b6d0e784156e",
       "main_lines": [
         "Offene Stellen an der HBKsaar",
@@ -1017,63 +1017,63 @@
       "resolved_url": "https://hdm-stuttgart.de/karriere/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfbk-dresden": {
       "url_hashes": {},
       "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfbk-hamburg": {
       "url_hashes": {},
       "resolved_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hff-muenchen": {
       "url_hashes": {},
       "resolved_url": "https://www.hff-muc.de/de_DE/jobs",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfg-gmuend": {
       "url_hashes": {},
       "resolved_url": "https://www.hfg-gmuend.de/service/stellenangebote",
       "status": "zero_jobs",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfg-karlsruhe": {
       "url_hashes": {},
       "resolved_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfg-offenbach": {
       "url_hashes": {},
       "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfk-bremen": {
       "url_hashes": {},
       "resolved_url": "https://www.hfk-bremen.de/de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfm-karlsruhe": {
       "url_hashes": {},
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T04:11:34Z"
     },
     "hfmt-hamburg": {
@@ -1081,63 +1081,63 @@
       "resolved_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hgb-leipzig": {
       "url_hashes": {},
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hks-ottersberg": {
       "url_hashes": {},
       "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ifs-koeln": {
       "url_hashes": {},
       "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "kh-berlin": {
       "url_hashes": {},
       "resolved_url": "https://kh-berlin.de/bewerbung/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "khm-koeln": {
       "url_hashes": {},
       "resolved_url": "https://www.khm.de/jobs/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "kunstakademie-duesseldorf": {
       "url_hashes": {},
       "resolved_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "kunstakademie-muenster": {
       "url_hashes": {},
       "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "merz-akademie": {
       "url_hashes": {},
       "resolved_url": "https://pinnwand.merz-akademie.de/stellenangebote/",
       "status": "zero_jobs",
       "zero_streak": 1,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T04:11:34Z",
       "main_text_hash": "",
       "main_lines": []
@@ -1147,14 +1147,14 @@
       "resolved_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "no-aho": {
       "url_hashes": {},
       "resolved_url": "https://www.aho.no/english/about/vacancies/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T04:11:34Z"
     },
     "no-khio": {
@@ -1162,21 +1162,21 @@
       "resolved_url": "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "rsh-duesseldorf": {
       "url_hashes": {},
       "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "se-beckmans": {
       "url_hashes": {},
       "resolved_url": "https://www.beckmans.se/om-beckmans/lediga-tjanster",
       "status": "http_error",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "se-kkh": {
@@ -1184,28 +1184,28 @@
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "se-konstfack": {
       "url_hashes": {},
       "resolved_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "se-skh": {
       "url_hashes": {},
       "resolved_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "staedelschule-frankfurt": {
       "url_hashes": {},
       "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "status": "js_shell",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "udk-berlin": {
@@ -1213,7 +1213,7 @@
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "status": "js_shell",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "bauhaus-weimar": {
@@ -1221,7 +1221,7 @@
       "resolved_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-sfu": {
       "main_text_hash": "",
@@ -1230,7 +1230,7 @@
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
       "status": "zero_jobs",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-tmu": {
       "url_hashes": {
@@ -1251,7 +1251,7 @@
       "resolved_url": "https://hr.cf.torontomu.ca/ams/faculty/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "ca-york": {
       "url_hashes": {
@@ -1266,7 +1266,7 @@
       "resolved_url": "https://www.yorku.ca/about/careers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "dk-aau": {
       "url_hashes": {
@@ -1277,14 +1277,14 @@
       "resolved_url": "https://www.stillinger.aau.dk/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fh-muenster-msd": {
       "url_hashes": {},
       "resolved_url": "https://www.fh-muenster.de/de/karriere/index",
       "status": "js_shell",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "fh-potsdam": {
@@ -1292,7 +1292,7 @@
       "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fi-aalto": {
       "url_hashes": {
@@ -1305,7 +1305,7 @@
       "resolved_url": "https://www.aalto.fi/en/open-positions",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fi-lab": {
       "main_text_hash": "",
@@ -1314,14 +1314,14 @@
       "resolved_url": "https://ats.talentadore.com/positions/33nFJS4/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
       "status": "zero_jobs",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fi-lapland": {
       "url_hashes": {},
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fi-metropolia": {
       "url_hashes": {
@@ -1336,7 +1336,7 @@
       "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "fi-tuni": {
       "url_hashes": {
@@ -1356,7 +1356,7 @@
       "resolved_url": "https://www.tuni.fi/en/tau/work-with-us",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "haw-hamburg": {
       "url_hashes": {
@@ -1365,28 +1365,28 @@
       "resolved_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hawk-hildesheim": {
       "url_hashes": {},
       "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hfu-furtwangen": {
       "url_hashes": {},
       "resolved_url": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hs-darmstadt": {
       "url_hashes": {},
       "resolved_url": "https://h-da.de/stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hs-duesseldorf-pbsa": {
       "url_hashes": {
@@ -1397,7 +1397,7 @@
       "resolved_url": "https://jobs.hs-duesseldorf.de/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hs-hannover": {
       "url_hashes": {
@@ -1408,7 +1408,7 @@
       "resolved_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "hs-mainz": {
       "url_hashes": {
@@ -1422,7 +1422,7 @@
       "resolved_url": "https://www.hs-mainz.de/karriere/professuren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "htw-berlin": {
       "url_hashes": {
@@ -1435,7 +1435,7 @@
       "resolved_url": "https://www.htw-berlin.de/karriere/jobs",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "kh-kassel": {
       "url_hashes": {
@@ -1449,14 +1449,14 @@
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "kh-mainz": {
       "url_hashes": {},
       "resolved_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "no-inn-filmskolen": {
       "url_hashes": {
@@ -1469,7 +1469,7 @@
       "resolved_url": "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "no-ntnu": {
       "url_hashes": {
@@ -1487,7 +1487,7 @@
       "resolved_url": "https://www.ntnu.no/en/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "no-oslomet": {
       "main_text_hash": "bf5926d387004c76",
@@ -1496,7 +1496,7 @@
       "resolved_url": "https://www.oslomet.no/en/about/job-openings/",
       "status": "zero_jobs",
       "zero_streak": 2,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "no-uib-kmd": {
       "url_hashes": {
@@ -1508,7 +1508,7 @@
       "resolved_url": "https://www.uib.no/en/about-uib/career-at-uib",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "se-gu-hdk": {
       "url_hashes": {
@@ -1536,7 +1536,7 @@
       "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z",
+      "updated_at": "2026-12-21T03:03:01Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "se-lu-malmo": {
@@ -1585,7 +1585,7 @@
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "se-umu-uid": {
       "url_hashes": {
@@ -1601,7 +1601,7 @@
       "resolved_url": "https://www.umu.se/en/work-with-us/open-positions/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "th-koeln-kisd": {
       "url_hashes": {
@@ -1610,7 +1610,7 @@
       "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "th-nuernberg": {
       "url_hashes": {
@@ -1619,7 +1619,7 @@
       "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     },
     "tha-augsburg": {
       "url_hashes": {
@@ -1631,7 +1631,7 @@
       "resolved_url": "https://karriere.tha.de/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-20T19:13:58Z"
+      "updated_at": "2026-12-21T03:03:01Z"
     }
   }
 }
