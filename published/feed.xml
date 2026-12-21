@@ -3,9 +3,57 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-21T03:03:01Z</updated>
+  <updated>2026-12-21T11:11:48Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:8bdb382be9c7139f</id>
+    <title>[US · UC Santa Cruz] Art &amp; Design: Games and Playable Media Program Lecturer Pool</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179485509" rel="alternate" />
+    <updated>2026-12-21T11:11:48Z</updated>
+    <author>
+      <name>University of California, Santa Cruz</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Location: Santa Cruz | Pay grade: $10,912-$12,650/course | Deadline: 2027-08-06 | Ongoing lecturer pool in Games and Playable Media seeking artists/designers with interactive art, physical computing, and sound expertise.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:58d98067d1700edc</id>
+    <title>[NL · TU Delft] PhD Position World Models and Control for Complex Robot Embodiments</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/486351" rel="alternate" />
+    <updated>2026-12-21T11:11:48Z</updated>
+    <author>
+      <name>Delft University of Technology (TU Delft)</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Delft | Pay grade: €3204-€4051/mo | Deadline: 2027-01-31 | 4-year PhD combining ML world models, nonlinear control, tactile sensing, and hardware prototyping on soft and shape-shifting robots.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:a132a9388abfdc82</id>
+    <title>[NO · NTNU] PhD Candidate in underwater hyperspectral perception and mapping for marine robotics</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/486119" rel="alternate" />
+    <updated>2026-12-21T11:11:48Z</updated>
+    <author>
+      <name>NTNU Norwegian University of Science and Technology</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Trondheim | Deadline: 2027-01-25 | 36-month MSCA PhD fellowship developing hyperspectral imaging, sensor fusion, SLAM, and 3D mapping on marine robots.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:7b907b03cb2ea9a4</id>
+    <title>[NL · TU Delft] PhD Position Human-Machine Coordination in Intelligent Buildings</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/485830" rel="alternate" />
+    <updated>2026-12-21T11:11:48Z</updated>
+    <author>
+      <name>Delft University of Technology (TU Delft)</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Delft | Pay grade: €3204-€4051/mo | Deadline: 2027-01-15 | 4-year PhD in Architecture &amp; Built Environment prototyping human-machine interaction, AI agents, and cyber-physical sensing systems.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:34b2bd46e22f6fc8</id>
     <title>[DK · Aarhus Univ. ECE] PhD in Physical AI &amp; Robot Learning</title>
@@ -906,55 +954,5 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Professorship in experimental film and moving image, engaging with media arts and interdisciplinary practice at KHM Cologne.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:47466232a57ac8cb</id>
-    <title>[NO · NTNU Trondheim] Associate Professor/Professor in Real-Time Embedded AI Systems</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/job/311721/associate-professor-professor-in-real-time-embedded-ai-systems" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
-    <title>[DE · Filmuni Babelsberg] W2 Tenure-Track Professorship 'Visual Storyworlds'</title>
-    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="creative_tech" />
-    <category term="new_media_art" />
-    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Tenure-track W2 professorship focusing on generative AI image/video systems, VFX, virtual production, and interactive/realtime media.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
-    <title>[DE · HFF München] Production Management for Digital Post-Production</title>
-    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Pay grade: EG 13 | Deadline: 2026-12-27 | Temporary production management role for digital post-production at the University for Television and Film Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
-    <title>[DE · HFF München] Tonmeister / Sound Engineer</title>
-    <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Pay grade: EG 12 | Deadline: 2026-12-27 | Permanent sound engineer (Tonmeister) position supporting film production and technology at HFF Munich.</summary>
   </entry>
 </feed>
