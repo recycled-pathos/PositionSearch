@@ -3,9 +3,34 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-21T11:11:48Z</updated>
+  <updated>2026-12-21T19:02:54Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:ec9aa5f00dfcc4ce</id>
+    <title>[KR · Woosong Univ (Daejeon)] Assistant Professor of AI Media Production and Creative Storytelling (2 Positions)</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179559217" rel="alternate" />
+    <updated>2026-12-21T19:02:54Z</updated>
+    <author>
+      <name>Woosong University</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Original: Assistant Professor of AI Media Production and Creative Storytelling | Location: Daejeon | Pay grade: KRW 50M-70M | English-taught non-tenure-track Assistant Professor positions teaching generative media arts, AI video/audio, and programming for AI media.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:178ee9e7b310aea8</id>
+    <title>[DE · RIFS / GFZ Potsdam] Planetary Transitions 2027: Potsdam Artist Residency (Artist-Researcher Fellowship)</title>
+    <link href="https://www.gfz.de/en/career/job-offers/details/11648" rel="alternate" />
+    <updated>2026-12-21T19:02:54Z</updated>
+    <author>
+      <name>GFZ Helmholtz Centre for Geosciences – Research Institute for Sustainability (RIFS)</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Original: Planetary Transitions 2027: Potsdam Artist Residency (f_m_x) | Location: Potsdam | Deadline: 2027-02-07 | Interdisciplinary Art &amp; Science residency fellowship at RIFS Potsdam (with DAAD Artists-in-Berlin &amp; City of Potsdam) exploring sustainability.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:8bdb382be9c7139f</id>
     <title>[US · UC Santa Cruz] Art &amp; Design: Games and Playable Media Program Lecturer Pool</title>
@@ -338,15 +363,15 @@
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:669437f730ee04b1</id>
-    <title>[DE · HfG Karlsruhe] Academic Staff Position in Product Design (50%)</title>
+    <title>[DE · HfG Karlsruhe] Academic Staff in Product Design (50%, E13)</title>
     <link href="https://hfg-karlsruhe.de/aktuelles/stellenausschreibung-akademische-mitarbeit-produktdesign-mwithd-50/" rel="alternate" />
     <updated>2026-12-19T02:16:42Z</updated>
     <author>
       <name>Staatliche Hochschule für Gestaltung Karlsruhe</name>
     </author>
     <category term="tech_and_design" />
-    <category term="new_media_art" />
-    <summary>Original: Stellenausschreibung: Akademische Mitarbeit Produktdesign (m/w/d) – 50 % – Bewerbungsfrist 17.01.2027 | Location: Karlsruhe | Pay grade: EG E13 | Deadline: 2027-01-17 | Academic staff position supporting teaching and research in the Product Design department at HfG Karlsruhe.</summary>
+    <category term="electronics_workshops" />
+    <summary>Original: Stellenausschreibung: Akademische Mitarbeit Produktdesign (m/w/d) – 50 % – Bewerbungsfrist 17.01.2027 | Location: Karlsruhe | Pay grade: TV-L E13 | Deadline: 2027-01-17 | 50% academic/artistic qualification position teaching design, prototyping, and digital modeling at HfG Karlsruhe.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:ae8c45016fdab100</id>
@@ -496,43 +521,6 @@
     <summary>Original: Postdoctoral position in Formulation Technology with focus on characterization of soft matter using AF4-SANS. (PA2026/3276) | Location: Malmö / Lund | Postdoctoral research position focusing on advanced material characterization of soft matter.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:5ff1ff0e80a8e404</id>
-    <title>[NO · AHO Oslo] PhD Research Fellowship in Landscape Studies</title>
-    <link href="https://www.jobbnorge.no/ledige-stillinger/stilling/312808/phd-research-fellowship" rel="alternate" />
-    <updated>2026-12-18T22:12:46Z</updated>
-    <author>
-      <name>Oslo School of Architecture and Design (AHO)</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: PhD Research Fellowship | Location: Oslo | PhD fellowship exploring landscape, cultural geography, and multispecies ecologies at an architecture and design school.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:6b2b83dee09d7174</id>
-    <title>[NO · AHO Oslo] PhD Research Fellowship in Industrial Design and Artificial Intelligence</title>
-    <link href="https://www.jobbnorge.no/ledige-stillinger/stilling/312858/phd-research-fellowship" rel="alternate" />
-    <updated>2026-12-18T17:14:19Z</updated>
-    <author>
-      <name>Oslo School of Architecture and Design (AHO)</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <category term="tech_and_design" />
-    <summary>Original: PhD Research Fellowship | Location: Oslo | A PhD research position exploring the implementation of artificial intelligence within industrial design practice at AHO.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:eac2a9335e8f06d8</id>
-    <title>[NO · AHO Oslo] PhD Research Fellowship in Interaction and Service Design</title>
-    <link href="https://www.jobbnorge.no/ledige-stillinger/stilling/312920/phd-research-fellowship" rel="alternate" />
-    <updated>2026-12-18T17:14:19Z</updated>
-    <author>
-      <name>Oslo School of Architecture and Design (AHO)</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <category term="electronics_workshops" />
-    <summary>Original: PhD Research Fellowship | Location: Oslo | A PhD position focusing on digital societal development, prototyping, and AI-assisted software development in design.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:2b75b9007196069f</id>
     <title>[DE · ifs Köln] Lecturer in Directing / Showreel Production for Graduates</title>
     <link href="https://www.filmschule.de/de/aktuelles/jobs/lehrauftrag-regie-showreel-produktion-fuer-absolventinnen-0" rel="alternate" />
@@ -614,17 +602,6 @@
     <summary>Original: W2-Gastprofessur im Orientierungsbereich | Location: Münster | Pay grade: W2 | Deadline: 2029-07-31 | International artist required to guide foundational creative and artistic processes for beginning art students.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:443fa75acc005f76</id>
-    <title>[DE · HfBK Dresden] Rector / President (m/f/d)</title>
-    <link href="https://jobs.b-ite.com/jobposting/6c0db147ffb4b1f9c6b0bdf643fe4f793bcd2d810" rel="alternate" />
-    <updated>2026-12-18T13:02:18Z</updated>
-    <author>
-      <name>Hochschule für Bildende Künste Dresden</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Rektorin/Rektor (m/w/d) | Location: Dresden | Pay grade: W 3 | Deadline: 2027-01-31 | Leadership position as Rector at the Academy of Fine Arts Dresden, overseeing artistic and academic programs.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:375cd49c86b5541a</id>
     <title>[DE · KA Münster] W3 Professorship in Textile Practices</title>
     <link href="https://stellen.kunstakademie-muenster.de/jobposting/cf67059f9602edae23f3fc300fb4c704582592f00" rel="alternate" />
@@ -634,17 +611,6 @@
     </author>
     <category term="tech_and_design" />
     <summary>Original: W3-Professur Textile Praktiken / W3-Professorship Textile Practices | Location: Münster | Pay grade: W3 | Deadline: 2027-01-10 | Professorship for an internationally recognized artist engaging with textiles as an open contemporary artistic field.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:6dfd1f7d9f1f678b</id>
-    <title>[DE · HFBK Hamburg] Campus Management System Administrator</title>
-    <link href="https://jobs.hfbk-hamburg.de/jobposting/aee2ab1a2c70051415656c77e985ab9365f6f03e0" rel="alternate" />
-    <updated>2026-12-18T13:02:18Z</updated>
-    <author>
-      <name>Hochschule für bildende Künste Hamburg</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Systembetreuer*in Campusmanagement | Location: Hamburg | Pay grade: EG 11 | Deadline: 2027-03-01 | System administrator for campus management at the Hamburg University of Fine Arts.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:0ba887bb614c2c27</id>
@@ -861,16 +827,6 @@
     <summary>Original: Ausschreibung: Professur für Horn (w/m/d) | Location: Bremen | Pay grade: W 2 | Deadline: 2027-01-07 | Professorship position for horn instruction in the music department.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:09b76243bddcc00b</id>
-    <title>[DE · HfK Bremen] Teaching Assignment for Jazz Piano</title>
-    <link href="https://www.hfk-bremen.de/media/filer_public/65/61/65619b09-d817-465d-af57-2f76a558c0f4/hfk_bremen-stellenausschreibung-lehrauftrag_klavier_jazz-wp26_24.pdf" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Hochschule für Künste Bremen</name>
-    </author>
-    <summary>Original: Ausschreibung: Lehrauftrag für Klavier (Jazz) | Location: Bremen | Deadline: 2027-01-12 | Lectureship position for jazz piano instruction in the music department.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:0bf2aab2c7eef55c</id>
     <title>[CA · TMU Creative] Tenure Track Position in the Department of Architectural Science</title>
     <link href="https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561955" rel="alternate" />
@@ -918,7 +874,7 @@
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:b28bfe632e5a30a6</id>
-    <title>[DE · Filmuni Babelsberg] W2 Professorship 'Future of Sound – Acoustics and Audio Technology'</title>
+    <title>[DE · Filmuni Babelsberg] W2 Professorship in Future of Sound – Acoustics and Audio Technology</title>
     <link href="https://karriere.filmuniversitaet.de/jobposting/7381ea070804f2f1477f43a65e1d9197206f48660" rel="alternate" />
     <updated>2026-12-18T00:09:13Z</updated>
     <author>
@@ -926,8 +882,7 @@
     </author>
     <category term="creative_tech" />
     <category term="new_media_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: W2 -Professur „Future of Sound – Acoustics and Audio Technology” | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Permanent W2 professorship covering acoustics, electroacoustics, audio programming (Python), DSP, audio electronics, and Spatial Audio Lab.</summary>
+    <summary>Original: W2 -Professur „Future of Sound – Acoustics and Audio Technology” | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship dedicated to acoustics, audio technology, and future sound practices at Film University Babelsberg.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:9fad11e88fdca7cf</id>
@@ -954,5 +909,55 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Professorship in experimental film and moving image, engaging with media arts and interdisciplinary practice at KHM Cologne.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:47466232a57ac8cb</id>
+    <title>[NO · NTNU Trondheim] Associate Professor/Professor in Real-Time Embedded AI Systems</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/311721/associate-professor-professor-in-real-time-embedded-ai-systems" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
+    <title>[DE · HFF München] Digital Post-Production Supervisor &amp; Media Tech Instructor</title>
+    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Fernsehen und Film München</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="ai_in_art" />
+    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Pay grade: TV-L E13 | Deadline: 2026-12-27 | Teaching digital media technologies and managing VFX, AI, color grading, and post-production workflows at HFF Munich.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
+    <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
+    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="new_media_art" />
+    <category term="creative_tech" />
+    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
+    <title>[DE · HFF München] Sound Engineer / Tonmeister (Post-Production &amp; Studios)</title>
+    <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Fernsehen und Film München</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Pay grade: TV-L E12 | Deadline: 2026-12-27 | Permanent 90% sound post-production engineer and audio studio systems lead in Dept. II Technology at HFF Munich.</summary>
   </entry>
 </feed>

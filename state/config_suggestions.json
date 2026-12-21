@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:12:30Z",
+  "updated_at": "2026-12-21T19:02:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -55,6 +55,16 @@
       "university_id": "fh-muenster-msd",
       "issue": "Configured jobs_url https://www.fh-muenster.de/karriere/index.php redirects and renders listings client-side via BITE JS.",
       "suggestion": "Add karriere.fh-muenster.de (BITE portal) to allowed_domains and poll its BITE feed alongside https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen."
+    },
+    {
+      "university_id": "hfu-furtwangen",
+      "issue": "Configured jobs_url https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote timed out during scrape.",
+      "suggestion": "Page (and English mirror https://www.hs-furtwangen.de/en/careers/job-opportunities) renders listings directly in HTML; increase request timeout or retry count."
+    },
+    {
+      "university_id": "hfg-offenbach",
+      "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
+      "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
     }
   ]
 }

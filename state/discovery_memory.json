@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T11:12:00Z",
+  "updated_at": "2026-12-21T19:02:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-19T18:07:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -25,7 +25,10 @@
     "de-game-xr-vfx-film": "2026-12-21T11:12:00Z",
     "eu-euraxess-art-tech": "2026-12-21T11:12:00Z",
     "ca-hexagram-research-labs": "2026-12-21T11:12:00Z",
-    "us-art-ai-hci-boards": "2026-12-21T11:12:00Z"
+    "us-art-ai-hci-boards": "2026-12-21T11:12:00Z",
+    "de-interamt-public-media-labs": "2026-12-21T19:02:00Z",
+    "de-art-science-speculative": "2026-12-21T19:02:00Z",
+    "kr-english-global-boards": "2026-12-21T19:02:00Z"
   },
   "seen_external_urls": [
     "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
@@ -63,6 +66,9 @@
     "https://euraxess.ec.europa.eu/jobs/482962",
     "https://www.stellenwerk.de/duisburg-essen/unterstuetzung-fuer-servicezentrale-fuer-medientechnik-am-campus-duisburg-gesucht-261125-280596",
     "https://euraxess.ec.europa.eu/jobs/486435",
-    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179603841"
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179603841",
+    "https://www.gfz.de/en/career/job-offers/details/11648",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179559217",
+    "https://interamt.de/koop/app/stelle?id=1524573"
   ]
 }

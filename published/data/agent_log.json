@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T11:11:48Z",
-  "last_full_run_at": "2026-12-20T19:13:58Z",
+  "generated_at": "2026-12-21T19:02:54Z",
+  "last_full_run_at": "2026-12-21T19:02:54Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-21T19:02:54Z",
+      "run_diff_id": "diff-20261221T154129Z",
+      "run_mode": "full_daily",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 4,
+      "monitored_rejected_new": 53,
+      "broken_portals_audited": 1,
+      "proactive_added": 3,
+      "proactive_active_total": 31,
+      "total_public_jobs": 134,
+      "web_searches_used": 11,
+      "elapsed_seconds": 120
+    },
     {
       "ts": "2026-12-21T11:11:48Z",
       "run_diff_id": "diff-20261220T151335Z",
@@ -90,6 +104,16 @@
   ],
   "pending_detail_fetch": [
     {
+      "job_id": "ec33dd81ad7f8fdd",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral position in applied mathematics specialising in anomaly detection in satellite data time series (PA2026/3743)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1003639/type:job/where:4/apply:1",
+      "reason": "Title-only entry involving satellite remote sensing and anomaly detection; requesting full posting text to check ML/remote sensing scope.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
       "job_id": "b70b6df8908d7a6d",
       "university_id": "se-gu-hdk",
       "university_short": "GU / HDK-Valand",
@@ -161,6 +185,536 @@
     }
   ],
   "recent_rejections": [
+    {
+      "job_id": "725201b7b0eb7c37",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Senior Lecturer in Mathematics (PA2026/3537)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996666/type:job/where:4/apply:1",
+      "reason": "Pure mathematics faculty position in Faculty of Science; unrelated to art, design, media, or sensing labs.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "cf5628b21230462b",
+      "university_id": "hs-mainz",
+      "university_short": "HS Mainz",
+      "country": "DE",
+      "title": "Assistentin / Assistent (w/m/d) zur Unterstützung der Fachgruppe Wirtschaftsinformatik/Angewandte Informatik | Vergütung Entgeltgruppe 10 TV-L | Bewerbungsfrist bis 17.01.2027",
+      "url": "https://www.hs-mainz.de/fileadmin/Hochschule/Stellenangebote/2026-35_FBW_Assistent-in_FG_WI-AI.pdf",
+      "reason": "Administrative/secretarial support role in Business Informatics; unrelated to design/media/electronics labs.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "09b76243bddcc00b",
+      "university_id": "hfk-bremen",
+      "university_short": "HfK Bremen",
+      "country": "DE",
+      "title": "Ausschreibung: Lehrauftrag für Klavier (Jazz)",
+      "url": "https://www.hfk-bremen.de/media/filer_public/65/61/65619b09-d817-465d-af57-2f76a558c0f4/hfk_bremen-stellenausschreibung-lehrauftrag_klavier_jazz-wp26_24.pdf",
+      "reason": "Traditional jazz piano instrumental teaching; no creative-tech or sound-art focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "cddfc0d4cb8f20f0",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "eCampus",
+      "url": "https://www.hfg-offenbach.de/de/pages/ecampus-1",
+      "reason": "Non-job student eCampus portal and semester schedule page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "af440185d905a5f2",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Bachelor- und Masterstudium Design",
+      "url": "https://www.hfg-offenbach.de/de/pages/bachelor-und-masterstudium-design",
+      "reason": "Non-job degree program information page scraped from navigation.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "ab4cedf0d8dcb570",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Postgraduiertenstudium",
+      "url": "https://www.hfg-offenbach.de/de/pages/postgraduiertenstudium",
+      "reason": "Non-job postgraduate degree admissions page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "a09326ba8efe2a78",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Wohnen",
+      "url": "https://www.hfg-offenbach.de/de/pages/wohnen",
+      "reason": "Non-job student housing information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "90cef83b07813c85",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Und nach dem Studium? Berufsbilder",
+      "url": "https://www.hfg-offenbach.de/de/pages/und-nach-dem-studium-berufsbilder",
+      "reason": "Non-job alumni career showcase page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "90675b3115714bde",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Bewerbung & Studienberatung",
+      "url": "https://www.hfg-offenbach.de/de/pages/bewerbung-und-studienberatung",
+      "reason": "Non-job admissions and study-advising page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "858e4c8af1316409",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Prüfungen und Ordnungen",
+      "url": "https://www.hfg-offenbach.de/de/pages/pruefungen-und-ordnungen",
+      "reason": "Non-job exam schedules and regulations page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "854377160f69c45c",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Leitbild Lehre",
+      "url": "https://www.hfg-offenbach.de/de/pages/leitbild-lehre",
+      "reason": "Non-job institutional mission statement page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "5c2d903aec38fe1b",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Studierendenwerk",
+      "url": "https://www.hfg-offenbach.de/de/pages/studierendenwerk",
+      "reason": "Non-job student services (Mensa/housing) page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "4bc75093a2fab828",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Stipendien",
+      "url": "https://www.hfg-offenbach.de/de/pages/stipendien",
+      "reason": "Non-job student scholarships information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "45226b74ecebde48",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Diplom (läuft aus)",
+      "url": "https://www.hfg-offenbach.de/de/pages/diplom-laeuft-aus",
+      "reason": "Non-job legacy degree information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "3f4271993a612e89",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Studieninformationszentrum (StuZ)",
+      "url": "https://www.hfg-offenbach.de/de/pages/studieninformationszentrum-stuz",
+      "reason": "Non-job student administration center page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "39da58da91972b2d",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Bachelor- und Masterstudium Kunst",
+      "url": "https://www.hfg-offenbach.de/de/pages/bachelor-und-masterstudium-kunst",
+      "reason": "Non-job degree program information page scraped from navigation.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "27e8cd1f7f1171ad",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Gasthören",
+      "url": "https://www.hfg-offenbach.de/de/pages/gasthoeren",
+      "reason": "Non-job guest auditor information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "0ab6d22aac4e0962",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Kinderbetreuung",
+      "url": "https://www.hfg-offenbach.de/de/pages/kinderbetreuung",
+      "reason": "Non-job campus childcare information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "025356e339073594",
+      "university_id": "hfg-offenbach",
+      "university_short": "HfG Offenbach",
+      "country": "DE",
+      "title": "Psychosoziale Beratung",
+      "url": "https://www.hfg-offenbach.de/de/pages/psychosoziale-beratung",
+      "reason": "Non-job student counseling information page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "6dfd1f7d9f1f678b",
+      "university_id": "hfbk-hamburg",
+      "university_short": "HFBK Hamburg",
+      "country": "DE",
+      "title": "Systembetreuer*in Campusmanagement",
+      "url": "https://jobs.hfbk-hamburg.de/jobposting/aee2ab1a2c70051415656c77e985ab9365f6f03e0",
+      "reason": "Standard campus ERP (HISinOne) IT administration; no art/media/workshop angle.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "443fa75acc005f76",
+      "university_id": "hfbk-dresden",
+      "university_short": "HfBK Dresden",
+      "country": "DE",
+      "title": "Rektorin/Rektor (m/w/d)",
+      "url": "https://jobs.b-ite.com/jobposting/6c0db147ffb4b1f9c6b0bdf643fe4f793bcd2d810",
+      "reason": "Senior executive university administration/governance role (Rector W3), not a practitioner/teaching/lab position.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "ea0ab94847db4968",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Mitarbeiter (m/w/d) in der Personalabteilung",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/dfd77a6bb6eb9d0141a6070125480ebf9afaa3090",
+      "reason": "Pure HR administration role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "7ea1201919d842b5",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Juristischer Mitarbeiter (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/da8fe9f7df640e695f99ad52304f82a02c6e893e0",
+      "reason": "Pure legal counsel role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "7ad6f000869ca1b7",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Marketing- und Studiengangsmanager (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/ab501e00d872db19585968229597a2d39084f1220",
+      "reason": "Pure PR, social media marketing, and degree-program administration.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "5c49984cb0a331d5",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Projektmitarbeiter Teamassistenz & Veranstaltungskoordination (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/aa19d9bd6c0a08b2e6fd82bb7cf4d9cde6972ba00",
+      "reason": "Pure administrative assistant and general event coordination role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "5a330af101dcb3ad",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Ausbildungsplatz als Kauffrau/Kaufmann für Büromanagement (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/7ce11c4cf042eb869880e0b1be7af1ed4117adba0",
+      "reason": "Clerical office management vocational apprenticeship.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "3db68bf174fafb03",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Webentwickler TYPO3 (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/ecf729a7d04b320b652966c489850fbccb5e83400",
+      "reason": "Standard institutional CMS (TYPO3/PHP) web maintenance; no creative-tech or media-art focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "2b2f43dc1929c18b",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Mitarbeiter (m/w/d) im technischen Betrieb der HdM Schwerpunkt Bau- und Gebäudemanagement",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/b31abe6d0b21ab879412e236e9179eb65fc7938c0",
+      "reason": "Civil construction and facility/building management.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "1f0e91e05abadfce",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Linux Systemadministrator (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/aaef6fee17f28c40f1b808476eefe5fae6b43d600",
+      "reason": "Standard Core-IT Linux sysadmin for email/groupware/ticketing; no media-lab or creative-tech focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "8f2f4f82ce9d192d",
+      "university_id": "hbksaar",
+      "university_short": "HBKsaar",
+      "country": "DE",
+      "title": "W3-Professur für Malerei / Zeichnung (m/w/d)",
+      "url": "https://stellen.hbksaar.org/jobposting/2dc5d4b6fd65a322bc37e7914d7d2cf12e49e49b0",
+      "reason": "Traditional painting and drawing professorship; no media-art, design-tech, or workshop focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "fbb8d9af914e8abc",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "IT-Architektur-Spezialist*in für EAM & Service Portfolio Management (m/w/d) | EG 13 TV-L",
+      "url": "https://stellen.folkwang-uni.de/jobposting/259edce3c56634cad97ab08e8c74644034d9d8710",
+      "reason": "Central enterprise IT architecture and cloud infrastructure governance (GDU); no creative/media-lab scope.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "b7435f94d106a236",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Studentische Beschäftigte | Folkwang StudiScouts (EG 3 TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/a2254819c963625b1abc3312acbc568f8df13b4c0",
+      "reason": "Student assistant role for general prospective-student outreach (StudiScouts).",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "8280cf243c7774b3",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Sachbearbeiter*in Reisekosten (Dienstreisemanagement) (EG 9a TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/bf23854947fe09b23404e59205aa071f4143d6050",
+      "reason": "Pure travel expense accounting and administrative clerk role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "673f3d2ddee3f48f",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "W2-Professur für „Physical Theatre”",
+      "url": "https://stellen.folkwang-uni.de/jobposting/dd5988bb470f9d8e70392ddd752ff9a0ac1aa8e90",
+      "reason": "Movement/Physical Theatre performance professorship; no media-art, stage-tech, or creative-tech focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "51b0330d0f0cd41f",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Chief Information Security Officer (CISO) (EG 13 TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/49d6209dd4b0d7a77a727e25de0daa79e8fe3b090",
+      "reason": "Pure IT information security governance and compliance role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "356f94031a2ba96c",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Ausbildungsplatz zum Fachinformatiker*in Systemintegration",
+      "url": "https://stellen.folkwang-uni.de/jobposting/b4c5625a732c63336e4e12b58338be820584933e0",
+      "reason": "Vocational IT apprenticeship (Ausbildungsplatz Fachinformatiker Systemintegration).",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "1cc93b50cd2d7636",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Bibliothekar*in (B.A. oder Dipl.) | EG 9b",
+      "url": "https://stellen.folkwang-uni.de/jobposting/3601c456c1ca457697e501bd196c4647211bc4b60",
+      "reason": "Standard academic library position; no art-tech or media-lab focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "155e46e19da09229",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "W2-Professur für Jazz-Saxophon und Ensembleleitung (50%)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/dd11701649758c9e37f584176c89b28978e1d5b40",
+      "reason": "Traditional jazz saxophone performance and ensemble direction.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "1013ab531586c8cb",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Mitarbeiter*in Poststelle (EG 4 TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/3c96562876f24f39882446c334524c5393e164470",
+      "reason": "Mailroom clerical support (Poststelle).",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "0f0ad5ac2bdbb5b2",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Spezialist*in für IAM & IT-Infrastruktur (m/w/d) | EG 13 TV-L",
+      "url": "https://stellen.folkwang-uni.de/jobposting/9dbba7778e3878114583ee4d3b8ed2c7a6fe76dc0",
+      "reason": "Standard IAM, LDAP, and enterprise IT infrastructure administration.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "0d227e5a9122dc6f",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "W2-Professur für Partienstudium/Musikalische Einstudierung im Studiengang Musical",
+      "url": "https://stellen.folkwang-uni.de/jobposting/ce82054283e76a5ef9dd8d4eb2df29934a53202b0",
+      "reason": "Musical theatre vocal coaching/répétiteur professorship; unrelated to media art or technology.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "9c3ae567b6073b7c",
+      "university_id": "filmuniversitaet-babelsberg",
+      "university_short": "Filmuni Babelsberg",
+      "country": "DE",
+      "title": "33/26 - Akademische*r Mitarbeiter*in Sprecherziehung (Qualifizierung)",
+      "url": "https://karriere.filmuniversitaet.de/jobposting/782d50271b4c0923f4721cc5c4d8b36ea411d2ce0",
+      "reason": "Acting voice/speech pedagogy (Sprecherziehung); unrelated to media art, creative tech, or sound engineering.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "f7a757a527117972",
+      "university_id": "filmakademie-bw",
+      "university_short": "Filmakademie BW",
+      "country": "DE",
+      "title": "Personalreferent*in (m/w/d) Personal & Honorare mit Leitungsperspektive",
+      "url": "https://jobs.animationsinstitut.de/jobposting/535a38eaf9b429f884f80f6d1e3abe0d36a2cb250",
+      "reason": "Pure HR and payroll/honoraria management role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "a2bb4f667f765513",
+      "university_id": "filmakademie-bw",
+      "university_short": "Filmakademie BW",
+      "country": "DE",
+      "title": "Projektbetreuung (m/w/d) für den Studienbereich Drehbuch",
+      "url": "https://jobs.animationsinstitut.de/jobposting/d88d83104d06bfc01eebf40ea902cabf013186fc0",
+      "reason": "Study-program administration for Screenwriting; no creative-tech, media-art, or workshop component.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "c11e16fed6920065",
+      "university_id": "fi-uniarts",
+      "university_short": "Uniarts Helsinki",
+      "country": "FI",
+      "title": "Hourly-paid teacher of violin music",
+      "url": "https://taiy.varbi.com/en/what:job/jobID:1004543/type:job/where:4/apply:1",
+      "reason": "Traditional classical violin performance teaching with no media-art, sound-tech, or creative-tech focus.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "d9df7ce6481f33e6",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Open application for Aalto University",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Open-application-for-Aalto-University_R34147",
+      "reason": "Generic open-application placeholder rather than a specific vacancy.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "bee6309139466575",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Business Developers in Deep Tech (R2B)",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Business-Developers-in-Deep-Tech--R2B-_R44677",
+      "reason": "Business development / commercialization role unrelated to art, design, media, or lab engineering.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "d36347fa01ff2ac4",
+      "university_id": "dk-royal-academy",
+      "university_short": "Royal Danish Academy",
+      "country": "DK",
+      "title": "Holmen 2027-01-11 AC-fuldmægtig til bacheloroptagelse og specialpædagogisk støtte i Studieadministrationen på Det Kongelige Akademi",
+      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=175720&DepartmentId=19061&MediaId=5",
+      "reason": "Pure student admissions and disability support administration requiring Danish.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "f8c455d48b9e0b31",
+      "university_id": "dk-itu",
+      "university_short": "ITU Copenhagen",
+      "country": "DK",
+      "title": "please create a job agent",
+      "url": "https://delta.hr-manager.net/Agent/Subscription.aspx?customer=ituniversitetet&UIculture=en",
+      "reason": "Non-job navigation/subscription page scraped from ITU vacancies.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "e95f888b4c2114ae",
+      "university_id": "dk-itu",
+      "university_short": "ITU Copenhagen",
+      "country": "DK",
+      "title": "IT-Universitetet søger forskningskommunikatør (vikariat)",
+      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181933&DepartmentId=3439&MediaId=5",
+      "reason": "Pure PR/journalistic research communication role in central communications requiring Danish; no art/media/lab work.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "c0da5282193c3c6c",
+      "university_id": "dk-itu",
+      "university_short": "ITU Copenhagen",
+      "country": "DK",
+      "title": "HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København",
+      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181934&DepartmentId=3439&MediaId=5",
+      "reason": "Pure HR and payroll administration role.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "b5b91b5d32ed4ac7",
+      "university_id": "dk-itu",
+      "university_short": "ITU Copenhagen",
+      "country": "DK",
+      "title": "Read about ITU's PhD programme here.",
+      "url": "https://en.itu.dk/sitecore/service/notfound.aspx?item=web%3a%7b38D814F4-A0B4-42D7-B413-6BC3CE913B7D%7d%40en",
+      "reason": "Non-job broken 404/info page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
+    {
+      "job_id": "4e4a91fcfac01d89",
+      "university_id": "dk-itu",
+      "university_short": "ITU Copenhagen",
+      "country": "DK",
+      "title": "About ITU",
+      "url": "https://en.itu.dk/About-ITU",
+      "reason": "Non-job institutional overview page.",
+      "decided_at": "2026-12-21T19:02:54Z"
+    },
     {
       "job_id": "f30b6948ce6b6b0f",
       "university_id": "se-gu-hdk",
@@ -422,16 +976,6 @@
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
-      "job_id": "8f2f4f82ce9d192d",
-      "university_id": "hbksaar",
-      "university_short": "HBKsaar",
-      "country": "DE",
-      "title": "W3-Professur für Malerei / Zeichnung (m/w/d)",
-      "url": "https://stellen.hbksaar.org/jobposting/2dc5d4b6fd65a322bc37e7914d7d2cf12e49e49b0",
-      "reason": "Fine art painting and drawing W3 professorship without media art, creative tech, or workshop focus.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
       "job_id": "d220ea45594b05ce",
       "university_id": "hbk-essen",
       "university_short": "HBK Essen",
@@ -472,26 +1016,6 @@
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
-      "job_id": "c426c6c07714e14a",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Wissenschaftliche*n Mitarbeiter*in (EG 13 TV-L)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/8f5534464f1ea16074a4de0bb38db50debf878f00",
-      "reason": "Psychology/sports-medicine research associate in artists' health (MRT/fNIRS) outside media art, creative tech, or electronics labs.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "b7435f94d106a236",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Studentische Beschäftigte | Folkwang StudiScouts (EG 3 TV-L)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/a2254819c963625b1abc3312acbc568f8df13b4c0",
-      "reason": "Internal student-only social media/journalism assistant role (EG 3 TV-L).",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
       "job_id": "8d38224cbf3caca7",
       "university_id": "folkwang-essen",
       "university_short": "Folkwang",
@@ -499,116 +1023,6 @@
       "title": "Sachbearbeiter*in für Personalangelegenheiten - Hilfskräfte und Fehlzeiten (EG 9a TV-L)",
       "url": "https://stellen.folkwang-uni.de/jobposting/71173299145b80d3a544d8243ceac54b46d24c940",
       "reason": "Pure HR administration clerk role (contracts and absences).",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "673f3d2ddee3f48f",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "W2-Professur für „Physical Theatre”",
-      "url": "https://stellen.folkwang-uni.de/jobposting/dd5988bb470f9d8e70392ddd752ff9a0ac1aa8e90",
-      "reason": "Physical Theatre performing arts professorship unrelated to creative technology, media art, or workshops.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "356f94031a2ba96c",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Ausbildungsplatz zum Fachinformatiker*in Systemintegration",
-      "url": "https://stellen.folkwang-uni.de/jobposting/b4c5625a732c63336e4e12b58338be820584933e0",
-      "reason": "Entry-level IT support apprenticeship (Ausbildung) in central IT services.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "1cc93b50cd2d7636",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Bibliothekar*in (B.A. oder Dipl.) | EG 9b",
-      "url": "https://stellen.folkwang-uni.de/jobposting/3601c456c1ca457697e501bd196c4647211bc4b60",
-      "reason": "Library science / cataloging staff role (EG 9b) without creative technology or lab/workshop focus.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "155e46e19da09229",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "W2-Professur für Jazz-Saxophon und Ensembleleitung (50%)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/dd11701649758c9e37f584176c89b28978e1d5b40",
-      "reason": "Instrumental Jazz Saxophone professorship without creative technology or media art focus.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "1013ab531586c8cb",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Mitarbeiter*in Poststelle (EG 4 TV-L)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/3c96562876f24f39882446c334524c5393e164470",
-      "reason": "Facilities mailroom staff position (EG 4 TV-L).",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "0d227e5a9122dc6f",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "W2-Professur für Partienstudium/Musikalische Einstudierung im Studiengang Musical",
-      "url": "https://stellen.folkwang-uni.de/jobposting/ce82054283e76a5ef9dd8d4eb2df29934a53202b0",
-      "reason": "Musical theatre vocal coaching and piano accompaniment professorship with no technology/media angle.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "9c3ae567b6073b7c",
-      "university_id": "filmuniversitaet-babelsberg",
-      "university_short": "Filmuni Babelsberg",
-      "country": "DE",
-      "title": "33/26 - Akademische*r Mitarbeiter*in Sprecherziehung (Qualifizierung)",
-      "url": "https://karriere.filmuniversitaet.de/jobposting/782d50271b4c0923f4721cc5c4d8b36ea411d2ce0",
-      "reason": "Speech and vocal coaching academic staff role in Acting (B.A. Schauspiel), unrelated to media tech or sound engineering.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "f7a757a527117972",
-      "university_id": "filmakademie-bw",
-      "university_short": "Filmakademie BW",
-      "country": "DE",
-      "title": "Personalreferent*in (m/w/d) Personal & Honorare mit Leitungsperspektive",
-      "url": "https://jobs.animationsinstitut.de/jobposting/535a38eaf9b429f884f80f6d1e3abe0d36a2cb250",
-      "reason": "Pure HR and payroll/contracts administration role.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "ae9f274fb3687cc8",
-      "university_id": "filmakademie-bw",
-      "university_short": "Filmakademie BW",
-      "country": "DE",
-      "title": "Mitarbeiter*in im Bereich Event (m/w/d) für die FMX",
-      "url": "https://jobs.animationsinstitut.de/jobposting/7b811700dc48ef306dc8c020f3586feedfa0bc040",
-      "reason": "Event coordination and commercial exhibitor administration for FMX conference without technical or creative production duties.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "a2bb4f667f765513",
-      "university_id": "filmakademie-bw",
-      "university_short": "Filmakademie BW",
-      "country": "DE",
-      "title": "Projektbetreuung (m/w/d) für den Studienbereich Drehbuch",
-      "url": "https://jobs.animationsinstitut.de/jobposting/d88d83104d06bfc01eebf40ea902cabf013186fc0",
-      "reason": "Administrative teaching/schedule coordination for Screenwriting department.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "87335f8944b34d92",
-      "university_id": "filmakademie-bw",
-      "university_short": "Filmakademie BW",
-      "country": "DE",
-      "title": "Senior Web Developer PHP/Symfony (m/w/d)",
-      "url": "https://jobs.animationsinstitut.de/jobposting/cf8e1b859f82871c07109ffe39b65305d5105eb60",
-      "reason": "Standard backend PHP/Symfony web developer role without creative technology, media art, or lab/AV duties.",
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
@@ -672,16 +1086,6 @@
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
-      "job_id": "f8c455d48b9e0b31",
-      "university_id": "dk-itu",
-      "university_short": "ITU Copenhagen",
-      "country": "DK",
-      "title": "please create a job agent",
-      "url": "https://delta.hr-manager.net/Agent/Subscription.aspx?customer=ituniversitetet&UIculture=en",
-      "reason": "Non-job HR-Manager job-agent subscription page.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
       "job_id": "f407619b3ab4d235",
       "university_id": "dk-itu",
       "university_short": "ITU Copenhagen",
@@ -722,16 +1126,6 @@
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
-      "job_id": "b5b91b5d32ed4ac7",
-      "university_id": "dk-itu",
-      "university_short": "ITU Copenhagen",
-      "country": "DK",
-      "title": "Read about ITU's PhD programme here.",
-      "url": "https://en.itu.dk/sitecore/service/notfound.aspx?item=web%3a%7b38D814F4-A0B4-42D7-B413-6BC3CE913B7D%7d%40en",
-      "reason": "Non-job broken/not-found navigation link.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
       "job_id": "87a9d1bf9fd1cf68",
       "university_id": "dk-itu",
       "university_short": "ITU Copenhagen",
@@ -759,16 +1153,6 @@
       "title": "PhD position in Modular Algebraic Verification of Compilers (MAVERIC) at IT University of Copenhagen",
       "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=119&ProjectId=181924&DepartmentId=3439&MediaId=5",
       "reason": "Pure theoretical computer science PhD in formal compiler verification with no art, media, AI, or hardware/sensing angle.",
-      "decided_at": "2026-12-20T19:13:58Z"
-    },
-    {
-      "job_id": "4e4a91fcfac01d89",
-      "university_id": "dk-itu",
-      "university_short": "ITU Copenhagen",
-      "country": "DK",
-      "title": "About ITU",
-      "url": "https://en.itu.dk/About-ITU",
-      "reason": "Non-job 'About ITU' navigation page.",
       "decided_at": "2026-12-20T19:13:58Z"
     },
     {
@@ -2300,371 +2684,11 @@
       "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3884",
       "reason": "Legal privacy compliance and records management specialist role.",
       "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "85aac0563cbf8a05",
-      "university_id": "ca-nscad",
-      "university_short": "NSCAD",
-      "country": "CA",
-      "title": "",
-      "url": "https://nscad.ca/wp-content/uploads/2026/11/Vacancy-Notice-for-Winter-2027_-Individual-Course-Appointment_v7.pdf",
-      "reason": "Expired Winter 2027 sessional call (deadline 2026-11-18) for traditional drawing and intermediate studio photography.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ea749464a89c27ab",
-      "university_id": "ca-concordia",
-      "university_short": "Concordia",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.concordia.ca/finearts/about/curriculab.html",
-      "reason": "Non-job internal curriculum development lab information page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "8e21846e1167dc77",
-      "university_id": "ca-concordia",
-      "university_short": "Concordia",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.concordia.ca/hr/jobs.html",
-      "reason": "Non-job general HR landing page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "384fd4e3c27b58fc",
-      "university_id": "ca-concordia",
-      "university_short": "Concordia",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.concordia.ca/hr/jobs/openings.html",
-      "reason": "Non-job HR job categories overview page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ee754310fc81a8ca",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6296",
-      "reason": "Custodial and janitorial building services role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "d2608ed85e72ecc5",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6301",
-      "reason": "Custodial and janitorial building services role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ce38114ce016be6c",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6186",
-      "reason": "Campus security patrol agent role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "c6384e7f24e513d0",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6317",
-      "reason": "Kitchen dishwashing/stewarding role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "c2ca3419080c1440",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6318",
-      "reason": "Hospitality and conference event management role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "b2ee275a03d0bf38",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6298",
-      "reason": "Hospitality food and beverage management role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "7fc2ba55ca45431f",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6281",
-      "reason": "Kitchen culinary role (Demi Chef de Partie).",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "3d47cc52f4f8d04a",
-      "university_id": "ca-banff",
-      "university_short": "Banff Centre",
-      "country": "CA",
-      "title": "",
-      "url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&cws=39&rid=6275",
-      "reason": "Outdoor groundskeeping and snow removal role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "7aac53e0cb307569",
-      "university_id": "ca-auarts",
-      "university_short": "AUArts",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.dayforcehcm.com/CandidatePortal/en-US/auarts",
-      "reason": "Non-job generic link to the external Dayforce candidate portal.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "998005c4bbb5648b",
-      "university_id": "alanus-hochschule",
-      "university_short": "Alanus",
-      "country": "DE",
-      "title": "",
-      "url": "https://www.alanus.edu/aus-der-hochschule/stellenausschreibung-fachbereichsasassistenz-kpt/",
-      "reason": "Administrative/secretarial department assistant for BA Art-Pedagogy-Therapy with no media/tech/workshop component.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "8c21585f45aae651",
-      "university_id": "alanus-hochschule",
-      "university_short": "Alanus",
-      "country": "DE",
-      "title": "",
-      "url": "https://www.alanus.edu/hochschule/",
-      "reason": "Non-job university profile overview page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "f5ae4fbd32b9067d",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/circus/",
-      "reason": "Non-job exhibition news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "e94e225df99a9ea0",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/still-leben/",
-      "reason": "Non-job exhibition news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "da12d334582b1b7b",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/selbstverstaendnis/",
-      "reason": "Non-job academy mission statement page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "d229c1d74b74a1b9",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/stellenausschreibung-adbk-nurnberg/",
-      "reason": "Non-job news stub page listing navigation and upcoming exhibitions.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "c0bcb7a3434d9b74",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/leonhard-und-ida-wolf-gedachtnispreis-2026/",
-      "reason": "Non-job prize news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "bbf76ad4b02afb40",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/positionierung-der-akademie/",
-      "reason": "Non-job institutional press statement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "baa7a27f8cecb388",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/einblick-in-progress/",
-      "reason": "Non-job exhibition news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "b786c4a792d4ef51",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/chancengleichheit-inklusion-und-diversitat/",
-      "reason": "Non-job institutional mission page on equality, inclusion, and diversity.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "aee6e68eb9bf64a0",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/lehrpersonal/",
-      "reason": "Non-job teaching and workshop staff directory page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "a232fa618c48440b",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/bewerbung/bewerbung-und-aufnahmeverfahren/",
-      "reason": "Non-job student admissions and portfolio review page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "99a470822bd6d760",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/diskurs/projekte/",
-      "reason": "Non-job projects overview page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "94d74f4c0d243f6a",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/geschichte/",
-      "reason": "Non-job informational page on the history of AdBK Nürnberg.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "910e558d33c2004b",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/gremien/",
-      "reason": "Non-job institutional governance and committees directory page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "88269367aec6a18d",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/max-und-rita-korndl-forderpreis-2026/",
-      "reason": "Non-job prize news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "78a253163967b610",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/rainer-funk/",
-      "reason": "Non-job memorial news post.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "75f413e6e27f61f7",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/professorinnen-und-professoren/",
-      "reason": "Non-job faculty professors directory page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "6c7e64e7482006f8",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/einrichtungen/",
-      "reason": "Non-job informational page listing central academy facilities.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "6c24b411b6d3dc00",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/torsion/",
-      "reason": "Non-job exhibition news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "5a8c77dabcd03c9d",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/news/julie-batteux/",
-      "reason": "Non-job award/fellowship news announcement.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "512b85f04c485a11",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/akademie/architektur/",
-      "reason": "Non-job informational page about campus architecture history.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "3e9bd0eafcbaf18e",
-      "university_id": "adbk-nuernberg",
-      "university_short": "AdBK Nürnberg",
-      "country": "DE",
-      "title": "",
-      "url": "https://adbk-nuernberg.de/diskurs/symposien/",
-      "reason": "Non-job symposia archive page.",
-      "decided_at": "2026-12-19T18:09:06Z"
     }
   ],
-  "rejections_total": 256,
+  "rejections_total": 292,
   "config_suggestions": {
-    "updated_at": "2026-12-20T11:12:30Z",
+    "updated_at": "2026-12-21T19:02:00Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2742,12 +2766,26 @@
         "country": "DE",
         "issue": "Configured jobs_url https://www.fh-muenster.de/karriere/index.php redirects and renders listings client-side via BITE JS.",
         "suggestion": "Add karriere.fh-muenster.de (BITE portal) to allowed_domains and poll its BITE feed alongside https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen."
+      },
+      {
+        "university_id": "hfu-furtwangen",
+        "university_short": "HFU Furtwangen",
+        "country": "DE",
+        "issue": "Configured jobs_url https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote timed out during scrape.",
+        "suggestion": "Page (and English mirror https://www.hs-furtwangen.de/en/careers/job-opportunities) renders listings directly in HTML; increase request timeout or retry count."
+      },
+      {
+        "university_id": "hfg-offenbach",
+        "university_short": "HfG Offenbach",
+        "country": "DE",
+        "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
+        "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
       }
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-21T11:12:00Z",
-    "seen_external_urls_count": 36,
+    "updated_at": "2026-12-21T19:02:00Z",
+    "seen_external_urls_count": 39,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -2758,7 +2796,7 @@
         "notes": "German academic job board for art/media/design professorships & research staff.",
         "last_searched": "2026-12-19T18:07:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-academics-ai-sensing",
@@ -2833,9 +2871,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T19:02:00Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "de-art-science-speculative",
@@ -2844,9 +2882,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Art & Science, speculative design, biomedia, and artistic research positions in Germany.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T19:02:00Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "dk-media-art-design-labs",
@@ -2956,7 +2994,7 @@
         "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
         "last_searched": "2026-12-19T18:07:30Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 5
       },
       {
         "id": "us-fabrication-media-labs",
@@ -3020,9 +3058,9 @@
         "cooldown_days": 7,
         "english_only": true,
         "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-21T19:02:00Z",
+        "ready": false,
+        "days_until_ready": 7
       },
       {
         "id": "kr-english-sound-game-xr",
