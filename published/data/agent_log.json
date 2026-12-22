@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T03:10:37Z",
+  "generated_at": "2026-12-22T11:13:17Z",
   "last_full_run_at": "2026-12-21T19:02:54Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-22T11:13:17Z",
+      "run_diff_id": "diff-20261221T154129Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 0,
+      "proactive_active_total": 31,
+      "total_public_jobs": 134,
+      "web_searches_used": 0,
+      "elapsed_seconds": 40
+    },
     {
       "ts": "2026-12-22T03:10:37Z",
       "run_diff_id": "diff-20261221T154129Z",
@@ -2821,7 +2835,7 @@
         "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-zeit-art-media-prof",
@@ -2832,7 +2846,7 @@
         "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
         "last_searched": "2026-12-20T11:12:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-zkm-fraunhofer-dfki",
@@ -2854,7 +2868,7 @@
         "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-sound-stage-av-tech",
@@ -2876,7 +2890,7 @@
         "notes": "Game art/design, XR/VR/AR, realtime graphics, and VFX roles in Germany.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "de-interamt-public-media-labs",
@@ -2931,7 +2945,7 @@
         "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "fi-media-art-ai-fabrication",
@@ -2942,7 +2956,7 @@
         "notes": "Finnish universities and media/fabrication labs.",
         "last_searched": "2026-12-20T11:12:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "eu-euraxess-art-tech",
@@ -2953,7 +2967,7 @@
         "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "eu-euraxess-ai-sensing-robotics",
@@ -2986,7 +3000,7 @@
         "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
         "last_searched": "2026-12-20T11:12:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "ca-hexagram-research-labs",
@@ -2997,7 +3011,7 @@
         "notes": "Canadian research-creation networks and interdisciplinary media labs.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "us-creative-tech-faculty",
@@ -3019,7 +3033,7 @@
         "notes": "Gradual expansion: US university fabrication, electronics, and media lab lead roles.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 5
       },
       {
         "id": "us-art-ai-hci-boards",
@@ -3030,7 +3044,7 @@
         "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 7
+        "days_until_ready": 6
       },
       {
         "id": "us-sound-xr-game-art",
@@ -3052,7 +3066,7 @@
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
         "last_searched": "2026-12-20T11:12:30Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 5
       },
       {
         "id": "kr-english-ai-design-labs",

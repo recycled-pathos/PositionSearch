@@ -1,6 +1,6 @@
 {
   "model": "Gemini Flash (agent)",
-  "web_searches_used": 7,
+  "web_searches_used": 0,
   "elapsed_seconds": 40,
   "monitored_decisions": [],
   "broken_portal_audits": [],
