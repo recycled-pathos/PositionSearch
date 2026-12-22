@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:02:54Z",
+  "generated_at": "2026-12-22T03:10:37Z",
   "last_full_run_at": "2026-12-21T19:02:54Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-22T03:10:37Z",
+      "run_diff_id": "diff-20261221T154129Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 0,
+      "proactive_active_total": 31,
+      "total_public_jobs": 134,
+      "web_searches_used": 7,
+      "elapsed_seconds": 40
+    },
     {
       "ts": "2026-12-21T19:02:54Z",
       "run_diff_id": "diff-20261221T154129Z",
@@ -2784,7 +2798,7 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-21T19:02:00Z",
+    "updated_at": "2026-12-22T03:10:19Z",
     "seen_external_urls_count": 39,
     "targets": [
       {
@@ -2829,7 +2843,7 @@
         "notes": "Major German media-art & interdisciplinary tech research institutes.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "de-art-workshops-labs",
@@ -2851,7 +2865,7 @@
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "de-game-xr-vfx-film",
@@ -2895,7 +2909,7 @@
         "notes": "Danish art/design/IT universities and media labs.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "se-media-art-interaction-labs",
@@ -2906,7 +2920,7 @@
         "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "no-media-art-sound-labs",
@@ -2950,7 +2964,7 @@
         "notes": "EURAXESS AI/sensing/robotics interdisciplinary research calls in core European countries.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "ca-art-tech-faculty",
@@ -2961,7 +2975,7 @@
         "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "ca-media-workshops-technicians",
@@ -3027,7 +3041,7 @@
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 7
+        "days_until_ready": 6
       },
       {
         "id": "kr-english-art-tech-faculty",
@@ -3049,7 +3063,7 @@
         "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 7
+        "days_until_ready": 6
       },
       {
         "id": "kr-english-global-boards",
@@ -3069,9 +3083,9 @@
         "cooldown_days": 7,
         "english_only": true,
         "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
-        "last_searched": null,
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-22T03:10:19Z",
+        "ready": false,
+        "days_until_ready": 7
       },
       {
         "id": "de-zkm-ars-institutes",
