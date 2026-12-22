@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:02:00Z",
+  "updated_at": "2026-12-22T19:16:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -65,6 +65,16 @@
       "university_id": "hfg-offenbach",
       "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
       "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
+    },
+    {
+      "university_id": "htw-berlin",
+      "issue": "Configured jobs_url https://www.htw-berlin.de/karriere/jobs timed out during scrape.",
+      "suggestion": "Poll sub-pages (/karriere/jobs/professuren, /wissenschaftliches-personal, /nebenberufliches-lehrpersonal) and add stellenticket.htw-berlin.de / stellenticket.de to allowed_domains or increase request timeout."
+    },
+    {
+      "university_id": "no-inn-filmskolen",
+      "issue": "Configured jobs_url https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/ returns HTTP 403.",
+      "suggestion": "Poll Universitetet i Innlandet (INN) vacancies directly via Jobbnorge (jobbnorge.no is already in allowed_domains) to bypass inn.no HTTP 403."
     }
   ]
 }

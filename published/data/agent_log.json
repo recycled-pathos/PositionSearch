@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:13:17Z",
-  "last_full_run_at": "2026-12-21T19:02:54Z",
+  "generated_at": "2026-12-22T19:16:32Z",
+  "last_full_run_at": "2026-12-22T19:16:32Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-22T19:16:32Z",
+      "run_diff_id": "diff-20261222T141745Z",
+      "run_mode": "full_daily",
+      "model": "Gemini (agent)",
+      "monitored_matched_new": 1,
+      "monitored_rejected_new": 58,
+      "broken_portals_audited": 2,
+      "proactive_added": 0,
+      "proactive_active_total": 31,
+      "total_public_jobs": 128,
+      "web_searches_used": 4,
+      "elapsed_seconds": 120
+    },
     {
       "ts": "2026-12-22T11:13:17Z",
       "run_diff_id": "diff-20261221T154129Z",
@@ -214,6 +228,586 @@
   ],
   "recent_rejections": [
     {
+      "job_id": "a869a7b262f68fb3",
+      "university_id": "tha-augsburg",
+      "university_short": "TH Augsburg",
+      "country": "DE",
+      "title": "Lehrbeauftragte (w/m/d) für den Bachelorstudiengang Rettungsingenieurwesen",
+      "url": "https://karriere.tha.de/Lehrbeauftragte-wmd-fuer-den-Bachelorstudiengang-Rettungsi-de-j1249.html",
+      "reason": "Part-time lecturer in Rescue Engineering (Rettungsingenieurwesen), mechanical/process engineering.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "fe6955fe259e30c5",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenanzeige_ASA-Programm_Theaterwissenschaften27.pdf",
+      "reason": "ASA-Programm development-learning fellowship in Theatre Studies; non-technical student program.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "ed0c80dd71111e6e",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenausschreibung_Praktikum_KunsthalleBremerhaven.pdf",
+      "reason": "Traditional fine-art museum internship at Kunsthalle Bremerhaven.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "e9e9ead100ea6539",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Trainerausschreibung_Herzretter2026.pdf",
+      "reason": "First-aid and CPR trainer (Herzretter).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "e1cde568710194bc",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenanzeige_FreieAktiveSchuleSykeMontessori_2026_05.pdf",
+      "reason": "Montessori school educator in Syke.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "d48151a761bed517",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/parceval_Jugendhilfe_Kloster_Lehnin_Online.pdf",
+      "reason": "Youth welfare social work position at Kloster Lehnin.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "cf50d27cf4e2a3c6",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Praktikum_TZPZOyten26.pdf",
+      "reason": "Therapy center student internship in Oyten; clinical/social therapy.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "be40bb206266b304",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/RegionHannover_StudiengaengeSozialeArbeitKindheitspaedagogik.pdf",
+      "reason": "Social work and childhood pedagogy student practicum in Region Hannover.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "bc116b0226707594",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Kunst-undKreativtherapie-MEDICLIN26.pdf",
+      "reason": "Clinical art and creative therapist at MEDICLIN rehabilitation clinic.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "ba0fd862f9fb985c",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Ev.KrankenhausGinsterhof_Kunsttherapeut_AushangFeb26.pdf",
+      "reason": "Clinical art therapist at Evangelisches Krankenhaus Ginsterhof.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "b7e72dd1636a5b61",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenausschreibung_Aufsicht_Schule-Ottersberg.pdf",
+      "reason": "School supervision staff at Freie Schule Ottersberg.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "b6bc4e525daec189",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/StellenausschreibungpaedagogischeHilfskraftJuku.pdf",
+      "reason": "Pedagogical assistant at a youth art school (Jugendkunstschule).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "b3b80938139641c4",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/ErgooderKunsttherapeutin_WahrendorffKlinikum_25.pdf",
+      "reason": "Clinical occupational or art therapist at Wahrendorff psychiatric clinic.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "b2a578c2fd0c172e",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Reisebegleiter_SternreisenHH2026.pdf",
+      "reason": "Travel escort / companion role for inclusive trips (Sternreisen Hamburg).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "b06d79e3486ca74a",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/DJH_Teamer_innen25.pdf",
+      "reason": "Youth hostel camp leader and experiential pedagogy training (DJH).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "af09be20f99e6fa8",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/RegionHannover_PraxisphaseStudiengaengeSozialeArbeit.pdf",
+      "reason": "Social work student practicum in Region Hannover.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "ad8d168a0d9f6bbb",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenanzeige_Justap_1125.pdf",
+      "reason": "Youth social work posting (Justap, 2025).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "98d4e1de11231181",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/webdina_Jan2025.pdf",
+      "reason": "Outdated Jan 2025 PDF flyer on HKS Ottersberg job board.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "97b04381d7682d61",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenausschreibung_Kinderkunstwerkstatt_Oktober_26.pdf",
+      "reason": "Children's art workshop instructor (Kinderkunstwerkstatt); youth art pedagogy.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "93bde3c61496450f",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/PraktikumIJGD25.pdf",
+      "reason": "Youth international workcamp group leader (ijgd, 2025).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "932c348ea848c05c",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Praktikum_OTe-Zentrum_0825.pdf",
+      "reason": "Neighborhood social work student internship at OTe-Zentrum.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "90cdb81f31eb6f39",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Stellenangebot_Hochschulmarketing.pdf",
+      "reason": "University marketing role (Hochschulmarketing).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "44dbf265846da4a1",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Jan26_KunsttherapeutIn_Bezirkskliniken-mf.pdf",
+      "reason": "Clinical art therapist at Bezirkskliniken Mittelfranken psychiatric clinic.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "43d9c6b32f9ba310",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/20250506_Theatertherapeuten_Festanstellung_extern.pdf",
+      "reason": "Clinical theatre therapist at a psychiatric hospital; healthcare role.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "377c090aaf6bb380",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/SchattenspringerErlebnispaedagogik_26.pdf",
+      "reason": "Outdoor experiential pedagogy trainer (Schattenspringer).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "319420ed00e8f3c8",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/AWOBezirksverbandWeserEms_Jan26.pdf",
+      "reason": "Clinical occupational, music, and art therapist at AWO social care.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "2e40be2f9e227844",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/PraktikumsausschreibungKARO25.pdf",
+      "reason": "Social work student internship at KARO e.V.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "2a1728886fee6fe7",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/2026_StellenausschreibungProjektleitungUeberLebensKuenstlerInnen.pdf",
+      "reason": "Social-inclusion arts project coordination at Blauschimmel Atelier requiring C1 German and pedagogy.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "257bd74616b5edf6",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/KARO_Praktikumsausschreibung24.pdf",
+      "reason": "Social work student internship at KARO e.V.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "1ef87842f7850b75",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/TherapeutischeFachkraftm_w_dfrkinder-undjugendpsychiatrischeGemeinschaftspraxisDr.CarstenEdert.pdf",
+      "reason": "Clinical therapist in a child and adolescent psychiatry practice.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "1275b23b1ed98688",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Kunsttherapeuten_AbteilungPsychiatrie-Psychotherapie2026-05-07.pdf",
+      "reason": "Clinical art therapist at Verbundkrankenhaus Bernkastel/Wittlich.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "0d04fefe458a2845",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PDF-Datei",
+      "url": "https://www.hks-ottersberg.de/media/dokumente/stellenangebote/Praktikumsausschreibung_KAROeV_25.pdf",
+      "reason": "Social work student internship at KARO e.V.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "bd05293c1f13e190",
+      "university_id": "hgb-leipzig",
+      "university_short": "HGB Leipzig",
+      "country": "DE",
+      "title": "Mitarbeiter*in (m/w/d) in der Bibliothek (Kennzahl V/84/27)",
+      "url": "https://stellen.hgb-leipzig.de/jobposting/92847f9070e6881b296260d78b9ca8d7f9438f6c0",
+      "reason": "Specialized art library staff (EG 9b) requiring a library science degree for cataloging and circulation.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "4c170d90d574c986",
+      "university_id": "hgb-leipzig",
+      "university_short": "HGB Leipzig",
+      "country": "DE",
+      "title": "Praktikant*innen (m/w/d) für den Bereich Kommunikation & Veranstaltungsmanagement",
+      "url": "https://stellen.hgb-leipzig.de/jobposting/db8fa08578cb25360c7a62292cec81367a3017430",
+      "reason": "Unpaid student internship in PR, press communications, and event management.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "e0e024f70553ee2e",
+      "university_id": "hfmt-hamburg",
+      "university_short": "HfMT Hamburg",
+      "country": "DE",
+      "title": "Promovend:in für das Fach Musikwissenschaft",
+      "url": "https://stelle.pro/jobposting/3d8bbf62d6c804a5e54a1ef00850e317749086ce0",
+      "reason": "Doctoral researcher in traditional musicology (Musikwissenschaft) without sound-art, music-informatics, or creative-tech focus.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "d620b78af1313def",
+      "university_id": "hfmt-hamburg",
+      "university_short": "HfMT Hamburg",
+      "country": "DE",
+      "title": "Professur für das Fach Sprechbildung",
+      "url": "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0",
+      "reason": "W2 professorship in speech training (Sprechbildung) for acting and opera; traditional theatre voice pedagogy.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "8c2b6bb5549eac05",
+      "university_id": "hfk-bremen",
+      "university_short": "HfK Bremen",
+      "country": "DE",
+      "title": "Ausschreibung: Professur für Horn (w/m/d)",
+      "url": "https://www.hfk-bremen.de/media/filer_public/c7/12/c7128a28-9b5e-44c2-9760-722bbebbc07f/hfk_bremen-stellenausschreibung-professur_horn-wp26_22.pdf",
+      "reason": "W2 professorship in French horn performance; classical orchestral music.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "6635298f47e03b0d",
+      "university_id": "hfk-bremen",
+      "university_short": "HfK Bremen",
+      "country": "DE",
+      "title": "Sidejobs",
+      "url": "https://www.hfk-bremen.de/de/service-und-kontakt/sidejobs",
+      "reason": "Non-job informational landing page for HfK Bremen's internal student sidejobs board.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "6dfd1f7d9f1f678b",
+      "university_id": "hfbk-hamburg",
+      "university_short": "HFBK Hamburg",
+      "country": "DE",
+      "title": "Systembetreuer*in Campusmanagement",
+      "url": "https://jobs.hfbk-hamburg.de/jobposting/aee2ab1a2c70051415656c77e985ab9365f6f03e0",
+      "reason": "Campus management software administrator; standard university IT administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "443fa75acc005f76",
+      "university_id": "hfbk-dresden",
+      "university_short": "HfBK Dresden",
+      "country": "DE",
+      "title": "Rektorin/Rektor (m/w/d)",
+      "url": "https://jobs.b-ite.com/jobposting/6c0db147ffb4b1f9c6b0bdf643fe4f793bcd2d810",
+      "reason": "University Rector / President; senior executive administrative leadership.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "ea0ab94847db4968",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Mitarbeiter (m/w/d) in der Personalabteilung",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/dfd77a6bb6eb9d0141a6070125480ebf9afaa3090",
+      "reason": "Human resources department staff (Personalabteilung).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "7ea1201919d842b5",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Juristischer Mitarbeiter (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/da8fe9f7df640e695f99ad52304f82a02c6e893e0",
+      "reason": "Legal counsel / administrative legal staff (Juristischer Mitarbeiter).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "7ad6f000869ca1b7",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Marketing- und Studiengangsmanager (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/ab501e00d872db19585968229597a2d39084f1220",
+      "reason": "Marketing and degree program management; administrative communications role.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "5c49984cb0a331d5",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Projektmitarbeiter Teamassistenz & Veranstaltungskoordination (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/aa19d9bd6c0a08b2e6fd82bb7cf4d9cde6972ba00",
+      "reason": "Team assistance and general event coordination; administrative support role.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "5a330af101dcb3ad",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Ausbildungsplatz als Kauffrau/Kaufmann für Büromanagement (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/7ce11c4cf042eb869880e0b1be7af1ed4117adba0",
+      "reason": "Office management vocational apprenticeship (Kauffrau/Kaufmann für Büromanagement).",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "44dc0ea90dee4a0f",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Klimaschutzmanager (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/b210baf1aa94c9aea704a687db9bdb3d4e6fbdf00",
+      "reason": "Climate protection manager focused on GHG accounting, energy efficiency, and sustainability admin.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "3db68bf174fafb03",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Webentwickler TYPO3 (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/ecf729a7d04b320b652966c489850fbccb5e83400",
+      "reason": "Standard TYPO3 CMS web developer for university website maintenance.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "2b2f43dc1929c18b",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Mitarbeiter (m/w/d) im technischen Betrieb der HdM Schwerpunkt Bau- und Gebäudemanagement",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/b31abe6d0b21ab879412e236e9179eb65fc7938c0",
+      "reason": "Building and facility management operations; unrelated to art/media labs or workshops.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "1f0e91e05abadfce",
+      "university_id": "hdm-stuttgart",
+      "university_short": "HdM Stuttgart",
+      "country": "DE",
+      "title": "Linux Systemadministrator (m/w/d)",
+      "url": "https://karriere.hdm-stuttgart.de/jobposting/aaef6fee17f28c40f1b808476eefe5fae6b43d600",
+      "reason": "Standard Linux system administrator for central campus IT without media-lab or artistic production focus.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "fbb8d9af914e8abc",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "IT-Architektur-Spezialist*in für EAM & Service Portfolio Management (m/w/d) | EG 13 TV-L",
+      "url": "https://stellen.folkwang-uni.de/jobposting/259edce3c56634cad97ab08e8c74644034d9d8710",
+      "reason": "Enterprise IT architecture and service portfolio management; standard university IT administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "8280cf243c7774b3",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Sachbearbeiter*in Reisekosten (Dienstreisemanagement) (EG 9a TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/bf23854947fe09b23404e59205aa071f4143d6050",
+      "reason": "Travel expense accounting clerk (Dienstreisemanagement); pure finance administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "51b0330d0f0cd41f",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Chief Information Security Officer (CISO) (EG 13 TV-L)",
+      "url": "https://stellen.folkwang-uni.de/jobposting/49d6209dd4b0d7a77a727e25de0daa79e8fe3b090",
+      "reason": "Chief Information Security Officer (CISO); standard enterprise IT security governance.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "0f0ad5ac2bdbb5b2",
+      "university_id": "folkwang-essen",
+      "university_short": "Folkwang",
+      "country": "DE",
+      "title": "Spezialist*in für IAM & IT-Infrastruktur (m/w/d) | EG 13 TV-L",
+      "url": "https://stellen.folkwang-uni.de/jobposting/9dbba7778e3878114583ee4d3b8ed2c7a6fe76dc0",
+      "reason": "IAM and central IT infrastructure specialist; standard IT administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "6235f7c0bcfb5f5f",
+      "university_id": "fi-uniarts",
+      "university_short": "Uniarts Helsinki",
+      "country": "FI",
+      "title": "Projektikoordinaattori Seinäjoen yksikköön",
+      "url": "https://taiy.varbi.com/en/what:job/jobID:1005188/type:job/where:4/apply:1",
+      "reason": "EU project coordinator for regional SME innovation outreach requiring fluent Finnish; administrative role without creative-tech or lab angle.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "383ceadf40636eff",
+      "university_id": "fi-uniarts",
+      "university_short": "Uniarts Helsinki",
+      "country": "FI",
+      "title": "Korkeakouluharjoittelijoita opintopalveluihin",
+      "url": "https://taiy.varbi.com/en/what:job/jobID:1004583/type:job/where:4/apply:1",
+      "reason": "Student services and admissions trainee role; pure academic administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "6156771b9e352398",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Opintoneuvoja",
+      "url": "https://www.aalto.fi/en/open-positions/opintoneuvoja-8",
+      "reason": "Study Advisor (Opintoneuvoja) in University Units; student academic advising.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "5cb209c6eae8b36e",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Project Controller",
+      "url": "https://www.aalto.fi/en/open-positions/project-controller-10",
+      "reason": "Project Controller in University Units; financial administration.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
+      "job_id": "5ba4aec81947f314",
+      "university_id": "abk-stuttgart",
+      "university_short": "ABK Stuttgart",
+      "country": "DE",
+      "title": "Professur für Allgemeine künstlerische Bildung (d/w/m)",
+      "url": "https://stelle.pro/jobposting/ec89e387cc871c6df806befd8590c1e4e246d25a0",
+      "reason": "W2 professorship in general art education (Allgemeine künstlerische Bildung) with no media, tech, workshop, or AI focus.",
+      "decided_at": "2026-12-22T19:16:32Z"
+    },
+    {
       "job_id": "725201b7b0eb7c37",
       "university_id": "se-lu-malmo",
       "university_short": "Lund / Malmö Art",
@@ -404,106 +998,6 @@
       "decided_at": "2026-12-21T19:02:54Z"
     },
     {
-      "job_id": "6dfd1f7d9f1f678b",
-      "university_id": "hfbk-hamburg",
-      "university_short": "HFBK Hamburg",
-      "country": "DE",
-      "title": "Systembetreuer*in Campusmanagement",
-      "url": "https://jobs.hfbk-hamburg.de/jobposting/aee2ab1a2c70051415656c77e985ab9365f6f03e0",
-      "reason": "Standard campus ERP (HISinOne) IT administration; no art/media/workshop angle.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "443fa75acc005f76",
-      "university_id": "hfbk-dresden",
-      "university_short": "HfBK Dresden",
-      "country": "DE",
-      "title": "Rektorin/Rektor (m/w/d)",
-      "url": "https://jobs.b-ite.com/jobposting/6c0db147ffb4b1f9c6b0bdf643fe4f793bcd2d810",
-      "reason": "Senior executive university administration/governance role (Rector W3), not a practitioner/teaching/lab position.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "ea0ab94847db4968",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Mitarbeiter (m/w/d) in der Personalabteilung",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/dfd77a6bb6eb9d0141a6070125480ebf9afaa3090",
-      "reason": "Pure HR administration role.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "7ea1201919d842b5",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Juristischer Mitarbeiter (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/da8fe9f7df640e695f99ad52304f82a02c6e893e0",
-      "reason": "Pure legal counsel role.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "7ad6f000869ca1b7",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Marketing- und Studiengangsmanager (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/ab501e00d872db19585968229597a2d39084f1220",
-      "reason": "Pure PR, social media marketing, and degree-program administration.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "5c49984cb0a331d5",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Projektmitarbeiter Teamassistenz & Veranstaltungskoordination (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/aa19d9bd6c0a08b2e6fd82bb7cf4d9cde6972ba00",
-      "reason": "Pure administrative assistant and general event coordination role.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "5a330af101dcb3ad",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Ausbildungsplatz als Kauffrau/Kaufmann für Büromanagement (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/7ce11c4cf042eb869880e0b1be7af1ed4117adba0",
-      "reason": "Clerical office management vocational apprenticeship.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "3db68bf174fafb03",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Webentwickler TYPO3 (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/ecf729a7d04b320b652966c489850fbccb5e83400",
-      "reason": "Standard institutional CMS (TYPO3/PHP) web maintenance; no creative-tech or media-art focus.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "2b2f43dc1929c18b",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Mitarbeiter (m/w/d) im technischen Betrieb der HdM Schwerpunkt Bau- und Gebäudemanagement",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/b31abe6d0b21ab879412e236e9179eb65fc7938c0",
-      "reason": "Civil construction and facility/building management.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "1f0e91e05abadfce",
-      "university_id": "hdm-stuttgart",
-      "university_short": "HdM Stuttgart",
-      "country": "DE",
-      "title": "Linux Systemadministrator (m/w/d)",
-      "url": "https://karriere.hdm-stuttgart.de/jobposting/aaef6fee17f28c40f1b808476eefe5fae6b43d600",
-      "reason": "Standard Core-IT Linux sysadmin for email/groupware/ticketing; no media-lab or creative-tech focus.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
       "job_id": "8f2f4f82ce9d192d",
       "university_id": "hbksaar",
       "university_short": "HBKsaar",
@@ -511,16 +1005,6 @@
       "title": "W3-Professur für Malerei / Zeichnung (m/w/d)",
       "url": "https://stellen.hbksaar.org/jobposting/2dc5d4b6fd65a322bc37e7914d7d2cf12e49e49b0",
       "reason": "Traditional painting and drawing professorship; no media-art, design-tech, or workshop focus.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "fbb8d9af914e8abc",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "IT-Architektur-Spezialist*in für EAM & Service Portfolio Management (m/w/d) | EG 13 TV-L",
-      "url": "https://stellen.folkwang-uni.de/jobposting/259edce3c56634cad97ab08e8c74644034d9d8710",
-      "reason": "Central enterprise IT architecture and cloud infrastructure governance (GDU); no creative/media-lab scope.",
       "decided_at": "2026-12-21T19:02:54Z"
     },
     {
@@ -534,16 +1018,6 @@
       "decided_at": "2026-12-21T19:02:54Z"
     },
     {
-      "job_id": "8280cf243c7774b3",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Sachbearbeiter*in Reisekosten (Dienstreisemanagement) (EG 9a TV-L)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/bf23854947fe09b23404e59205aa071f4143d6050",
-      "reason": "Pure travel expense accounting and administrative clerk role.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
       "job_id": "673f3d2ddee3f48f",
       "university_id": "folkwang-essen",
       "university_short": "Folkwang",
@@ -551,16 +1025,6 @@
       "title": "W2-Professur für „Physical Theatre”",
       "url": "https://stellen.folkwang-uni.de/jobposting/dd5988bb470f9d8e70392ddd752ff9a0ac1aa8e90",
       "reason": "Movement/Physical Theatre performance professorship; no media-art, stage-tech, or creative-tech focus.",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "51b0330d0f0cd41f",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Chief Information Security Officer (CISO) (EG 13 TV-L)",
-      "url": "https://stellen.folkwang-uni.de/jobposting/49d6209dd4b0d7a77a727e25de0daa79e8fe3b090",
-      "reason": "Pure IT information security governance and compliance role.",
       "decided_at": "2026-12-21T19:02:54Z"
     },
     {
@@ -601,16 +1065,6 @@
       "title": "Mitarbeiter*in Poststelle (EG 4 TV-L)",
       "url": "https://stellen.folkwang-uni.de/jobposting/3c96562876f24f39882446c334524c5393e164470",
       "reason": "Mailroom clerical support (Poststelle).",
-      "decided_at": "2026-12-21T19:02:54Z"
-    },
-    {
-      "job_id": "0f0ad5ac2bdbb5b2",
-      "university_id": "folkwang-essen",
-      "university_short": "Folkwang",
-      "country": "DE",
-      "title": "Spezialist*in für IAM & IT-Infrastruktur (m/w/d) | EG 13 TV-L",
-      "url": "https://stellen.folkwang-uni.de/jobposting/9dbba7778e3878114583ee4d3b8ed2c7a6fe76dc0",
-      "reason": "Standard IAM, LDAP, and enterprise IT infrastructure administration.",
       "decided_at": "2026-12-21T19:02:54Z"
     },
     {
@@ -2272,451 +2726,11 @@
       "url": "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/principles-of-recruitment",
       "reason": "Non-job recruitment principles page.",
       "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "4576b3cacf80e29e",
-      "university_id": "fi-tuni",
-      "university_short": "Tampere Univ.",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.tuni.fi/en/node/37384?channel=main_site",
-      "reason": "Non-job family relocation info page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "30d0eb5906c38955",
-      "university_id": "fi-tuni",
-      "university_short": "Tampere Univ.",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.tuni.fi/en/about-us/tampere-university/strategy-and-key-information",
-      "reason": "Non-job strategy and values page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "fa40ce1537ffec15",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/sustainable-development",
-      "reason": "Non-job Sustainable development page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "f273d0dec08227d6",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/node/12754",
-      "reason": "Non-job open learning info page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "e42f3901ff8b7a58",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/fi/metropoliasta/kestava-kehitys",
-      "reason": "Non-job sustainability info page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "a19b604a96dab46e",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/about-us/data-protection-and-gdpr",
-      "reason": "Non-job Privacy Policy & GDPR page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "5ec06af9deedba80",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/about-us/organisation-and-strategy/equality",
-      "reason": "Non-job Equality policy page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "3f801c4be4c624c5",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/about-us/code-of-conduct",
-      "reason": "Non-job Code of Conduct page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "2c365084c283f403",
-      "university_id": "fi-metropolia",
-      "university_short": "Metropolia",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.metropolia.fi/en/about-us/value-base",
-      "reason": "Non-job Value base page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ebc211db7449f0dd",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.aalto.fi/en/open-positions/open-application-for-aalto-university",
-      "reason": "Generic open application form from 2022, not a specific role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "d7741345ee84c080",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.aalto.fi/en/careers-at-aalto/for-international-staff",
-      "reason": "Non-job international staff info page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "4974f7eafb1d6fce",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.aalto.fi/en/node/581796",
-      "reason": "Non-job recruitment privacy notice.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "257a2a56a1ebed8e",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.aalto.fi/en/careers-at-aalto/recruiting-at-aalto",
-      "reason": "Non-job recruiting overview page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "1e87f19d5af3e0f7",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "",
-      "url": "https://www.aalto.fi/en/careers-at-aalto/working-at-aalto",
-      "reason": "Non-job working at Aalto info page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "e215416da92bea0e",
-      "university_id": "dk-aau",
-      "university_short": "AAU Aalborg",
-      "country": "DK",
-      "title": "",
-      "url": "https://www.stillinger.aau.dk/videnskabelige-stillinger",
-      "reason": "Non-job academic positions category link.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "62ab6f48f6d0743c",
-      "university_id": "dk-aau",
-      "university_short": "AAU Aalborg",
-      "country": "DK",
-      "title": "",
-      "url": "https://www.stillinger.aau.dk/teknisk-administrative-stillinger",
-      "reason": "Non-job technical-administrative positions category link.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "23e6c7749a2c5413",
-      "university_id": "dk-aau",
-      "university_short": "AAU Aalborg",
-      "country": "DK",
-      "title": "",
-      "url": "https://www.stillinger.aau.dk/phd-stillinger",
-      "reason": "Non-job PhD positions category link.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "f1aaba1548b64098",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/hr/yu-hire-resources-for-external-applicants/",
-      "reason": "Non-job applicant resources page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "dd09db2d653c173b",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/hr/viewopportunities/other-job-opportunities/",
-      "reason": "Non-job careers category index page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "a62f5389bfbcf472",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/vpepc/faculty-affairs/faculty-recruitment/",
-      "reason": "Non-job faculty recruitment overview page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "90ab38e2e931debe",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities-procedures-on/",
-      "reason": "Non-job employment accommodation procedures page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "89292ce2a6f80f96",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/secretariat/policies/policies/accessibility-for-persons-with-disabilities-statement-of-commitment/",
-      "reason": "Non-job accessibility policy page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "6f5b74574c768d79",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://sfs.yorku.ca/work-study-programs",
-      "reason": "Non-job Work Study Program information page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "5849eb685ddea9dd",
-      "university_id": "ca-york",
-      "university_short": "York / AMPD",
-      "country": "CA",
-      "title": "",
-      "url": "https://www.yorku.ca/secretariat/policies/policies/accommodation-in-employment-for-persons-with-disabilities/",
-      "reason": "Non-job employment accommodation policy page.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "e6b62ca3ace135c0",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561845",
-      "reason": "Faculty position in Nursing.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ce836334aebee84e",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560419",
-      "reason": "Tenure-track faculty position in Physics Pedagogy.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "bcf97333d9edc4d4",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561490",
-      "reason": "Business school faculty position in Information Technology Management (TRSM).",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "b276f255ecae83b9",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561843",
-      "reason": "Faculty position in Law.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "ab7b817be2a79631",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561846",
-      "reason": "Limited-term faculty position in Nursing.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "aae4258b21147eb0",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561829",
-      "reason": "Business school faculty position in Global Management.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "94f4165f95f015a1",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562007",
-      "reason": "Faculty position in Civil Engineering.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "7cda935626f0daf4",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561830",
-      "reason": "Business school faculty position in International Business.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "6fc573e36eb793bf",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561831",
-      "reason": "Business school faculty position in Quantitative Methods and Business Analytics.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "5ccdd81cbe0ccf00",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561844",
-      "reason": "Faculty positions in Nursing.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "52c99d34f4ecd6f0",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560347",
-      "reason": "Tenure-track faculty positions in Social Work.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "170dba734b120ce6",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561005",
-      "reason": "Business school faculty position in Information Technology Management (TRSM).",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "14e91aff9e1985b7",
-      "university_id": "ca-tmu",
-      "university_short": "TMU Creative",
-      "country": "CA",
-      "title": "",
-      "url": "https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562025",
-      "reason": "Faculty position in Inorganic Chemistry.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "f4e17659147d685b",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3945",
-      "reason": "Pure HR/People & Culture academic coordinator role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "f3480a681ed90236",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3927",
-      "reason": "HR and organizational development project management role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "db1ae119d3d096e3",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3868",
-      "reason": "Commercial revenue diversification and business administration leadership role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "8baa49447c40db0d",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3901",
-      "reason": "Student admissions outreach and recruitment coordinator role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "4339f11f9139ea35",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3926",
-      "reason": "HR and organizational transformation business analyst role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "1a678d0009f426a3",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3899",
-      "reason": "Corporate/institutional PR and marketing communications director role.",
-      "decided_at": "2026-12-19T18:09:06Z"
-    },
-    {
-      "job_id": "0b92f84d84332db5",
-      "university_id": "ca-ocad",
-      "university_short": "OCAD U",
-      "country": "CA",
-      "title": "",
-      "url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3884",
-      "reason": "Legal privacy compliance and records management specialist role.",
-      "decided_at": "2026-12-19T18:09:06Z"
     }
   ],
-  "rejections_total": 292,
+  "rejections_total": 336,
   "config_suggestions": {
-    "updated_at": "2026-12-21T19:02:00Z",
+    "updated_at": "2026-12-22T19:16:00Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2808,6 +2822,20 @@
         "country": "DE",
         "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
         "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
+      },
+      {
+        "university_id": "htw-berlin",
+        "university_short": "HTW Berlin",
+        "country": "DE",
+        "issue": "Configured jobs_url https://www.htw-berlin.de/karriere/jobs timed out during scrape.",
+        "suggestion": "Poll sub-pages (/karriere/jobs/professuren, /wissenschaftliches-personal, /nebenberufliches-lehrpersonal) and add stellenticket.htw-berlin.de / stellenticket.de to allowed_domains or increase request timeout."
+      },
+      {
+        "university_id": "no-inn-filmskolen",
+        "university_short": "INN / Film School",
+        "country": "NO",
+        "issue": "Configured jobs_url https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/ returns HTTP 403.",
+        "suggestion": "Poll Universitetet i Innlandet (INN) vacancies directly via Jobbnorge (jobbnorge.no is already in allowed_domains) to bypass inn.no HTTP 403."
       }
     ]
   },
@@ -2824,7 +2852,7 @@
         "notes": "German academic job board for art/media/design professorships & research staff.",
         "last_searched": "2026-12-19T18:07:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-academics-ai-sensing",
@@ -2857,7 +2885,7 @@
         "notes": "Major German media-art & interdisciplinary tech research institutes.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-art-workshops-labs",
@@ -2901,7 +2929,7 @@
         "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "de-art-science-speculative",
@@ -2912,7 +2940,7 @@
         "notes": "Art & Science, speculative design, biomedia, and artistic research positions in Germany.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "dk-media-art-design-labs",
@@ -2934,7 +2962,7 @@
         "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "no-media-art-sound-labs",
@@ -2978,7 +3006,7 @@
         "notes": "EURAXESS AI/sensing/robotics interdisciplinary research calls in core European countries.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "ca-art-tech-faculty",
@@ -3022,7 +3050,7 @@
         "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
         "last_searched": "2026-12-19T18:07:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "us-fabrication-media-labs",
@@ -3055,7 +3083,7 @@
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 5
       },
       {
         "id": "kr-english-art-tech-faculty",
@@ -3088,7 +3116,7 @@
         "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 7
+        "days_until_ready": 6
       },
       {
         "id": "kr-english-sound-game-xr",

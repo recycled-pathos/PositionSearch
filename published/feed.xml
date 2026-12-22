@@ -3,7 +3,7 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-22T11:13:17Z</updated>
+  <updated>2026-12-22T19:16:32Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
   <entry>
@@ -349,17 +349,6 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Professur Zeitbasierte Kunst | Location: Mainz | Pay grade: W 2 | Deadline: 2027-01-15 | Professorship leading the Time-Based Art class at the Kunsthochschule Mainz for fine arts students.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:d620b78af1313def</id>
-    <title>[DE · HfMT Hamburg] Professor for Speech Training and Voice Education</title>
-    <link href="https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0" rel="alternate" />
-    <updated>2026-12-19T02:37:11Z</updated>
-    <author>
-      <name>Hochschule für Musik und Theater Hamburg – Multimedia Composition / ligeti zentrum</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Professur für das Fach Sprechbildung | Location: Hamburg | Pay grade: W2 | Deadline: 2027-10-01 | Full professorship for speech training and voice education at the Hamburg University of Music and Theatre.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:669437f730ee04b1</id>
@@ -793,18 +782,6 @@
     <summary>Original: Professor of Theatre specialising in Artistic Practice (PA2026/3065) | Location: Malmö / Lund | Professorship position in theatre focusing on artistic practice within the Faculty of Fine and Performing Arts.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:9b442d7fd8260be7</id>
-    <title>[SE · Lund / Malmö Art] Research Engineer at the Department of Electrical and Information Technology</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:994267/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Research Engineer to The Department of Electrical and Information Technology (PA2026/3446) | Location: Malmö / Lund | Research engineer position supporting technical and engineering work in electrical and information technology.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:1696307308a66bfd</id>
     <title>[SE · Lund / Malmö Art] Post-doctoral Fellow in AI-based Design of De Novo Protein-Semiconductor Functional Materials</title>
     <link href="https://lu.varbi.com/en/what:job/jobID:987542/type:job/where:4/apply:1" rel="alternate" />
@@ -815,16 +792,6 @@
     <category term="ai_in_art" />
     <category term="tech_and_design" />
     <summary>Original: Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials (PA2026/3225) | Location: Malmö / Lund | Post-doctoral research position utilizing AI for functional material design.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8c2b6bb5549eac05</id>
-    <title>[DE · HfK Bremen] Professorship for Horn</title>
-    <link href="https://www.hfk-bremen.de/media/filer_public/c7/12/c7128a28-9b5e-44c2-9760-722bbebbc07f/hfk_bremen-stellenausschreibung-professur_horn-wp26_22.pdf" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Hochschule für Künste Bremen</name>
-    </author>
-    <summary>Original: Ausschreibung: Professur für Horn (w/m/d) | Location: Bremen | Pay grade: W 2 | Deadline: 2027-01-07 | Professorship position for horn instruction in the music department.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:0bf2aab2c7eef55c</id>
@@ -924,18 +891,6 @@
     <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
-    <title>[DE · HFF München] Digital Post-Production Supervisor &amp; Media Tech Instructor</title>
-    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Pay grade: TV-L E13 | Deadline: 2026-12-27 | Teaching digital media technologies and managing VFX, AI, color grading, and post-production workflows at HFF Munich.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
     <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
     <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
@@ -949,15 +904,60 @@
     <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
   </entry>
   <entry>
+    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
+    <title>[DE · HFF München] Head of Digital Post-Production</title>
+    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Fernsehen und Film München</name>
+    </author>
+    <category term="creative_tech" />
+    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Deadline: 2026-12-27 | Technical production leadership role overseeing digital post-production pipelines and facilities at HFF Munich.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:aa10e69b03603950</id>
+    <title>[DE · HfM Karlsruhe] Master of Event Technology (Stage Focus)</title>
+    <link href="https://hfm-karlsruhe.de/sites/default/files/field/media_file/2026-12/261215_Stellenausschreibung_Veranstaltungstechniker_2027.pdf" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Original: = Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf] | Location: Karlsruhe | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time position for an event technology master focusing on stage operations at the Karlsruhe University of Music.</summary>
+  </entry>
+  <entry>
     <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
-    <title>[DE · HFF München] Sound Engineer / Tonmeister (Post-Production &amp; Studios)</title>
+    <title>[DE · HFF München] Sound Engineer (Tonmeister/in)</title>
     <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
     <updated>2026-12-18T00:09:13Z</updated>
     <author>
       <name>Hochschule für Fernsehen und Film München</name>
     </author>
     <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Pay grade: TV-L E12 | Deadline: 2026-12-27 | Permanent 90% sound post-production engineer and audio studio systems lead in Dept. II Technology at HFF Munich.</summary>
+    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Deadline: 2026-12-27 | Sound engineering (Tonmeister) position supporting film and media audio production at HFF Munich.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:3b93883b632e3767</id>
+    <title>[SE · Lund / Malmö Art] Doctoral Student in Media and Communication (Children and Digital Media)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Original: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454) | Location: Malmö / Lund | PhD research position examining children and digital media within the Faculty of Social Sciences.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:775d1c92b0da3882</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Artistic Research – Digital Environments</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/310802/phd-candidate-in-artistic-research-digital-environments" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Original: PhD candidate in Artistic Research – Digital Environments (jobbnorge.no) | Location: Trondheim | PhD position focusing on artistic research exploring digital environments at the Trondheim Academy of Fine Art.</summary>
   </entry>
 </feed>
