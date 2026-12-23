@@ -933,6 +933,13 @@ universities:
             self.assertTrue(any("invalid fit_score" in e for e in bad_errs), bad_errs)
             self.assertTrue(any("fit_note" in e for e in bad_errs), bad_errs)
 
+    def test_sync_state_never_uses_noreply_github_email_or_mutates_git_config(self) -> None:
+        sync_src = (Path(__file__).resolve().parent.parent / "scripts" / "sync_state.py").read_text(encoding="utf-8")
+        self.assertNotIn("noreply@users.noreply.github.com", sync_src)
+        self.assertNotIn('"config", "user.email"', sync_src)
+        self.assertNotIn('"config", "user.name"', sync_src)
+        self.assertIn("positionsearch-agent@users.noreply.invalid", sync_src)
+
 
 if __name__ == "__main__":
     unittest.main()
