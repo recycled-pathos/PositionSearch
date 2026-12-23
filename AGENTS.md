@@ -45,10 +45,11 @@ You are the autonomous search & classification agent for **KunstTech Jobs (Posit
 3. **Phase 3 — Budget-Gated Proactive Discovery (Surplus Only)**:
    - Run `python3 scripts/budget_status.py`. Proceed ONLY if `directive == "CONTINUE"`.
    - Read `config/discovery_queue.json` and `.state_worktree/state/discovery_memory.json`.
-   - Select up to 3 cooldown-expired `primary` targets (DE/DK/SE/NO/FI/CA) and up to 1 cooldown-expired `secondary` target (`US` or `KR`).
+   - Select up to `3` cooldown-expired `primary` targets (DE/DK/SE/NO/FI/CA; 3-day cooldown) and up to `1` cooldown-expired `secondary` target (`US` or `KR`; 5-day cooldown).
+   - **Exploratory Fallback (never sit idle when budget is available)**: If fewer than `4` queued targets are off cooldown (including `0`), fill the remaining slots (up to `4` queries in Turn 1, plus optional follow-up Turn 2) with **fresh, unquoted exploratory searches** you design yourself across DE/DK/SE/NO/FI/CA (and at most 1 `US` or strictly English-only `KR` query). Focus on specific institutions, university makerspaces, FabLabs, electronics/prototyping workshops, media-art museums/festivals, PhD/research-associate openings, or niche creative-tech angles not listed in `discovery_memory.json`'s `exploratory_queries` within the last 7 days.
    - **South Korea (`KR`) Strict Rule**: Include ONLY **English-language postings for English-language roles** (`english_only: true`). Skip Korean-only postings.
    - Issue **at most 2 batched parallel `google_search` turns** (4–5 queries per turn) and record each turn via `python3 scripts/budget_status.py --record-proactive-turn <N>`. Stop immediately if `directive != "CONTINUE"`.
-   - Only add genuine open positions with a **direct, specific HTTPS posting URL** (not a generic search/home page) and non-expired deadline. Update `.state_worktree/state/discovery_memory.json` with searched target IDs, timestamps, and seen external URLs.
+   - Only add genuine open positions with a **direct, specific HTTPS posting URL** (not a generic search/home page) and non-expired deadline. Update `.state_worktree/state/discovery_memory.json` with searched target IDs (`targets_last_searched`), any freeform exploratory queries (`exploratory_queries: [{"query": "...", "ts": "ISO-8601"}]`, keeping the latest 40), and `seen_external_urls`.
 4. **Phase 4 — Publish & Push**:
    - Write `.state_worktree/state/agent_decisions.json` matching the schema below.
    - Run `python3 -m scraper.publish_agent_run --state-dir .state_worktree`.
