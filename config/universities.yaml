@@ -516,8 +516,14 @@ universities:
     context_required: true
     focus: "Game Design (DE:HIVE), Industrial & Communication Design"
     homepage: "https://www.htw-berlin.de/"
-    jobs_url: "https://www.htw-berlin.de/karriere/jobs"
-    allowed_domains: ["htw-berlin.de", "b-ite.com"]
+    jobs_url: "https://www.htw-berlin.de/karriere/jobs/professuren/"
+    extra_urls:
+      - "https://www.htw-berlin.de/karriere/jobs/wissenschaftliches-personal/"
+      - "https://www.htw-berlin.de/karriere/jobs/verwaltung-technik-und-service/"
+      - "https://www.htw-berlin.de/karriere/jobs/nebenberufliches-lehrpersonal/"
+    fallback_urls:
+      - "https://www.htw-berlin.de/karriere/jobs/"
+    allowed_domains: ["htw-berlin.de", "b-ite.com", "stellenticket.de"]
 
   - id: hs-duesseldorf-pbsa
     name: "Hochschule Düsseldorf – Peter Behrens School of Arts & ISD"
@@ -598,6 +604,7 @@ universities:
     homepage: "https://www.hs-furtwangen.de/"
     jobs_url: "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote"
     fallback_urls:
+      - "https://www.hs-furtwangen.de/en/careers/job-opportunities"
       - "https://www.hs-furtwangen.de/stellenangebote"
     allowed_domains: ["hs-furtwangen.de", "b-ite.com"]
 
@@ -933,7 +940,9 @@ universities:
     context_required: true
     focus: "Art & Design, Product Design, Media & Creative Computing"
     homepage: "https://www.oslomet.no/en"
-    jobs_url: "https://www.oslomet.no/en/about/job-openings"
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=2899"
+    fallback_urls:
+      - "https://www.oslomet.no/en/about/job-openings"
     allowed_domains: ["oslomet.no", "jobbnorge.no"]
 
   - id: no-inn-filmskolen
@@ -946,7 +955,9 @@ universities:
     context_required: true
     focus: "Film, Game School (Hamar), VR/AR, Animation & Sound"
     homepage: "https://www.inn.no/english/"
-    jobs_url: "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/"
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749"
+    fallback_urls:
+      - "https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/"
     allowed_domains: ["inn.no", "jobbnorge.no"]
 
   # =========================================================================

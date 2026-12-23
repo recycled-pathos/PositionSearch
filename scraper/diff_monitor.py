@@ -126,7 +126,7 @@ def _extract_main_root(soup: BeautifulSoup) -> Tag:
         attrs={
             "class": re.compile(
                 r"(?:^|[\s_-])(cookie|consent|breadcrumb|pagination|social-share|skip-link|"
-                r"main-nav|nav-menu|site-menu|menu_container)(?:$|[\s_-])",
+                r"main-nav|nav-menu|site-menu|menu_container|inline_menu|inline-menu|submenu|sub-menu)(?:$|[\s_-])",
                 re.I,
             )
         }
