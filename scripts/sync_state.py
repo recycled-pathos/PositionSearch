@@ -214,14 +214,27 @@ def cmd_push() -> int:
         return 1
 
     now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
-    _run(["git", "config", "user.name", "PositionSearch Cloud Agent"], cwd=WORKTREE_DIR)
-    _run(["git", "config", "user.email", "noreply@users.noreply.github.com"], cwd=WORKTREE_DIR)
 
     for rel_path in sorted(changed):
         if (WORKTREE_DIR / rel_path).exists():
             _run(["git", "add", "--", rel_path], cwd=WORKTREE_DIR)
 
-    rc, out, err = _run(["git", "commit", "-m", f"Cloud agent run update ({now_iso})"], cwd=WORKTREE_DIR)
+    # Pass author/committer per-invocation (-c) instead of `git config` so worktree
+    # pushes never mutate the shared repository .git/config, and use the RFC 2606
+    # .invalid TLD so GitHub never maps the bot email to any real GitHub account.
+    rc, out, err = _run(
+        [
+            "git",
+            "-c",
+            "user.name=PositionSearch Cloud Agent",
+            "-c",
+            "user.email=positionsearch-agent@users.noreply.invalid",
+            "commit",
+            "-m",
+            f"Cloud agent run update ({now_iso})",
+        ],
+        cwd=WORKTREE_DIR,
+    )
     if rc != 0:
         print(json.dumps({"ok": False, "step": "commit", "error": err or out}))
         return 1
