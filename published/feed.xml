@@ -3,9 +3,36 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-23T11:08:28Z</updated>
+  <updated>2026-12-23T19:08:32Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:6eac02f9eda4fd09</id>
+    <title>[DE · HfG Schwäbisch Gmünd] Prototyping Lab Project Staff: Modular Prototyping Kit for Ambient Intelligence &amp; Robotics</title>
+    <link href="https://akademische-jobs.de/job/projektmitarbeiterin-m-w-d-im-prototyping-lab-technischer-neuaufbau-und-entwicklung-eines-modularen-prototyping-baukastensystems-fuer-ambient-intelligence-robotik/" rel="alternate" />
+    <updated>2026-12-23T19:08:32Z</updated>
+    <author>
+      <name>Hochschule für Gestaltung Schwäbisch Gmünd</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Original: Projektmitarbeiter*in (m/w/d) im Prototyping Lab: Technischer Neuaufbau und Entwicklung eines modularen Prototyping-Baukastensystems für Ambient Intelligence &amp; Robotik | Location: Schwäbisch Gmünd | Pay grade: TV-L E9b | Build modular physical computing, sensor/actuator, and robotics demonstrators using digital fabrication and GenAI-assisted coding workflows at HfG Schwäbisch Gmünd.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:ffebbf1de8b43038</id>
+    <title>[NO · AHO Oslo] PhD Research Fellowship: Industrial Design Practice in the Age of AI</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship" rel="alternate" />
+    <updated>2026-12-23T19:08:32Z</updated>
+    <author>
+      <name>The Oslo School of Architecture and Design (AHO)</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Oslo | Pay grade: NOK 580,000/yr | Deadline: 2027-02-01 | 3-year funded PhD fellowship at AHO &amp; MishMash AI Center exploring Research through Design, physical prototyping, generative 3D/AI, and agentic MCP workflows.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:ec9aa5f00dfcc4ce</id>
     <title>[KR · Woosong Univ (Daejeon)] Assistant Professor of AI Media Production and Creative Storytelling (2 Positions)</title>
@@ -935,29 +962,5 @@
     </author>
     <category term="creative_tech" />
     <summary>Original: Tonmeister/in (m/w/d) | Location: München | Deadline: 2026-12-27 | Sound engineering (Tonmeister) position supporting film and media audio production at HFF Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:3b93883b632e3767</id>
-    <title>[SE · Lund / Malmö Art] Doctoral Student in Media and Communication (Children and Digital Media)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454) | Location: Malmö / Lund | PhD research position examining children and digital media within the Faculty of Social Sciences.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:775d1c92b0da3882</id>
-    <title>[NO · NTNU Trondheim] PhD Candidate in Artistic Research – Digital Environments</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/job/310802/phd-candidate-in-artistic-research-digital-environments" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: PhD candidate in Artistic Research – Digital Environments (jobbnorge.no) | Location: Trondheim | PhD position focusing on artistic research exploring digital environments at the Trondheim Academy of Fine Art.</summary>
   </entry>
 </feed>

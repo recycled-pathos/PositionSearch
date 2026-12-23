@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:16:00Z",
+  "updated_at": "2026-12-23T19:08:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -75,6 +75,11 @@
       "university_id": "no-inn-filmskolen",
       "issue": "Configured jobs_url https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/ returns HTTP 403.",
       "suggestion": "Poll Universitetet i Innlandet (INN) vacancies directly via Jobbnorge (jobbnorge.no is already in allowed_domains) to bypass inn.no HTTP 403."
+    },
+    {
+      "university_id": "hfg-gmuend",
+      "issue": "Configured jobs_url https://www.hfg-gmuend.de/service/stellenangebote returns zero_jobs despite active Umantis ATS postings.",
+      "suggestion": "Inspect HfG Schwäbisch Gmünd Umantis ATS portal (recruitingapp-5454.de.umantis.com) and configure direct ATS polling."
     }
   ]
 }

@@ -1,8 +1,90 @@
 {
   "model": "Gemini Flash (agent)",
-  "web_searches_used": 0,
-  "elapsed_seconds": 42,
+  "web_searches_used": 9,
+  "elapsed_seconds": 95,
   "monitored_decisions": [],
   "broken_portal_audits": [],
-  "proactive_leads": []
+  "proactive_leads": [
+    {
+      "institution_name": "Hochschule für Gestaltung Schwäbisch Gmünd",
+      "institution_short": "HfG Schwäbisch Gmünd",
+      "country": "DE",
+      "city": "Schwäbisch Gmünd",
+      "state": "Baden-Württemberg",
+      "tier": "proactive_institute",
+      "title": "Projektmitarbeiter*in (m/w/d) im Prototyping Lab: Technischer Neuaufbau und Entwicklung eines modularen Prototyping-Baukastensystems für Ambient Intelligence & Robotik",
+      "title_en": "Prototyping Lab Project Staff: Modular Prototyping Kit for Ambient Intelligence & Robotics",
+      "url": "https://akademische-jobs.de/job/projektmitarbeiterin-m-w-d-im-prototyping-lab-technischer-neuaufbau-und-entwicklung-eines-modularen-prototyping-baukastensystems-fuer-ambient-intelligence-robotik/",
+      "summary_en": "Build modular physical computing, sensor/actuator, and robotics demonstrators using digital fabrication and GenAI-assisted coding workflows at HfG Schwäbisch Gmünd.",
+      "categories": [
+        "electronics_workshops",
+        "creative_tech",
+        "tech_and_design",
+        "ai_in_art"
+      ],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": "TV-L E9b",
+      "deadline": null,
+      "confidence": 92,
+      "fit_score": 76,
+      "fit_note": "Full-time 2-yr Prototyping Lab staff (TV-L E9b) in physical computing, robotics & fabrication; German working language.",
+      "status_tier": "matched",
+      "discovery_query": "de-university-makerspaces-fablabs",
+      "discovery_rationale": "Direct physical computing, sensors/robotics, digital fabrication, and GenAI prototyping lab role at HfG Schwäbisch Gmünd."
+    },
+    {
+      "institution_name": "Norwegian University of Science and Technology (NTNU)",
+      "institution_short": "NTNU",
+      "country": "NO",
+      "city": "Gjøvik",
+      "state": "Innlandet",
+      "tier": "proactive_institute",
+      "title": "PhD Candidate in Computer Graphics for Digital Heritage Twins",
+      "title_en": "PhD Candidate in Computer Graphics for Digital Heritage Twins",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312831/phd-candidate-in-computer-graphics-for-digital-heritage-twins",
+      "summary_en": "3-year MSCA UNCHANGE PhD fellowship on 3D appearance capture, rendering, and digital heritage twins at NTNU Colourlab with museum secondments.",
+      "categories": [
+        "creative_tech",
+        "tech_and_design"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "NOK 580,000/yr",
+      "deadline": "2027-01-31",
+      "confidence": 82,
+      "fit_score": 76,
+      "fit_note": "3-yr MSCA PhD fellowship in computer graphics & 3D heritage twins; Master's & Python/3D skills; English.",
+      "status_tier": "matched",
+      "discovery_query": "site:jobbnorge.no PhD OR technician OR engineer OR design OR media OR interactive OR lab 2027",
+      "discovery_rationale": "English-working MSCA PhD fellowship in computer graphics, 3D rendering, and museum heritage visualization at NTNU."
+    },
+    {
+      "institution_name": "The Oslo School of Architecture and Design (AHO)",
+      "institution_short": "AHO Oslo",
+      "country": "NO",
+      "city": "Oslo",
+      "state": "Oslo",
+      "tier": "proactive_institute",
+      "title": "PhD Research Fellowship: Industrial Design Practice in the Age of AI",
+      "title_en": "PhD Research Fellowship: Industrial Design Practice in the Age of AI",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship",
+      "summary_en": "3-year funded PhD fellowship at AHO & MishMash AI Center exploring Research through Design, physical prototyping, generative 3D/AI, and agentic MCP workflows.",
+      "categories": [
+        "ai_in_art",
+        "tech_and_design",
+        "creative_tech"
+      ],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "NOK 580,000/yr",
+      "deadline": "2027-02-01",
+      "confidence": 90,
+      "fit_score": 84,
+      "fit_note": "3-yr PhD fellowship in AI, agentic/MCP workflows & physical prototyping; Master's & AI portfolio; English.",
+      "status_tier": "matched",
+      "discovery_query": "site:jobbnorge.no PhD OR technician OR engineer OR design OR media OR interactive OR lab 2027",
+      "discovery_rationale": "English-working PhD fellowship combining AI/agentic MCP workflows, generative 3D, and physical product prototyping at AHO."
+    }
+  ]
 }

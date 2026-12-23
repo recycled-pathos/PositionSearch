@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T03:10:19Z",
+  "updated_at": "2026-12-23T19:08:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-19T18:07:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -29,8 +29,34 @@
     "de-interamt-public-media-labs": "2026-12-21T19:02:00Z",
     "de-art-science-speculative": "2026-12-21T19:02:00Z",
     "kr-english-global-boards": "2026-12-21T19:02:00Z",
-    "kr-english-sound-game-xr": "2026-12-22T03:10:19Z"
+    "kr-english-sound-game-xr": "2026-12-22T03:10:19Z",
+    "de-university-makerspaces-fablabs": "2026-12-23T19:07:00Z",
+    "nordic-fablab-makerspace-workshops": "2026-12-23T19:07:00Z",
+    "de-ai-hci-phd-postdoc": "2026-12-23T19:07:00Z",
+    "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z"
   },
+  "exploratory_queries": [
+    {
+      "query": "recruitingapp-5454.de.umantis.com Prototyping Lab Ambient Intelligence Robotik HfG Schwäbisch Gmünd",
+      "ts": "2026-12-23T19:07:25Z"
+    },
+    {
+      "query": "site:academics.de Elektronik OR Prototyping OR Makerspace OR Physical Computing OR Medienkunst OR Creative Technology 2027",
+      "ts": "2026-12-23T19:07:25Z"
+    },
+    {
+      "query": "site:jobbnorge.no PhD OR technician OR engineer OR design OR media OR interactive OR lab 2027",
+      "ts": "2026-12-23T19:07:25Z"
+    },
+    {
+      "query": "site:aalto.fi/en/open-positions OR site:uniarts.fi media OR design OR art OR lab OR workshop OR AI 2026 OR 2027",
+      "ts": "2026-12-23T19:07:25Z"
+    },
+    {
+      "query": "Canada university makerspace OR prototyping OR electronics lab OR digital fabrication job 2027",
+      "ts": "2026-12-23T19:07:25Z"
+    }
+  ],
   "seen_external_urls": [
     "https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702",
     "https://www.academics.de/jobs/w2-professur-future-of-sound-acoustics-and-audio-technology-filmuniversitaet-babelsberg-konrad-wolf-1112704",
@@ -70,6 +96,9 @@
     "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179603841",
     "https://www.gfz.de/en/career/job-offers/details/11648",
     "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179559217",
-    "https://interamt.de/koop/app/stelle?id=1524573"
+    "https://interamt.de/koop/app/stelle?id=1524573",
+    "https://akademische-jobs.de/job/projektmitarbeiterin-m-w-d-im-prototyping-lab-technischer-neuaufbau-und-entwicklung-eines-modularen-prototyping-baukastensystems-fuer-ambient-intelligence-robotik/",
+    "https://www.jobbnorge.no/en/available-jobs/job/312831/phd-candidate-in-computer-graphics-for-digital-heritage-twins",
+    "https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship"
   ]
 }

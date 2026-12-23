@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T11:08:28Z",
+  "generated_at": "2026-12-23T19:08:32Z",
   "last_full_run_at": "2026-12-22T19:16:32Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-23T19:08:32Z",
+      "run_diff_id": "diff-20261222T141745Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 2,
+      "proactive_active_total": 32,
+      "total_public_jobs": 129,
+      "web_searches_used": 9,
+      "elapsed_seconds": 95
+    },
     {
       "ts": "2026-12-23T11:08:28Z",
       "run_diff_id": "diff-20261222T141745Z",
@@ -2758,7 +2772,7 @@
   ],
   "rejections_total": 336,
   "config_suggestions": {
-    "updated_at": "2026-12-22T19:16:00Z",
+    "updated_at": "2026-12-23T19:08:00Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2864,304 +2878,399 @@
         "country": "NO",
         "issue": "Configured jobs_url https://www.inn.no/english/about-inn/work-at-inn-university/vacant-positions/ returns HTTP 403.",
         "suggestion": "Poll Universitetet i Innlandet (INN) vacancies directly via Jobbnorge (jobbnorge.no is already in allowed_domains) to bypass inn.no HTTP 403."
+      },
+      {
+        "university_id": "hfg-gmuend",
+        "university_short": "HfG Gmünd",
+        "country": "DE",
+        "issue": "Configured jobs_url https://www.hfg-gmuend.de/service/stellenangebote returns zero_jobs despite active Umantis ATS postings.",
+        "suggestion": "Inspect HfG Schwäbisch Gmünd Umantis ATS portal (recruitingapp-5454.de.umantis.com) and configure direct ATS polling."
       }
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-22T03:10:19Z",
-    "seen_external_urls_count": 39,
+    "updated_at": "2026-12-23T19:08:00Z",
+    "seen_external_urls_count": 42,
     "targets": [
       {
         "id": "de-academics-media-art",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "German academic job board for art/media/design professorships & research staff.",
         "last_searched": "2026-12-19T18:07:30Z",
-        "ready": false,
-        "days_until_ready": 2
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-academics-ai-sensing",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
         "last_searched": "2026-12-20T04:11:00Z",
-        "ready": false,
-        "days_until_ready": 2
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-zeit-art-media-prof",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
         "last_searched": "2026-12-20T11:12:30Z",
-        "ready": false,
-        "days_until_ready": 3
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-zkm-fraunhofer-dfki",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Major German media-art & interdisciplinary tech research institutes.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "de-art-workshops-labs",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
         "last_searched": "2026-12-20T04:11:00Z",
-        "ready": false,
-        "days_until_ready": 2
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-sound-stage-av-tech",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "de-game-xr-vfx-film",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Game art/design, XR/VR/AR, realtime graphics, and VFX roles in Germany.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
       },
       {
         "id": "de-interamt-public-media-labs",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
       },
       {
         "id": "de-art-science-speculative",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Art & Science, speculative design, biomedia, and artistic research positions in Germany.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
       },
       {
         "id": "dk-media-art-design-labs",
         "priority": "primary",
         "country": "DK",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Danish art/design/IT universities and media labs.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "se-media-art-interaction-labs",
         "priority": "primary",
         "country": "SE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "no-media-art-sound-labs",
         "priority": "primary",
         "country": "NO",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
         "last_searched": "2026-12-20T04:11:00Z",
-        "ready": false,
-        "days_until_ready": 2
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "fi-media-art-ai-fabrication",
         "priority": "primary",
         "country": "FI",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Finnish universities and media/fabrication labs.",
         "last_searched": "2026-12-20T11:12:30Z",
-        "ready": false,
-        "days_until_ready": 3
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "eu-euraxess-art-tech",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
       },
       {
         "id": "eu-euraxess-ai-sensing-robotics",
         "priority": "primary",
         "country": "DE",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "EURAXESS AI/sensing/robotics interdisciplinary research calls in core European countries.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "ca-art-tech-faculty",
         "priority": "primary",
         "country": "CA",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 1
       },
       {
         "id": "ca-media-workshops-technicians",
         "priority": "primary",
         "country": "CA",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
         "last_searched": "2026-12-20T11:12:30Z",
-        "ready": false,
-        "days_until_ready": 3
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "ca-hexagram-research-labs",
         "priority": "primary",
         "country": "CA",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "Canadian research-creation networks and interdisciplinary media labs.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
+      },
+      {
+        "id": "de-university-makerspaces-fablabs",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "German TU/FH/art university makerspaces, FabLabs, prototyping & electronics workshops.",
+        "last_searched": "2026-12-23T19:07:00Z",
+        "ready": false,
+        "days_until_ready": 3
+      },
+      {
+        "id": "de-museums-media-art-tech",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "German media-art centers, museums, and cultural-tech institutions.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "de-ai-hci-phd-postdoc",
+        "priority": "primary",
+        "country": "DE",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "English-friendly German PhD & research staff roles in HCI, physical computing, and creative AI.",
+        "last_searched": "2026-12-23T19:07:00Z",
+        "ready": false,
+        "days_until_ready": 3
+      },
+      {
+        "id": "nordic-fablab-makerspace-workshops",
+        "priority": "primary",
+        "country": "SE",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "Nordic university FabLabs, makerspaces, and electronics/prototyping workshops.",
+        "last_searched": "2026-12-23T19:07:00Z",
+        "ready": false,
+        "days_until_ready": 3
+      },
+      {
+        "id": "nordic-phd-hci-media-ai",
+        "priority": "primary",
+        "country": "NO",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "English-working Nordic PhD fellowships in art-tech, HCI, physical computing, and AI.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
+      },
+      {
+        "id": "ca-makerspace-prototyping-labs",
+        "priority": "primary",
+        "country": "CA",
+        "cooldown_days": 3,
+        "english_only": false,
+        "notes": "Canadian university makerspaces, electronics prototyping shops, and digital fabrication labs.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "us-creative-tech-faculty",
         "priority": "secondary",
         "country": "US",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
         "last_searched": "2026-12-19T18:07:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 1
       },
       {
         "id": "us-fabrication-media-labs",
         "priority": "secondary",
         "country": "US",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US university fabrication, electronics, and media lab lead roles.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 2
       },
       {
         "id": "us-art-ai-hci-boards",
         "priority": "secondary",
         "country": "US",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 3
       },
       {
         "id": "us-sound-xr-game-art",
         "priority": "secondary",
         "country": "US",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
         "last_searched": "2026-12-20T19:12:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 3
       },
       {
         "id": "kr-english-art-tech-faculty",
         "priority": "secondary",
         "country": "KR",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": true,
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
         "last_searched": "2026-12-20T11:12:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 2
       },
       {
         "id": "kr-english-ai-design-labs",
         "priority": "secondary",
         "country": "KR",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": true,
         "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
         "last_searched": "2026-12-21T03:02:30Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 3
       },
       {
         "id": "kr-english-global-boards",
         "priority": "secondary",
         "country": "KR",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": true,
         "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 3
       },
       {
         "id": "kr-english-sound-game-xr",
         "priority": "secondary",
         "country": "KR",
-        "cooldown_days": 7,
+        "cooldown_days": 5,
         "english_only": true,
         "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
         "last_searched": "2026-12-22T03:10:19Z",
         "ready": false,
-        "days_until_ready": 6
+        "days_until_ready": 4
+      },
+      {
+        "id": "us-makerspace-prototyping-technicians",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Gradual expansion: US university makerspaces, rapid prototyping & electronics lab roles.",
+        "last_searched": "2026-12-23T19:07:00Z",
+        "ready": false,
+        "days_until_ready": 5
+      },
+      {
+        "id": "us-art-tech-fellowships-postdocs",
+        "priority": "secondary",
+        "country": "US",
+        "cooldown_days": 5,
+        "english_only": false,
+        "notes": "Gradual expansion: US university & museum art-tech fellowships and research roles.",
+        "last_searched": null,
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-zkm-ars-institutes",
         "priority": "primary",
         "country": "OTHER",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "",
         "last_searched": "2026-12-19T18:07:30Z",
@@ -3172,7 +3281,7 @@
         "id": "dk-se-nordic-media-art",
         "priority": "primary",
         "country": "OTHER",
-        "cooldown_days": 5,
+        "cooldown_days": 3,
         "english_only": false,
         "notes": "",
         "last_searched": "2026-12-19T18:07:30Z",
