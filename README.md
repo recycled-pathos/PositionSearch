@@ -45,7 +45,7 @@ Zero-framework vanilla HTML/CSS/JS with a crisp monospace aesthetic, light & dar
 - **`Saved` Tab:** Cross-country saved/applied triage stored in `localStorage` with JSON export/import.
 - **`Fit Map` Tab (`?tab=fitmap`):** Interactive SVG 2D scatter plot (Field Confidence vs. Acceptance Likelihood) with quadrant guides, hover preview, click-to-inspect triage bar, `Include PhD` toggle, and a Top Sweet-Spot table.
 - **`Monitored Universities & Status`:** Live portal health table with `Issues only`, `Has fix suggestion`, inline `[FIX]` badges from `agent_log.json`, and one-click fix-prompt copy.
-- **`Agent & Audit` Tab (`?tab=agent`):** Inspects the pending deep-fetch queue (`needs_detail_fetch`), searchable rejection audit log (for false-negative checks), recent Cloud Agent runs, and the 26-target proactive discovery coverage matrix.
+- **`Agent & Audit` Tab (`?tab=agent`):** Inspects the pending deep-fetch queue (`needs_detail_fetch`), searchable rejection audit log (for false-negative checks), recent Cloud Agent runs, and the proactive discovery coverage matrix.
 
 ---
 
