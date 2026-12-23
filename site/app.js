@@ -152,6 +152,7 @@ const els = {
   compactToggle: document.getElementById("compact-toggle"),
   themeToggle: document.getElementById("theme-toggle"),
   countryTabs: document.getElementById("country-tabs"),
+  viewTabs: document.getElementById("view-tabs"),
   tabBtnPositions: document.getElementById("tab-btn-positions"),
   tabBtnSaved: document.getElementById("tab-btn-saved"),
   tabBtnApplied: document.getElementById("tab-btn-applied"),
@@ -177,6 +178,8 @@ const els = {
   filterSource: document.getElementById("filter-source"),
   filterTier: document.getElementById("filter-tier"),
   filterState: document.getElementById("filter-state"),
+  moreFilters: document.getElementById("more-filters"),
+  moreFiltersCount: document.getElementById("more-filters-count"),
   sortSelect: document.getElementById("sort-select"),
   toggleUnseen: document.getElementById("toggle-unseen"),
   toggleUrgent: document.getElementById("toggle-urgent"),
@@ -575,6 +578,38 @@ function readStateFromUrl() {
   }
 }
 
+// Controls inside "More filters" that differ from their defaults
+function countFoldedFilters() {
+  return [
+    state.role !== "all",
+    state.source !== "all",
+    state.tier !== "all",
+    state.bundesland !== "all",
+    state.unseenOnly,
+    state.urgentOnly,
+    state.showBorderline,
+    state.showStudents,
+    !state.hideExpired,
+  ].filter(Boolean).length;
+}
+
+function renderMoreFiltersCount() {
+  if (!els.moreFiltersCount) return;
+  const active = countFoldedFilters();
+  els.moreFiltersCount.textContent = active ? ` (${active} active)` : "";
+}
+
+// On phones the link rows scroll sideways; keep the selected link in view
+function revealSelected(row, selector) {
+  const selected = row && row.scrollWidth > row.clientWidth ? row.querySelector(selector) : null;
+  if (!selected) return;
+  const box = row.getBoundingClientRect();
+  const item = selected.getBoundingClientRect();
+  if (item.left < box.left || item.right > box.right) {
+    row.scrollLeft += item.left - box.left - (box.width - item.width) / 2;
+  }
+}
+
 function syncControlsFromState() {
   els.searchInput.value = state.q;
   els.filterRole.value = state.role;
@@ -670,6 +705,7 @@ function switchTab(tabName, updateUrl = true) {
     renderHeaderStats();
     renderPositions();
   }
+  revealSelected(els.viewTabs, '[aria-selected="true"]');
   if (updateUrl) writeStateToUrl();
 }
 
@@ -976,6 +1012,7 @@ function renderCountryTabs() {
 
   nodes.push(document.createTextNode(" ]"));
   els.countryTabs.replaceChildren(...nodes);
+  revealSelected(els.countryTabs, '[aria-selected="true"]');
 }
 
 function renderCategoryBar() {
@@ -1004,6 +1041,7 @@ function renderCategoryBar() {
   });
   nodes.push(document.createTextNode(" ]"));
   els.categoryPills.replaceChildren(...nodes);
+  revealSelected(els.categoryPills, '[aria-pressed="true"]');
 }
 
 function buildJobRow(job, index) {
@@ -1097,8 +1135,39 @@ function buildJobRow(job, index) {
   hideBtn.addEventListener("click", () => toggleTriageFlag("hidden", jid));
   actions.appendChild(hideBtn);
 
-  head.appendChild(actions);
   li.appendChild(head);
+
+  const meta = el("div", "job-meta");
+  const loc = job.city ? `${job.university_short || job.university_name} (${job.city})` : (job.university_short || job.university_name);
+  meta.appendChild(el("strong", "", loc));
+  const primaryParts = [
+    ROLE_LABELS[job.role_type] || "Position",
+    job.pay_grade || null,
+  ].filter(Boolean);
+  meta.appendChild(document.createTextNode(` · ${primaryParts.join(" · ")}`));
+
+  if (job.deadline) {
+    meta.appendChild(document.createTextNode(" · Deadline: "));
+    const days = daysUntilDeadline(job.deadline);
+    let dlText = formatDeadlineDate(job.deadline);
+    let urgent = false;
+    if (days !== null) {
+      if (days < 0) dlText += " (expired)";
+      else if (days === 0) {
+        dlText += " (today)";
+        urgent = true;
+      } else {
+        dlText += ` (${days}d)`;
+        if (days <= 14) urgent = true;
+      }
+    }
+    const dlTime = el("time", urgent ? "deadline-urgent" : "", dlText);
+    dlTime.dateTime = job.deadline;
+    meta.appendChild(dlTime);
+  } else {
+    meta.appendChild(el("span", "deadline-none", " · No deadline listed"));
+  }
+  li.appendChild(meta);
 
   if (showOrigSub) {
     const origDiv = el("div", "job-orig", origTitle);
@@ -1121,39 +1190,10 @@ function buildJobRow(job, index) {
     li.appendChild(el("div", "job-rationale", `Note: ${job.discovery_rationale}`));
   }
 
-  const meta = el("div", "job-meta");
-  const loc = job.city ? `${job.university_short || job.university_name} (${job.city})` : (job.university_short || job.university_name);
-  const primaryParts = [
-    loc,
-    ROLE_LABELS[job.role_type] || "Position",
-    job.pay_grade || null,
-  ].filter(Boolean);
-  meta.appendChild(document.createTextNode(primaryParts.join(" · ")));
-
-  if (job.deadline) {
-    meta.appendChild(document.createTextNode(" · Deadline: "));
-    const days = daysUntilDeadline(job.deadline);
-    let dlText = formatDeadlineDate(job.deadline);
-    let urgent = false;
-    if (days !== null) {
-      if (days < 0) dlText += " (expired)";
-      else if (days === 0) {
-        dlText += " (today)";
-        urgent = true;
-      } else {
-        dlText += ` (${days}d)`;
-        if (days <= 14) urgent = true;
-      }
-    }
-    const dlTime = el("time", urgent ? "deadline-urgent" : "", dlText);
-    dlTime.dateTime = job.deadline;
-    meta.appendChild(dlTime);
-  }
-
+  const foot = el("div", "job-foot");
   const cats = job.categories || [];
   if (cats.length) {
     const catsWrap = el("span", "meta-cats");
-    catsWrap.appendChild(document.createTextNode(" · "));
     cats.forEach((catId, cIdx) => {
       if (cIdx > 0) catsWrap.appendChild(document.createTextNode(" "));
       const catBtn = el("button", "meta-cat-btn", `#${catId}`);
@@ -1167,19 +1207,20 @@ function buildJobRow(job, index) {
       });
       catsWrap.appendChild(catBtn);
     });
-    meta.appendChild(catsWrap);
+    foot.appendChild(catsWrap);
   }
 
   if (job.first_seen) {
     const discSpan = el("span", "meta-discovered");
-    discSpan.appendChild(document.createTextNode(" · Seen: "));
+    discSpan.appendChild(document.createTextNode("Seen: "));
     const seenTime = el("time", "", formatTimestamp(job.first_seen));
     seenTime.dateTime = job.first_seen;
     discSpan.appendChild(seenTime);
-    meta.appendChild(discSpan);
+    foot.appendChild(discSpan);
   }
 
-  li.appendChild(meta);
+  foot.appendChild(actions);
+  li.appendChild(foot);
   return li;
 }
 
@@ -1203,6 +1244,7 @@ function setKeyboardFocus(nextIndex) {
 function renderPositions() {
   renderCountryTabs();
   renderCategoryBar();
+  renderMoreFiltersCount();
   const filtered = getFilteredJobs();
   state.renderedJobs = filtered;
   if (state.focusedIndex >= filtered.length) {
@@ -2709,6 +2751,7 @@ async function init() {
     populateStateDropdown(state.statusData.universities || [], state.jobsData.jobs || []);
     populateAuditUniDropdown();
     syncControlsFromState();
+    if (els.moreFilters && countFoldedFilters() > 0) els.moreFilters.open = true;
     renderPipelineBanner();
     renderHeaderStats();
     renderPositions();

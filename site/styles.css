@@ -586,6 +586,23 @@ input[type="search"] {
   cursor: pointer;
 }
 
+.more-filters > summary {
+  width: fit-content;
+  padding: 3px 0;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.more-filters > summary:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.more-filters[open] > summary {
+  margin-bottom: 5px;
+}
+
 .inbox-bar,
 .cat-bar {
   font-family: "Courier New", Courier, monospace;
@@ -698,10 +715,37 @@ input[type="search"] {
 
 .job-list.is-compact .job-meta {
   line-height: 1.42;
+  margin-bottom: 0;
+}
+
+/* Compact: actions return to the title line, topics follow the facts */
+.job-list.is-compact .job-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 10px;
+}
+
+.job-list.is-compact .job-foot {
+  display: contents;
+}
+
+.job-list.is-compact .job-head {
+  flex: 1 1 calc(100% - 250px);
+}
+
+.job-list.is-compact .job-actions {
+  order: 1;
+}
+
+.job-list.is-compact .job-meta,
+.job-list.is-compact .meta-cats {
+  order: 2;
 }
 
 .job-actions {
   flex: 0 0 auto;
+  margin-left: auto;
   display: inline-flex;
   gap: 6px;
   white-space: nowrap;
@@ -753,18 +797,9 @@ input[type="search"] {
 }
 
 .job-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 10px;
   font-size: 0.875rem;
   line-height: 1.45;
   margin-bottom: 3px;
-}
-
-.job-head-main {
-  min-width: 0;
-  flex: 1 1 auto;
 }
 
 .job-head a {
@@ -899,8 +934,27 @@ input[type="search"] {
 .job-meta {
   font-family: "Courier New", Courier, monospace;
   font-size: 0.75rem;
-  color: var(--fg-muted);
+  color: var(--fg-primary);
   line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.job-meta time {
+  white-space: nowrap;
+}
+
+.deadline-none {
+  color: var(--fg-subtle);
+}
+
+.job-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.75rem;
+  color: var(--fg-muted);
 }
 
 .meta-cat-btn {
@@ -1041,6 +1095,8 @@ table.classic-table th.num {
   font-size: 0.6875rem;
   color: var(--fg-primary);
   line-height: 1.45;
+  min-width: 15em;
+  overflow-wrap: anywhere;
 }
 
 .uni-fix-label {
@@ -1360,5 +1416,36 @@ table.classic-table th.num {
   input[type="text"],
   input[type="search"] {
     width: 100%;
+  }
+  .tagline {
+    display: none;
+  }
+  .country-tabs,
+  .nav-links,
+  .cat-bar {
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .country-tabs .tab-btn,
+  .nav-links .tab-btn,
+  .cat-bar .link-btn {
+    min-height: 32px;
+  }
+  .triage-utils,
+  .job-actions {
+    margin-left: 0;
+  }
+  .job-actions {
+    flex-basis: 100%;
+    gap: 14px;
+  }
+  .job-action-btn {
+    min-height: 32px;
+  }
+  .job-list.is-compact .job-head {
+    flex-basis: 100%;
+  }
+  .job-list.is-compact .job-actions {
+    order: 3;
   }
 }
