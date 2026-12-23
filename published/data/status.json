@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:07:06Z",
+  "generated_at": "2026-12-23T11:08:28Z",
   "is_seed": false,
   "institution_count": 86,
   "llm": {
@@ -37,7 +37,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -55,7 +55,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -73,7 +73,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -91,7 +91,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -109,7 +109,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -127,7 +127,7 @@
       "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -145,7 +145,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -163,7 +163,7 @@
       "total_postings_found": 10,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -181,7 +181,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -199,7 +199,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "HTTP 403"
     },
     {
@@ -217,7 +217,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -235,7 +235,7 @@
       "total_postings_found": 10,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -253,7 +253,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -271,7 +271,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -289,7 +289,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -307,7 +307,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 2,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -325,7 +325,7 @@
       "total_postings_found": 14,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -343,7 +343,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -361,7 +361,7 @@
       "total_postings_found": 7,
       "matched_count": 3,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -379,7 +379,7 @@
       "total_postings_found": 7,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -397,7 +397,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 2,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -415,7 +415,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -433,7 +433,7 @@
       "total_postings_found": 12,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -451,7 +451,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -469,7 +469,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -487,7 +487,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -505,7 +505,7 @@
       "total_postings_found": 9,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -523,7 +523,7 @@
       "total_postings_found": 3,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -541,7 +541,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -559,7 +559,7 @@
       "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -577,7 +577,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -595,7 +595,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -613,7 +613,7 @@
       "total_postings_found": 16,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -631,7 +631,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -649,7 +649,7 @@
       "total_postings_found": 0,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "HTTP error: timed out; retained 1 cached posting(s)."
     },
     {
@@ -667,7 +667,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -685,7 +685,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -703,7 +703,7 @@
       "total_postings_found": 68,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -721,7 +721,7 @@
       "total_postings_found": 15,
       "matched_count": 7,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -739,7 +739,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -757,7 +757,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -775,7 +775,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -793,7 +793,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -811,7 +811,7 @@
       "total_postings_found": 9,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -829,7 +829,7 @@
       "total_postings_found": 16,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -847,7 +847,7 @@
       "total_postings_found": 5,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -865,7 +865,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -883,7 +883,7 @@
       "total_postings_found": 23,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -901,7 +901,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "HTTP 429"
     },
     {
@@ -919,7 +919,7 @@
       "total_postings_found": 0,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -937,7 +937,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -955,7 +955,7 @@
       "total_postings_found": 7,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -973,7 +973,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -991,7 +991,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1009,7 +1009,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1027,7 +1027,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -1045,7 +1045,7 @@
       "total_postings_found": 26,
       "matched_count": 8,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1063,7 +1063,7 @@
       "total_postings_found": 8,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1081,7 +1081,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1099,7 +1099,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1117,7 +1117,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1135,7 +1135,7 @@
       "total_postings_found": 20,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1153,7 +1153,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -1171,7 +1171,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1189,7 +1189,7 @@
       "total_postings_found": 13,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1207,7 +1207,7 @@
       "total_postings_found": 23,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1225,7 +1225,7 @@
       "total_postings_found": 5,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1243,7 +1243,7 @@
       "total_postings_found": 3,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1261,7 +1261,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1279,7 +1279,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1297,7 +1297,7 @@
       "total_postings_found": 12,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1315,7 +1315,7 @@
       "total_postings_found": 6,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1333,7 +1333,7 @@
       "total_postings_found": 11,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1351,7 +1351,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "HTTP error: timed out"
     },
     {
@@ -1369,7 +1369,7 @@
       "total_postings_found": 45,
       "matched_count": 9,
       "borderline_count": 3,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1387,7 +1387,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1405,7 +1405,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "HTTP 403"
     },
     {
@@ -1423,7 +1423,7 @@
       "total_postings_found": 99,
       "matched_count": 5,
       "borderline_count": 3,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1441,7 +1441,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": ""
     },
     {
@@ -1459,7 +1459,7 @@
       "total_postings_found": 6,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1477,7 +1477,7 @@
       "total_postings_found": 49,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1495,7 +1495,7 @@
       "total_postings_found": 89,
       "matched_count": 8,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1513,7 +1513,7 @@
       "total_postings_found": 19,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1531,7 +1531,7 @@
       "total_postings_found": 17,
       "matched_count": 8,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1549,7 +1549,7 @@
       "total_postings_found": 7,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     },
     {
@@ -1567,7 +1567,7 @@
       "total_postings_found": 11,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-23T03:07:06Z",
+      "checked_at": "2026-12-23T11:08:28Z",
       "note": "Queued for next agent triage batch."
     }
   ]

@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T03:07:06Z",
+  "generated_at": "2026-12-23T11:08:28Z",
   "last_full_run_at": "2026-12-22T19:16:32Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-23T11:08:28Z",
+      "run_diff_id": "diff-20261222T141745Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 0,
+      "proactive_active_total": 30,
+      "total_public_jobs": 127,
+      "web_searches_used": 0,
+      "elapsed_seconds": 42
+    },
     {
       "ts": "2026-12-23T03:07:06Z",
       "run_diff_id": "diff-20261222T141745Z",
@@ -2877,7 +2891,7 @@
         "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-zeit-art-media-prof",
@@ -2910,7 +2924,7 @@
         "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-sound-stage-av-tech",
@@ -2987,7 +3001,7 @@
         "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "fi-media-art-ai-fabrication",
@@ -3075,7 +3089,7 @@
         "notes": "Gradual expansion: US university fabrication, electronics, and media lab lead roles.",
         "last_searched": "2026-12-20T04:11:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "us-art-ai-hci-boards",
@@ -3141,7 +3155,7 @@
         "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
         "last_searched": "2026-12-22T03:10:19Z",
         "ready": false,
-        "days_until_ready": 7
+        "days_until_ready": 6
       },
       {
         "id": "de-zkm-ars-institutes",
