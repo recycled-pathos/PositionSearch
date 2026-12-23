@@ -110,6 +110,35 @@ def _fetch_bite_api_keys(
     return keys
 
 
+def _effective_domains(uni_config: dict[str, Any]) -> list[str]:
+    """University allowlist plus BITE's shared hosting domains."""
+    domains = list(uni_config.get("allowed_domains") or [])
+    domains.extend(host for host in BITE_SHARED_HOSTS if host not in domains)
+    return domains
+
+
+def _bite_client(transport: httpx.BaseTransport | None) -> httpx.Client:
+    return httpx.Client(
+        timeout=httpx.Timeout(12.0, connect=6.0),
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json, text/html, text/javascript;q=0.8, */*;q=0.5",
+        },
+        follow_redirects=False,
+        transport=transport,
+    )
+
+
+def fetch_bite_detail(
+    posting_url: str,
+    uni_config: dict[str, Any],
+    transport: httpx.BaseTransport | None = None,
+) -> str:
+    """Fetch the full body of a single BITE posting ("" when unavailable)."""
+    with _bite_client(transport) as client:
+        return _fetch_raw_posting_text(posting_url, _effective_domains(uni_config), client)
+
+
 def _fetch_raw_posting_text(
     posting_url: str,
     effective_domains: list[str],
@@ -148,25 +177,14 @@ def extract_jobs_from_bite(
         return []
 
     uni_id = uni_config["id"]
-    effective_domains = list(uni_config.get("allowed_domains") or [])
-    for shared_host in BITE_SHARED_HOSTS:
-        if shared_host not in effective_domains:
-            effective_domains.append(shared_host)
+    effective_domains = _effective_domains(uni_config)
 
     jobs: list[RawJob] = []
     seen_urls: set[str] = set()
     known_urls = seen_urls_hint or set()
     detail_fetches = 0
 
-    with httpx.Client(
-        timeout=httpx.Timeout(12.0, connect=6.0),
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/json, text/html, text/javascript;q=0.8, */*;q=0.5",
-        },
-        follow_redirects=False,
-        transport=transport,
-    ) as client:
+    with _bite_client(transport) as client:
         api_keys = _fetch_bite_api_keys(listings, client)
         for k in extra_keys or []:
             if k not in api_keys:
@@ -210,10 +228,13 @@ def extract_jobs_from_bite(
         # Prioritize unseen postings for raw detail fetches so old jobs don't starve new ones
         collected.sort(key=lambda row: (row[1] in known_urls,))
 
-        for title, valid_url, snippet, published_hint in collected:
+        for title, valid_url, listing_snippet, published_hint in collected:
+            snippet = listing_snippet
+            has_detail = False
             if detail_fetches < max_detail_fetches and valid_url not in known_urls:
                 raw_text = _fetch_raw_posting_text(valid_url, effective_domains, client)
                 detail_fetches += 1
+                has_detail = bool(raw_text)
                 if len(raw_text) > len(snippet):
                     snippet = raw_text
 
@@ -224,6 +245,8 @@ def extract_jobs_from_bite(
                 snippet=snippet,
                 published_hint=published_hint,
                 source_kind="bite",
+                index_snippet=listing_snippet,
+                has_detail=has_detail,
             ))
 
     return jobs

@@ -2,9 +2,10 @@ name: Prefetch University Diffs (Stage A)
 
 on:
   schedule:
-    # Once daily at 06:17 UTC (00:17 CST / 01:17 CDT), ~4-5h before the 05:00 America/Chicago
-    # Cloud Agent so even multi-hour GitHub cron delays finish before the morning run.
-    - cron: "17 6 * * *"
+    # Once daily at 00:17 UTC, well ahead of the ~11:00 UTC (05:00 America/Chicago) Cloud Agent.
+    # GitHub started the previous 06:17 UTC schedule 8-9.5h late (2026-12-20 to 2026-12-22), which
+    # missed the morning run every day; with the same delay this one still lands by ~09:45 UTC.
+    - cron: "17 0 * * *"
   workflow_dispatch:
     inputs:
       run_fallback_now:
