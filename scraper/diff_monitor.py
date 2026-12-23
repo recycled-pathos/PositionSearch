@@ -18,6 +18,7 @@ import hashlib
 import json
 import logging
 import re
+from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -26,9 +27,15 @@ from urllib.parse import urlsplit
 import yaml
 from bs4 import BeautifulSoup, Tag
 
-from scraper.adapters.bite import extract_jobs_from_bite, find_bite_inline_keys, find_bite_listings
+from scraper.adapters.bite import (
+    extract_jobs_from_bite,
+    fetch_bite_detail,
+    find_bite_inline_keys,
+    find_bite_listings,
+)
 from scraper.adapters.html_list import (
     ATS_DETAIL_URL_RE,
+    BOT_CHALLENGE_NOTE,
     GENDER_MARKER_RE,
     STRONG_ROLE_TITLE_RE,
     _BOILERPLATE_TEXT_RE,
@@ -40,10 +47,11 @@ from scraper.adapters.html_list import (
     _find_job_container,
     discover_fallback_jobs_url,
     find_alternate_feed_url,
+    is_bot_challenge_page,
 )
 from scraper.adapters.rss_json import extract_jobs_from_feed
-from scraper.adapters.workday import extract_jobs_from_workday, find_workday_sites
-from scraper.fetch import SafeFetcher
+from scraper.adapters.workday import extract_jobs_from_workday, fetch_workday_detail, find_workday_sites
+from scraper.fetch import FetchResult, SafeFetcher
 from scraper.models import RawJob
 from scraper.pdf_parser import extract_pdf_text
 from scraper.safety import host_matches_allowlist, resolve_and_validate_link, sanitize_text_field
@@ -63,14 +71,18 @@ _JS_SHELL_MARKER_RE = re.compile(
     r'myworkdayjobs\.com|b-ite\.com|<iframe[^>]+(?:job|career|stelle|vacanc|recruit))',
     re.IGNORECASE,
 )
+# Long stems match anywhere so German compounds hit ("Medienkunst"). Short or ambiguous tokens are
+# anchored so they cannot match inside unrelated words ("Department", "Warehouse", "Beispiel",
+# "Pflicht", "Zeitraum", "immediately", "collaboration") and use up full-text triage slots.
 _BUCKET_A_BROAD_HINT_RE = re.compile(
-    r"(kunst|art|arts|design|gestaltung|medien|media|film|video|cinema|sound|klang|audio|musik|music|"
-    r"game|spiel|animation|vfx|xr|vr|ar|immersiv|interakti|interacti|interface|digital|comput|"
+    r"(kunst|\barts?\b|\bartist|\bartwork|\bartificial\s+intelligence|design(?!at)|gestaltung|"
+    r"medien|media(?!t)|film|video|cinema|\bsound|klang|audio(?!log)|musik|music|"
+    r"\bgam(?:e|ing)|(?<!bei)spiel|animation|vfx|\b[xva]r\b|immersiv|interakti|interacti|interface|digital|comput|"
     r"coding|creative|kreativ|algorithm|generativ|künstliche\s+intelligenz|\bai\b|\bki\b|machine\s+learning|"
     r"deep\s+learning|computer\s+vision|remote\s+sensing|fernerkundung|sensor|robot|mechatron|"
-    r"elektronik|electron|werkstatt|workshop|labor|lab\b|fablab|makerspace|prototyp|3d-druck|3d\s+print|"
-    r"cnc|laser|fabrikation|fabricat|stage|bühne|licht|lighting|szenograf|exhibition|ausstellung|"
-    r"spatial|raum|architektur|architect|studio|atelier|haptic|tangible|wearable|biodesign|biomaterial|"
+    r"elektronik|electron|werkstatt|workshop|\blaborator|labor(?!at)|labs?\b|makerspace|prototyp|3d-druck|3d\s+print|"
+    r"cnc|laser|fabrikation|fabricat|\bstage|bühne|\blicht|lighting|szenograf|exhibition|ausstellung|"
+    r"spatial|\braum(?!pfleg)|architektur|architect|studio|atelier|haptic|tangible|wearable|biodesign|biomaterial|"
     r"speculative|hybrid|transmedial|multimedia|audiovisu|tonmeister|acoust|akustik|professur|professor|"
     r"werkstattleit|studioleit|laboringenieur|künstlerisch|lehrkraft|lfba|lehrauftrag|research|forschung)",
     re.IGNORECASE,
@@ -79,6 +91,8 @@ _BUCKET_A_BROAD_HINT_RE = re.compile(
 DEFAULT_MAX_BUCKET_A = 60
 DEFAULT_MAX_BUCKET_B = 150
 DEFAULT_MAX_NEW_DETAIL_FETCHES = 15
+# Matches the per-university detail-fetch cap: beyond it, items would reach the agent without a body.
+DEFAULT_MAX_BUCKET_A_PER_UNI = DEFAULT_MAX_NEW_DETAIL_FETCHES
 STALE_ZERO_STREAK_THRESHOLD = 6
 AUDIT_COOLDOWN_DAYS = 14
 
@@ -340,6 +354,15 @@ def fetch_university_permissive(
                     "main_lines": [],
                 }
 
+    if result.ok and is_bot_challenge_page(result.text, result.content_type):
+        result = FetchResult(
+            url=result.url,
+            status_code=result.status_code,
+            content_type=result.content_type,
+            content=b"",
+            error=BOT_CHALLENGE_NOTE,
+        )
+
     explicit_bite_listings = _parse_explicit_bite_listings(uni_config.get("bite_listings"))
 
     if not result.ok:
@@ -474,10 +497,23 @@ def fetch_university_permissive(
 def _enrich_candidate_detail(
     job: RawJob,
     resolved_url: str,
-    allowed_domains: list[str],
+    uni_config: dict[str, Any],
     fetcher: SafeFetcher,
+    bite_transport: Any | None = None,
+    workday_transport: Any | None = None,
 ) -> None:
+    """Load the full posting body into job.snippet (best effort; keeps the listing text on failure)."""
+    allowed_domains = uni_config.get("allowed_domains", [])
     if job.source_kind in ("bite", "workday"):
+        if job.has_detail:
+            return
+        if job.source_kind == "bite":
+            detail = fetch_bite_detail(job.url, uni_config, transport=bite_transport)
+        else:
+            detail = fetch_workday_detail(job.url, transport=workday_transport)
+        if detail:
+            job.snippet = _clean_text(f"{job.snippet} {detail}", 3800)
+            job.has_detail = True
         return
     if job.url.rstrip("/") == resolved_url.rstrip("/"):
         return
@@ -489,7 +525,7 @@ def _enrich_candidate_detail(
         if pdf_text:
             job.snippet = _clean_text(f"{job.snippet} {pdf_text}", 3800)
             job.source_kind = "pdf"
-    elif "html" in detail_res.content_type:
+    elif "html" in detail_res.content_type and not is_bot_challenge_page(detail_res.text):
         detail_soup = BeautifulSoup(detail_res.text, "lxml")
         main_el = detail_soup.find("main") or detail_soup.body or detail_soup
         for tag in main_el.find_all(["nav", "footer", "header", "script", "style", "aside"]):
@@ -497,6 +533,55 @@ def _enrich_candidate_detail(
         detail_text = _clean_text(main_el.get_text(" ", strip=True), 3500)
         if len(detail_text) > len(job.snippet):
             job.snippet = detail_text
+
+
+def _needs_detail(job: RawJob, requested: bool) -> bool:
+    if requested or job.source_kind == "pdf" or len(job.snippet) < 300:
+        return True
+    return job.source_kind in ("bite", "workday") and not job.has_detail
+
+
+def _allocate_slots(
+    wanted: list[int],
+    total: int,
+    per_uni: int | None = None,
+    reserved: list[int] | None = None,
+) -> list[int]:
+    """Share `total` triage slots across universities round-robin, one item per university per round.
+
+    `wanted[i]` is the queue length of the i-th university in priority order. `reserved[i]` items
+    (explicit detail requests) are granted before anything else. Every waiting university gets a
+    slot before any university gets a second one, so a single large board cannot starve the rest.
+    """
+    limits = [min(n, per_uni) if per_uni is not None else n for n in wanted]
+    granted = [0] * len(wanted)
+    remaining = total
+    first_pass = [min(r, limit) for r, limit in zip(reserved, limits)] if reserved else []
+    for targets in (first_pass, limits):
+        progressed = True
+        while remaining > 0 and progressed:
+            progressed = False
+            for i, target in enumerate(targets):
+                if remaining > 0 and granted[i] < target:
+                    granted[i] += 1
+                    remaining -= 1
+                    progressed = True
+    return granted
+
+
+@dataclass
+class _UniTriage:
+    """Fetched state of one changed university awaiting its share of the triage slots."""
+
+    uni: dict[str, Any]
+    status: str
+    resolved_url: str
+    total_candidates: int
+    full_text: list[tuple[RawJob, str, str]]
+    title_only: list[tuple[RawJob, str, str]]
+    removed_urls: list[str]
+    inline_diff_lines: list[str]
+    waiting_since: str  # "" when nothing was left over from earlier runs
 
 
 def run_diff_monitor(
@@ -508,6 +593,7 @@ def run_diff_monitor(
     max_bucket_a: int = DEFAULT_MAX_BUCKET_A,
     max_bucket_b: int = DEFAULT_MAX_BUCKET_B,
     max_new_detail_fetches: int = DEFAULT_MAX_NEW_DETAIL_FETCHES,
+    max_bucket_a_per_uni: int = DEFAULT_MAX_BUCKET_A_PER_UNI,
     fetcher: SafeFetcher | None = None,
     bite_transport: Any | None = None,
     workday_transport: Any | None = None,
@@ -536,6 +622,17 @@ def run_diff_monitor(
         if isinstance(entry, dict) and entry.get("needs_detail_fetch") is True
     }
 
+    # Universities with items left over from earlier runs keep their original waiting timestamp
+    prev_diff = _load_json(state_dir / "run_diff.json", {})
+    prev_deferred = set(prev_diff.get("deferred_uni_ids") or [])
+    prev_pending = _load_json(state_dir / "pending_fetch_snapshots.json", {}).get("universities") or {}
+
+    def waiting_since(uid: str) -> str:
+        recorded = str((prev_pending.get(uid) or {}).get("triage_waiting_since") or "")
+        if recorded:
+            return recorded
+        return str(prev_diff.get("generated_at") or "") if uid in prev_deferred else ""
+
     prev_active_by_uni: dict[str, set[str]] = {}
     if published_jobs_path and published_jobs_path.is_file():
         pub_doc = _load_json(published_jobs_path, {})
@@ -546,7 +643,7 @@ def run_diff_monitor(
                 if uid and url:
                     prev_active_by_uni.setdefault(uid, set()).add(url)
 
-    # Prioritize dedicated art/design/film/music unis first so cold-start caps cover highest-value schools first
+    # Dedicated art/design/film/music unis first; used as the tie-break when sharing triage slots
     ordered_unis = sorted(
         universities_cfg,
         key=lambda u: (bool(u.get("context_required", False)), str(u.get("id", ""))),
@@ -564,6 +661,7 @@ def run_diff_monitor(
 
     bucket_a_used = 0
     bucket_b_used = 0
+    triage_queue: list[_UniTriage] = []
 
     try:
         for uni in ordered_unis:
@@ -617,7 +715,8 @@ def run_diff_monitor(
 
             for cand in prioritized:
                 jid = compute_job_id(uid, cand.url)
-                pre_hash = compute_content_hash(cand.title, cand.snippet)
+                # Hash the listing text only: detail text is fetched on some runs and not others
+                pre_hash = compute_content_hash(cand.title, cand.listing_text)
                 ledger_rec = ledger_entries.get(jid)
                 already_decided = (
                     isinstance(ledger_rec, dict)
@@ -678,31 +777,59 @@ def run_diff_monitor(
                     unchanged_ids.append(uid)
                 continue
 
-            # Apply cold-start / per-run capacity bounding WITHOUT advancing site_snapshots.json
-            a_items_raw = [(c, jid, h) for c, jid, h, is_a in unseen_or_changed if is_a]
-            b_items_raw = [(c, jid, h) for c, jid, h, is_a in unseen_or_changed if not is_a]
+            triage_queue.append(_UniTriage(
+                uni=uni,
+                status=status,
+                resolved_url=resolved_url,
+                total_candidates=len(candidates),
+                # Stable sort: explicit detail requests first, then the existing priority order
+                full_text=sorted(
+                    ((c, jid, h) for c, jid, h, is_a in unseen_or_changed if is_a),
+                    key=lambda item: item[1] not in requested_detail_ids,
+                ),
+                title_only=[(c, jid, h) for c, jid, h, is_a in unseen_or_changed if not is_a],
+                removed_urls=removed_urls,
+                inline_diff_lines=inline_diff_lines,
+                waiting_since=waiting_since(uid),
+            ))
 
-            if (a_items_raw and bucket_a_used >= max_bucket_a) and (b_items_raw and bucket_b_used >= max_bucket_b):
-                deferred_uni_ids.append(uid)
-                continue
+        # Share the per-run capacity WITHOUT advancing site_snapshots.json. Universities with leftovers
+        # go first, longest-waiting ahead (stable sort, so ties keep the ordered_unis order).
+        triage_queue.sort(key=lambda t: (not t.waiting_since, t.waiting_since))
+        a_slots = _allocate_slots(
+            [len(t.full_text) for t in triage_queue],
+            max_bucket_a,
+            per_uni=max_bucket_a_per_uni,
+            reserved=[sum(jid in requested_detail_ids for _, jid, _ in t.full_text) for t in triage_queue],
+        )
+        b_slots = _allocate_slots([len(t.title_only) for t in triage_queue], max_bucket_b)
 
-            a_slots = max(0, max_bucket_a - bucket_a_used)
-            b_slots = max(0, max_bucket_b - bucket_b_used)
-
-            selected_a = a_items_raw[:a_slots]
-            selected_b = b_items_raw[:b_slots]
-            truncated = len(selected_a) < len(a_items_raw) or len(selected_b) < len(b_items_raw)
+        for entry, a_count, b_count in zip(triage_queue, a_slots, b_slots):
+            uni = entry.uni
+            uid = uni["id"]
+            selected_a = entry.full_text[:a_count]
+            selected_b = entry.title_only[:b_count]
+            truncated = a_count < len(entry.full_text) or b_count < len(entry.title_only)
             if truncated:
                 deferred_uni_ids.append(uid)
+                pending_snapshots[uid]["triage_waiting_since"] = entry.waiting_since or generated_at
 
             # Enrich selected Bucket-A candidates (bounded per university)
             detail_fetches = 0
             full_text_items: list[dict[str, Any]] = []
             for cand, jid, pre_hash in selected_a:
-                if detail_fetches < max_new_detail_fetches and (
-                    cand.source_kind == "pdf" or len(cand.snippet) < 300 or jid in requested_detail_ids
+                if (
+                    detail_fetches < max_new_detail_fetches
+                    and _needs_detail(cand, jid in requested_detail_ids)
                 ):
-                    _enrich_candidate_detail(cand, resolved_url, uni.get("allowed_domains", []), active_fetcher)
+                    _enrich_candidate_detail(
+                        cand,
+                        entry.resolved_url,
+                        uni,
+                        active_fetcher,
+                        bite_transport=bite_transport,
+                        workday_transport=workday_transport,
+                    )
                     detail_fetches += 1
                 final_hash = compute_content_hash(cand.title, cand.snippet)
                 full_text_items.append({
@@ -735,9 +862,7 @@ def run_diff_monitor(
                 })
                 bucket_b_used += 1
 
-            pending_snapshots[uid]["url_hashes"] = current_url_hashes
-
-            if full_text_items or title_only_items or removed_urls or inline_diff_lines:
+            if full_text_items or title_only_items or entry.removed_urls or entry.inline_diff_lines:
                 changed_universities.append({
                     "university_id": uid,
                     "name": uni["name"],
@@ -745,14 +870,14 @@ def run_diff_monitor(
                     "country": uni.get("country", "DE"),
                     "city": uni.get("city", ""),
                     "context_required": bool(uni.get("context_required", False)),
-                    "status": status,
-                    "resolved_url": resolved_url,
-                    "total_candidates_on_page": len(candidates),
+                    "status": entry.status,
+                    "resolved_url": entry.resolved_url,
+                    "total_candidates_on_page": entry.total_candidates,
                     "truncated_for_next_run": truncated,
                     "full_text_items": full_text_items,
                     "title_only_items": title_only_items,
-                    "removed_urls": removed_urls,
-                    "inline_diff_lines": inline_diff_lines,
+                    "removed_urls": entry.removed_urls,
+                    "inline_diff_lines": entry.inline_diff_lines,
                 })
     finally:
         if own_fetcher:

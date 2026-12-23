@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import re
 from typing import Any
+from urllib.parse import urlsplit
 
 import httpx
 
@@ -17,6 +18,7 @@ _WORKDAY_URL_RE = re.compile(
     r"https://([a-z0-9-]+)\.(wd\d+\.myworkdayjobs\.com)/(?:([a-z]{2}-[A-Z]{2})/)?([a-zA-Z0-9_-]+)",
     re.IGNORECASE,
 )
+_WORKDAY_HOST_RE = re.compile(r"^wd\d+\.myworkdayjobs\.com$")
 _WS_RE = re.compile(r"\s+")
 _SKIP_SITE_SEGMENTS = frozenset({"login", "userhome", "wday", "cxs", "en-us", "fr-ca"})
 _CONTEXT_SEARCH_TERMS = ("", "art", "design", "media", "sound", "game", "film", "workshop", "lab", "ai")
@@ -24,6 +26,30 @@ _CONTEXT_SEARCH_TERMS = ("", "art", "design", "media", "sound", "game", "film", 
 
 def _clean(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
+
+
+def _workday_client(transport: httpx.BaseTransport | None) -> httpx.Client:
+    return httpx.Client(
+        timeout=httpx.Timeout(12.0, connect=6.0),
+        headers={
+            "User-Agent": USER_AGENT,
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+        },
+        follow_redirects=False,
+        transport=transport,
+    )
+
+
+def fetch_workday_detail(job_url: str, transport: httpx.BaseTransport | None = None) -> str:
+    """Fetch the full description for a posting URL produced by extract_jobs_from_workday."""
+    parsed = urlsplit(job_url)
+    tenant, _, wd_host = (parsed.hostname or "").partition(".")
+    site, _, ext_path = parsed.path.lstrip("/").partition("/")
+    if parsed.scheme != "https" or not _WORKDAY_HOST_RE.match(wd_host) or not (tenant and site and ext_path):
+        return ""
+    with _workday_client(transport) as client:
+        return _fetch_workday_detail(client, tenant, wd_host, site, ext_path)
 
 
 def _fetch_workday_detail(
@@ -100,16 +126,7 @@ def extract_jobs_from_workday(
     detail_fetches = 0
     page_size = 20
 
-    with httpx.Client(
-        timeout=httpx.Timeout(12.0, connect=6.0),
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/json",
-            "Content-Type": "application/json",
-        },
-        follow_redirects=False,
-        transport=transport,
-    ) as client:
+    with _workday_client(transport) as client:
         for tenant, wd_host, site in sites[:2]:
             api_url = f"https://{tenant}.{wd_host}/wday/cxs/{tenant}/{site}/jobs"
             base_web = f"https://{tenant}.{wd_host}/{site}"
@@ -156,8 +173,10 @@ def extract_jobs_from_workday(
                         posted = str(item.get("postedOn") or "").strip()
                         bullets = item.get("bulletFields") or []
                         bullet_str = " | ".join(str(b) for b in bullets if b)
-                        snippet_parts = [p for p in [title, loc, bullet_str, posted] if p]
-                        snippet = _clean(" — ".join(snippet_parts), 900)
+                        # "Posted 3 Days Ago" changes daily, so it must not reach change detection
+                        index_snippet = _clean(" — ".join(p for p in [title, loc, bullet_str] if p), 900)
+                        snippet = _clean(" — ".join(p for p in [index_snippet, posted] if p), 900)
+                        has_detail = False
 
                         if (
                             max_detail_fetches > 0
@@ -168,6 +187,7 @@ def extract_jobs_from_workday(
                             detail_fetches += 1
                             if detail_text:
                                 snippet = _clean(f"{snippet} — {detail_text}", 3500)
+                                has_detail = True
 
                         jobs.append(RawJob(
                             university_id=uni_id,
@@ -176,6 +196,8 @@ def extract_jobs_from_workday(
                             snippet=snippet,
                             published_hint=posted,
                             source_kind="workday",
+                            index_snippet=index_snippet,
+                            has_detail=has_detail,
                         ))
 
                     total = payload.get("total") if isinstance(payload, dict) else None

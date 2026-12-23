@@ -13,7 +13,16 @@ class RawJob:
     url: str
     snippet: str = ""
     published_hint: str = ""
-    source_kind: str = "html"  # html | rss | pdf
+    source_kind: str = "html"  # html | rss | pdf | bite | workday
+    # Listing-level text used for change detection when `snippet` may also hold fetched detail
+    # text or volatile fields. None means `snippet` itself is the listing text.
+    index_snippet: str | None = None
+    has_detail: bool = False  # True once a full ATS posting body was fetched into `snippet`
+
+    @property
+    def listing_text(self) -> str:
+        """Text that is identical on every crawl of an unchanged posting."""
+        return self.snippet if self.index_snippet is None else self.index_snippet
 
 
 @dataclass

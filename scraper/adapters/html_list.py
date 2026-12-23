@@ -172,6 +172,31 @@ _MAINTENANCE_PAGE_RE = re.compile(
     re.IGNORECASE | re.DOTALL,
 )
 
+# Anti-bot interstitials are served with HTTP 200 but contain no listings. They must be
+# reported as a failed fetch, never as "this university has zero open jobs".
+BOT_CHALLENGE_NOTE = "Portal served an anti-bot challenge page instead of its listings."
+_BOT_CHALLENGE_RE = re.compile(
+    r"(während\s+ihre\s+anfrage\s+geprüft\s+wird|"
+    r"checking\s+(?:your\s+browser|if\s+the\s+site\s+connection\s+is\s+secure)|"
+    r"verify(?:ing)?\s+(?:that\s+)?you\s+are\s+(?:a\s+)?human|"
+    r"making\s+sure\s+you(?:'|’)?\s*(?:a)?re\s+not\s+a\s+bot|"
+    r"enable\s+javascript\s+and\s+cookies\s+to\s+continue|"
+    r"\bjust\s+a\s+moment\s*(?:\.\.\.|…))",
+    re.IGNORECASE,
+)
+_BOT_CHALLENGE_MAX_VISIBLE_CHARS = 1000
+
+
+def is_bot_challenge_page(html: str, content_type: str = "text/html") -> bool:
+    """True for a near-empty anti-bot page; long real pages quoting such a phrase never match."""
+    if "html" not in content_type or not html:
+        return False
+    soup = BeautifulSoup(html, "lxml")
+    for tag in soup.find_all(["script", "style"]):
+        tag.decompose()
+    visible = _clean_text(soup.get_text(" ", strip=True), _BOT_CHALLENGE_MAX_VISIBLE_CHARS + 1)
+    return len(visible) <= _BOT_CHALLENGE_MAX_VISIBLE_CHARS and bool(_BOT_CHALLENGE_RE.search(visible))
+
 
 def _clean_text(text: str, max_len: int = 800) -> str:
     return _WS_RE.sub(" ", text or "").strip()[:max_len]
@@ -478,6 +503,8 @@ def scrape_university(
 
     if not result.ok:
         return [], resolved_url, "http_error", result.error or f"HTTP {result.status_code}"
+    if is_bot_challenge_page(result.text, result.content_type):
+        return [], resolved_url, "http_error", BOT_CHALLENGE_NOTE
 
     resolved_url = result.url
     raw_jobs: list[RawJob] = []
