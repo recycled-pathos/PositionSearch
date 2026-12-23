@@ -16,8 +16,9 @@ Target domains:
 Repository code lives on protected **`main`**; scraped state and published JSON/RSS artifacts live on an isolated, data-only orphan branch **`agent-data`**.
 
 1. **Stage A — Daily Permissive Diff Prefetch (`.github/workflows/prefetch-diff.yml`)**
-   - Runs daily at `06:17 UTC` (zero LLM calls) via [`scraper/diff_monitor.py`](scraper/diff_monitor.py).
+   - Runs daily at `00:17 UTC` (zero LLM calls; scheduled early because GitHub often starts cron jobs hours late) via [`scraper/diff_monitor.py`](scraper/diff_monitor.py).
    - Crawls all 86 monitored portals using HTML, RSS/Atom, Jobbnorge v2 JSON, BITE ATS, Workday, ReachMee, and PDF adapters.
+   - Shares the daily triage slots round-robin across universities (explicit detail requests first, then longest-waiting), so one large job board cannot starve the others.
    - Detects page/listing changes, performs bounded detail fetches for `needs_detail_fetch` items, and pushes `state/run_diff.json` + `state/pending_fetch_snapshots.json` to `agent-data`.
    - Includes a **48-hour liveness guard** that automatically runs the deterministic fallback (`scraper/main.py --no-llm`) if the Cloud Agent has not published within 48 hours.
 
@@ -66,7 +67,7 @@ Zero-framework vanilla HTML/CSS/JS with a crisp monospace aesthetic, light & dar
 | [`scripts/sync_state.py`](scripts/sync_state.py) | Worktree sync (`pull` / `push`) between `.state_worktree/` and `origin/agent-data` with pre-push validation. |
 | [`scripts/budget_status.py`](scripts/budget_status.py) | Tracks search counts and elapsed runtime against `config/agent_budget.json`. |
 | [`site/`](site/) | Static GitHub Pages frontend (`index.html`, `app.js`, `styles.css`). |
-| [`tests/`](tests/) | Offline stdlib `unittest` suite (`44` tests across safety, adapters, scorer, LLM fallback, agentic publish/validate, and Discord notifier). |
+| [`tests/`](tests/) | Offline stdlib `unittest` suite (`55` tests across safety, adapters, triage queue, scorer, LLM fallback, agentic publish/validate, and Discord notifier). |
 | [`.github/workflows/`](.github/workflows/) | `prefetch-diff.yml` (Stage A), `deploy-pages.yml` (Stage C), and manual legacy `scrape-and-deploy.yml`. |
 
 ---
@@ -108,7 +109,7 @@ Configure under **Settings → Secrets and variables → Actions**:
 ## Running Locally & Testing
 
 ```bash
-# Run full offline unit & safety test suite (44 tests, Python stdlib unittest)
+# Run full offline unit & safety test suite (55 tests, Python stdlib unittest)
 python3 -m unittest discover -s tests -v
 
 # Syntax-check the frontend JS
