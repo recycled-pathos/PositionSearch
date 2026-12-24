@@ -3,9 +3,60 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-23T19:08:32Z</updated>
+  <updated>2026-12-24T03:10:31Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:515a00d57ae4e399</id>
+    <title>[US · Northeastern (Oakland)] Makerspace Technician (Oakland Campus)</title>
+    <link href="https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Makerspace-Technician_R143546" rel="alternate" />
+    <updated>2026-12-24T03:10:31Z</updated>
+    <author>
+      <name>Northeastern University</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Original: Makerspace Technician | Location: Oakland | Pay grade: $35.90/hr | Full-time Makerspace Shop Technician supporting soldering, electronics, 3D printing, laser cutting, CNC routing, robotics, and student fabrication trainings.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:a2e6a54e631d6198</id>
+    <title>[FI · Aalto University] Doctoral Researcher in Responsible AI in Craft</title>
+    <link href="https://www.aalto.fi/en/open-positions/doctoral-researcher-in-responsible-ai-in-craft" rel="alternate" />
+    <updated>2026-12-24T03:10:31Z</updated>
+    <author>
+      <name>Aalto University</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Espoo | Pay grade: 3,143 EUR/mo | Deadline: 2027-01-29 | Funded doctoral researcher in Aalto's Department of Design combining AI, HCI, and material craft practice with smart workshop tools and prototyping.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:a682b6169e00a5a7</id>
+    <title>[CA · York University] Technology Coordinator (AMPD Makerspace)</title>
+    <link href="https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=15075&amp;language=E" rel="alternate" />
+    <updated>2026-12-24T03:10:31Z</updated>
+    <author>
+      <name>York University</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Original: Technology Coordinator (Makerspace, School of the Arts, Media, Performance and Design) | Location: Toronto | Pay grade: U05 ($28.89/hr) | Part-time casual coordinator supporting operations, laser cutters, 3D printers, and CAD/CAM rapid prototyping in York's AMPD Makerspace.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:8f3c7c0fa58f28ff</id>
+    <title>[CA · UWaterloo] Laboratory Instructor, Hardware Specialist</title>
+    <link href="https://uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job/Laboratory-Instructor--Hardware-Specialist_2026-01305" rel="alternate" />
+    <updated>2026-12-24T03:10:31Z</updated>
+    <author>
+      <name>University of Waterloo</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Waterloo | Pay grade: USG 8-11 ($72.5k-$117.3k CAD) | Permanent ECE hardware laboratory instructor teaching digital circuit labs, maintaining test instrumentation, and supervising prototype labs.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:6eac02f9eda4fd09</id>
     <title>[DE · HfG Schwäbisch Gmünd] Prototyping Lab Project Staff: Modular Prototyping Kit for Ambient Intelligence &amp; Robotics</title>
@@ -916,51 +967,5 @@
     <category term="ai_in_art" />
     <category term="electronics_workshops" />
     <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
-    <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
-    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="new_media_art" />
-    <category term="creative_tech" />
-    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
-    <title>[DE · HFF München] Head of Digital Post-Production</title>
-    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Deadline: 2026-12-27 | Technical production leadership role overseeing digital post-production pipelines and facilities at HFF Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:aa10e69b03603950</id>
-    <title>[DE · HfM Karlsruhe] Master of Event Technology (Stage Focus)</title>
-    <link href="https://hfm-karlsruhe.de/sites/default/files/field/media_file/2026-12/261215_Stellenausschreibung_Veranstaltungstechniker_2027.pdf" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Original: = Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf] | Location: Karlsruhe | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time position for an event technology master focusing on stage operations at the Karlsruhe University of Music.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
-    <title>[DE · HFF München] Sound Engineer (Tonmeister/in)</title>
-    <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Deadline: 2026-12-27 | Sound engineering (Tonmeister) position supporting film and media audio production at HFF Munich.</summary>
   </entry>
 </feed>

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:08:00Z",
+  "updated_at": "2026-12-24T03:09:40Z",
   "targets_last_searched": {
-    "de-academics-media-art": "2026-12-19T18:07:30Z",
+    "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
     "us-creative-tech-faculty": "2026-12-19T18:07:30Z",
-    "de-art-workshops-labs": "2026-12-20T04:11:00Z",
+    "de-art-workshops-labs": "2026-12-24T03:09:30Z",
     "de-academics-ai-sensing": "2026-12-20T04:11:00Z",
     "no-media-art-sound-labs": "2026-12-20T04:11:00Z",
     "us-fabrication-media-labs": "2026-12-20T04:11:00Z",
@@ -33,7 +33,11 @@
     "de-university-makerspaces-fablabs": "2026-12-23T19:07:00Z",
     "nordic-fablab-makerspace-workshops": "2026-12-23T19:07:00Z",
     "de-ai-hci-phd-postdoc": "2026-12-23T19:07:00Z",
-    "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z"
+    "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z",
+    "de-museums-media-art-tech": "2026-12-24T03:09:15Z",
+    "nordic-phd-hci-media-ai": "2026-12-24T03:09:15Z",
+    "ca-makerspace-prototyping-labs": "2026-12-24T03:09:15Z",
+    "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
     {
@@ -55,6 +59,22 @@
     {
       "query": "Canada university makerspace OR prototyping OR electronics lab OR digital fabrication job 2027",
       "ts": "2026-12-23T19:07:25Z"
+    },
+    {
+      "query": "Stellenausschreibung Laboringenieur OR Technischer Mitarbeiter Elektronikwerkstatt OR Digital Fabrication OR FabLab OR Physical Computing Hochschule 2027",
+      "ts": "2026-12-24T03:09:15Z"
+    },
+    {
+      "query": "York University Digital Fabrication Studio Makerspace Specialist OR Technology Coordinator careers",
+      "ts": "2026-12-24T03:09:30Z"
+    },
+    {
+      "query": "site:aalto.fi Doctoral Researcher responsible AI in craft Department of Design",
+      "ts": "2026-12-24T03:09:30Z"
+    },
+    {
+      "query": "site:jobbnorge.no NTNU PhD candidate Artistic Research Digital Environments",
+      "ts": "2026-12-24T03:09:30Z"
     }
   ],
   "seen_external_urls": [
@@ -99,6 +119,14 @@
     "https://interamt.de/koop/app/stelle?id=1524573",
     "https://akademische-jobs.de/job/projektmitarbeiterin-m-w-d-im-prototyping-lab-technischer-neuaufbau-und-entwicklung-eines-modularen-prototyping-baukastensystems-fuer-ambient-intelligence-robotik/",
     "https://www.jobbnorge.no/en/available-jobs/job/312831/phd-candidate-in-computer-graphics-for-digital-heritage-twins",
-    "https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship"
+    "https://www.jobbnorge.no/en/available-jobs/job/312858/phd-research-fellowship",
+    "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Makerspace-Technician_R143546",
+    "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-responsible-ai-in-craft",
+    "https://www.jobbnorge.no/en/available-jobs/job/310802/phd-candidate-in-artistic-research-digital-environments",
+    "https://www.jobbnorge.no/en/available-jobs/job/313705/up-to-two-phd-positions-in-artistic-research",
+    "https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=15075&language=E",
+    "https://uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job/Laboratory-Instructor--Hardware-Specialist_2026-01305",
+    "https://apply.interfolio.com/196923",
+    "https://www.academics.de/jobs/universitaetsprofessur-w2-next-generation-computing-hardware-technische-universitaet-dortmund-1113453"
   ]
 }
