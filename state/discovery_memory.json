@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T03:09:40Z",
+  "updated_at": "2026-12-24T11:05:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
     "us-creative-tech-faculty": "2026-12-19T18:07:30Z",
     "de-art-workshops-labs": "2026-12-24T03:09:30Z",
-    "de-academics-ai-sensing": "2026-12-20T04:11:00Z",
-    "no-media-art-sound-labs": "2026-12-20T04:11:00Z",
+    "de-academics-ai-sensing": "2026-12-24T11:03:00Z",
+    "no-media-art-sound-labs": "2026-12-24T11:03:00Z",
     "us-fabrication-media-labs": "2026-12-20T04:11:00Z",
     "de-zeit-art-media-prof": "2026-12-20T11:12:30Z",
-    "fi-media-art-ai-fabrication": "2026-12-20T11:12:30Z",
-    "ca-media-workshops-technicians": "2026-12-20T11:12:30Z",
+    "fi-media-art-ai-fabrication": "2026-12-24T11:03:00Z",
+    "ca-media-workshops-technicians": "2026-12-24T11:04:00Z",
     "kr-english-art-tech-faculty": "2026-12-20T11:12:30Z",
-    "de-zkm-fraunhofer-dfki": "2026-12-20T19:12:00Z",
+    "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
     "se-media-art-interaction-labs": "2026-12-20T19:12:00Z",
-    "eu-euraxess-ai-sensing-robotics": "2026-12-20T19:12:00Z",
+    "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
     "us-sound-xr-game-art": "2026-12-20T19:12:00Z",
     "dk-media-art-design-labs": "2026-12-21T03:02:30Z",
     "ca-art-tech-faculty": "2026-12-21T03:02:30Z",
@@ -75,6 +75,22 @@
     {
       "query": "site:jobbnorge.no NTNU PhD candidate Artistic Research Digital Environments",
       "ts": "2026-12-24T03:09:30Z"
+    },
+    {
+      "query": "site:stellenticket.de Elektronik OR FabLab OR Makerspace OR Physical Computing OR Prototyping OR Medientechnik OR Laboringenieur 2026 OR 2027",
+      "ts": "2026-12-24T11:03:00Z"
+    },
+    {
+      "query": "Denmark DTU OR ITU OR Aarhus OR Roskilde vacancy FabLab OR makerspace OR physical computing OR electronics lab OR interaction design OR creative AI 2027",
+      "ts": "2026-12-24T11:03:00Z"
+    },
+    {
+      "query": "site:academics.de/jobs Laboringenieur OR Werkstattleitung OR Elektronik OR Medienkunst OR Interaktionsdesign OR Physical Computing OR FabLab 2027",
+      "ts": "2026-12-24T11:04:00Z"
+    },
+    {
+      "query": "site:jobs.zeit.de/jobs Medienkunst OR Interaktionsdesign OR Werkstattleitung OR Elektronikwerkstatt OR Physical Computing OR Creative Technology 2027",
+      "ts": "2026-12-24T11:04:00Z"
     }
   ],
   "seen_external_urls": [
@@ -127,6 +143,8 @@
     "https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=15075&language=E",
     "https://uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job/Laboratory-Instructor--Hardware-Specialist_2026-01305",
     "https://apply.interfolio.com/196923",
-    "https://www.academics.de/jobs/universitaetsprofessur-w2-next-generation-computing-hardware-technische-universitaet-dortmund-1113453"
+    "https://www.academics.de/jobs/universitaetsprofessur-w2-next-generation-computing-hardware-technische-universitaet-dortmund-1113453",
+    "https://tu-dresden.stellenticket.de/stellenangebote/209525",
+    "https://www.academics.de/jobs/w3-universitaetsprofessur-informations-qualitaets-und-sensorsysteme-in-der-produktion-rwth-aachen-university-aachen-1112786"
   ]
 }

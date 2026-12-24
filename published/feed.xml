@@ -3,9 +3,58 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-24T03:10:31Z</updated>
+  <updated>2026-12-24T11:06:35Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:4e68d51b41ee4417</id>
+    <title>[DE · ABK Stuttgart] Academic Staff Member for Architecture &amp; Digital Design (50% E13)</title>
+    <link href="https://stelle.pro/jobposting/b10ec1968ca1ee320e1cf4335e5ca5186377c1360" rel="alternate" />
+    <updated>2026-12-24T11:06:35Z</updated>
+    <author>
+      <name>Staatliche Akademie der Bildenden Künste Stuttgart</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <summary>Original: Akademische*n Mitarbeiter*in für Architektur und Digitales Entwerfen (d/w/m) | Location: Stuttgart | Pay grade: TV-L E13 | Deadline: 2027-01-31 | 3-year E13 staff role in computational design, Python OOP, and 1:1 digital fabrication at ABK Stuttgart.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:72c6a30110a905fc</id>
+    <title>[DE · HfG Karlsruhe] Artistic Staff Member in Artistic Photography (Media Art, 50% E13)</title>
+    <link href="https://hfg-karlsruhe.de/aktuelles/stellenausschreibung-kuenstlerischer-mitarbeiter-kuenstlerische-mitarbeiterin-kuenstlerische-fotografie-mwithd-bewerbungsschluss-25127/" rel="alternate" />
+    <updated>2026-12-24T11:06:35Z</updated>
+    <author>
+      <name>Staatliche Hochschule für Gestaltung Karlsruhe</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Original: Stellenausschreibung: Künstlerischer Mitarbeiter / Künstlerische Mitarbeiterin Künstlerische Fotografie (m/w/d) - Bewerbungsschluss 25.1.27 | Location: Karlsruhe | Pay grade: TV-L E13 | Deadline: 2027-01-25 | 50% E13 qualification role in Media Art (Code &amp; Image) teaching imaging techniques and maintaining lab gear.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:ec33dd81ad7f8fdd</id>
+    <title>[SE · Lund / Malmö Art] Postdoc in Computer Vision &amp; AI Anomaly Detection for Satellite Time Series</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:1003639/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-24T11:06:35Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Original: Postdoctoral position in applied mathematics specialising in anomaly detection in satellite data time series (PA2026/3743) | Location: Malmö / Lund | Postdoctoral position in Computer Vision &amp; ML applying Sentinel-1 radar and Sentinel-2 optical sensing.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:761a996358c6d06f</id>
+    <title>[DE · TU Dresden] Research Associate (m/f/x) Robotics and System Integration</title>
+    <link href="https://tu-dresden.stellenticket.de/stellenangebote/209525" rel="alternate" />
+    <updated>2026-12-24T11:06:35Z</updated>
+    <author>
+      <name>Technische Universität Dresden</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Dresden | Deadline: 2027-01-10 | Experimental research associate developing networked robotic systems with sensors, physical AI, Python/C++.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:515a00d57ae4e399</id>
     <title>[US · Northeastern (Oakland)] Makerspace Technician (Oakland Campus)</title>
@@ -356,28 +405,16 @@
     <summary>Proactive discovery | Original: Assistant Professor - Digital Media | Location: Houston | Tenure-track Assistant Professor in Digital Media covering AI/ML, human-computer/robot interaction, data visualization, and UX/UI design (review open until filled).</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:e9d2cc768ae5502f</id>
-    <title>[DE · KhKassel] IT Officer and Information Security Officer in Electrical Engineering/Computer Science</title>
-    <link href="https://stellen.uni-kassel.de/jobposting/d73ac4b1cadb94494068300917d021d143d47b3b0" rel="alternate" />
-    <updated>2026-12-19T12:32:47Z</updated>
-    <author>
-      <name>Kunsthochschule Kassel</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Mitarbeiter:in als Bereichs-ISB und IT-Beauftragter (m/w/d), EG 11 TV-H, im Fachbereich Elektrotechnik/Informatik | Location: Kassel | Pay grade: EG 11 | Deadline: 2027-01-08 | An IT and security management role within the Faculty of Electrical Engineering and Computer Science.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:c5ed53051f6f3359</id>
-    <title>[DE · TH Nürnberg] Professor of Electrical Measurement and Sensor Technology (W2)</title>
+    <title>[DE · TH Nürnberg] W2 Professorship in Electrical Measurement Technology &amp; Sensor Systems</title>
     <link href="https://karriere.service.th-nuernberg.de/jobposting/2647457d16e352476a07c2f75bf849a8f442c04f0" rel="alternate" />
     <updated>2026-12-19T02:37:11Z</updated>
     <author>
       <name>TH Nürnberg Georg Simon Ohm – Fakultät Design</name>
     </author>
-    <category term="creative_tech" />
     <category term="electronics_workshops" />
     <category term="ai_in_art" />
-    <summary>Original: Professur für Elektrische Messtechnik und Sensorik (W2) | Location: Nürnberg | Pay grade: W2 | Deadline: 2027-01-14 | Professorship focusing on electrical measurement technology, sensors, and machine learning/AI applications.</summary>
+    <summary>Original: Professur für Elektrische Messtechnik und Sensorik (W2) | Location: Nürnberg | Pay grade: W2 | Deadline: 2027-01-14 | W2 professorship leading measurement lab, sensor electronics, sensor fusion, and sensor-near AI/Python.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:26e0e8ede941efca</id>
@@ -405,20 +442,20 @@
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:cddc54e6ae121d86</id>
-    <title>[DE · HsH Hannover] Research Associate (PhD or Postdoc) for AI-driven Fall Detection and Assistive Dialogue Systems</title>
+    <title>[DE · HsH Hannover] Research Associate (PhD/Postdoc) in AI Fall Detection &amp; Local LLM Assistant</title>
     <link href="https://karriere.hs-hannover.de/bewerbung/beschreibung-900000492-10057.html?gruppe_id=0&amp;anstellungsart_id=-1" rel="alternate" />
     <updated>2026-12-19T02:37:11Z</updated>
     <author>
       <name>Hochschule Hannover – Fakultät Medien, Information und Design</name>
     </author>
-    <category term="creative_tech" />
     <category term="ai_in_art" />
     <category term="electronics_workshops" />
-    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (Doktorand*in oder Postdoc) für KI-gestützte Sturzerkennung und dialogbasierte Assistenz (m/w/d), PM 1133-2026 | Location: Hannover | Pay grade: EG E13 | Deadline: 2029-03-31 | Research position focusing on AI-based fall detection and dialog-based assistance at the Faculty of Media, Information and Design.</summary>
+    <category term="creative_tech" />
+    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (Doktorand*in oder Postdoc) für KI-gestützte Sturzerkennung und dialogbasierte Assistenz (m/w/d), PM 1133-2026 | Location: Hannover | Pay grade: TV-L E13 | Full-time E13 role combining audio/radar/camera/ambient sensors with local LLM dialog assistants.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:8cee6a93b9445143</id>
-    <title>[DE · KhMainz] Professor of Time-Based Art</title>
+    <title>[DE · KhMainz] W2 Professorship in Time-Based Art</title>
     <link href="https://kunsthochschule-mainz.de/stellenangebote-job-offers-professur-zeitbasierte-kunst/" rel="alternate" />
     <updated>2026-12-19T02:37:11Z</updated>
     <author>
@@ -426,7 +463,7 @@
     </author>
     <category term="new_media_art" />
     <category term="tech_and_design" />
-    <summary>Original: Professur Zeitbasierte Kunst | Location: Mainz | Pay grade: W 2 | Deadline: 2027-01-15 | Professorship leading the Time-Based Art class at the Kunsthochschule Mainz for fine arts students.</summary>
+    <summary>Original: Professur Zeitbasierte Kunst | Location: Mainz | Pay grade: W2 | Deadline: 2027-01-15 | Tenured W2 professorship leading the Time-Based Art class (digital media, spatial practice, video, sound).</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:669437f730ee04b1</id>
@@ -461,17 +498,6 @@
     </author>
     <category term="ai_in_art" />
     <summary>Original: Post-doctoral researcher (2 years) within computer science with focus on causally trustworthy AI for fraud detection and decision support | Location: Umeå | Deadline: 2027-01-15 | Two-year postdoctoral researcher position focusing on causally trustworthy AI for fraud detection and decision support at Umeå University.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:5ba400b41613129d</id>
-    <title>[DE · TH Augsburg] Laboratory Engineer for Electrical Power Engineering</title>
-    <link href="https://karriere.tha.de/Laboringenieur-wmd-fuer-elektrische-Energietechnik-unbefri-de-j1243.html" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>Technische Hochschule Augsburg – Fakultät für Gestaltung</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Original: Laboringenieur (w/m/d) für elektrische Energietechnik unbefristet in Vollzeit | Location: Augsburg | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time permanent laboratory engineer position supporting teaching and research in electrical engineering at TH Augsburg.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:28f2ddb03b08ffce</id>
@@ -565,29 +591,6 @@
     <summary>Original: Künstlerische/-r Mitarbeiter*in (w/m/d/x) Grundlagen der Gestaltung/Dreidimensionales Gestalten | Location: Halle (Saale) | Deadline: 2027-01-03 | Part-time (50%, 1-year) artistic staff position teaching 3D design and foundations of form at Burg Halle Faculty of Design.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:61ada1fa5e31f9b7</id>
-    <title>[DE · TH Köln / KISD] Professor of Spatial Planning</title>
-    <link href="https://karriere.th-koeln.de/job/view/1680/professur-fuer-raumplanung?page_lang=de" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>TH Köln – KISD &amp; Cologne Game Lab</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Professur für Raumplanung Bewerbungsfrist: 10.01.2027 | Location: Köln | Pay grade: W 2 | Deadline: 2027-01-10 | Professorship position focused on spatial planning and environmental design.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:6f79c5e47f7c5850</id>
-    <title>[SE · Lund / Malmö Art] Postdoctoral Position in Formulation Technology (Soft Matter Characterization)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:989313/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Postdoctoral position in Formulation Technology with focus on characterization of soft matter using AF4-SANS. (PA2026/3276) | Location: Malmö / Lund | Postdoctoral research position focusing on advanced material characterization of soft matter.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:2b75b9007196069f</id>
     <title>[DE · ifs Köln] Lecturer in Directing / Showreel Production for Graduates</title>
     <link href="https://www.filmschule.de/de/aktuelles/jobs/lehrauftrag-regie-showreel-produktion-fuer-absolventinnen-0" rel="alternate" />
@@ -658,17 +661,6 @@
     <summary>Original: Professur für Szenenbild | Location: Köln | Pay grade: W 2 | Professorship position for Production Design (Szenenbild) at the International Film School Cologne.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:2375a4c86ce3feda</id>
-    <title>[DE · KA Münster] W2 Guest Professorship in the Foundation / Orientation Area</title>
-    <link href="https://stellen.kunstakademie-muenster.de/jobposting/81b763cb804a90a8a391e48b6f4196a00225f7650" rel="alternate" />
-    <updated>2026-12-18T13:02:18Z</updated>
-    <author>
-      <name>Kunstakademie Münster</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: W2-Gastprofessur im Orientierungsbereich | Location: Münster | Pay grade: W2 | Deadline: 2029-07-31 | International artist required to guide foundational creative and artistic processes for beginning art students.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:375cd49c86b5541a</id>
     <title>[DE · KA Münster] W3 Professorship in Textile Practices</title>
     <link href="https://stellen.kunstakademie-muenster.de/jobposting/cf67059f9602edae23f3fc300fb4c704582592f00" rel="alternate" />
@@ -702,19 +694,6 @@
     <summary>Original: Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669) | Location: Malmö / Lund | A postdoctoral research role examining sensory information processing and artificial biotissue.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:1d3dabe4b51c7007</id>
-    <title>[CA · TMU Creative] Tenure Track Position in Computer Engineering (Embedded Systems and Applications)</title>
-    <link href="https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=561568" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Toronto Metropolitan University – The Creative School</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <category term="electronics_workshops" />
-    <summary>Location: Toronto | Deadline: 2027-03-01 | A tenure-track professorship position in computer engineering specializing in embedded systems and applications.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:2922dc0e6d34a903</id>
     <title>[CA · Banff Centre] Assistant Head of Lighting</title>
     <link href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&amp;cws=39&amp;rid=6316" rel="alternate" />
@@ -725,19 +704,6 @@
     <category term="electronics_workshops" />
     <category term="tech_and_design" />
     <summary>Location: Banff | Technical production and lighting design role maintaining fixtures, dimmers, control systems, and rigging for Performing Arts at Banff Centre.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8d45d4bbec125c41</id>
-    <title>[CA · TMU Creative] Tenure Track Position in Mechatronics Engineering</title>
-    <link href="https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=560854" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Toronto Metropolitan University – The Creative School</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <category term="tech_and_design" />
-    <summary>Location: Toronto | A tenure-track faculty position in mechatronics engineering involving robotics and hardware systems.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:7e56cd3d88964ef1</id>
@@ -762,18 +728,6 @@
     <category term="creative_tech" />
     <category term="electronics_workshops" />
     <summary>Location: Toronto | Deadline: 2027-03-01 | A tenure-track professorship in electrical engineering focusing on analog circuits and systems at Toronto Metropolitan University.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:d96d863dc42f4386</id>
-    <title>[CA · Banff Centre] Audio Visual Technician</title>
-    <link href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&amp;cws=39&amp;rid=6203" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Banff Centre for Arts and Creativity</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Location: Banff | Pay grade: CAD 44345-46571 | Full-time salaried Audio Visual Technician supporting AV systems, electronics, audio/video recording, and production at Banff Centre.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:7fa83587f0667257</id>
@@ -835,17 +789,6 @@
     <category term="creative_tech" />
     <category term="electronics_workshops" />
     <summary>Original: Video Editor / Cutter (m/w/d) für YouTube – freie Mitarbeit | Location: Köln | Freelance video editor sought for long-form YouTube creator content involving storytelling and production.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:753a7ce870a2b991</id>
-    <title>[DE · RSH Düsseldorf] Professor of Music Theory and Aural Training (W2)</title>
-    <link href="https://www.rsh-duesseldorf.de/fileadmin/Stellenanzeigen/2026/Professur_Hoererziehung.pdf" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Robert Schumann Hochschule Düsseldorf – Institut für Musik und Medien (IMM)</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Professur für Musiktheorie/Hörerziehung W2 | Location: Düsseldorf | Pay grade: W2 | Deadline: 2027-01-31 | W2 professorship position in music theory and aural training at the Institute for Music and Media.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:8a4a2d0a5f8e49d9</id>
@@ -931,29 +874,26 @@
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:9fad11e88fdca7cf</id>
-    <title>[DE · HAWK Hildesheim] Research Associate in Remote Sensing Monitoring of Urban Tree Populations</title>
+    <title>[DE · HAWK Hildesheim] Research Associate in Remote Sensing Monitoring of Urban Trees</title>
     <link href="https://bewerbung.hawk.de/jobposting/52515896acab064991ab11354710e50dca749c340" rel="alternate" />
     <updated>2026-12-18T00:09:13Z</updated>
     <author>
       <name>HAWK Hildesheim/Holzminden/Göttingen – Fakultät Gestaltung</name>
     </author>
     <category term="ai_in_art" />
-    <category term="tech_and_design" />
     <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Bereich fernerkundliches Monitoring urbaner Baumbestände | Location: Hildesheim | Deadline: 2027-01-15 | Research associate position focusing on remote sensing and computer vision for urban tree monitoring in climate resilience projects.</summary>
+    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Bereich fernerkundliches Monitoring urbaner Baumbestände | Location: Hildesheim | Deadline: 2027-01-15 | 36-month research role applying deep learning, computer vision, and sensor data to urban remote sensing.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:19bb897c8c2f7c94</id>
-    <title>[DE · KHM Köln] Professor for Experimental Film, Moving Image</title>
+    <title>[DE · KHM Köln] Professorship in Experimental Film, Moving Image (W3)</title>
     <link href="https://jobs.khm.de/jobposting/879258177a75dcf4b899e2b6fd620e5cd53034b40" rel="alternate" />
     <updated>2026-12-18T00:09:13Z</updated>
     <author>
       <name>Kunsthochschule für Medien Köln</name>
     </author>
     <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Professorship in experimental film and moving image, engaging with media arts and interdisciplinary practice at KHM Cologne.</summary>
+    <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Permanent full-time W3 professorship in experimental film and audiovisual art at KHM Cologne.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:47466232a57ac8cb</id>
@@ -967,5 +907,63 @@
     <category term="ai_in_art" />
     <category term="electronics_workshops" />
     <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
+    <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
+    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="new_media_art" />
+    <category term="creative_tech" />
+    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
+    <title>[DE · HFF München] Head of Digital Post-Production</title>
+    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Fernsehen und Film München</name>
+    </author>
+    <category term="creative_tech" />
+    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Deadline: 2026-12-27 | Technical production leadership role overseeing digital post-production pipelines and facilities at HFF Munich.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:aa10e69b03603950</id>
+    <title>[DE · HfM Karlsruhe] Master of Event Technology (Stage Focus)</title>
+    <link href="https://hfm-karlsruhe.de/sites/default/files/field/media_file/2026-12/261215_Stellenausschreibung_Veranstaltungstechniker_2027.pdf" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Original: = Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf] | Location: Karlsruhe | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time position for an event technology master focusing on stage operations at the Karlsruhe University of Music.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
+    <title>[DE · HFF München] Sound Engineer (Tonmeister/in)</title>
+    <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Hochschule für Fernsehen und Film München</name>
+    </author>
+    <category term="creative_tech" />
+    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Deadline: 2026-12-27 | Sound engineering (Tonmeister) position supporting film and media audio production at HFF Munich.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:3b93883b632e3767</id>
+    <title>[SE · Lund / Malmö Art] Doctoral Student in Media and Communication (Children and Digital Media)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-18T00:09:13Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Original: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454) | Location: Malmö / Lund | PhD research position examining children and digital media within the Faculty of Social Sciences.</summary>
   </entry>
 </feed>
