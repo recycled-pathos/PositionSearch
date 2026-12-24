@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T11:05:00Z",
+  "updated_at": "2026-12-24T19:08:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
-    "us-creative-tech-faculty": "2026-12-19T18:07:30Z",
+    "us-creative-tech-faculty": "2026-12-24T19:07:24Z",
     "de-art-workshops-labs": "2026-12-24T03:09:30Z",
     "de-academics-ai-sensing": "2026-12-24T11:03:00Z",
     "no-media-art-sound-labs": "2026-12-24T11:03:00Z",
     "us-fabrication-media-labs": "2026-12-20T04:11:00Z",
-    "de-zeit-art-media-prof": "2026-12-20T11:12:30Z",
+    "de-zeit-art-media-prof": "2026-12-24T19:07:24Z",
     "fi-media-art-ai-fabrication": "2026-12-24T11:03:00Z",
     "ca-media-workshops-technicians": "2026-12-24T11:04:00Z",
     "kr-english-art-tech-faculty": "2026-12-20T11:12:30Z",
     "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
-    "se-media-art-interaction-labs": "2026-12-20T19:12:00Z",
+    "se-media-art-interaction-labs": "2026-12-24T19:07:24Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
     "us-sound-xr-game-art": "2026-12-20T19:12:00Z",
-    "dk-media-art-design-labs": "2026-12-21T03:02:30Z",
+    "dk-media-art-design-labs": "2026-12-24T19:07:24Z",
     "ca-art-tech-faculty": "2026-12-21T03:02:30Z",
     "de-sound-stage-av-tech": "2026-12-21T03:02:30Z",
     "kr-english-ai-design-labs": "2026-12-21T03:02:30Z",
@@ -91,6 +91,30 @@
     {
       "query": "site:jobs.zeit.de/jobs Medienkunst OR Interaktionsdesign OR Werkstattleitung OR Elektronikwerkstatt OR Physical Computing OR Creative Technology 2027",
       "ts": "2026-12-24T11:04:00Z"
+    },
+    {
+      "query": "Germany Fraunhofer OR Max Planck OR Helmholtz open position electronics prototyping OR robotics OR computer vision OR creative AI OR interactive media 2027",
+      "ts": "2026-12-24T19:07:24Z"
+    },
+    {
+      "query": "site:jobs.fraunhofer.de OR site:helmholtz.de OR site:dlr.de electronics prototyping OR computer vision OR robotics OR sensor systems OR interactive media 2027",
+      "ts": "2026-12-24T19:07:37Z"
+    },
+    {
+      "query": "site:varbi.com OR site:reachmee.com Sweden PhD OR lecturer OR technician OR engineer interaction design OR media OR robotics OR electronics OR FabLab 2027",
+      "ts": "2026-12-24T19:07:37Z"
+    },
+    {
+      "query": "site:employment.ku.dk OR site:dtu.dk OR site:itu.dk OR site:aau.dk PhD OR technician OR assistant professor media OR interaction OR robotics OR electronics 2027",
+      "ts": "2026-12-24T19:07:37Z"
+    },
+    {
+      "query": "site:myworkdayjobs.com Canada university technician OR engineer OR specialist makerspace OR electronics OR prototyping OR media lab OR fabrication 2026 OR 2027",
+      "ts": "2026-12-24T19:07:37Z"
+    },
+    {
+      "query": "site:interamt.de OR site:service.bund.de Elektronikwerkstatt OR Medientechnik OR Ausstellungstechnik OR Prototyping OR Laboringenieur Bewerbungsfrist 2027",
+      "ts": "2026-12-24T19:07:37Z"
     }
   ],
   "seen_external_urls": [
@@ -145,6 +169,14 @@
     "https://apply.interfolio.com/196923",
     "https://www.academics.de/jobs/universitaetsprofessur-w2-next-generation-computing-hardware-technische-universitaet-dortmund-1113453",
     "https://tu-dresden.stellenticket.de/stellenangebote/209525",
-    "https://www.academics.de/jobs/w3-universitaetsprofessur-informations-qualitaets-und-sensorsysteme-in-der-produktion-rwth-aachen-university-aachen-1112786"
+    "https://www.academics.de/jobs/w3-universitaetsprofessur-informations-qualitaets-und-sensorsysteme-in-der-produktion-rwth-aachen-university-aachen-1112786",
+    "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/?rmpage=job&rmjob=15250&rmlang=UK",
+    "https://web103.reachmee.com/ext/I003/304/job?site=5&lang=UK&validator=a72aeedd63ec10de71e46f8d91d0d57c&ref=arbetsformedlingen.se%2Fplatsbanken%2F&job_id=15250&notrack=true",
+    "https://euraxess.ec.europa.eu/jobs/488907",
+    "https://web103.reachmee.com/ext/I003/583/job?job_id=10837&lang=UK&site=6&validator=e4575239eb8c0828707e2b716f86c5f8",
+    "https://uu.varbi.com/en/what:job/jobID:1001115/",
+    "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Sr-Electronic-Lab-Technician_R140812",
+    "https://faculty.tamu.edu/JobDetail?JobId=194051",
+    "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Engineering-Technician-2_JR26943"
   ]
 }

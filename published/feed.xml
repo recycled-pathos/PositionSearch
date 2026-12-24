@@ -3,9 +3,58 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-24T11:06:35Z</updated>
+  <updated>2026-12-24T19:08:51Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:421ed1efa2c02013</id>
+    <title>[US · Texas A&amp;M] Assistant or Associate Professor of Interactive Media and Creative Technology</title>
+    <link href="https://faculty.tamu.edu/JobDetail?JobId=194051" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Texas A&amp;M University</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <category term="ai_in_art" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Location: College Station | Tenure-track/tenured faculty role in interactive art, creative coding, XR, physical computing, and AI in creative practice.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:2d87a3ce2ae8de26</id>
+    <title>[US · Northeastern (Boston)] Senior Electronic Lab Technician</title>
+    <link href="https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Sr-Electronic-Lab-Technician_R140812" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Northeastern University</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Sr Electronic Lab Technician | Location: Boston | Pay grade: $29.00 - $40.96/hr | Full-time lab technician supporting Arduino/Raspberry Pi, circuit design, sensors, 3D printing, CAD, and student capstone fabrication.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:96b3c1be19b03c0d</id>
+    <title>[SE · Chalmers] Doctoral Student in Human-Centred Digital Twins and Industrial Decision Support</title>
+    <link href="https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/?rmpage=job&amp;rmjob=15250&amp;rmlang=UK" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Chalmers University of Technology</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Location: Gothenburg | Pay grade: 35,725 SEK/mo | Deadline: 2027-02-01 | Fully funded 4-year PhD position designing and evaluating interactive digital-twin human-machine interfaces and demonstrators.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:77856e5ef6a27d23</id>
+    <title>[SE · Luleå Univ. of Tech] PhD Student in Robotics and Artificial Intelligence</title>
+    <link href="https://web103.reachmee.com/ext/I003/583/job?job_id=10837&amp;lang=UK&amp;site=6&amp;validator=e4575239eb8c0828707e2b716f86c5f8" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Luleå University of Technology</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 4-year PhD in spatial and physical AI, multi-sensor fusion, active perception, and autonomous field robotics.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:4e68d51b41ee4417</id>
     <title>[DE · ABK Stuttgart] Academic Staff Member for Architecture &amp; Digital Design (50% E13)</title>
@@ -920,50 +969,5 @@
     <category term="new_media_art" />
     <category term="creative_tech" />
     <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8ed36b73aa52b3d9</id>
-    <title>[DE · HFF München] Head of Digital Post-Production</title>
-    <link href="https://karriere.hff-muc.de/jobposting/803bafc479c93b0d7ec4fbb6ec54a36bf521ddf50" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Herstellungsleitung digitale Postproduktion | Location: München | Deadline: 2026-12-27 | Technical production leadership role overseeing digital post-production pipelines and facilities at HFF Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:aa10e69b03603950</id>
-    <title>[DE · HfM Karlsruhe] Master of Event Technology (Stage Focus)</title>
-    <link href="https://hfm-karlsruhe.de/sites/default/files/field/media_file/2026-12/261215_Stellenausschreibung_Veranstaltungstechniker_2027.pdf" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Musik Karlsruhe – Institut für Musikinformatik (IMWI)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Original: = Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf] | Location: Karlsruhe | Pay grade: EG 10 | Deadline: 2027-01-17 | Full-time position for an event technology master focusing on stage operations at the Karlsruhe University of Music.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0f12b80c3046ad4d</id>
-    <title>[DE · HFF München] Sound Engineer (Tonmeister/in)</title>
-    <link href="https://karriere.hff-muc.de/jobposting/12c3fd16fc060fa82a3cade813924f40bf06b4450" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Hochschule für Fernsehen und Film München</name>
-    </author>
-    <category term="creative_tech" />
-    <summary>Original: Tonmeister/in (m/w/d) | Location: München | Deadline: 2026-12-27 | Sound engineering (Tonmeister) position supporting film and media audio production at HFF Munich.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:3b93883b632e3767</id>
-    <title>[SE · Lund / Malmö Art] Doctoral Student in Media and Communication (Children and Digital Media)</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454) | Location: Malmö / Lund | PhD research position examining children and digital media within the Faculty of Social Sciences.</summary>
   </entry>
 </feed>
