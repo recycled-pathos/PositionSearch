@@ -345,8 +345,10 @@ universities:
     context_required: false
     focus: "Interaction Design, Physical Computing, Prototyping Labs"
     homepage: "https://www.hfg-gmuend.de/"
-    jobs_url: "https://www.hfg-gmuend.de/service/stellenangebote"
-    allowed_domains: ["hfg-gmuend.de", "b-ite.com"]
+    jobs_url: "https://recruitingapp-5454.de.umantis.com/Jobs/All"
+    fallback_urls:
+      - "https://www.hfg-gmuend.de/service/stellenangebote"
+    allowed_domains: ["hfg-gmuend.de", "umantis.com", "b-ite.com"]
 
   - id: filmakademie-bw
     name: "Filmakademie Baden-Württemberg & Animationsinstitut"
@@ -814,7 +816,11 @@ universities:
     context_required: false
     focus: "Film & Media, Performing Arts, Sound & Stage Technology"
     homepage: "https://www.skh.se/"
-    jobs_url: "https://www.skh.se/om-skh/jobba-pa-skh/"
+    jobs_url: "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE"
+    extra_urls:
+      - "https://web103.reachmee.com/ext/I012/2963/main?site=17&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&lang=SE"
+    fallback_urls:
+      - "https://www.skh.se/om-skh/jobba-pa-skh/"
     allowed_domains: ["skh.se", "uniarts.se", "varbi.com", "reachmee.com"]
 
   - id: se-beckmans
@@ -1043,8 +1049,10 @@ universities:
     context_required: true
     focus: "Game Research, HCI, Signal/Audio Processing, AI & Media"
     homepage: "https://www.tuni.fi/en"
-    jobs_url: "https://www.tuni.fi/en/tau/work-with-us"
-    allowed_domains: ["tuni.fi", "myworkdayjobs.com", "laura.fi", "varbi.com"]
+    jobs_url: "https://www.tuni.fi/en/tau/work-with-us/open-positions"
+    fallback_urls:
+      - "https://www.tuni.fi/en/tau/work-with-us"
+    allowed_domains: ["tuni.fi", "rekrytointi.com", "myworkdayjobs.com", "laura.fi", "varbi.com"]
 
   # =========================================================================
   # CANADA (CA) — 9 Art, Design, Media & Creative Tech Institutions
@@ -1129,6 +1137,8 @@ universities:
     focus: "Interactive Arts & Technology (SIAT), Sound, Tangible Computing & Contemporary Arts"
     homepage: "https://www.sfu.ca/"
     jobs_url: "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37"
+    extra_urls:
+      - "https://www.sfu.ca/siat/people/work-at-siat.html"
     fallback_urls:
       - "https://www.sfu.ca/human-resources/join-SFU.html"
     allowed_domains: ["sfu.ca", "taleo.net", "myworkdayjobs.com"]

@@ -27,7 +27,7 @@ _BOILERPLATE_TEXT_RE = re.compile(
     r"english|deutsch|login|anmelden|abmelden|mehr erfahren|weiterlesen|read more|more|"
     r"zurück|zurücksetzen|reset|back|top|nach oben|drucken|print|teilen|share|rss|feed|newsletter|"
     r"cookie|einstellungen|akzeptieren|ablehnen|initiativbewerbung|"
-    r"hinweise zur bewerbung|bewerbungshinweise|allgemeine hinweise|"
+    r"hinweise zur bewerbung|bewerbungshinweise|bedienungshinweise|allgemeine hinweise|"
     r"datenschutzinformationen für bewerber|gleichstellung|chancengleichheit|"
     r"familienfreundliche hochschule|karriere|stellenangebote|stellenausschreibungen|"
     r"offene stellen|stellenanzeigen|jobs|vacancies|berufungen|lehraufträge|aktuelles|"
