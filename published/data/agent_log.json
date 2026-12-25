@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T11:10:10Z",
+  "generated_at": "2026-12-25T19:12:17Z",
   "last_full_run_at": "2026-12-25T11:10:10Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-25T19:12:17Z",
+      "run_diff_id": "diff-20261225T055602Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 1,
+      "proactive_added": 3,
+      "proactive_active_total": 60,
+      "total_public_jobs": 158,
+      "web_searches_used": 12,
+      "elapsed_seconds": 90
+    },
     {
       "ts": "2026-12-25T11:10:10Z",
       "run_diff_id": "diff-20261225T055602Z",
@@ -2812,7 +2826,7 @@
   ],
   "rejections_total": 584,
   "config_suggestions": {
-    "updated_at": "2026-12-25T11:10:00Z",
+    "updated_at": "2026-12-25T19:12:00Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2971,8 +2985,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-25T11:10:00Z",
-    "seen_external_urls_count": 72,
+    "updated_at": "2026-12-25T19:12:00Z",
+    "seen_external_urls_count": 75,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -3005,7 +3019,7 @@
         "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
         "last_searched": "2026-12-24T19:07:24Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-zkm-fraunhofer-dfki",
@@ -3082,7 +3096,7 @@
         "notes": "Danish art/design/IT universities and media labs.",
         "last_searched": "2026-12-24T19:07:24Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "se-media-art-interaction-labs",
@@ -3093,7 +3107,7 @@
         "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
         "last_searched": "2026-12-24T19:07:24Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "no-media-art-sound-labs",
@@ -3181,7 +3195,7 @@
         "notes": "German TU/FH/art university makerspaces, FabLabs, prototyping & electronics workshops.",
         "last_searched": "2026-12-23T19:07:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-museums-media-art-tech",
@@ -3203,7 +3217,7 @@
         "notes": "English-friendly German PhD & research staff roles in HCI, physical computing, and creative AI.",
         "last_searched": "2026-12-23T19:07:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "nordic-fablab-makerspace-workshops",
@@ -3214,7 +3228,7 @@
         "notes": "Nordic university FabLabs, makerspaces, and electronics/prototyping workshops.",
         "last_searched": "2026-12-23T19:07:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "nordic-phd-hci-media-ai",
@@ -3247,7 +3261,7 @@
         "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
         "last_searched": "2026-12-24T19:07:24Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "us-fabrication-media-labs",
@@ -3269,7 +3283,7 @@
         "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
         "last_searched": "2026-12-21T11:12:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "us-sound-xr-game-art",
@@ -3279,8 +3293,8 @@
         "english_only": false,
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
         "last_searched": "2026-12-20T19:12:00Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "kr-english-art-tech-faculty",
@@ -3289,9 +3303,9 @@
         "cooldown_days": 5,
         "english_only": true,
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
-        "last_searched": "2026-12-20T11:12:30Z",
+        "last_searched": "2026-12-25T19:11:00Z",
         "ready": false,
-        "days_until_ready": 1
+        "days_until_ready": 5
       },
       {
         "id": "kr-english-ai-design-labs",
@@ -3313,7 +3327,7 @@
         "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
         "last_searched": "2026-12-21T19:02:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "kr-english-sound-game-xr",
@@ -3335,7 +3349,7 @@
         "notes": "Gradual expansion: US university makerspaces, rapid prototyping & electronics lab roles.",
         "last_searched": "2026-12-23T19:07:00Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "us-art-tech-fellowships-postdocs",

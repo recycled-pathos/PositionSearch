@@ -3,9 +3,45 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-25T11:10:10Z</updated>
+  <updated>2026-12-25T19:12:17Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:0dab6a9a59ec2bb2</id>
+    <title>[DE · OTH Amberg-Weiden] Computer Scientist / Engineer (m/f/d) – R&amp;D Project AERO-BAY</title>
+    <link href="https://jobs.b-ite.com/jobposting/14144be0ad6dab33706464c2119b81ef729251e92" rel="alternate" />
+    <updated>2026-12-25T19:12:17Z</updated>
+    <author>
+      <name>Ostbayerische Technische Hochschule Amberg-Weiden</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Informatiker/-in / Ingenieur/-in (m/w/d) – FuE-Projekt AERO-BAY | Location: Amberg | Pay grade: TV-L E10 | Deadline: 2027-01-08 | Part-time (50%) R&amp;D engineering role in Faculty of Electrical Engineering, Media &amp; CS building AI/CV workflows for remote sensing and orthophotos.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:ba5fc8088c8b0319</id>
+    <title>[FI · University of Turku] Doctoral Researcher (PhD) – MSCA INTELLASE: Physics-Tailored Sensing Architecture</title>
+    <link href="https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY" rel="alternate" />
+    <updated>2026-12-25T19:12:17Z</updated>
+    <author>
+      <name>University of Turku</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Original: Fully funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE (DC13) | Location: Turku | Pay grade: MSCA DN (€4,010/mo + €710/mo) | Deadline: 2027-03-01 | 3-year MSCA Doctoral Network PhD designing optical and acoustic sensing architectures, DAQ systems, signal processing, and ML for laser-material monitoring.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:c0dd2b47eaaf845a</id>
+    <title>[FI · University of Turku] Doctoral Researcher (PhD) – MSCA INTELLASE: Federated ML &amp; Multi-Sensor Monitoring</title>
+    <link href="https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR" rel="alternate" />
+    <updated>2026-12-25T19:12:17Z</updated>
+    <author>
+      <name>University of Turku</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Fully Funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE (DC11) | Location: Turku | Pay grade: MSCA DN (€4,010/mo + €710/mo) | Deadline: 2027-01-25 | 3-year MSCA Doctoral Network PhD developing multi-sensor data fusion, edge AI, knowledge graphs, and physics-informed ML for laser process monitoring.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:781803d4dc0b301d</id>
     <title>[NO · AHO Oslo] PhD Research Fellowship: Industrial Design Practice in the Age of AI</title>
@@ -939,41 +975,5 @@
     <category term="new_media_art" />
     <category term="creative_tech" />
     <summary>Original: Tenure Track Position in Film Production | Location: Toronto | Deadline: 2027-01-08 | Tenure-track Assistant Professor at TMU School of Image Arts teaching film production, sound, production design, and editing.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:d663c1b5f331097e</id>
-    <title>[CA · TMU Creative] Associate Dean, Scholarly, Research and Creative (SRC) Activity</title>
-    <link href="https://hr.cf.torontomu.ca/ams/faculty/preview.cfm?posting_id=562182" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Toronto Metropolitan University – The Creative School</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="creative_tech" />
-    <summary>Original: Associate Dean, Scholarly, Research and Creative (SRC) Activity (Internal Search) | Location: Toronto | Deadline: 2027-01-15 | Leadership role overseeing scholarly, research, and creative activities in the Faculty of Community Services.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:a04e0f55f8c5e393</id>
-    <title>[DE · ifs Köln] YouTube Video Editor / Cutter (Freelance)</title>
-    <link href="https://www.filmschule.de/de/aktuelles/jobs/video-editor-cutter-mwd-fuer-youtube-freie-mitarbeit" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>ifs Internationale Filmschule Köln</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Video Editor / Cutter (m/w/d) für YouTube – freie Mitarbeit | Location: Köln | Freelance video editor sought for long-form YouTube creator content involving storytelling and production.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8a4a2d0a5f8e49d9</id>
-    <title>[SE · Lund / Malmö Art] Professor of Theatre Specialising in Artistic Practice</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:982851/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-18T00:23:35Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: Professor of Theatre specialising in Artistic Practice (PA2026/3065) | Location: Malmö / Lund | Professorship position in theatre focusing on artistic practice within the Faculty of Fine and Performing Arts.</summary>
   </entry>
 </feed>

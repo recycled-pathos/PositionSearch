@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T11:10:00Z",
+  "updated_at": "2026-12-25T19:12:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -13,7 +13,7 @@
     "de-zeit-art-media-prof": "2026-12-24T19:07:24Z",
     "fi-media-art-ai-fabrication": "2026-12-24T11:03:00Z",
     "ca-media-workshops-technicians": "2026-12-24T11:04:00Z",
-    "kr-english-art-tech-faculty": "2026-12-20T11:12:30Z",
+    "kr-english-art-tech-faculty": "2026-12-25T19:11:00Z",
     "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
     "se-media-art-interaction-labs": "2026-12-24T19:07:24Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
@@ -159,6 +159,42 @@
     {
       "query": "site:mpg.de OR site:dfki.de OR site:dkfz.de OR site:hzdr.de OR site:fz-juelich.de PhD OR Engineer OR Researcher electronics OR robotics OR computer vision OR remote sensing OR interactive 2027",
       "ts": "2026-12-25T11:07:00Z"
+    },
+    {
+      "query": "site:kulturmanagement.net OR site:buehnenjobs.de OR site:museumsbund.de Medientechnik OR Medienkunst OR Ausstellungstechnik OR Werkstattleitung OR Elektronik OR Prototyping 2027",
+      "ts": "2026-12-25T19:11:00Z"
+    },
+    {
+      "query": "site:tu-dresden.de OR site:tu-ilmenau.de OR site:tu-chemnitz.de OR site:uni-siegen.de OR site:uni-potsdam.de Stellenausschreibung Elektronik OR FabLab OR Makerspace OR Prototyping OR Physical Computing OR Medientechnik 2027",
+      "ts": "2026-12-25T19:11:00Z"
+    },
+    {
+      "query": "Canada Banff Centre OR SAT Montreal OR Concordia OR OCAD OR Sheridan OR TMU job technician OR lab OR makerspace OR creative technology OR media art OR fabrication 2026 OR 2027",
+      "ts": "2026-12-25T19:11:00Z"
+    },
+    {
+      "query": "site:chalmers.se OR site:lu.se OR site:mau.se OR site:uio.no OR site:uib.no vacancy OR PhD OR engineer OR technician interaction design OR media art OR robotics OR FabLab OR sound 2027",
+      "ts": "2026-12-25T19:11:00Z"
+    },
+    {
+      "query": "site:b-ite.com OR site:softgarden.io OR site:personio.de Elektronikwerkstatt OR Medienkunst OR Medientechnik OR Prototyping OR FabLab OR Makerspace OR Werkstattleitung 2027",
+      "ts": "2026-12-25T19:11:20Z"
+    },
+    {
+      "query": "site:hochschuljob.de OR site:academics.com OR site:karriere.bund.de Elektronik OR Medientechnik OR Werkstattleitung OR Makerspace OR Physical Computing OR Medienkunst 2027",
+      "ts": "2026-12-25T19:11:20Z"
+    },
+    {
+      "query": "site:nordmedianetwork.org OR site:talentadore.com OR site:emp.jobylon.com PhD OR technician OR engineer OR designer media OR AI OR fabrication OR sound OR interaction 2027",
+      "ts": "2026-12-25T19:11:20Z"
+    },
+    {
+      "query": "site:concordia.ca OR site:ocadu.ca OR site:torontomu.ca OR site:sfu.ca OR site:ecuad.ca careers OR jobs technician OR lab OR makerspace OR creative technology OR media art OR fabrication 2026 OR 2027",
+      "ts": "2026-12-25T19:11:20Z"
+    },
+    {
+      "query": "site:academicpositions.dk OR site:academicpositions.se OR site:academicpositions.no OR site:academicpositions.fi PhD OR researcher OR engineer OR technician robotics OR HCI OR electronics OR AI OR media OR design 2027",
+      "ts": "2026-12-25T19:11:20Z"
     }
   ],
   "seen_external_urls": [
@@ -233,6 +269,9 @@
     "https://www.tu-braunschweig.de/projekthaus/labs/emerging-tech-lab/fellowship/aktuelle-ausschreibung/",
     "https://www.dieangewandte.at/en/news/jobs/jobs_detail?job_id=320",
     "https://artxscience.at/phd/call",
-    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation"
+    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation",
+    "https://jobs.b-ite.com/jobposting/14144be0ad6dab33706464c2119b81ef729251e92",
+    "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
+    "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY"
   ]
 }
