@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:08:00Z",
+  "updated_at": "2026-12-25T11:10:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -80,6 +80,36 @@
       "university_id": "hfg-gmuend",
       "issue": "Configured jobs_url https://www.hfg-gmuend.de/service/stellenangebote returns zero_jobs despite active Umantis ATS postings.",
       "suggestion": "Inspect HfG Schwäbisch Gmünd Umantis ATS portal (recruitingapp-5454.de.umantis.com) and configure direct ATS polling."
+    },
+    {
+      "university_id": "dk-kunstakademiet",
+      "issue": "Configured jobs_url https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger reports zero_jobs (streak 6).",
+      "suggestion": "Page appears genuinely empty right now; when open, vacancies link to Danish state e-recruitment (hr-manager.net / emply.com). Keep monitoring."
+    },
+    {
+      "university_id": "ca-sfu",
+      "issue": "Taleo endpoint https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37 reports zero_jobs (streak 6).",
+      "suggestion": "Check SIAT department/TA job pages (https://www.sfu.ca/siat/people/work-at-siat.html and FCAT/SIAT TSSU postings) alongside updated SFU HR/Workday/Taleo portals."
+    },
+    {
+      "university_id": "fi-lab",
+      "issue": "Talentadore RSS feed https://ats.talentadore.com/positions/33nFJS4/rss returns zero_jobs (streak 6).",
+      "suggestion": "Confirm whether LAB University of Applied Sciences (lab.fi/en/info/open-jobs) uses a different Talentadore organization ID or currently has zero open positions."
+    },
+    {
+      "university_id": "fi-tuni",
+      "issue": "Configured jobs_url https://www.tuni.fi/en/tau/work-with-us only surfaces static mobility/HR policy pages while open positions live on laura.fi.",
+      "suggestion": "Add laura.fi to allowed_domains and poll Tampere University vacancies directly via laura.fi (e.g., https://laura.fi/en/vacancies/tampereen-yliopisto/...)."
+    },
+    {
+      "university_id": "se-skh",
+      "issue": "Scraper ingests the ReachMee list page (main?site=7) as a single item ('Se lediga jobb') instead of individual job links.",
+      "suggestion": "Update ReachMee link extractor for SKH (web103.reachmee.com/ext/I012/2963/) to emit individual job?site=7&job_id=... URLs."
+    },
+    {
+      "university_id": "hs-hannover",
+      "issue": "Crawler ingested helper document link 'Bedienungshinweise' instead of individual vacancy postings.",
+      "suggestion": "Filter out 'Bedienungshinweise' / non-job helper downloads on karriere.hs-hannover.de and extract individual posting links."
     }
   ]
 }

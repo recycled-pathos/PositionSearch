@@ -1,115 +1,895 @@
 {
   "model": "Gemini Flash (agent)",
-  "web_searches_used": 9,
-  "elapsed_seconds": 95,
-  "monitored_decisions": [],
-  "broken_portal_audits": [],
-  "proactive_leads": [
+  "web_searches_used": 13,
+  "elapsed_seconds": 180,
+  "monitored_decisions": [
     {
-      "institution_name": "York University – School of the Arts, Media, Performance and Design (Markham Campus)",
-      "institution_short": "York Univ. (AMPD)",
-      "country": "CA",
-      "city": "Markham / Toronto",
-      "state": "Ontario",
-      "tier": "proactive_institute",
-      "title": "Sessional Assistant Professor, Teaching Stream, Creative Technologies Practice with a Specialization in Industry Partnership",
-      "title_en": "Sessional Assistant Professor, Teaching Stream, Creative Technologies Practice",
-      "url": "https://www.academicwork.ca/jobs/sessional-assistant-professor-teaching-stream-creative-technologies-practice-with-a-specialization-in-industry-partnership-york-university",
-      "summary_en": "2-year teaching-stream faculty role teaching physical computing, makerspace fabrication, creative coding, TouchDesigner, Unreal, and industry-partnered capstone projects.",
-      "categories": [
-        "creative_tech",
-        "new_media_art",
-        "electronics_workshops",
-        "tech_and_design"
-      ],
-      "role_type": "professorship",
-      "is_student_role": false,
-      "pay_grade": "$116,000-$146,000 CAD",
-      "deadline": "2027-02-22",
-      "confidence": 92,
-      "fit_score": 65,
-      "fit_note": "2-year teaching-stream Asst Prof in creative tech; requires PhD or MFA + studio/makerspace teaching record.",
-      "status_tier": "matched",
-      "discovery_query": "ca-art-tech-faculty",
-      "discovery_rationale": "Direct Creative Technologies teaching-stream position covering Arduino/physical computing, 3D printing/lasercutting, TouchDesigner, Blender, and interactive installation."
+      "job_id": "159037ca926f9e89",
+      "decision": "rejected",
+      "reason": "Non-job prospective student open house / campus visit page."
     },
     {
-      "institution_name": "Northeastern University (Vancouver Campus)",
-      "institution_short": "Northeastern Vancouver",
-      "country": "CA",
-      "city": "Vancouver",
-      "state": "British Columbia",
-      "tier": "proactive_institute",
-      "title": "Part-Time Lecturer - Digital Media",
-      "title_en": "Part-Time Lecturer - Digital Media",
-      "url": "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Part-Time-Lecturer---Digital-Media_R126629",
-      "summary_en": "Part-time graduate lecturer teaching interactive design, information architecture, and time-based media courses in-person, hybrid, or online at the Vancouver campus.",
-      "categories": [
-        "creative_tech",
-        "new_media_art",
-        "tech_and_design"
-      ],
-      "role_type": "lecturer",
-      "is_student_role": false,
-      "pay_grade": "$2,049.43 CAD/credit",
+      "job_id": "4827b4ab7183bcde",
+      "decision": "rejected",
+      "reason": "Non-job institutional research profile page."
+    },
+    {
+      "job_id": "d2d66761e8382bac",
+      "decision": "borderline",
+      "confidence": 48,
+      "fit_score": 22,
+      "fit_note": "Student/freelance video editing role in Cologne; Premiere Pro",
+      "categories": ["creative_tech"],
+      "role_type": "student_assistant",
+      "is_student_role": true,
+      "pay_grade": null,
       "deadline": null,
-      "confidence": 85,
-      "fit_score": 76,
-      "fit_note": "Part-time graduate lecturer in interactive design & time-based media; MA/MFA eligible, English.",
-      "status_tier": "matched",
-      "discovery_query": "ca-art-tech-faculty",
-      "discovery_rationale": "Graduate Digital Media teaching role directly aligned with interactive design and time-based media; accepts MA or MFA."
+      "title_en": "Cutter / Video Editor (m/f/d) for YouTube Channel Paintomancy",
+      "summary_en": "Part-time student or freelance video editor in Cologne cutting miniature painting and tabletop gaming videos in Premiere Pro.",
+      "reason": "Post-production video editing role on film school job board, though commercial YouTube student/freelance track."
     },
     {
-      "institution_name": "Universität Rostock – Chair of Visual and Analytic Computing in Ocean Technologies (MODIUS)",
-      "institution_short": "Uni Rostock (VACOT)",
-      "country": "DE",
-      "city": "Rostock",
-      "state": "Mecklenburg-Vorpommern",
-      "tier": "proactive_institute",
-      "title": "Research Assistant (m/f/d) – Machine Learning for Spatiotemporal Prediction",
-      "title_en": "Research Assistant (m/f/d) – Machine Learning for Spatiotemporal Prediction (PhD)",
-      "url": "https://akademische-jobs.de/job/research-assistant-m-f-d-machine-learning-for-spatiotemporal-prediction/",
-      "summary_en": "Full-time TV-L E13 PhD position combining ML, physical simulations, satellite observations, and visual analytics for spatiotemporal environmental monitoring.",
-      "categories": [
-        "ai_in_art"
-      ],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "TV-L E13",
-      "deadline": "2027-01-15",
-      "confidence": 58,
-      "fit_score": 62,
-      "fit_note": "TV-L E13 PhD role in ML, satellite sensing & visual analytics; English working language.",
-      "status_tier": "borderline",
-      "discovery_query": "site:myscience.de OR site:akademische-jobs.de OR site:stellenwerk.de Elektronik OR Prototyping OR FabLab OR Makerspace OR Medientechnik OR Physical Computing OR KI Kunst 2027",
-      "discovery_rationale": "English-working TV-L E13 doctoral research role bridging machine learning, remote satellite/sensor observations, and visual analytics."
-    },
-    {
-      "institution_name": "Texas A&M University – College of Performance, Visualization & Fine Arts",
-      "institution_short": "Texas A&M PVFA",
-      "country": "US",
-      "city": "College Station",
-      "state": "Texas",
-      "tier": "proactive_institute",
-      "title": "Assistant Professor of Theatrical Production Management and Research",
-      "title_en": "Assistant Professor of Theatrical Production Management and Research",
-      "url": "https://apply.interfolio.com/195049",
-      "summary_en": "Tenure-track faculty role researching digital/hybrid performance production infrastructure, live media integration, sound design, and projection/media design.",
-      "categories": [
-        "tech_and_design",
-        "creative_tech"
-      ],
-      "role_type": "professorship",
+      "job_id": "2b75b9007196069f",
+      "decision": "borderline",
+      "confidence": 50,
+      "fit_score": 35,
+      "fit_note": "Honorarium directing lecturer in Cologne; expects ifs directing degree",
+      "categories": ["new_media_art"],
+      "role_type": "lecturer",
       "is_student_role": false,
       "pay_grade": null,
       "deadline": null,
-      "confidence": 65,
-      "fit_score": 42,
-      "fit_note": "Tenure-track Asst Prof in digital/hybrid theatrical production & sound/media design; requires MFA/PhD.",
+      "title_en": "Lecturer in Directing / Showreel Production for Graduates",
+      "summary_en": "Honorarium teaching assignment at ifs Köln guiding acting students in developing and shooting showreel scenes.",
+      "reason": "Film directing lecturer role at monitored film school, though focused on fiction acting showreels for ifs alumni."
+    },
+    {
+      "job_id": "375cd49c86b5541a",
+      "decision": "borderline",
+      "confidence": 55,
+      "fit_score": 20,
+      "fit_note": "W3 fine arts professorship in textile practices; senior artistic record",
+      "categories": ["tech_and_design"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": "W3",
+      "deadline": "2027-01-10",
+      "title_en": "W3 Professorship in Textile Practices",
+      "summary_en": "Full W3 fine arts professorship at Kunstakademie Münster exploring experimental textile techniques, technologies, and production processes.",
+      "reason": "Explicitly includes experimental textile technologies and production processes, though senior W3 fine arts class lead."
+    },
+    {
+      "job_id": "342f1054465f4f26",
+      "decision": "rejected",
+      "reason": "Non-job blog index page."
+    },
+    {
+      "job_id": "854de1299019dc0f",
+      "decision": "rejected",
+      "reason": "Non-job blog category page."
+    },
+    {
+      "job_id": "46d30623166ecc73",
+      "decision": "rejected",
+      "reason": "Non-job student project showcase page."
+    },
+    {
+      "job_id": "cb1d04ffbcd433ca",
+      "decision": "rejected",
+      "reason": "Non-job student project showcase page."
+    },
+    {
+      "job_id": "5a9ed0b4154f82e2",
+      "decision": "borderline",
+      "confidence": 46,
+      "fit_score": 52,
+      "fit_note": "Architecture PhD fellowship at AHO Oslo; spatial/environmental focus",
+      "categories": ["tech_and_design"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-02-01",
+      "title_en": "PhD Research Fellowship: Beyond Measured Comfort",
+      "summary_en": "PhD research fellowship at AHO Oslo's Institute of Architecture investigating spatial comfort beyond standard metrics.",
+      "reason": "Spatial/environmental architecture research PhD at AHO Oslo with possible sensing/measurement critique overlap."
+    },
+    {
+      "job_id": "781803d4dc0b301d",
+      "decision": "matched",
+      "confidence": 92,
+      "fit_score": 84,
+      "fit_note": "PhD fellowship on AI in industrial design at AHO; English research track",
+      "categories": ["ai_in_art", "tech_and_design"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-02-01",
+      "title_en": "PhD Research Fellowship: Industrial Design Practice in the Age of AI",
+      "summary_en": "Funded PhD fellowship at AHO Oslo's Institute of Design researching how AI transforms industrial design practice.",
+      "reason": "Direct match for AI in design and technology at a core Nordic design academy."
+    },
+    {
+      "job_id": "cbe8f2815ed4860f",
+      "decision": "rejected",
+      "reason": "Non-job institutional archive navigation page."
+    },
+    {
+      "job_id": "ec3a414cd9bdd56c",
+      "decision": "rejected",
+      "reason": "Non-job student counseling and support navigation page."
+    },
+    {
+      "job_id": "65642503567098ad",
+      "decision": "rejected",
+      "reason": "ReachMee subscription page only listing an unrelated Rector Coordinator admin role."
+    },
+    {
+      "job_id": "35a765e7d43a284d",
+      "decision": "matched",
+      "confidence": 78,
+      "fit_score": 72,
+      "fit_note": "Lists 5 PhD positions in performative & media practices at SKH Stockholm",
+      "categories": ["new_media_art", "tech_and_design"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-02-07",
+      "title_en": "SKH Vacancies (incl. 5 PhD Positions in Performative and Media Practices)",
+      "summary_en": "SKH Stockholm ReachMee portal listing five PhD positions in performative and media practices plus senior lecturer roles.",
+      "reason": "Portal listing contains five funded PhD positions in performative and media practices."
+    },
+    {
+      "job_id": "278f7353cdf06712",
+      "decision": "rejected",
+      "reason": "Non-job general About SKH overview page."
+    },
+    {
+      "job_id": "13a4b42f5079fd72",
+      "decision": "matched",
+      "confidence": 75,
+      "fit_score": 30,
+      "fit_note": "Tenure-track Asst. Prof. in EE analog circuits & sensors; PhD required",
+      "categories": ["electronics_workshops"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-03-01",
+      "title_en": "Tenure-Track Assistant Professor in Electrical Engineering (Analog Circuits & Sensors)",
+      "summary_en": "Tenure-track Assistant Professor at TMU focusing on analog/mixed-signal circuits, sensor and transducer systems, embedded systems, and IoT.",
+      "reason": "Strong hardware/analog electronics and sensor systems overlap, though tenure-track faculty role requiring a PhD."
+    },
+    {
+      "job_id": "7fa83587f0667257",
+      "decision": "matched",
+      "confidence": 72,
+      "fit_score": 52,
+      "fit_note": "Tenure-track Asst. Prof. in film production (MFA accepted); English",
+      "categories": ["new_media_art", "creative_tech"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-08",
+      "title_en": "Tenure-Track Assistant Professor in Film Production",
+      "summary_en": "Tenure-track Assistant Professor at TMU School of Image Arts teaching film production, sound, production design, and editing.",
+      "reason": "Media production faculty role in The Creative School at TMU; open to early-career practitioners with MFA."
+    },
+    {
+      "job_id": "d4b90b7dedb39ca4",
+      "decision": "borderline",
+      "confidence": 52,
+      "fit_score": 25,
+      "fit_note": "Tenure-track Asst. Prof. in Film Studies; PhD required",
+      "categories": ["new_media_art"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-08",
+      "title_en": "Tenure-Track Assistant Professor in Film Studies",
+      "summary_en": "Tenure-track Assistant Professor at TMU School of Image Arts in experimental, documentary, and decolonial cinema studies.",
+      "reason": "Mentions experimental and hybrid cinema production, though primarily a film studies PhD faculty track."
+    },
+    {
+      "job_id": "56056535ad76e318",
+      "decision": "rejected",
+      "reason": "Marine/civil engineering PhD on numerical modeling of sea ice loads for offshore wind."
+    },
+    {
+      "job_id": "fa6e1b6fe432da3a",
+      "decision": "rejected",
+      "reason": "Marine/mechanical engineering PhD on hydrodynamic digital twins for floating offshore wind turbines."
+    },
+    {
+      "job_id": "8c093b29eb143269",
+      "decision": "rejected",
+      "reason": "Non-job institutional digitalization overview page."
+    },
+    {
+      "job_id": "be66eae3fcb7c33f",
+      "decision": "rejected",
+      "reason": "Non-job researcher mobility program information page."
+    },
+    {
+      "job_id": "322fa21b12f464a7",
+      "decision": "rejected",
+      "reason": "Non-job HR Charter for Researchers policy page."
+    },
+    {
+      "job_id": "63d44790d4caa8f0",
+      "decision": "rejected",
+      "reason": "Clerical/secretarial dean's office admin role (EG 6 TV-L)."
+    },
+    {
+      "job_id": "0f31c7e392461783",
+      "decision": "rejected",
+      "reason": "Head of Press & PR communications management role."
+    },
+    {
+      "job_id": "269d859ef153da3c",
+      "decision": "rejected",
+      "reason": "University admissions/registrar administrative deputy head role."
+    },
+    {
+      "job_id": "63b283e7a6d92117",
+      "decision": "rejected",
+      "reason": "Library media/information services vocational apprenticeship (Ausbildung)."
+    },
+    {
+      "job_id": "eab07b8dacd4ebaf",
+      "decision": "matched",
+      "confidence": 68,
+      "fit_score": 55,
+      "fit_note": "Open call for semester lecturer roles across HSD faculties; German required",
+      "categories": ["tech_and_design", "creative_tech"],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Open Call for Teaching Assignments (Lehrauftrag)",
+      "summary_en": "Open application pool for semester-based teaching assignments (4-8 SWS) across HSD departments including PBSA Design and Media.",
+      "reason": "Active lecturer pool covering HSD's design, architecture, and media departments."
+    },
+    {
+      "job_id": "5e589c84ed14323a",
+      "decision": "rejected",
+      "reason": "Non-job portal instructions download link (Bedienungshinweise)."
+    },
+    {
+      "job_id": "5aee9c0b7caf31cd",
+      "decision": "matched",
+      "confidence": 72,
+      "fit_score": 56,
+      "fit_note": "Part-time design assistant (EG 10 TV-L) supporting projects & teaching; German",
+      "categories": ["tech_and_design"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-L E10",
+      "deadline": "2027-01-17",
+      "title_en": "Assistant in Communication Design (m/f/d)",
+      "summary_en": "Part-time design assistant at HS Mainz supporting digital design tools, student project guidance, and 3 SWS teaching.",
+      "reason": "Artistic/academic support role in design department involving digital design tools and studio teaching."
+    },
+    {
+      "job_id": "5b4d8805a1ca151b",
+      "decision": "rejected",
+      "reason": "Non-job faculty profile news snippet."
+    },
+    {
+      "job_id": "4e51a54c026d657d",
+      "decision": "matched",
+      "confidence": 85,
+      "fit_score": 70,
+      "fit_note": "10 PhD positions (65% EG 13 TV-H) in exhibition & display research at KhKassel",
+      "categories": ["tech_and_design", "new_media_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-H E13",
+      "deadline": "2027-01-18",
+      "title_en": "10 Doctoral Researcher Positions (EG 13 TV-H) – Dimensions of Exhibiting",
+      "summary_en": "Ten 65% PhD positions at Kunsthochschule Kassel in DFG RTG examining aesthetic, material, digital, and infrastructural exhibition practices.",
+      "reason": "Directly hosted at Kunsthochschule Kassel with explicit focus on display, digital environments, and exhibition infrastructure."
+    },
+    {
+      "job_id": "e80a7023126ccca6",
+      "decision": "borderline",
+      "confidence": 52,
+      "fit_score": 48,
+      "fit_note": "Project staff (75% EG 13 TV-H) on generative AI in teaching/assessment; German",
+      "categories": ["ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-H E13",
+      "deadline": "2027-01-08",
+      "title_en": "Project Staff (75%, EG 13 TV-H) – Generative AI in Higher-Ed Assessment",
+      "summary_en": "Project staff at University of Kassel Teaching Service Center developing generative-AI-aware assessment and digital learning formats.",
+      "reason": "Involves generative AI tools and digital learning environments in higher education, though didactic/teaching-center track."
+    },
+    {
+      "job_id": "630371c50111bb2e",
+      "decision": "rejected",
+      "reason": "Civil/hydraulic engineering research associate (Wasserbau und Wasserwirtschaft)."
+    },
+    {
+      "job_id": "5d714e764107250f",
+      "decision": "rejected",
+      "reason": "Career Service student advising administrative project staff."
+    },
+    {
+      "job_id": "482e0ca1bd0c01ed",
+      "decision": "rejected",
+      "reason": "Business/vocational education pedagogy role (Wirtschaftspädagogik)."
+    },
+    {
+      "job_id": "a8a4b3dcdb9c31ca",
+      "decision": "rejected",
+      "reason": "Agricultural sciences / plant nutrition technical assistant."
+    },
+    {
+      "job_id": "482d713a8a19a294",
+      "decision": "rejected",
+      "reason": "Expired job posting from January 2024."
+    },
+    {
+      "job_id": "5df4438b3e5d141b",
+      "decision": "borderline",
+      "confidence": 48,
+      "fit_score": 38,
+      "fit_note": "Permanent lecturer in Computer Technology at NTNU Ålesund; Norwegian likely",
+      "categories": ["creative_tech"],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-13",
+      "title_en": "University Lecturer / Associate Professor in Computer Technology",
+      "summary_en": "Permanent lecturer in Computer Technology at NTNU's Department of ICT and Natural Sciences in Ålesund.",
+      "reason": "Computing/ICT teaching role at NTNU; borderline pending detailed hardware/creative-tech overlap."
+    },
+    {
+      "job_id": "200ef2ab3d4c0809",
+      "decision": "rejected",
+      "reason": "Biology faculty position in fish nutrition and physiology."
+    },
+    {
+      "job_id": "775d1c92b0da3882",
+      "decision": "matched",
+      "confidence": 95,
+      "fit_score": 88,
+      "fit_note": "Artistic Research PhD in Digital Environments at NTNU KiT; English",
+      "categories": ["new_media_art", "creative_tech", "tech_and_design"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2026-12-31",
+      "title_en": "PhD Candidate in Artistic Research – Digital Environments",
+      "summary_en": "Fully funded PhD fellowship in Artistic Research on Digital Environments at NTNU's Trondheim Academy of Fine Art.",
+      "reason": "Core artistic research PhD in digital environments at a leading Nordic art academy."
+    },
+    {
+      "job_id": "829ff4b7f200b70e",
+      "decision": "rejected",
+      "reason": "Natural sciences PhD in chemical microfluidics and flotation."
+    },
+    {
+      "job_id": "61cc40f0b63ad8b4",
+      "decision": "rejected",
+      "reason": "Pure mathematics PhD in quantum mathematics."
+    },
+    {
+      "job_id": "a5810df10afac8c4",
+      "decision": "rejected",
+      "reason": "Geography PhD on salt marsh carbon storage."
+    },
+    {
+      "job_id": "194cfd6b0fe7c6e8",
+      "decision": "rejected",
+      "reason": "University library section manager role."
+    },
+    {
+      "job_id": "182f6ea5a9ced3e1",
+      "decision": "rejected",
+      "reason": "Chemical engineering postdoc in CO2 capture membranes."
+    },
+    {
+      "job_id": "2da397da5809f851",
+      "decision": "rejected",
+      "reason": "Associate Professor in special-needs education (spesialpedagogikk)."
+    },
+    {
+      "job_id": "ce931fa57f67ab62",
+      "decision": "rejected",
+      "reason": "Energy/process engineering PhD on hydrogen flame combustion DNS."
+    },
+    {
+      "job_id": "0deb3aa56cf639e2",
+      "decision": "rejected",
+      "reason": "Mechanical/marine engineering faculty position in Ålesund."
+    },
+    {
+      "job_id": "5ac1439332a60ae2",
+      "decision": "needs_detail_fetch",
+      "reason": "Postdoc in Cognitive Science at Dept. of InfoSec & CommTech may involve AI/HCI/sensing; fetch full text."
+    },
+    {
+      "job_id": "f65b7fb4fdf294c4",
+      "decision": "rejected",
+      "reason": "Executive university administration role (Vice-Rector for Education)."
+    },
+    {
+      "job_id": "6ed169d3d6831366",
+      "decision": "rejected",
+      "reason": "Faculty administration advisor for industry partnerships."
+    },
+    {
+      "job_id": "d90df61dfa0ed486",
+      "decision": "rejected",
+      "reason": "Clinical nursing/anesthesia lecturer position."
+    },
+    {
+      "job_id": "d699020c5bbda978",
+      "decision": "rejected",
+      "reason": "Clinical radiography health sciences lecturer position."
+    },
+    {
+      "job_id": "04676cd0b9fd6081",
+      "decision": "rejected",
+      "reason": "Clinical surgery PhD in public health/nursing."
+    },
+    {
+      "job_id": "bf53989df0b023bb",
+      "decision": "needs_detail_fetch",
+      "reason": "NTNU workshop/lab engineer (mekaniker) may involve prototyping/fabrication equipment; fetch full text."
+    },
+    {
+      "job_id": "85fe72b2ae9a7f65",
+      "decision": "rejected",
+      "reason": "Petroleum/pipeline multiphase flow control engineering PhD (anti-slug control)."
+    },
+    {
+      "job_id": "b12a5300fe443e7a",
+      "decision": "rejected",
+      "reason": "Maritime/civil engineering EU project manager."
+    },
+    {
+      "job_id": "9cd842fe786f40af",
+      "decision": "rejected",
+      "reason": "Head of Department of Social Work."
+    },
+    {
+      "job_id": "ab375652fb8ff7ce",
+      "decision": "rejected",
+      "reason": "Clinical physiotherapy university lecturer."
+    },
+    {
+      "job_id": "3e85575a52415273",
+      "decision": "rejected",
+      "reason": "Campus property development environmental and energy advisor."
+    },
+    {
+      "job_id": "8cff2c2e68697ebd",
+      "decision": "rejected",
+      "reason": "Biomedical animal care technician at Kavli Institute."
+    },
+    {
+      "job_id": "c44d0327b63daf41",
+      "decision": "rejected",
+      "reason": "Chemical engineering PhD in pipe corrosion modeling."
+    },
+    {
+      "job_id": "061ff6b18efe3e54",
+      "decision": "rejected",
+      "reason": "Materials engineering PhD in submerged arc furnace refractory linings."
+    },
+    {
+      "job_id": "7c0c5eef9ea7f012",
+      "decision": "rejected",
+      "reason": "Natural sciences mineral processing PhD in ion flotation."
+    },
+    {
+      "job_id": "d19d47a36f850e2d",
+      "decision": "rejected",
+      "reason": "Structural/metallurgical engineering PhD on titanium alloys."
+    },
+    {
+      "job_id": "b6af6246fc2ca2e6",
+      "decision": "rejected",
+      "reason": "Social work PhD position."
+    },
+    {
+      "job_id": "aed57a4bbb15b0b8",
+      "decision": "rejected",
+      "reason": "Social work postdoctoral fellow."
+    },
+    {
+      "job_id": "07e8a5c1fcd826bc",
+      "decision": "matched",
+      "confidence": 80,
+      "fit_score": 76,
+      "fit_note": "4-year PhD in LLM mechanistic interpretability at GU/Chalmers; English",
+      "categories": ["ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Doctoral Student in Large Language Model Interpretability",
+      "summary_en": "Four-year PhD position at University of Gothenburg / Chalmers CSE researching mechanistic interpretability of reasoning LLMs.",
+      "reason": "AI/ML doctoral research role in English at monitored Swedish university's joint CS department."
+    },
+    {
+      "job_id": "2861e3d0cc469fec",
+      "decision": "rejected",
+      "reason": "Psychology research assistant for forensic child interviews."
+    },
+    {
+      "job_id": "ddbf82a77c0828d7",
+      "decision": "rejected",
+      "reason": "Clinical biomedical laboratory science lecturer."
+    },
+    {
+      "job_id": "09e742d2c0235f50",
+      "decision": "matched",
+      "confidence": 78,
+      "fit_score": 28,
+      "fit_note": "Postdoc in generative/agentic AI at GU Interaction Design; PhD required",
+      "categories": ["ai_in_art", "creative_tech"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Postdoc in AI for Software Engineering (Interaction Design Division)",
+      "summary_en": "Postdoctoral position in Gothenburg's Division of Interaction Design and Software Engineering building trustworthy generative/agentic AI tools.",
+      "reason": "Hosted in Division of Interaction Design with focus on generative AI agents and research prototypes."
+    },
+    {
+      "job_id": "9b6abb7ac4d3bbf2",
+      "decision": "borderline",
+      "confidence": 50,
+      "fit_score": 25,
+      "fit_note": "Postdoc in EE communication/control & ML at Lund LTH; PhD required",
+      "categories": ["electronics_workshops", "ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Postdoctoral Position in Electrical Engineering (Joint Communication and Control)",
+      "summary_en": "WASP-funded postdoc at Lund University LTH using ML and optimization for distributed autonomous systems.",
+      "reason": "EE/ML autonomous systems research at Lund LTH, though requires completed PhD and focuses on wireless control."
+    },
+    {
+      "job_id": "df6b6431e39b6c96",
+      "decision": "rejected",
+      "reason": "Biomedical research assistant analyzing mRNA-LNP cryo-TEM and scattering data."
+    },
+    {
+      "job_id": "1d4bd984596e8151",
+      "decision": "rejected",
+      "reason": "Plant physiology Associate Professor in mass-spectrometry metabolomics."
+    },
+    {
+      "job_id": "39ad975c1d2bb6a8",
+      "decision": "matched",
+      "confidence": 75,
+      "fit_score": 68,
+      "fit_note": "Part-time PhD (EG 13 TV-L) in design & digital sovereignty at TH Köln",
+      "categories": ["tech_and_design", "ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-L E13",
+      "deadline": "2027-01-14",
+      "title_en": "Doctoral Researcher in Digital Sovereignty as an Educational and Design Task",
+      "summary_en": "Part-time PhD position (EG 13 TV-L, until Dec 2030) at TH Köln investigating digital sovereignty in education and design.",
+      "reason": "Design and digital technology PhD project at TH Köln."
+    },
+    {
+      "job_id": "f23105c07b499f4a",
+      "decision": "rejected",
+      "reason": "Business administration project manager for university administrative AI helpdesk (BAIKS)."
+    },
+    {
+      "job_id": "8dc67fcc6fea2c63",
+      "decision": "rejected",
+      "reason": "Business studies research associate on plant protein feed value chains (ProFEED)."
+    },
+    {
+      "job_id": "090e8fa3425c48de",
+      "decision": "rejected",
+      "reason": "W2 professorship in business informatics / enterprise ERP systems."
+    },
+    {
+      "job_id": "a4ab71f361e7877b",
+      "decision": "rejected",
+      "reason": "Research grant / Drittmittel administrative staff position."
+    },
+    {
+      "job_id": "1f8448e255120f80",
+      "decision": "rejected",
+      "reason": "PR, newsletters, and internal communications coordinator role."
+    },
+    {
+      "job_id": "aa10e69b03603950",
+      "decision": "matched",
+      "confidence": 78,
+      "fit_score": 40,
+      "fit_note": "Full-time stage/lighting tech (EG 10); requires Meister für Veranstaltungstechnik",
+      "categories": ["electronics_workshops", "tech_and_design"],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": "TV-L E10",
+      "deadline": null,
+      "title_en": "Master of Event Technology – Stage Focus (m/f/d)",
+      "summary_en": "Full-time stage, lighting (GrandMA3), and CAD event technician at HfM Karlsruhe supporting interdisciplinary music and media productions.",
+      "reason": "Stage, lighting, and AV technical workshop role at a music/media university."
+    },
+    {
+      "job_id": "4c170d90d574c986",
+      "decision": "rejected",
+      "reason": "Unpaid PR, press, and event management internship."
+    },
+    {
+      "job_id": "2b85ebf2b8e9f5a8",
+      "decision": "matched",
+      "confidence": 95,
+      "fit_score": 68,
+      "fit_note": "Lecturer in moving image & artistic digitality + 4D workshop lead at KKH; Swedish",
+      "categories": ["new_media_art", "creative_tech", "electronics_workshops"],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-05",
+      "title_en": "Lecturer in Fine Art – Moving Image and Artistic Digitality (4D Workshop Lead)",
+      "summary_en": "Lecturer position at KKH Stockholm teaching moving image and artistic digitality with technical workshop responsibility in the 4D area.",
+      "reason": "Strong match combining moving image, artistic digitality, teaching, and 4D workshop management."
+    },
+    {
+      "job_id": "e44a514babebad92",
+      "decision": "rejected",
+      "reason": "W2 professorship in regenerative energy systems, hydrogen, and electrochemistry."
+    },
+    {
+      "job_id": "f35338d44d9a8b32",
+      "decision": "rejected",
+      "reason": "Agricultural sciences PhD in soil ecology."
+    },
+    {
+      "job_id": "73b41cdc7779134f",
+      "decision": "borderline",
+      "confidence": 45,
+      "fit_score": 18,
+      "fit_note": "Senior Head of IT Department at OsloMet TKD; senior leadership & Norwegian",
+      "categories": ["creative_tech", "tech_and_design"],
+      "role_type": "other",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-03-10",
+      "title_en": "Head of Department – Information Technology (Faculty of Technology, Art & Design)",
+      "summary_en": "Department chair leadership role for IT within OsloMet's Faculty of Technology, Art and Design.",
+      "reason": "Located within Faculty of Technology, Art and Design, though senior department leadership role."
+    },
+    {
+      "job_id": "59652d3cecc49e68",
+      "decision": "rejected",
+      "reason": "Civil engineering research associate in urban wastewater management."
+    },
+    {
+      "job_id": "fb02f11a303771e4",
+      "decision": "matched",
+      "confidence": 72,
+      "fit_score": 52,
+      "fit_note": "Part-time research/teaching associate in experimental design & making; PhD track",
+      "categories": ["tech_and_design", "electronics_workshops"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-L E13",
+      "deadline": null,
+      "title_en": "Research Associate (m/f/d) – Constructive Design and Experimentation",
+      "summary_en": "Part-time (20h) research and teaching associate at Bauhaus-Universität Weimar focusing on experimental physical prototyping and making.",
+      "reason": "Experimental constructive design and hands-on physical laboratory/prototyping practice at Bauhaus Weimar."
+    },
+    {
+      "job_id": "917e5a5b2939e864",
+      "decision": "rejected",
+      "reason": "Information science project role on Open Access publishing governance."
+    }
+  ],
+  "broken_portal_audits": [
+    {
+      "university_id": "dk-kunstakademiet",
+      "query": "site:kunstakademiet.dk OR site:hr-manager.net OR site:emply.com Kunstakademiet Billedkunstskolerne ledige stillinger OR jobopslag 2026 OR 2027",
+      "discovered_jobs": []
+    },
+    {
+      "university_id": "ca-sfu",
+      "query": "site:sfu.ca OR site:taleo.net OR site:myworkdayjobs.com Simon Fraser University SIAT OR Interactive Arts and Technology OR maker OR media technician OR faculty 2026 OR 2027",
+      "discovered_jobs": []
+    },
+    {
+      "university_id": "fi-lab",
+      "query": "site:lab.fi OR site:talentadore.com OR site:kuntarekry.fi OR site:laura.fi LAB University of Applied Sciences avoimet työpaikat OR open positions design OR media OR technology 2026 OR 2027",
+      "discovered_jobs": []
+    }
+  ],
+  "proactive_leads": [
+    {
+      "institution_name": "Tampere University – Signal Processing Lab (CIVIT & AudioLab)",
+      "institution_short": "Tampere Univ. (CIVIT/AudioLab)",
+      "country": "FI",
+      "city": "Tampere",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Staff Scientist (Signal Processing) / Tutkimusympäristöasiantuntija (Signaalinkäsittely)",
+      "title_en": "Staff Scientist (Signal Processing Lab: CIVIT & AudioLab)",
+      "url": "https://laura.fi/avoimet-tyopaikat/tampereen-yliopisto/staff-scientist-signal-processing-tutkimusymparistoasiantuntija-signaalinkasittely/3978367/",
+      "summary_en": "Permanent Staff Scientist managing and developing research infrastructures at Tampere's CIVIT visual tech lab and AudioLab.",
+      "categories": ["creative_tech", "electronics_workshops", "ai_in_art"],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-28",
+      "confidence": 88,
+      "fit_score": 80,
+      "fit_note": "Permanent lab/infrastructure scientist for CIVIT visual & AudioLab; English",
+      "status_tier": "matched",
+      "discovery_query": "fi-lab audit incidental laura.fi discovery",
+      "discovery_rationale": "Permanent English-working research lab & infrastructure scientist role covering CIVIT imaging/XR and AudioLab."
+    },
+    {
+      "institution_name": "Tampere University – Unit of Electrical Engineering",
+      "institution_short": "Tampere Univ. (EE)",
+      "country": "FI",
+      "city": "Tampere",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Doctoral Researcher (AI-Driven Design of Energy-Efficient RF Circuits)",
+      "title_en": "Doctoral Researcher (AI-Driven Design of RF Circuits)",
+      "url": "https://laura.fi/en/vacancies/tampereen-yliopisto/doctoral-researcher-ai-driven-design-of-energy-efficient-rf-circuits-vaitoskirjatutkija-energiatehokkaiden-rf-piirien-tekoalyavusteinen-suunnittelu/3947590/",
+      "summary_en": "Funded PhD position at Tampere University combining analog/RF integrated circuit design, EM simulation, and Python AI methods.",
+      "categories": ["electronics_workshops", "ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-02-15",
+      "confidence": 76,
+      "fit_score": 76,
+      "fit_note": "PhD position in AI-driven analog/RF circuit design; English working language",
+      "status_tier": "matched",
+      "discovery_query": "fi-lab audit incidental laura.fi discovery",
+      "discovery_rationale": "English-working PhD combining analog/RF circuit hardware design with AI-assisted optimization."
+    },
+    {
+      "institution_name": "Kajaani University of Applied Sciences (KAMK)",
+      "institution_short": "KAMK Kajaani",
+      "country": "FI",
+      "city": "Kajaani",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "AI Specialist",
+      "title_en": "AI Specialist (LLMs, Agents & Python ML)",
+      "url": "https://kuntarekry.fi/fi/tyopaikat/ai-specialist-760182-1/",
+      "summary_en": "Fixed-term AI Specialist at KAMK developing Python ML models and LLM workflows including RAG, prompt engineering, and AI agents.",
+      "categories": ["ai_in_art", "creative_tech"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "3000-3460 EUR/mo",
+      "deadline": "2027-01-10",
+      "confidence": 78,
+      "fit_score": 78,
+      "fit_note": "Fixed-term AI/LLM specialist (Python, RAG, agents); English working language",
+      "status_tier": "matched",
+      "discovery_query": "fi-lab audit incidental kuntarekry.fi discovery",
+      "discovery_rationale": "English-working university AI specialist role focused on Python ML, RAG, and agentic LLM systems."
+    },
+    {
+      "institution_name": "University of Colorado Denver – Visual Arts & Digital Animation Center",
+      "institution_short": "CU Denver",
+      "country": "US",
+      "city": "Denver",
+      "state": "CO",
+      "tier": "proactive_institute",
+      "title": "Assistant Teaching Professor of Game Art and Real-Time 3D",
+      "title_en": "Assistant Teaching Professor of Game Art and Real-Time 3D",
+      "url": "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179638428",
+      "summary_en": "Teaching-track Assistant Professor at CU Denver teaching real-time 3D, game engines (Unreal/Unity), Blender/Maya, virtual production, and AI art pipelines.",
+      "categories": ["creative_tech", "new_media_art", "tech_and_design"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": "$70,000-$76,000",
+      "deadline": "2027-01-31",
+      "confidence": 86,
+      "fit_score": 64,
+      "fit_note": "Teaching-track Asst. Prof. in game engines, Blender & AI art pipelines; MFA/exp.",
+      "status_tier": "matched",
+      "discovery_query": "de-game-xr-vfx-film",
+      "discovery_rationale": "Full-time teaching-track faculty role in real-time 3D, game engines, virtual production, and AI tools."
+    },
+    {
+      "institution_name": "Technische Universität Braunschweig – Emerging Tech Lab",
+      "institution_short": "TU Braunschweig",
+      "country": "DE",
+      "city": "Braunschweig",
+      "state": "Niedersachsen",
+      "tier": "proactive_institute",
+      "title": "Emerging Tech Fellowship 2027",
+      "title_en": "Emerging Tech Fellowship 2027 (Creative Tech & AI)",
+      "url": "https://www.tu-braunschweig.de/projekthaus/labs/emerging-tech-lab/fellowship/aktuelle-ausschreibung/",
+      "summary_en": "4-12 week paid fellowship (EUR 20,000) inviting artists, technologists, and researchers to build workshops/exhibitions on emerging tech and AI.",
+      "categories": ["tech_and_design", "ai_in_art", "creative_tech"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "20,000 EUR grant",
+      "deadline": "2027-01-15",
+      "confidence": 80,
+      "fit_score": 74,
+      "fit_note": "4-12 week paid fellowship (EUR 20k) for artists/researchers in emerging tech",
+      "status_tier": "matched",
+      "discovery_query": "site:tum.de OR site:fau.de OR site:uni-stuttgart.de OR site:tu-dortmund.de OR site:tu-braunschweig.de Stellenausschreibung Elektronik OR Prototyping OR Makerspace OR FabLab OR Medientechnik OR Laboringenieur 2027",
+      "discovery_rationale": "Explicitly seeks artists and creative technologists for funded workshops and exhibitions at a German TU lab."
+    },
+    {
+      "institution_name": "University of Applied Arts Vienna (dieAngewandte)",
+      "institution_short": "dieAngewandte Vienna",
+      "country": "AT",
+      "city": "Vienna",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Senior Artist (m/f/d, 20 hours per week) - Design Investigations",
+      "title_en": "Senior Artist in Design Investigations (50%)",
+      "url": "https://www.dieangewandte.at/en/news/jobs/jobs_detail?job_id=320",
+      "summary_en": "Part-time Senior Artist position (Mar-Aug 2027) in the Design Investigations studio at dieAngewandte Vienna.",
+      "categories": ["tech_and_design", "new_media_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-11",
+      "confidence": 80,
+      "fit_score": 68,
+      "fit_note": "Part-time Senior Artist in Design Investigations at dieAngewandte Vienna",
+      "status_tier": "matched",
+      "discovery_query": "de-art-science-speculative",
+      "discovery_rationale": "Speculative and investigative design studio Senior Artist role at a premier DACH art & design university."
+    },
+    {
+      "institution_name": "University of Applied Arts Vienna & JKU Linz",
+      "institution_short": "dieAngewandte / JKU",
+      "country": "AT",
+      "city": "Vienna / Linz",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "PhD Call for Applications 2027 – Transformation Studies Art x Science",
+      "title_en": "PhD Programme in Transformation Studies (Art x Science)",
+      "url": "https://artxscience.at/phd/call",
+      "summary_en": "English-language 3-year joint practice-based PhD program bridging artistic and scientific research between dieAngewandte and JKU Linz.",
+      "categories": ["tech_and_design", "new_media_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-21",
+      "confidence": 74,
+      "fit_score": 58,
+      "fit_note": "3-year English Art x Science PhD program; requires securing independent funding",
       "status_tier": "borderline",
-      "discovery_query": "site:apply.interfolio.com creative technology OR new media OR physical computing OR sound art OR interaction design OR digital fabrication 2027",
-      "discovery_rationale": "Interdisciplinary PVFA faculty role explicitly integrating digital transformation, live media, projection, and sound design."
+      "discovery_query": "de-art-science-speculative",
+      "discovery_rationale": "Interdisciplinary Art x Science PhD track in English, marked borderline as applicants secure independent funding."
+    },
+    {
+      "institution_name": "Aarhus University – Dept. of Electrical & Computer Engineering (A3 Lab)",
+      "institution_short": "Aarhus Univ. (ECE)",
+      "country": "DK",
+      "city": "Aarhus",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "PhD in Physical AI for Adaptive Robot Manipulation (STORM)",
+      "title_en": "PhD in Physical AI & Tactile Robot Manipulation",
+      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation",
+      "summary_en": "Fully funded 3-year PhD at Aarhus ECE and SDU Soft Robotics developing tactile sensing, world models, and physical AI for robot manipulation.",
+      "categories": ["ai_in_art", "electronics_workshops"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "confidence": 80,
+      "fit_score": 78,
+      "fit_note": "3-year funded PhD in physical AI & soft tactile robotic sensing; English",
+      "status_tier": "matched",
+      "discovery_query": "site:dtu.dk OR site:sdu.dk OR site:ruc.dk OR site:au.dk vacancy FabLab OR makerspace OR electronics OR physical computing OR interaction design OR media lab OR robotics 2027",
+      "discovery_rationale": "English-working funded Danish PhD combining physical AI, multimodal tactile sensing, and real-world robotics hardware."
     }
   ]
 }

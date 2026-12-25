@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-25T03:14:44Z",
+  "generated_at": "2026-12-25T11:10:10Z",
   "is_seed": false,
   "institution_count": 86,
   "llm": {
     "enabled": true,
     "mode": "agentic_helium_cloud",
     "model": "Gemini Flash (agent)",
-    "calls_made": 9,
-    "cache_hits": 27,
-    "note": "Cloud agent run (diff-20261224T055907Z); 49 proactive lead(s) active."
+    "calls_made": 13,
+    "cache_hits": 42,
+    "note": "Cloud agent run (diff-20261225T055602Z); 57 proactive lead(s) active."
   },
   "summary": {
-    "ok": 42,
+    "ok": 76,
     "zero_jobs": 5,
     "fallback_url_used": 0,
     "cached_fallback": 0,
     "site_maintenance": 0,
     "http_error": 2,
     "js_shell": 3,
-    "pending_initial_triage": 34,
+    "pending_initial_triage": 0,
     "not_yet_scraped": 0
   },
   "universities": [
@@ -37,7 +37,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -55,7 +55,7 @@
       "total_postings_found": 4,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -73,7 +73,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -91,7 +91,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -109,7 +109,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -127,7 +127,7 @@
       "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -145,7 +145,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -159,12 +159,12 @@
       "focus": "Media & Production, Audio/Stage/AV Technology, Visual Arts Studios",
       "jobs_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
       "resolved_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 10,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "ca-concordia",
@@ -181,7 +181,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -199,7 +199,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": "HTTP 403"
     },
     {
@@ -217,7 +217,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -235,7 +235,7 @@
       "total_postings_found": 10,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -253,7 +253,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -271,7 +271,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -289,7 +289,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -307,7 +307,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 2,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -325,7 +325,7 @@
       "total_postings_found": 14,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -343,7 +343,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -361,7 +361,7 @@
       "total_postings_found": 7,
       "matched_count": 3,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -379,7 +379,7 @@
       "total_postings_found": 6,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -397,7 +397,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -415,7 +415,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -433,7 +433,7 @@
       "total_postings_found": 11,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -451,7 +451,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -469,7 +469,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -487,7 +487,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -505,7 +505,7 @@
       "total_postings_found": 9,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -523,7 +523,7 @@
       "total_postings_found": 3,
       "matched_count": 1,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -541,7 +541,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -559,7 +559,7 @@
       "total_postings_found": 3,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -577,7 +577,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -595,7 +595,7 @@
       "total_postings_found": 2,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -613,7 +613,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -631,7 +631,7 @@
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -645,12 +645,12 @@
       "focus": "Music Informatics, Electroacoustic Composition, Sound Art",
       "jobs_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hfmt-hamburg",
@@ -667,7 +667,7 @@
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -681,12 +681,12 @@
       "focus": "Media Art (Medienkunst), Expanded Cinema, Photography",
       "jobs_url": "https://www.hgb-leipzig.de/hochschule/stellen",
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 2,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hks-ottersberg",
@@ -699,12 +699,12 @@
       "focus": "Art & Media Workshops",
       "jobs_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
       "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 68,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "ifs-koeln",
@@ -717,12 +717,12 @@
       "focus": "Digital Narratives, VFX, Creative Technologies",
       "jobs_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 18,
-      "matched_count": 7,
-      "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 5,
+      "borderline_count": 2,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "kh-berlin",
@@ -739,7 +739,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -757,7 +757,7 @@
       "total_postings_found": 1,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -775,7 +775,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -789,12 +789,12 @@
       "focus": "Fine Arts, Film/Video & Digital Media Workshops",
       "jobs_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
       "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
-      "matched_count": 1,
-      "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 0,
+      "borderline_count": 1,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "merz-akademie",
@@ -807,12 +807,12 @@
       "focus": "New Media, Crossmedia, Creative Coding & VR",
       "jobs_url": "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/",
       "resolved_url": "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 9,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "muthesius-kiel",
@@ -825,12 +825,12 @@
       "focus": "Media Design, Interactive Systems, Spatial Strategies, Fine Arts",
       "jobs_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
       "resolved_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 16,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-aho",
@@ -843,12 +843,12 @@
       "focus": "Interaction & Industrial Design, Architecture, Prototyping & Robotics Labs",
       "jobs_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1646",
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1646",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 5,
-      "matched_count": 0,
-      "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 1,
+      "borderline_count": 1,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-khio",
@@ -865,7 +865,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -879,12 +879,12 @@
       "focus": "Music & Media, Sound Engineering, Audiovisual Composition",
       "jobs_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
       "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 23,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "se-beckmans",
@@ -901,7 +901,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": "HTTP 429"
     },
     {
@@ -915,12 +915,12 @@
       "focus": "Fine Art, Media & Sound Labs, Digital Fabrication Workshops",
       "jobs_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 12,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "se-konstfack",
@@ -933,12 +933,12 @@
       "focus": "Fine Art, Visual Communication, Industrial Design, Digital & Craft Workshops",
       "jobs_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
       "resolved_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "se-skh",
@@ -951,12 +951,12 @@
       "focus": "Film & Media, Performing Arts, Sound & Stage Technology",
       "jobs_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
       "resolved_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 7,
-      "matched_count": 0,
+      "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "staedelschule-frankfurt",
@@ -973,7 +973,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -991,7 +991,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1009,7 +1009,7 @@
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1027,7 +1027,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1041,12 +1041,12 @@
       "focus": "New Media (RTA), Creative Industries, Spatial/Media Production Labs",
       "jobs_url": "https://hr.cf.torontomu.ca/ams/faculty/",
       "resolved_url": "https://hr.cf.torontomu.ca/ams/faculty/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 25,
-      "matched_count": 6,
-      "borderline_count": 2,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "matched_count": 5,
+      "borderline_count": 3,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "ca-york",
@@ -1063,7 +1063,7 @@
       "total_postings_found": 8,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1081,7 +1081,7 @@
       "total_postings_found": 4,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1099,7 +1099,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": "Page appears to render listings client-side via JS/ATS iframe."
     },
     {
@@ -1117,7 +1117,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1131,12 +1131,12 @@
       "focus": "New Media, Game Design, Sound in New Media, AI, Acoustics & FabLab",
       "jobs_url": "https://www.aalto.fi/en/open-positions",
       "resolved_url": "https://www.aalto.fi/en/open-positions",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 20,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "fi-lab",
@@ -1153,7 +1153,7 @@
       "total_postings_found": 0,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1171,7 +1171,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1185,12 +1185,12 @@
       "focus": "Helsinki XR Center, 3D/Game Design, Industrial Design, Film & Media",
       "jobs_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
       "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 13,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "fi-tuni",
@@ -1203,12 +1203,12 @@
       "focus": "Game Research, HCI, Signal/Audio Processing, AI & Media",
       "jobs_url": "https://www.tuni.fi/en/tau/work-with-us",
       "resolved_url": "https://www.tuni.fi/en/tau/work-with-us",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 23,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "haw-hamburg",
@@ -1221,12 +1221,12 @@
       "focus": "Art & Media Campus Finkenau, Interaction Design, Media Systems",
       "jobs_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
       "resolved_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
-      "status": "pending_initial_triage",
-      "total_postings_found": 6,
+      "status": "ok",
+      "total_postings_found": 5,
       "matched_count": 0,
       "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hawk-hildesheim",
@@ -1239,12 +1239,12 @@
       "focus": "Digital Environments, Lighting Design, Interaction & Product Design",
       "jobs_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
       "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 3,
       "matched_count": 1,
-      "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 0,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hfu-furtwangen",
@@ -1261,7 +1261,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1279,7 +1279,7 @@
       "total_postings_found": 1,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1293,12 +1293,12 @@
       "focus": "Media & Interaction Design, Sound & Vibration, Exhibition Design",
       "jobs_url": "https://jobs.hs-duesseldorf.de/",
       "resolved_url": "https://jobs.hs-duesseldorf.de/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 12,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hs-hannover",
@@ -1311,12 +1311,12 @@
       "focus": "Media Design, Visual Journalism, Experimental Design",
       "jobs_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
       "resolved_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 6,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "hs-mainz",
@@ -1329,12 +1329,12 @@
       "focus": "Time-Based Media, Media Design, Communication Design",
       "jobs_url": "https://www.hs-mainz.de/karriere/professuren/",
       "resolved_url": "https://www.hs-mainz.de/karriere/professuren/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 11,
-      "matched_count": 0,
+      "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "htw-berlin",
@@ -1347,12 +1347,12 @@
       "focus": "Game Design (DE:HIVE), Industrial & Communication Design",
       "jobs_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
       "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 6,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "kh-kassel",
@@ -1365,12 +1365,12 @@
       "focus": "Visual Arts, New Media, Games, Visual Communication",
       "jobs_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote",
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
-      "status": "pending_initial_triage",
-      "total_postings_found": 45,
+      "status": "ok",
+      "total_postings_found": 42,
       "matched_count": 7,
-      "borderline_count": 2,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 3,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "kh-mainz",
@@ -1383,12 +1383,12 @@
       "focus": "Time-Based Media, Fine Arts, Media Workshops",
       "jobs_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
       "resolved_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 2,
       "matched_count": 1,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-inn-filmskolen",
@@ -1401,12 +1401,12 @@
       "focus": "Film, Game School (Hamar), VR/AR, Animation & Sound",
       "jobs_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749",
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 7,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-ntnu",
@@ -1419,12 +1419,12 @@
       "focus": "Fine Art (KiT), Interaction & Industrial Design, Music Technology",
       "jobs_url": "https://www.ntnu.edu/vacancies",
       "resolved_url": "https://www.ntnu.no/en/vacancies",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 103,
       "matched_count": 5,
-      "borderline_count": 3,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 4,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-oslomet",
@@ -1437,12 +1437,12 @@
       "focus": "Art & Design, Product Design, Media & Creative Computing",
       "jobs_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=2899",
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=2899",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 28,
       "matched_count": 0,
-      "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 1,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "no-uib-kmd",
@@ -1459,7 +1459,7 @@
       "total_postings_found": 6,
       "matched_count": 0,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
+      "checked_at": "2026-12-25T11:10:10Z",
       "note": ""
     },
     {
@@ -1473,12 +1473,12 @@
       "focus": "Fine Art, Design, Film, Photography, Applied IT & Interaction",
       "jobs_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
       "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 48,
-      "matched_count": 0,
+      "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "se-lu-malmo",
@@ -1491,12 +1491,12 @@
       "focus": "Fine Arts (Malmö Art Academy), Industrial Design, Sound & Media",
       "jobs_url": "https://www.lunduniversity.lu.se/vacancies",
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
-      "status": "pending_initial_triage",
-      "total_postings_found": 90,
+      "status": "ok",
+      "total_postings_found": 89,
       "matched_count": 7,
-      "borderline_count": 1,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "borderline_count": 2,
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "se-umu-uid",
@@ -1509,12 +1509,12 @@
       "focus": "Interaction Design, Industrial Design, Fine Arts, Prototyping Labs",
       "jobs_url": "https://www.umu.se/en/work-with-us/open-positions/",
       "resolved_url": "https://www.umu.se/en/work-with-us/open-positions/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 19,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "th-koeln-kisd",
@@ -1527,12 +1527,12 @@
       "focus": "Integrated Design (KISD), Game Design & Game Art (CGL)",
       "jobs_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
       "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 19,
       "matched_count": 7,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "th-nuernberg",
@@ -1545,12 +1545,12 @@
       "focus": "CGI, Interaction, Film & Animation, Graphic Design",
       "jobs_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
       "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 7,
       "matched_count": 2,
       "borderline_count": 0,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     },
     {
       "university_id": "tha-augsburg",
@@ -1563,12 +1563,12 @@
       "focus": "Interactive Media, Communication Design",
       "jobs_url": "https://karriere.tha.de/",
       "resolved_url": "https://karriere.tha.de/",
-      "status": "pending_initial_triage",
+      "status": "ok",
       "total_postings_found": 11,
       "matched_count": 0,
       "borderline_count": 2,
-      "checked_at": "2026-12-25T03:14:44Z",
-      "note": "Queued for next agent triage batch."
+      "checked_at": "2026-12-25T11:10:10Z",
+      "note": ""
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T03:14:00Z",
+  "updated_at": "2026-12-25T11:10:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -9,7 +9,7 @@
     "de-art-workshops-labs": "2026-12-24T03:09:30Z",
     "de-academics-ai-sensing": "2026-12-24T11:03:00Z",
     "no-media-art-sound-labs": "2026-12-24T11:03:00Z",
-    "us-fabrication-media-labs": "2026-12-20T04:11:00Z",
+    "us-fabrication-media-labs": "2026-12-25T11:06:00Z",
     "de-zeit-art-media-prof": "2026-12-24T19:07:24Z",
     "fi-media-art-ai-fabrication": "2026-12-24T11:03:00Z",
     "ca-media-workshops-technicians": "2026-12-24T11:04:00Z",
@@ -22,12 +22,12 @@
     "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
     "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
     "kr-english-ai-design-labs": "2026-12-21T03:02:30Z",
-    "de-game-xr-vfx-film": "2026-12-21T11:12:00Z",
+    "de-game-xr-vfx-film": "2026-12-25T11:06:00Z",
     "eu-euraxess-art-tech": "2026-12-25T03:13:00Z",
-    "ca-hexagram-research-labs": "2026-12-21T11:12:00Z",
+    "ca-hexagram-research-labs": "2026-12-25T11:06:00Z",
     "us-art-ai-hci-boards": "2026-12-21T11:12:00Z",
-    "de-interamt-public-media-labs": "2026-12-21T19:02:00Z",
-    "de-art-science-speculative": "2026-12-21T19:02:00Z",
+    "de-interamt-public-media-labs": "2026-12-25T11:07:00Z",
+    "de-art-science-speculative": "2026-12-25T11:06:00Z",
     "kr-english-global-boards": "2026-12-21T19:02:00Z",
     "kr-english-sound-game-xr": "2026-12-22T03:10:19Z",
     "de-university-makerspaces-fablabs": "2026-12-23T19:07:00Z",
@@ -139,6 +139,26 @@
     {
       "query": "site:apply.interfolio.com creative technology OR new media OR physical computing OR sound art OR interaction design OR digital fabrication 2027",
       "ts": "2026-12-25T03:13:25Z"
+    },
+    {
+      "query": "site:tu-berlin.de OR site:rwth-aachen.de OR site:kit.edu OR site:tu-darmstadt.de OR site:uni-bremen.de Stellenausschreibung Elektronikwerkstatt OR Prototyping OR FabLab OR Makerspace OR Physical Computing OR Medientechnik 2027",
+      "ts": "2026-12-25T11:06:00Z"
+    },
+    {
+      "query": "site:tum.de OR site:fau.de OR site:uni-stuttgart.de OR site:tu-dortmund.de OR site:tu-braunschweig.de Stellenausschreibung Elektronik OR Prototyping OR Makerspace OR FabLab OR Medientechnik OR Laboringenieur 2027",
+      "ts": "2026-12-25T11:07:00Z"
+    },
+    {
+      "query": "site:dtu.dk OR site:sdu.dk OR site:ruc.dk OR site:au.dk vacancy FabLab OR makerspace OR electronics OR physical computing OR interaction design OR media lab OR robotics 2027",
+      "ts": "2026-12-25T11:07:00Z"
+    },
+    {
+      "query": "site:utoronto.ca OR site:mcgill.ca OR site:carleton.ca OR site:dal.ca OR site:uvic.ca job makerspace OR fabrication OR electronics technician OR media lab OR physical computing 2026 OR 2027",
+      "ts": "2026-12-25T11:07:00Z"
+    },
+    {
+      "query": "site:mpg.de OR site:dfki.de OR site:dkfz.de OR site:hzdr.de OR site:fz-juelich.de PhD OR Engineer OR Researcher electronics OR robotics OR computer vision OR remote sensing OR interactive 2027",
+      "ts": "2026-12-25T11:07:00Z"
     }
   ],
   "seen_external_urls": [
@@ -205,6 +225,14 @@
     "https://www.academicwork.ca/jobs/sessional-assistant-professor-teaching-stream-creative-technologies-practice-with-a-specialization-in-industry-partnership-york-university",
     "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Part-Time-Lecturer---Digital-Media_R126629",
     "https://akademische-jobs.de/job/research-assistant-m-f-d-machine-learning-for-spatiotemporal-prediction/",
-    "https://apply.interfolio.com/195049"
+    "https://apply.interfolio.com/195049",
+    "https://laura.fi/avoimet-tyopaikat/tampereen-yliopisto/staff-scientist-signal-processing-tutkimusymparistoasiantuntija-signaalinkasittely/3978367/",
+    "https://laura.fi/en/vacancies/tampereen-yliopisto/doctoral-researcher-ai-driven-design-of-energy-efficient-rf-circuits-vaitoskirjatutkija-energiatehokkaiden-rf-piirien-tekoalyavusteinen-suunnittelu/3947590/",
+    "https://kuntarekry.fi/fi/tyopaikat/ai-specialist-760182-1/",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179638428",
+    "https://www.tu-braunschweig.de/projekthaus/labs/emerging-tech-lab/fellowship/aktuelle-ausschreibung/",
+    "https://www.dieangewandte.at/en/news/jobs/jobs_detail?job_id=320",
+    "https://artxscience.at/phd/call",
+    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation"
   ]
 }
