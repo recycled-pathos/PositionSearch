@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T19:08:30Z",
+  "updated_at": "2026-12-25T03:14:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -19,11 +19,11 @@
     "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
     "us-sound-xr-game-art": "2026-12-20T19:12:00Z",
     "dk-media-art-design-labs": "2026-12-24T19:07:24Z",
-    "ca-art-tech-faculty": "2026-12-21T03:02:30Z",
-    "de-sound-stage-av-tech": "2026-12-21T03:02:30Z",
+    "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
+    "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
     "kr-english-ai-design-labs": "2026-12-21T03:02:30Z",
     "de-game-xr-vfx-film": "2026-12-21T11:12:00Z",
-    "eu-euraxess-art-tech": "2026-12-21T11:12:00Z",
+    "eu-euraxess-art-tech": "2026-12-25T03:13:00Z",
     "ca-hexagram-research-labs": "2026-12-21T11:12:00Z",
     "us-art-ai-hci-boards": "2026-12-21T11:12:00Z",
     "de-interamt-public-media-labs": "2026-12-21T19:02:00Z",
@@ -115,6 +115,30 @@
     {
       "query": "site:interamt.de OR site:service.bund.de Elektronikwerkstatt OR Medientechnik OR Ausstellungstechnik OR Prototyping OR Laboringenieur Bewerbungsfrist 2027",
       "ts": "2026-12-24T19:07:37Z"
+    },
+    {
+      "query": "site:academicpositions.com Germany OR Sweden OR Denmark OR Norway OR Finland OR Canada PhD OR researcher OR engineer OR technician robotics OR HCI OR electronics OR AI OR media 2027",
+      "ts": "2026-12-25T03:13:00Z"
+    },
+    {
+      "query": "site:myscience.de OR site:akademische-jobs.de OR site:stellenwerk.de Elektronik OR Prototyping OR FabLab OR Makerspace OR Medientechnik OR Physical Computing OR KI Kunst 2027",
+      "ts": "2026-12-25T03:13:25Z"
+    },
+    {
+      "query": "Stellenausschreibung Künstlerische Mitarbeiter OR Wissenschaftliche Mitarbeiter Medienkunst OR Creative Coding OR Interaktionsdesign OR Sound OR Game OR Prototyping 2027 Bewerbungsfrist",
+      "ts": "2026-12-25T03:13:25Z"
+    },
+    {
+      "query": "site:kth.se OR site:liu.se OR site:gu.se OR site:tuni.fi OR site:oulu.fi vacancy OR lediga jobb PhD OR engineer OR technician interaction OR media OR robotics OR electronics OR FabLab 2027",
+      "ts": "2026-12-25T03:13:25Z"
+    },
+    {
+      "query": "site:universityaffairs.ca OR site:academicwork.ca digital media OR creative technology OR interaction design OR physical computing OR sound OR fabrication OR AI 2027",
+      "ts": "2026-12-25T03:13:25Z"
+    },
+    {
+      "query": "site:apply.interfolio.com creative technology OR new media OR physical computing OR sound art OR interaction design OR digital fabrication 2027",
+      "ts": "2026-12-25T03:13:25Z"
     }
   ],
   "seen_external_urls": [
@@ -177,6 +201,10 @@
     "https://uu.varbi.com/en/what:job/jobID:1001115/",
     "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Sr-Electronic-Lab-Technician_R140812",
     "https://faculty.tamu.edu/JobDetail?JobId=194051",
-    "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Engineering-Technician-2_JR26943"
+    "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Engineering-Technician-2_JR26943",
+    "https://www.academicwork.ca/jobs/sessional-assistant-professor-teaching-stream-creative-technologies-practice-with-a-specialization-in-industry-partnership-york-university",
+    "https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Part-Time-Lecturer---Digital-Media_R126629",
+    "https://akademische-jobs.de/job/research-assistant-m-f-d-machine-learning-for-spatiotemporal-prediction/",
+    "https://apply.interfolio.com/195049"
   ]
 }

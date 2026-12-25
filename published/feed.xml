@@ -3,9 +3,36 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-24T19:08:51Z</updated>
+  <updated>2026-12-25T03:14:44Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:07a967f50d0094a0</id>
+    <title>[CA · York Univ. (AMPD)] Sessional Assistant Professor, Teaching Stream, Creative Technologies Practice</title>
+    <link href="https://www.academicwork.ca/jobs/sessional-assistant-professor-teaching-stream-creative-technologies-practice-with-a-specialization-in-industry-partnership-york-university" rel="alternate" />
+    <updated>2026-12-25T03:14:44Z</updated>
+    <author>
+      <name>York University – School of the Arts, Media, Performance and Design (Markham Campus)</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <category term="electronics_workshops" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Original: Sessional Assistant Professor, Teaching Stream, Creative Technologies Practice with a Specialization in Industry Partnership | Location: Markham / Toronto | Pay grade: $116,000-$146,000 CAD | Deadline: 2027-02-22 | 2-year teaching-stream faculty role teaching physical computing, makerspace fabrication, creative coding, TouchDesigner, Unreal, and industry-partnered capstone projects.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:eae128fd5ccecf63</id>
+    <title>[CA · Northeastern Vancouver] Part-Time Lecturer - Digital Media</title>
+    <link href="https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Part-Time-Lecturer---Digital-Media_R126629" rel="alternate" />
+    <updated>2026-12-25T03:14:44Z</updated>
+    <author>
+      <name>Northeastern University (Vancouver Campus)</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Location: Vancouver | Pay grade: $2,049.43 CAD/credit | Part-time graduate lecturer teaching interactive design, information architecture, and time-based media courses in-person, hybrid, or online at the Vancouver campus.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:421ed1efa2c02013</id>
     <title>[US · Texas A&amp;M] Assistant or Associate Professor of Interactive Media and Creative Technology</title>
@@ -943,31 +970,5 @@
     </author>
     <category term="new_media_art" />
     <summary>Original: Professur für das Lehrgebiet „Experimental Film, Moving Image“ (m/w/d) | Location: Köln | Pay grade: W3 | Deadline: 2027-01-08 | Permanent full-time W3 professorship in experimental film and audiovisual art at KHM Cologne.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:47466232a57ac8cb</id>
-    <title>[NO · NTNU Trondheim] Associate Professor/Professor in Real-Time Embedded AI Systems</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/job/311721/associate-professor-professor-in-real-time-embedded-ai-systems" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: Associate Professor/Professor in Real-Time Embedded AI Systems (jobbnorge.no) | Location: Trondheim | Faculty position focusing on real-time embedded AI systems at NTNU.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:cf3c77282f8ff904</id>
-    <title>[DE · Filmuni Babelsberg] W2 Professorship in Visual Storyworlds</title>
-    <link href="https://karriere.filmuniversitaet.de/jobposting/ec7298c32a99bc82547426e84a21cbbdd023feb90" rel="alternate" />
-    <updated>2026-12-18T00:09:13Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="new_media_art" />
-    <category term="creative_tech" />
-    <summary>Original: W 2 - Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W 2 | Deadline: 2027-01-13 | W2 professorship exploring visual worldbuilding and spatial/media storytelling at Film University Babelsberg.</summary>
   </entry>
 </feed>
