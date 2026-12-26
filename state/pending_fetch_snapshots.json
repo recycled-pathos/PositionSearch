@@ -1,6 +1,6 @@
 {
-  "run_diff_id": "diff-20261225T055602Z",
-  "generated_at": "2026-12-25T05:56:02Z",
+  "run_diff_id": "diff-20261226T054914Z",
+  "generated_at": "2026-12-26T05:49:14Z",
   "universities_meta": {
     "abk-karlsruhe": {
       "id": "abk-karlsruhe",
@@ -514,9 +514,10 @@
       "tier": "film_design_uni",
       "context_required": false,
       "focus": "Interaction Design, Physical Computing, Prototyping Labs",
-      "jobs_url": "https://www.hfg-gmuend.de/service/stellenangebote",
+      "jobs_url": "https://recruitingapp-5454.de.umantis.com/Jobs/All",
       "allowed_domains": [
         "hfg-gmuend.de",
+        "umantis.com",
         "b-ite.com"
       ]
     },
@@ -853,7 +854,7 @@
       "tier": "public_art_uni",
       "context_required": false,
       "focus": "Film & Media, Performing Arts, Sound & Stage Technology",
-      "jobs_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
+      "jobs_url": "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE",
       "allowed_domains": [
         "skh.se",
         "uniarts.se",
@@ -1090,9 +1091,10 @@
       "tier": "fh_design_media",
       "context_required": true,
       "focus": "Game Research, HCI, Signal/Audio Processing, AI & Media",
-      "jobs_url": "https://www.tuni.fi/en/tau/work-with-us",
+      "jobs_url": "https://www.tuni.fi/en/tau/work-with-us/open-positions",
       "allowed_domains": [
         "tuni.fi",
+        "rekrytointi.com",
         "myworkdayjobs.com",
         "laura.fi",
         "varbi.com"
@@ -1442,7 +1444,7 @@
         "Datenschutzhinweise"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "abk-stuttgart": {
       "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
@@ -1472,7 +1474,7 @@
         "mark.weiss@abk-stuttgart.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "adbk-muenchen": {
       "resolved_url": "https://www.adbk.de/de/aktuell/stellenangebote.html",
@@ -1487,7 +1489,7 @@
         "Stellenangebote"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "adbk-nuernberg": {
       "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
@@ -1498,13 +1500,15 @@
         "https://karriere.adbk-nuernberg.de/jobposting/cd4ee1d85cbba68154fe5c883556f718dbc5729e0": "20700acb572f3c05",
         "https://karriere.adbk-nuernberg.de/jobposting/d4f50ec283ae233b1e65f39954805f0ddbfdf4170": "cdf354ad675e2d4f"
       },
-      "main_text_hash": "3b71830c6b64034d",
+      "main_text_hash": "ab06ad3d9b641900",
       "main_lines": [
         "Zum Schließen scrollen",
         "Stellenanzeigen",
         "aktuelle Stellenausschreibungen an der Akademie",
         "© AdBK Nürnberg",
         "Zum Schließen scrollen",
+        "Zwecklos, unüberwacht, synthetisch",
+        "14. — 15. Januar 2027",
         "Für Studieninteressierte",
         "Mappenberatungen in allen Klassen!",
         "Doris Gerstl",
@@ -1580,10 +1584,10 @@
         "International Office",
         "Studienangebot und Beratung",
         "Lehrangebot, Studien- und Mappenberatung",
-        "Bewerbungstermine",
-        "Bewerben bis 15. April 2027",
         "Bewerbung und Aufnahmeverfahren",
         "Wie bewerbe ich mich?",
+        "Bewerbungstermine",
+        "Bewerben bis 15. April 2027",
         "In Your Space",
         "Marie Naëmi Kumpf",
         "Body, Mind und Endgerät",
@@ -1617,12 +1621,10 @@
         "Freunde der AdBK Nürnberg",
         "Klicken zum Bewegen und Zoomen",
         "Größere Karte anzeigen",
-        "Hochschulleitung",
-        "Professorinnen & Professoren",
-        "Künstlerisch-wissenschaftliche Mitarbeitende"
+        "Hochschulleitung"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "alanus-hochschule": {
       "resolved_url": "https://www.alanus.edu/karriere/",
@@ -1678,7 +1680,7 @@
         "JETZT ANMELDEN"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "burg-halle": {
       "resolved_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
@@ -1715,7 +1717,7 @@
         "Besoldungsordnung W"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-auarts": {
       "resolved_url": "https://www.auarts.ca/about-auarts/careers-at-auarts",
@@ -1750,7 +1752,7 @@
         "or 403.284.7647."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-banff": {
       "resolved_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
@@ -1809,7 +1811,7 @@
         "Toggle Accordion"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-concordia": {
       "resolved_url": "https://www.concordia.ca/finearts/about/jobs.html",
@@ -1843,7 +1845,7 @@
         "please visit Human Resources"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-ecuad": {
       "resolved_url": "https://ecuad.ca/careers-at-ecu/",
@@ -1854,7 +1856,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-nscad": {
       "resolved_url": "https://nscad.ca/careers/",
@@ -1882,7 +1884,7 @@
         "Hiring Practices"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-ocad": {
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
@@ -1958,7 +1960,7 @@
         "Toggle Accordion"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dffb-berlin": {
       "resolved_url": "https://www.dffb.de/service/jobs/",
@@ -1986,7 +1988,7 @@
         "Momentan haben wir leider keine Stelle ausgeschrieben. Schau doch einfach später noch einmal vorbei."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-aarch": {
       "resolved_url": "https://aarch.varbi.com/",
@@ -2011,7 +2013,7 @@
         "Zur Startseite"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-designskolen-kolding": {
       "resolved_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
@@ -2041,7 +2043,7 @@
         "Få mere at vide om Designskolen Kolding som organisation"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-filmskolen": {
       "resolved_url": "https://www.filmskolen.dk/ledige-stillinger",
@@ -2061,7 +2063,7 @@
         "Den Dansle Filmskole søger en faglærer til dokumentarinstruktøruddannelsen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-itu": {
       "resolved_url": "https://en.itu.dk/about-itu/vacancies",
@@ -2136,7 +2138,7 @@
         "Meet Fei Fei, an accountant at the IT University of Copenhagen. Hear her share her journey from starting with no prior experience to finding professional growth, flexibility, and a strong sense of community. A story about a workplace that supports both ambition and work-life balance."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-kunstakademiet": {
       "resolved_url": "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger",
@@ -2150,8 +2152,8 @@
         "På denne side slås ledige stillinger op. Hvis der er ledige stillinger, kan du klikke på stillings-linket, og du vil komme videre til jobopslaget i statens digitale rekrutteringssystem.",
         "Foto: Jan Søndergaard"
       ],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 7,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-royal-academy": {
       "resolved_url": "https://royaldanishacademy.com/en/vacancies",
@@ -2181,7 +2183,7 @@
         "Vision and strategy"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fi-uniarts": {
       "resolved_url": "https://www.uniarts.fi/en/open-positions/",
@@ -2219,7 +2221,7 @@
         "Business unit: Yhteiset toiminnot"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "filmakademie-bw": {
       "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
@@ -2258,7 +2260,7 @@
         "veronika.heyden@filmakademie.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "filmuniversitaet-babelsberg": {
       "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
@@ -2277,7 +2279,7 @@
         "Hochschulorganisation"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "folkwang-essen": {
       "resolved_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
@@ -2421,7 +2423,7 @@
         "Gleichstellung"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hbk-braunschweig": {
       "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
@@ -2448,7 +2450,7 @@
         "professionalisierung@hbk-bs.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hbk-essen": {
       "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
@@ -2468,7 +2470,7 @@
         "Derzeit sind keine Berufungsverfahren offen."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hbksaar": {
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
@@ -2487,7 +2489,7 @@
         "Hochschule für Musik Saar (HfM Saar)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hdm-stuttgart": {
       "resolved_url": "https://hdm-stuttgart.de/karriere/stellenangebote",
@@ -2527,7 +2529,7 @@
         "Mehr erfahren"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfbk-dresden": {
       "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
@@ -2545,7 +2547,7 @@
         "datenschutz©hfbk-dresden.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfbk-hamburg": {
       "resolved_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
@@ -2560,7 +2562,7 @@
         "Stellenausschreibungen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hff-muenchen": {
       "resolved_url": "https://www.hff-muc.de/de_DE/jobs",
@@ -2590,21 +2592,50 @@
         "i.bauer@hff-muc.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfg-gmuend": {
-      "resolved_url": "https://www.hfg-gmuend.de/service/stellenangebote",
-      "status": "zero_jobs",
+      "resolved_url": "https://recruitingapp-5454.de.umantis.com/Jobs/All",
+      "status": "ok",
       "note": "",
-      "total_candidates": 0,
-      "url_hashes": {},
-      "main_text_hash": "8b1f30144d8dd807",
+      "total_candidates": 3,
+      "url_hashes": {
+        "https://recruitingapp-5454.de.umantis.com/Vacancies/387/Application/CheckLogin/1": "4e210ef1f237823f",
+        "https://recruitingapp-5454.de.umantis.com/Vacancies/387/Description/1": "0c615f0fe06cc081",
+        "https://recruitingapp-5454.de.umantis.com/Jobs/All?Extended=Search": "0c5f634e7b8443c1"
+      },
+      "main_text_hash": "e1185dd49626ddf3",
       "main_lines": [
-        "Die Hoch­schule für Gestal­tung Schwä­bisch Gmünd ist eine national wie inter­na­tional renom­mierte Hoch­schule, die ihre Absolvent*innen für komplexe Aufgaben quali­fi­ziert und auf diesen Gebieten anwen­dungs­ori­en­tierte Forschung betreibt. Sie gehört mit ihren rund 600 Studie­renden zu den kle",
-        "Zum Stellenportal"
+        "Zum Hauptinhalt springen",
+        "Springe zur Suche",
+        "Show-Hide Actionbar",
+        "Volltextsuche:",
+        "Einstieg als:",
+        "Bitte wählen",
+        "-----------------------------------------",
+        "Auszubildender",
+        "Freier Mitarbeiter",
+        "Unternehmensbereich:",
+        "Bitte wählen",
+        "-----------------------------------------",
+        "Finanz-/Rechnungswesen",
+        "Marketing, Vertrieb, PR",
+        "Human Resources",
+        "Forschung, Entwicklung",
+        "Material-/Fertigungswirtschaft",
+        "Produktion, Fertigung",
+        "Erweiterte Suche",
+        "Bewerbungsverfahren Schwäbisch Gmünd",
+        "| Online seit: 22.12.2026",
+        "Projektmitarbeiter*in (m/w/d) im Prototyping Lab: „Technischer Neuaufbau und Entwicklung eines modularen Prototyping-Baukastensystems für Ambient Intelligence & Robotik“",
+        "| Stellennummer: 387",
+        "| Art: Vollzeit",
+        "| Befristung: Befristet",
+        "Jetzt bewerben"
       ],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 0,
+      "fetched_at": "2026-12-26T05:49:14Z",
+      "triage_waiting_since": "2026-12-26T05:49:14Z"
     },
     "hfg-karlsruhe": {
       "resolved_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen/",
@@ -2623,7 +2654,7 @@
         "Stellenausschreibung: Künstlerischer Mitarbeiter / Künstlerische Mitarbeiterin Künstlerische Fotografie (m/w/d) - Bewerbungsschluss 25.1.27"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfg-offenbach": {
       "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
@@ -2631,7 +2662,7 @@
       "note": "",
       "total_candidates": 0,
       "url_hashes": {},
-      "main_text_hash": "ec0374e1095c62dd",
+      "main_text_hash": "738f5242372259e5",
       "main_lines": [
         "Jobangebote?",
         "jobs@hfg-offenbach.de",
@@ -2639,12 +2670,12 @@
         "Jobbörse 2026",
         "Freiberufliche Kursleitung (m/w/d) für Kinderzeichenkurse",
         "auf Honorarbasis, vor Ort",
-        "vor 11 Tagen",
+        "vor 12 Tagen",
         "Visuelle Identität für ein unabhängiges Filmstudio",
-        "vor 15 Tagen",
+        "vor 16 Tagen",
         "Fotograf/in gesucht Lifestyle- und Editorial-Projekt",
         "Rhein-Main-Gebiet, auf Honorarbasis",
-        "vor 15 Tagen",
+        "vor 16 Tagen",
         "Werkstudent_in (m/w/d) Industrial Designtem",
         "Idstein/Taunus, bzw. remote",
         "Werkstudent_in Marketing & Kommunikation (m/w/d)",
@@ -2690,9 +2721,9 @@
         "vor 4 Monaten",
         "Werkstudent Social Media Management (Social Media) (m/w/d)",
         "Frankfurt am Main, Remote | Teilzeit | Werkstudierende",
-        "vor 4 Monaten",
+        "vor 5 Monaten",
         "Frankfurt, Minijob",
-        "vor 4 Monaten",
+        "vor 5 Monaten",
         "WERKSTUDENT:IN GRAFIKDESIGN (M/W/D)",
         "vor 5 Monaten",
         "PRAKTIKUM BRAND DESIGN",
@@ -2702,8 +2733,8 @@
         "Hochschule für Gestaltung Offenbach am Main, Schlossstraße 31, 63065 Offenbach/M,",
         "Tel. 069.80059-0"
       ],
-      "zero_streak": 2,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 3,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfk-bremen": {
       "resolved_url": "https://www.hfk-bremen.de/de/stellenausschreibungen",
@@ -2759,7 +2790,7 @@
         "www.dsn-group.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfm-karlsruhe": {
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
@@ -2834,7 +2865,7 @@
         "=>> Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf]"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfmt-hamburg": {
       "resolved_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
@@ -2854,7 +2885,7 @@
         "Promovend:in für das Fach Musikwissenschaft"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hgb-leipzig": {
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
@@ -2880,7 +2911,7 @@
         "zwischen Hochschule und Personalrat zur Umsetzung des Rahmenkodex an der HGB Leipzig."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hks-ottersberg": {
       "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
@@ -3081,7 +3112,7 @@
         "ab sofort, 33 Std./Wo. (Teilzeit), Mo-Fr im Tagdienst, unbefristet"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "ifs-koeln": {
@@ -3177,7 +3208,7 @@
         "Mit unserem Newsletter"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "kh-berlin": {
@@ -3208,7 +3239,7 @@
         "§ 100 des Berliner Hochschulgesetzes."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "khm-koeln": {
       "resolved_url": "https://www.khm.de/jobs/",
@@ -3257,7 +3288,7 @@
         "+49 221 20189 - 0"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "kunstakademie-duesseldorf": {
       "resolved_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
@@ -3276,7 +3307,7 @@
         "Klicken Sie auf den Pfeil, um die Stellenausschreibung zu öffnen."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "kunstakademie-muenster": {
       "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
@@ -3319,7 +3350,7 @@
         "Ernennung/Einstellung zum: Sommersemester 2027"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "merz-akademie": {
       "resolved_url": "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/",
@@ -3355,7 +3386,7 @@
         "Studienberatung Master"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "muthesius-kiel": {
@@ -3449,7 +3480,7 @@
         "Alle Arbeiten in der Galerie >"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "no-aho": {
@@ -3467,8 +3498,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "no-khio": {
       "resolved_url": "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1",
@@ -3602,7 +3632,7 @@
         "Tett samarbeid med dekan, ansatte, gjestelærere, studenter og programråd."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "rsh-duesseldorf": {
       "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
@@ -3758,7 +3788,7 @@
         "Kirchenmusik"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-beckmans": {
@@ -3770,7 +3800,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "se-kkh": {
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
@@ -3825,7 +3855,7 @@
         "Kungl. Konsthögskolan söker adjunkt med inriktning rörlig bild och konstnärlig digitalitet"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-24T05:59:07Z"
     },
     "se-konstfack": {
@@ -3861,47 +3891,57 @@
         "Sista ansökningsdag:"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "se-skh": {
-      "resolved_url": "https://www.skh.se/om-skh/jobba-pa-skh/",
+      "resolved_url": "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE",
       "status": "ok",
       "note": "",
-      "total_candidates": 7,
+      "total_candidates": 12,
       "url_hashes": {
-        "https://litium.skh.se/storage/ma/6bf54743f19f42f09e82ac4d45fa99e5/5f018b3e16934b9bab62fe2ae1b48a67/pdf/81F4CDFD516B4C4449CEF7ACC430352B6C16DB26/Vad%20ska%20anso%CC%88kan%20inneha%CC%8Alla%20%28la%CC%88rare%29.pdf": "db10ec13fa049dd0",
-        "https://web103.reachmee.com/ext/I012/2963/main?site=17&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&lang=SE": "f184a4c877c51fbc",
-        "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE": "a0a504a900d67b26",
-        "https://www.skh.se/om-skh/": "6f3aa9791e1cbb07",
-        "https://www.skh.se/om-skh/jobba-pa-skh/anmalan-om-foretradesratt-till-ateranstallning/": "c030737e11f47924",
-        "https://www.skh.se/om-skh/jobba-pa-skh/konstnarlig-och-pedagogisk-skicklighet/": "aa7f9b6293fe64e9",
-        "https://www.skh.se/om-skh/jobba-pa-skh/personalorganisationer/": "21c09f60d7b6d69b"
+        "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=17": "8b18e6db78727b99",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=18": "8b18e6db78727b99",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=21": "a1c50bbb8d8e381c",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=22": "84772fda022a4229",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=10": "732fc4ddfd8e7cbd",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=12": "a3dd9865f540e7c8",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=13": "c32b6925db8398c5",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=14": "ee52e05ddef51e59",
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=19": "44792b1b89211def",
+        "https://web103.reachmee.com/ext/I012/2963/auth?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5": "8aef99457bc67173",
+        "https://web103.reachmee.com/ext/I012/2963/subscribe?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5": "078473c06e4c808b",
+        "https://www.skh.se/om-skh/jobba-pa-skh/": "72e1119f5eb7e5fe"
       },
-      "main_text_hash": "f077222bc741fa6b",
+      "main_text_hash": "16be9e93990220b1",
       "main_lines": [
+        "Här ser du alla lediga jobb på Stockholms konstnärliga högskola.",
+        "Gå tillbaka till",
         "Jobba på SKH",
+        "Logga in eller registrera dig",
+        "Lista på tillgängliga jobb. Rubrikerna kan sorteras genom att klicka på dem.",
+        "Sista ansökningsdag",
+        "Doktorandplatser i performativa och mediala praktiker, 5 st.",
+        "Sista ansökningsdag:",
+        "Lektor i Scenkonst med inriktning kostymdesign",
+        "Sista ansökningsdag:",
+        "Lektor i Scenkonst med inriktning samtida scenkonstpraktiker",
+        "Sista ansökningsdag:",
+        "Lektor i dans med uppdrag som ämneschef",
+        "Sista ansökningsdag:",
+        "Lektor i scenkonst med uppdrag som ämneschef",
+        "Sista ansökningsdag:",
+        "Tillsatta tjänster",
+        "Här ser du alla beslut om anställningar på Stockholms konstnärliga högskola.",
+        "Hur du överklagar ett beslut",
+        "Eventuellt överklagande av beslutet ska ha inkommit till myndigheten senast tre veckor från nedanstående anslagsdatum och överklagandet ska ställas till Överklagandenämnden för högskolan (ÖNH) men skickas till Stockholms konstnärliga högskola, Registrator, Box 24045 104 50 Stockholm, eller skickas v",
+        "Gå tillbaka till",
         "Jobba på SKH",
-        "SKH söker dig som vill bidra till en attraktiv studie-, forsknings- och arbetsmiljö. Här hittar du lediga jobb på SKH, plus länkar till fackliga organisationer, information om företrädesrätt samt vilka kriterier som gäller för att söka lärartjänster.",
-        "Foto: Bengt Söderström/SKH",
-        "Se lediga jobb",
-        "Se tillsatta anställningar",
-        "Få arbetsplatser är så stimulerande som SKH med den ständiga kontakten med nya generationer studenter på väg ut i livet. Våra engagerade medarbetare har stor möjlighet att påverka och bidra till utvecklingen. Här ryms studenter, lärare, forskare samt administrativ personal.",
-        "SKH ser möten mellan olika discipliner, kulturer och perspektiv som en förutsättning för framtidens kunskaps- och samhällsutveckling. SKH värdesätter därför en mångfald av deltagande och perspektiv och välkomnar särskilt sökande som kompletterar vår organisation med avseende jämställdhet och etnisk ",
-        "Välkommen att bli en av oss!",
-        "Vad ska ansökan innehålla? (lärare).pdf",
-        "Anställningsordning.pdf",
-        "SKH på LinkedIn",
-        "Följ oss gärna på LinkedIn",
-        "för den senaste informationen om lediga jobb!",
-        "Personalorganisationer",
-        "Varje jobbannons innehåller kontaktuppgifter till anställande chef. Om du önskar kontakta någon av våra fackliga företrädare hittar du dem på den här sidan.",
-        "Konstnärlig och pedagogisk skicklighet",
-        "Här är de kriterier för konstnärlig och pedagogisk skicklighet som krävs för att söka jobb som professor, biträdande professor, lektor eller adjunkt.",
-        "Anmälan om företrädesrätt till återanställning",
-        "Om du blivit uppsagd från SKH på grund av arbetsbrist eller tidsbegränsad anställning som inte förlängts, kan du i vissa fall göra en anmälan för anspråk på företrädesrätt."
+        "Lista på tillgängliga jobb. Rubrikerna kan sorteras genom att klicka på dem.",
+        "Kostymtekniker",
+        "Adjunkt i film och media med inriktning immersiva medier"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "staedelschule-frankfurt": {
@@ -3912,8 +3952,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 7,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "udk-berlin": {
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
@@ -3928,8 +3968,8 @@
         "Seite per E-Mail weiterempfehlen",
         "Seite auf Facebook weiterempfehlen"
       ],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 7,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "bauhaus-weimar": {
       "resolved_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
@@ -3959,18 +3999,353 @@
         "99425 Weimar"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-sfu": {
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
-      "status": "zero_jobs",
+      "status": "ok",
       "note": "",
-      "total_candidates": 0,
-      "url_hashes": {},
-      "main_text_hash": "",
-      "main_lines": [],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "total_candidates": 212,
+      "url_hashes": {
+        "https://www.sfu.ca/content/dam/sfu/siat/People/Work_at_SIAT/Priority-System-for-TA-Appointments-(new).pdf": "4e394d0912a3df5b",
+        "https://www.sfu.ca/siat/people/adjunct-faculty.html": "fc285ccf522463ac",
+        "https://www.sfu.ca/siat/people/work-at-siat/lecturer-in-design-interactions.html": "e01bc81035050fbb",
+        "https://www.sfu.ca/siat.html": "9c8a56ff8db7142d",
+        "https://www.sfu.ca/siat/media/art-installations-and-exhibitions.html": "46941566fa715844",
+        "https://www.sfu.ca/siat/media/podcasts.html": "1326cd47643a8437",
+        "https://www.sfu.ca/siat/media/research-news.html": "5c06539ff6328721",
+        "https://www.sfu.ca/siat/media/talks--seminars--and-keynotes.html": "fa1245fc51fb93a2",
+        "https://www.sfu.ca/siat/news-events.html": "8c51c5648544ab87",
+        "https://www.sfu.ca/siat/news-events/project-story-submission.html": "fa8c5bdc8cb2578b",
+        "https://www.sfu.ca/siat/people.html": "14c7d19adffe15f7",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/Juan-Pablo-Alperin.html": "46091359e435fc41",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/david-darvill.html": "691901ee523750a3",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/elif-sezen-yagmur-kilimci.html": "aac03050b2ea972e",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/ernst-kruijff.html": "7bf815449549f601",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/frederik-lesage.html": "2256f8de155a190e",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/herbert-tsang.html": "90ba5c2c80128e8a",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/lois-klassen.html": "0ce978aac7ef5e52",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/manuhuia-barcham.html": "cc0f20ed60dd23f7",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/markus-von-der-heyde.html": "95a78f8ac80ec466",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/mirjana-prpa.html": "7df939909cc394ce",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/owen-williamson.html": "d14942b0f679c1c1",
+        "https://www.sfu.ca/siat/people/adjunct-faculty/sara-diamond.html": "b6f2698db9da2e2e",
+        "https://www.sfu.ca/siat/people/emeritus-faculty.html": "a950f6e56e88c37e",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/cheryl-geisler.html": "90349a5b507ebb48",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/diane-gromala.html": "95aa864360604b84",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/jim-bizzocchi.html": "c6215dde618ec137",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/john-bowes.html": "4c55bbeb39b9f41b",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/john-dill.html": "415331652fa3d756",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/lyn-bartram.html": "6fc7791f5160b71f",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/rob-woodbury.html": "9a720357eac57609",
+        "https://www.sfu.ca/siat/people/emeritus-faculty/tom-calvert.html": "1733f3a1919cdf70",
+        "https://www.sfu.ca/siat/people/research-faculty.html": "39e2cd463993839f",
+        "https://www.sfu.ca/siat/people/research-faculty/alireza-karduni.html": "74d6fa45a2bcc89b",
+        "https://www.sfu.ca/siat/people/research-faculty/alissa-antle.html": "4307e7765a5e4136",
+        "https://www.sfu.ca/siat/people/research-faculty/bernhard-riecke.html": "2cca504bdf2d1b12",
+        "https://www.sfu.ca/siat/people/research-faculty/brian-fisher.html": "07f15a8f52132e9d",
+        "https://www.sfu.ca/siat/people/research-faculty/carman-neustaedter.html": "5e9493ca112988cb",
+        "https://www.sfu.ca/siat/people/research-faculty/chris-shaw.html": "e57e79eab8d5b016",
+        "https://www.sfu.ca/siat/people/research-faculty/gabriela-aceves-sepulveda.html": "380caf4b7386c437",
+        "https://www.sfu.ca/siat/people/research-faculty/gillian-russell.html": "b39b3be7b175511c",
+        "https://www.sfu.ca/siat/people/research-faculty/halil-erhan.html": "58f5dca7f985bac3",
+        "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html": "4798eb4f1449f1a1",
+        "https://www.sfu.ca/siat/people/research-faculty/juan-pablo-alperin.html": "46091359e435fc41",
+        "https://www.sfu.ca/siat/people/research-faculty/kate-hennessy.html": "5a5a076374faba5e",
+        "https://www.sfu.ca/siat/people/research-faculty/marek-hatala.html": "c10cc252c2bacd43",
+        "https://www.sfu.ca/siat/people/research-faculty/niranjan-rajah.html": "c8bd80e69331ab64",
+        "https://www.sfu.ca/siat/people/research-faculty/o-nilay-yalcin.html": "91ca967e09b77cd3",
+        "https://www.sfu.ca/siat/people/research-faculty/palashi-vaghela.html": "40355726044bd397",
+        "https://www.sfu.ca/siat/people/research-faculty/parmit-chilana.html": "0a401077f240fd57",
+        "https://www.sfu.ca/siat/people/research-faculty/philippe-pasquier.html": "8212cb2690668ef6",
+        "https://www.sfu.ca/siat/people/research-faculty/ron-wakkary.html": "6cec612120a15fcb",
+        "https://www.sfu.ca/siat/people/research-faculty/sheelagh-carpendale.html": "a2fc8af16c65c370",
+        "https://www.sfu.ca/siat/people/research-faculty/steve-dipaola.html": "f3a1c4cc3b41feba",
+        "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html": "04d641967c5bb2ba",
+        "https://www.sfu.ca/siat/people/research-faculty/thecla-schiphorst.html": "ce5da98d18d7207e",
+        "https://www.sfu.ca/siat/people/research-faculty/will-odom.html": "15771787f60b1797",
+        "https://www.sfu.ca/siat/people/research-faculty/wolfgang-stuerzlinger.html": "ed798c1362020d34",
+        "https://www.sfu.ca/siat/people/staff.html": "1477c03f16857806",
+        "https://www.sfu.ca/siat/people/staff/afshan-basaria.html": "06e231383a694843",
+        "https://www.sfu.ca/siat/people/staff/amy-yang.html": "ff97c85794a43b46",
+        "https://www.sfu.ca/siat/people/staff/clare-slipiec.html": "99926c383d5a1251",
+        "https://www.sfu.ca/siat/people/staff/faria-rajput.html": "860c45a7b8cc7805",
+        "https://www.sfu.ca/siat/people/staff/j-tseng.html": "90c2c51fcd15ff56",
+        "https://www.sfu.ca/siat/people/staff/kimberly-mckay.html": "943eb34e429d885f",
+        "https://www.sfu.ca/siat/people/staff/maja-jensen.html": "f9740b5f54ae9cf3",
+        "https://www.sfu.ca/siat/people/staff/naomi-loo.html": "9ee7cf6ed384809b",
+        "https://www.sfu.ca/siat/people/staff/tiffany-taylor.html": "58af41243ac0cb74",
+        "https://www.sfu.ca/siat/people/staff/yukti-gupta.html": "fbec7b43c37f1cb9",
+        "https://www.sfu.ca/siat/people/teaching-faculty.html": "89c38a19db1bba35",
+        "https://www.sfu.ca/siat/people/teaching-faculty/andrew-hawryshkewich.html": "7a56e384c238d695",
+        "https://www.sfu.ca/siat/people/teaching-faculty/chantal-gibson.html": "63c51d3f7e5da9a1",
+        "https://www.sfu.ca/siat/people/teaching-faculty/eric-yang.html": "ce8e3de134185f48",
+        "https://www.sfu.ca/siat/people/teaching-faculty/helmine-serban.html": "2c7860c433a5b70b",
+        "https://www.sfu.ca/siat/people/teaching-faculty/ken-zupan.html": "39e756eca7dbb50a",
+        "https://www.sfu.ca/siat/people/teaching-faculty/mark-nazemi.html": "484b951362155c80",
+        "https://www.sfu.ca/siat/people/teaching-faculty/mauve-page.html": "14238c43188a6caa",
+        "https://www.sfu.ca/siat/people/teaching-faculty/michael-filimowicz.html": "52f6f6ed90352159",
+        "https://www.sfu.ca/siat/people/teaching-faculty/susan-clements-vivian.html": "f0a16ec6c02a9d8f",
+        "https://www.sfu.ca/siat/people/work-at-siat/teaching-assistants-reposting.html": "bb1a9ce43ce2af68",
+        "https://www.sfu.ca/siat/programs.html": "3b65a63db3dda926",
+        "https://www.sfu.ca/siat/programs/graduate.html": "776615587efdc2c3",
+        "https://www.sfu.ca/siat/programs/graduate/AI_Use_Policies.html": "178f549eb8eafa15",
+        "https://www.sfu.ca/siat/programs/graduate/accelerated-master-s-option.html": "9a632694b9838bd4",
+        "https://www.sfu.ca/siat/programs/graduate/admissions.html": "26113c4ca9f6c033",
+        "https://www.sfu.ca/siat/programs/graduate/costs-and-funding.html": "592a4ddb214ebc97",
+        "https://www.sfu.ca/siat/programs/graduate/course-offerings.html": "e9c654ca7fe7113e",
+        "https://www.sfu.ca/siat/programs/graduate/coursework-and-thesis.html": "838e6d6777efb900",
+        "https://www.sfu.ca/siat/programs/graduate/degrees.html": "377942986c1f29a5",
+        "https://www.sfu.ca/siat/programs/graduate/meet-our-students.html": "4510e7c39fd4bbc5",
+        "https://www.sfu.ca/siat/programs/graduate/prospective-students.html": "d33a671a65f22263",
+        "https://www.sfu.ca/siat/programs/micro-credentials.html": "78a5a0d70b797d66",
+        "https://www.sfu.ca/siat/programs/micro-credentials/Cultural-Intelligence-for-Inclusive-Leadership.html": "8bac3036535e4975",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-.html": "a764dc011714af21",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Creative-Product-Strategy-and-Innovation-for-Digital-Leaders.html": "49d1e2804741402a",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Demystifying-AI-for-Business-Professionals.html": "104421837ec8c11f",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/leadership---management-in-digital-media-production.html": "82509a335f12f42e",
+        "https://www.sfu.ca/siat/programs/micro-credentials/creative-technology.html": "1d19ec93452cd25e",
+        "https://www.sfu.ca/siat/programs/micro-credentials/human-centred-ai.html": "a16932b01e4566cf",
+        "https://www.sfu.ca/siat/programs/undergraduate.html": "b91e402dd47adc08",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students.html": "5e039f6d1bfc4dc3",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/admissions-and-transfers.html": "131f08fb92f2ac3a",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees.html": "74d9189f7e4258f4",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees/concentration-application-form.html": "eebd888fbb32a29d",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees/concentrations.html": "f06878fd743602d9",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/potential-careers.html": "6883e379c33cfac9",
+        "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/siat-workshops.html": "330777c3591246b1",
+        "https://www.sfu.ca/siat/research.html": "d5d719093e51dc1c",
+        "https://www.sfu.ca/siat/research/faculty.html": "2f6cf361ed52bdee",
+        "https://www.sfu.ca/siat/research/recent-publications.html": "3af511fb85c10d3e",
+        "https://www.sfu.ca/siat/research/research-labs.html": "c34fee751cc7db27",
+        "https://www.sfu.ca/siat/research/research-news.html": "5c06539ff6328721",
+        "https://www.sfu.ca/siat/research/themes.html": "6968acf3e52553af",
+        "https://www.sfu.ca/siat/showcase.html": "78bd08217edae2d1",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase.html": "14577c465c03f96d",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-265-Katana-Master.html": "4b209b8c4ac2cec3",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-265-Louies-Sandwicheria.html": "2fd0538c93bb2650",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-265-Supermarket-Simulator.html": "c0e81a26807a2997",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-312-End-of-the-World.html": "d24ab7722b857761",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-312-Nightborder.html": "b05dd95af110ed4b",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-313-The-Tavern.html": "ec6c2f78ead16304",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-Pot-Bound.html": "e4d48946cf46b849",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-The-Heist.html": "e0b00ad81174af02",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-Under-Pressure.html": "868a0b2607fcba0b",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-WORLDS.html": "be7cef3813057e78",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-351-ReCallia.html": "982893381416eafb",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-Pokemon-Cultural-Relevance.html": "1c12df5794f84794",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-Youtube-Trending-Analysis.html": "7b84b3919cb60b40",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-dead-internet-theory.html": "5422ff2e4834599a",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-delivered.html": "e337f826bdb38b29",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-every-ai-query-has-a-carbon-cost.html": "48e5ede0d10bbe51",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-marbled-murrelet-habitat.html": "c39f39f13b45ec13",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-the-uneven-wave.html": "e7e8f75fe904359c",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-tiktok-vs-spotify.html": "276aedc007e46a4a",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-triad-of-modern-cinema.html": "168ab06f42ff7617",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-380-Charlotte-Destivelle.html": "56cf97c07010c5b3",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-380-Lumi-Pip.html": "d4c9a386d7704483",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-380-Selene.html": "dc288b3cbb7ee8e2",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-410-Arcane-Redemption.html": "9f66fc821807745c",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-410-AstrOh-No.html": "cea64e708daf8438",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-410-Fantaseum.html": "aeefdcaa8022a4f1",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-410-Witchs-Winter.html": "d402c126f16a422e",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-445-Atom-Viscera.html": "554725e91f8382dd",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-459-Mixtape.html": "b2fc38a35c115407",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-459-TrailTracker.html": "481378b23bb1f728",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-459-UniBazaar.html": "a0bc2c53004bc825",
+        "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-499-Beneath-the-Grey.html": "e1ff121ae969b680",
+        "https://www.sfu.ca/siat/showcase/fall-2020-project-showcase.html": "480823843d505973",
+        "https://www.sfu.ca/siat/showcase/fall-2021-project-showcase.html": "2644dc68eb70c969",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase.html": "df991cceb2eebf5f",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/explore-the-projects.html": "32f500311604bbcd",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery.html": "e5effc7e47057999",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-222-interactive-arts-showcase.html": "cbf23df4f6b81aeb",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-267-introduction-to-technological-systems-showcase.html": "da7ebb7c54eebc39",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-313-narrative-and-new-media-showcase.html": "ce2d48e84dce7f4a",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-336-materials-in-design-showcase.html": "ced73791501114db",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-344-moving-images.html": "c5f7b4e173b97ef7",
+        "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-445-immersive-environments-showcase.html": "c658f64dc1a8e014",
+        "https://www.sfu.ca/siat/showcase/fall-2023-project-showcase.html": "607d9c50272b5164",
+        "https://www.sfu.ca/siat/showcase/fall-2023-project-showcase/explore-the-projects.html": "32f500311604bbcd",
+        "https://www.sfu.ca/siat/showcase/fall-2024-project-showcase.html": "a1b78dbb877ad57c",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase.html": "caca0f5bc7810b03",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/-iat-343-we-ll-be-right-back.html": "40fa3ff7cacb77b5",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-100-legs.html": "3a41e39877dd820d",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-100-onions-on-the-side.html": "86659592bd740920",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-100-where-is-my-husband.html": "4d047890ac21deff",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-202-on-the-line.html": "0b8e4410ed243f6f",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-233-the-voronial-pavilion.html": "1e77bf683f8d7432",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-235-cmc-pet.html": "51a005c402bf455c",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-238-jazzdor-festival-microsite.html": "120860f4045fa518",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-265-aquarium-life.html": "2a1bb58aa7a1b12e",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-312-greedy-goblins.html": "c5b5476cfbb25c3e",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-312-take-the-reins.html": "f09b362b996f7b56",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-313-sporefall--no-one-left-behind.html": "00346d7bba4255f1",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-313-the-innocent-s-descent.html": "3a3c8c57eeb99a1a",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-333-mastercard-fraud-analysis-dashboard.html": "6f820df45bb90aad",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-333-vancouver-police-museum--adaptive-mode.html": "b9f00a78dfe907b3",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-334-roominate.html": "0685dadd4547d515",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-334-spotify-jam-feature-addition.html": "739f1377784a4a01",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-343-autoviscera.html": "61c7a04926271c9c",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-343-the-secret-of-the-skygarden.html": "2c66fcaa36c3ddf5",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-351-anchor-funds.html": "bf39f6e218bb154e",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-351-moody.html": "77d36c7680b9691d",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-355-the-housing-crisis.html": "e78b8ffcab337c6b",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-355-the-voyager.html": "45e1bbc6de8f6789",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-359-chemtrails--the-all-in-one-travel-planner.html": "de33afe631b8c398",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-359-consistency.html": "6fcee49436da94be",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-387-pheonixrise.html": "627a12582a42297a",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-445-santa-s-little-helper.html": "93b9d6f219292d65",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-445-something-lurking.html": "c29970c4fec4bdf1",
+        "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/ist-313-hollow-sacrifice-a-dying-world.html": "2cbe8d0b6e0291f8",
+        "https://www.sfu.ca/siat/showcase/showcase-submission.html": "9cb481897c7bc7d3",
+        "https://www.sfu.ca/siat/showcase/spring-2021-project-showcase.html": "fc90d5427244e1a5",
+        "https://www.sfu.ca/siat/showcase/spring-2022-project-showcase.html": "25fb75b8817398c3",
+        "https://www.sfu.ca/siat/showcase/spring-2022-project-showcase/photo-gallery.html": "9e0347ee1bd32cf7",
+        "https://www.sfu.ca/siat/showcase/spring-2022-project-showcase/projects.html": "32f500311604bbcd",
+        "https://www.sfu.ca/siat/showcase/spring-2023-project-showcase.html": "9258f253363ef26d",
+        "https://www.sfu.ca/siat/showcase/spring-2023-project-showcase/explore-the-projects.html": "32f500311604bbcd",
+        "https://www.sfu.ca/siat/showcase/spring-2024-project-showcase.html": "ae72ad1de6b91907",
+        "https://www.sfu.ca/siat/showcase/spring-2025-project-showcase.html": "fc823ab0e8745da4",
+        "https://www.sfu.ca/siat/showcase/summer-2024-project-showcase.html": "bafa2d362a7101b0",
+        "https://www.sfu.ca/siat/spaces.html": "ae6fd387b26d0695",
+        "https://www.sfu.ca/siat/staff-and-faculty-resources.html": "163ed71afc7757c2",
+        "https://www.sfu.ca/siat/studiosiat.html": "7660e140c2e25fe8",
+        "https://www.sfu.ca/siat/studiosiat/courses.html": "19c923895236ea68",
+        "https://www.sfu.ca/siat/studiosiat/editing-suites.html": "7c9795136f2f541d",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program.html": "9d8b5794be6b6814",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program/apollo-owl.html": "029064e7c466e304",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program/faye-ayato.html": "224d2044b7ea3b52",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program/mo-ayato.html": "366f476fe64091d1",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program/vambassador-auditions.html": "e23c926648c5d700",
+        "https://www.sfu.ca/siat/studiosiat/vambassador-program/wren-akane.html": "ee6da9afc4f615e6"
+      },
+      "main_text_hash": "e419bea9bc942056",
+      "main_lines": [
+        "School of Interactive Arts & Technology",
+        "Leadership & Staff",
+        "Faria Rajput",
+        "Tiffany Taylor",
+        "Clare Slipiec",
+        "Afshan Basaria",
+        "Research faculty",
+        "Gabriela Aceves-Sepúlveda",
+        "Juan Pablo Alperin",
+        "Alissa N. Antle",
+        "Sheelagh Carpendale",
+        "Parmit Chilana",
+        "Steve DiPaola",
+        "Brian Fisher",
+        "Marek Hatala",
+        "Kate Hennessy",
+        "Alireza Karduni",
+        "Sylvain Moreno",
+        "Carman Neustaedter",
+        "Philippe Pasquier",
+        "Niranjan Rajah",
+        "Bernhard Riecke",
+        "Gillian Russell",
+        "Thecla Schiphorst",
+        "Wolfgang Stuerzlinger",
+        "Ö. Nilay Yalçin",
+        "Palashi Vaghela",
+        "Teaching faculty",
+        "Susan Clements-Vivian",
+        "Michael Filimowicz",
+        "Chantal Gibson",
+        "Andrew Hawryshkewich",
+        "Helmine Serban",
+        "Jim Bizzocchi",
+        "Cheryl Geisler",
+        "Robert Woodbury",
+        "Diane Gromala",
+        "Adjunct Faculty",
+        "Manuhuia Barcham",
+        "David Darvill",
+        "Sara Diamond",
+        "Lois Klassen",
+        "Ernst Kruijff",
+        "Mirjana Prpa",
+        "Elif Sezen Yagmur-Kilimci",
+        "Herbert H. Tsang",
+        "Markus von der Heyde",
+        "Owen Williamson",
+        "Juan Pablo Alperin",
+        "Frederik Lesage",
+        "Get Involved",
+        "Alumni Features",
+        "Work at SIAT",
+        "Lecturer in Design Interactions",
+        "Research faculty",
+        "Research labs",
+        "Recent publications",
+        "Research news",
+        "Undergraduate",
+        "Prospective students",
+        "Concentrations",
+        "Concentration Application Form",
+        "Admissions & transfers",
+        "Potential Careers",
+        "SIAT Workshops",
+        "Current students",
+        "Advising & support",
+        "Academic Concessions ↗",
+        "Enrollment Guide",
+        "Student resources",
+        "Pre-requisite map",
+        "Grading scale (recommended)",
+        "Spaces & equipment",
+        "Territorial Acknowledgements",
+        "Concentrations",
+        "Course offerings",
+        "Upcoming program changes",
+        "Awards and scholarships",
+        "Cody Sawatsky Award",
+        "Study Abroad",
+        "Study Abroad Feature: Sara Milosavic",
+        "Study Abroad Feature: Kitty Cheung",
+        "SIAT Co-op blog post submission form",
+        "Accelerated Master's Option",
+        "IAT 499 Graduation Project",
+        "Semester in Alternate Realities",
+        "Prospective students",
+        "Accelerated Master's Option",
+        "Costs & funding",
+        "Coursework & thesis",
+        "Course offerings",
+        "Meet our students",
+        "AI Use Policies",
+        "Micro-credentials",
+        "Creative Technology",
+        "Human-Centred AI Micro-Certificate",
+        "Building Blocks of Digital Media (CDM)",
+        "Leadership & Management in Digital Media Production",
+        "Creative Product Strategy & Innovation for Digital Leaders",
+        "Demystifying AI for Business Professionals",
+        "Cultural Intelligence for Inclusive Leadership (CDM)",
+        "News & Events",
+        "Project & Story Submission",
+        "Spaces & Equipment",
+        "Cappuverse VTuber Program",
+        "vAmbassador Auditions",
+        "AP0110 the Owl",
+        "Courses & Funding",
+        "Editing Suites",
+        "Research news",
+        "Art Installations and Exhibitions",
+        "Talks, seminars, and keynotes",
+        "Showcase Submission Form",
+        "Spring 2026 Project Showcase",
+        "IAT 265 Louie's Sandwicheria",
+        "IAT 265 Katana Master",
+        "IAT 265 Supermarket Simulator",
+        "IAT 312 Nightborder",
+        "IAT 312 End of the World",
+        "IAT 313 The Tavern"
+      ],
+      "zero_streak": 0,
+      "fetched_at": "2026-12-26T05:49:14Z",
+      "triage_waiting_since": "2026-12-26T05:49:14Z"
     },
     "ca-tmu": {
       "resolved_url": "https://hr.cf.torontomu.ca/ams/faculty/",
@@ -4107,8 +4482,7 @@
         "Terms & Conditions"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "ca-york": {
       "resolved_url": "https://www.yorku.ca/about/careers/",
@@ -4173,7 +4547,7 @@
         "Connect with York University"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "dk-aau": {
       "resolved_url": "https://www.stillinger.aau.dk/",
@@ -4220,7 +4594,7 @@
         "Skal AAU være din næste arbejdsplads?"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fh-muenster-msd": {
       "resolved_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
@@ -4230,8 +4604,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 7,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fh-potsdam": {
       "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
@@ -4279,7 +4653,7 @@
         "+49 331 580-3400"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fi-aalto": {
       "resolved_url": "https://www.aalto.fi/en/open-positions",
@@ -4295,7 +4669,7 @@
         "https://www.aalto.fi/en/open-positions/opintoneuvoja-8": "c025250553290f03",
         "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-data-driven-protein-design-and-analysis": "5545a16771af993b",
         "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cloud-and-network-computing": "e14fd617d2fea621",
-        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-entrepreneurship": "6ca088f2f9a32c4c",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-computational-materials-science-0": "bde63e8a2a381676",
         "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits": "9de4c6be24904da2",
         "https://www.aalto.fi/en/open-positions/project-controller-10": "c597466bbb7b5044",
         "https://www.aalto.fi/en/open-positions/staff-scientist-in-computational-water-and-food-systems-research": "e4d4a2b5a4affe0c",
@@ -4308,7 +4682,7 @@
         "https://www.aalto.fi/en/node/553356": "41dcd55084ea3dfb",
         "https://www.aalto.fi/en/node/581796": "a318f61e94edb9c7"
       },
-      "main_text_hash": "af20cce3a65ad8a7",
+      "main_text_hash": "f50aac3cf43dbf6a",
       "main_lines": [
         "Close side navigation",
         "Open side navigation",
@@ -4353,18 +4727,18 @@
         "Doctoral Researcher in future ice conditions related risks on offshore wind and related energy systems",
         "School of Chemical Engineering",
         "Doctoral Researcher for atomic layer deposition and heterogeneous catalysis",
-        "School of Engineering",
-        "Staff Scientist in Computational Water and Food Systems Research",
         "University Units",
         "Project Controller",
+        "School of Engineering",
+        "Staff Scientist in Computational Water and Food Systems Research",
         "School of Chemical Engineering",
         "Postdoctoral Researcher, Data-driven protein design and analysis",
         "School of Science",
         "Doctoral Researcher in Theoretical Quantum Materials",
         "University Units",
         "Opintoneuvoja",
-        "School of Business",
-        "Postdoctoral Researcher in Entrepreneurship",
+        "School of Science",
+        "Postdoctoral Researcher in the field of computational materials science",
         "More about Aalto recruitment process, possible positions and units and about working at Aalto",
         "Recruiting at Aalto",
         "Working at Aalto",
@@ -4376,7 +4750,7 @@
         "Learn how we work towards our shared future"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "fi-lab": {
@@ -4387,8 +4761,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 6,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "zero_streak": 7,
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fi-lapland": {
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
@@ -4401,7 +4775,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fi-metropolia": {
       "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
@@ -4466,103 +4840,77 @@
         "Avoin oppiminen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "fi-tuni": {
-      "resolved_url": "https://www.tuni.fi/en/tau/work-with-us",
+      "resolved_url": "https://www.tuni.fi/en/tau/work-with-us/open-positions",
       "status": "ok",
       "note": "",
-      "total_candidates": 23,
+      "total_candidates": 20,
       "url_hashes": {
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/research-work-aiming-phd-tampere-university": "6520a07901cc853c",
-        "https://www.tuni.fi/en/node/37458?channel=main_site": "18b0bae6777e61b8",
-        "https://www.tuni.fi/en/research/research-tampere-university/researcher-mobility": "2cf29fc01dcb4339",
-        "https://projects.tuni.fi/hiddengems/": "2c33cc2eb7213913",
-        "https://sites.tuni.fi/sportuni-en/": "0d9362740b861f4c",
-        "https://sites.tuni.fi/tlc-en/": "02ca766e8bbafa48",
-        "https://www.tuni.fi/en/about-us/tampere-university/strategy-and-key-information": "6cb2867ee3d87078",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/career-stories?navref=liftup-links-link": "3882500e05127a02",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university": "8f7395fa17dca397",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/hrs4r-quality-work": "f453ec9692789535",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/principles-of-recruitment": "ce19e52dc01635a5",
-        "https://www.tuni.fi/en/node/37376?channel=main_site": "a37a2ac40cff6a92",
-        "https://www.tuni.fi/en/node/37384?channel=main_site": "c5472fd4cb570894",
-        "https://www.tuni.fi/en/node/37385?channel=main_site": "526b8e6dcb311cd6",
-        "https://www.tuni.fi/en/node/37419?channel=main_site": "46aa5033bd655fa0",
-        "https://www.tuni.fi/en/node/37421?channel=main_site": "da1911960697968e",
-        "https://www.tuni.fi/en/node/37423?channel=main_site": "6594fbf1592a1e49",
+        "https://content-webapi.tuni.fi/proxy/public/2022-05/applicant20instructions20laura204-2021.pdf": "e72bfe11970a966f",
+        "https://content-webapi.tuni.fi/proxy/public/2025-02/assessment-matrix-for-teaching-competence.pdf": "146e63cd89a0b96c",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3216": "d89d0a3e7b20299f",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3237": "249c8d7d61f54380",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3238": "5909a709677d2e11",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3239": "bfc91520ae0f2258",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3245": "4a10c44c42d78737",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3252": "edab034391e58425",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3262": "db55db7d3d2568b7",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3263": "113b39bb9e0f574b",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3268": "b83e0c02cefde659",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3220": "c02e07250ccf8424",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3265": "912bf4fff1e92608",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-applied-sciences-as-an-employer/open-positions-at-tamk": "60b2f14408e36dcc",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer": "c7a72c242c467e4d",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/assessment-of-teaching-competence": "b7701bf6528b5641",
+        "https://www.tuni.fi/en/node/37398?channel=main_site": "8a1993b5006ad2f3",
+        "https://www.tuni.fi/en/node/37424?channel=main_site": "b2869167f5cd448f",
         "https://www.tuni.fi/en/node/58444?channel=main_site": "6034a7b6d35c21a9",
-        "https://www.tuni.fi/en/node/63956?channel=main_site": "e56072faf1f093b4",
-        "https://www.tuni.fi/en/node/66982?channel=main_site": "57ac52f0994f5bd1",
-        "https://www.tuni.fi/en/node/70801?channel=main_site": "9c66feefc7e985ad",
-        "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-uas": "3e8e9586347489fe",
-        "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-university": "84fe03ffae86847a"
+        "https://www.tuni.fi/en/tau/work-with-us/career-stories": "f8b4921d9e85ef2a"
       },
-      "main_text_hash": "f091e9cbc5290d0b",
+      "main_text_hash": "3afe7b9cf8c628ca",
       "main_lines": [
+        "Open positions at Tampere University",
+        "Our policy is to publish all our open positions in Finnish, and those positions that do not require Finnish, also in English. On this page, you can find the currently available positions that are published in English. If you also wish to see the positions that require Finnish language, and are thus ",
+        "NB! Unfortunately, we cannot take into account so called open applications or late applications. All applications need to be sent to us before the application deadline. Please see more instructions on how to leave an application at the bottom of this page.",
+        "See each job posting for contact details and application instructions. If you face technical problems in our recruiting system, please contact us at rekrytointi@tuni.fi.",
+        "Career stories - what our employees tell about working at the University",
+        "Postdoctoral Research Fellow (Rydberg Atomic Quantum Receivers for 6G Non-Terrestrial Networks) / Tutkijatohtori (Rydberg-kvanttivastaanottimet tulevaisuuden 6G/satelliittijärjestelmissä)",
+        "Application period ends: 2027-01-28 23:59",
+        "Research Software Engineer (RSE) -tehtävä, 2-4 tehtävää / Research Software Engineer (RSE) -position (2-4 positions)",
+        "Application period ends: 2027-01-11 23:59",
+        "Staff Scientist (Signal Processing) / Tutkimusympäristöasiantuntija (Signaalinkäsittely)",
+        "Application period ends: 2027-01-28 23:59",
+        "Tenure-track position in Power Electronics (Assistant Professor, Associate Professor or Professor) / Tenure track -tehtävä, tehoelektroniikka",
+        "Application period ends: 2027-02-15 23:59",
+        "Assistant Professor, tenure track (Accounting, Corporate Reporting and Accountability) / Apulaisprofessori, tenure track (Laskentatoimi, yritysraportointi ja tilivelvollisuus)",
+        "Application period ends: 2027-01-20 23:59",
+        "Doctoral Researcher (Advanced Microelectronics Packaging) / Väitöskirjatutkija (edistyneet mikroelektroniikan pakkausteknologiat)",
+        "Application period ends: 2027-01-18 23:59",
+        "Doctoral Researcher (AI-Driven Design of Energy-Efficient RF Circuits) / Väitöskirjatutkija (energiatehokkaiden RF-piirien tekoälyavusteinen suunnittelu)",
+        "Application period ends: 2027-02-15 23:59",
+        "Doctoral Researcher (Software Engineering, DataOps and MLOps) / Väitöskirjatutkija (ohjelmistotuotanto, DataOps ja MLOps)",
+        "Application period ends: 2027-01-18 23:59",
+        "Tenure track position, Information Security (Assistant Professor, Associate Professor, or Professor), 2 positions / Tenure track -tehtävät, tietoturva, 2 tehtävää",
+        "Application period ends: 2027-01-14 23:59",
+        "PhD Positions Available under the MSCA INSIGHT Doctoral Network | EURAXESS",
+        "Application period ends: 2027-02-15 23:59",
+        "Tenure-track position in Industrial Energy Processes and Sustainable Biorefining / Tenure Track -tehtävä, Teolliset energiaprosessit ja kestävä biojalostus (Assistant Prof., Associate Prof. or Prof.)",
+        "Application period ends: 2027-01-04 23:59",
+        "Instructions for the applicant",
+        "How to leave an application in LAURA recruiting system? (PDF) (PDF, 421.03 KB)",
+        "Read more on how we assess teaching competence in our recruitments",
+        "Assessment criteria of teaching competence (PDF) (PDF, 137.44 KB)",
+        "Read more on us as an employer",
         "Tampere University as an employer",
-        "Tampere University is a unique and forward-looking community that develops solutions to enhance human well-being, societal resilience, and environmental sustainability. We promote education by creating new knowledge and expertise. Tampere University is one of the most multidisciplinary universities ",
-        "Come to work with us - open positions at Tampere University",
-        "Our principles of recruitment",
-        "In line with the University’s strategy, we recruit, support and build the capacity of bold innovators of the future. Through successful recruitment, we strengthen the highest level of scientific and societal excellence in our community. To us, equality and non-discrimination are important principles",
-        "Read our recruitment principles (OTM-R)",
-        "We are commited to the principles of European Charter for Researchers",
-        "Familiarize yourself with the equality and equity work at our university",
-        "Teaching and research at Tampere University",
-        "At our University, each researcher teaches and each teacher conducts research, but the share of teaching and research tasks varies between posts. We have compiled information for you who are interested in researching and teaching at Tampere University.",
-        "Tenure track career path at Tampere University",
-        "Advancing in teaching careers at Tampere University",
-        "How to become a doctoral researcher at our University",
-        "Responsible evaluation of researchers",
-        "We are members of the EURAXESS network",
+        "Our general principles of recruitment",
         "The most common titles and eligibility criteria for our teaching and research staff",
-        "Teaching and Learning Centre - support for developing pedagogy",
-        "International researcher and teacher mobility",
-        "Career as a specialist and service positions at Tampere University",
-        "In addition to teachers and researchers, our University also employs close to 1,400 professionals working in service positions in their respective fields. We employ, for example, IT, HR, financial and laboratory professionals, innovation experts, communications specialists and other experts supporti",
-        "Working in an expert position",
-        "Supporting the development of work and capacity building",
-        "Interesting tasks, job rotation and promotion opportunities",
-        "Versatile ways to develop expertise: internal and external training and education, Open University and Open University of Applied Sciences (UAS) courses, continuous learning",
-        "Flexible ways of working",
-        "Read about Open University courses",
-        "Read about Open UAS courses",
-        "Support for well-being",
-        "Comprehensive occupational health services",
-        "Affordable restaurants and cafés on all campuses",
-        "Ergonomic and modern tools and facilities",
-        "One working hour per week for exercise",
-        "Meeting free lunch time and meeting free Friday recommendations",
-        "Work-life balance",
-        "Work-life balance",
-        "We support our employees’ cultural and sports activities",
-        "SportUni offers great opportunities for sports and exercise on all campuses",
-        "Tampere is a compact city close to nature with",
-        "short commutes and good public transport",
-        "Read about SportUni’s service",
-        "Family matters",
-        "Hidden Gems is the spouse programme of Tampere University. The programme offers spouses and partners a welcoming space to connect with others, build networks and explore opportunities for personal and professional growth. Finland has been repeatedly rated the happiest place to live in the world and ",
-        "Hidden Gems website",
-        "Information for families with children",
-        "Relocating to Tampere and Finland",
-        "You might be wondering if Tampere and Finland is a place for you. To help you decide, we collected you some basic information on Tampere and Finland as place to work and live in. We also know that moving to a new country can be sometimes overwhelming with all the things to remember. Thus, we have co",
-        "Why choose Tampere and Finland?",
-        "Things to do when relocating to Tampere",
-        "Building a sustainable world together",
-        "We are creating solutions for climate change and the preservation of natural environments and fostering the prosperity and sustainability of societies. In line with our strategy, we are increasing the University’s international attractiveness and the retention of talents by investing in mobility, in",
-        "Our values are",
-        "responsibility, openness, critical thinking, diversity, learner-centredness, courage and erudition",
-        ". These values are reflected, among other things, in the way we appreciate different people, fields and traditions, promote opportunities for learning and development, challenge established truths and have a passion for tackling the world’s most wicked problems together.",
-        "Read more about our strategy and values",
-        "Sustainable development in our community",
-        "We promote sustainable development in our community and in teaching, research, innovation and development, and societal interaction. We are looking for multidisciplinary, effective responses to promote sustainable development locally and globally. We are creating solutions for climate change and the",
-        "Read about our sustainability and responsibility goals",
-        "Come to work with us - open positions at Tampere University",
-        "Meet our employees – career stories",
-        "Read the Collective agreement for Finnish universities (FEE website)"
+        "We follow the principles of HR Excellence in Research quality label in our recruitments",
+        "See also the open positions at Tampere University of Applied Sciences TAMK"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "haw-hamburg": {
@@ -4619,7 +4967,7 @@
         "Single sign on"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hawk-hildesheim": {
       "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
@@ -4641,7 +4989,7 @@
         "Anzeige verkürzen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hfu-furtwangen": {
       "resolved_url": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote",
@@ -4666,7 +5014,7 @@
         "www.kmk.org/zab"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hs-darmstadt": {
       "resolved_url": "https://h-da.de/stellen",
@@ -4686,7 +5034,7 @@
         "64295 Darmstadt"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hs-duesseldorf-pbsa": {
       "resolved_url": "https://jobs.hs-duesseldorf.de/",
@@ -4754,7 +5102,7 @@
         "Bewerben Sie sich initiativ für einen Lehrauftrag an der HSD im Umfang von 4-8 Semesterwochenstunden."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "hs-hannover": {
@@ -4768,7 +5116,7 @@
         "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000493-10057.html?gruppe_id=0&anstellungsart_id=-1": "35fc0be80e05a5ec",
         "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000499-10057.html?gruppe_id=0&anstellungsart_id=-1": "04ed921ea29d23e0",
         "https://karriere.hs-hannover.de/bewerbung/beschreibung-900000500-10057.html?gruppe_id=0&anstellungsart_id=-1": "826e3dfc3a793650",
-        "https://karriere.hs-hannover.de/downloads/datei/?dis=2&hash=YzBhMjllNGE0MGU4NzI5MkZxa3V0ZFN0UDdmSkFSQXRSVEoyMHl0b2d3YUZqNGRSaGRlQlVvUjRYbG0vbmFOOEFZREtBQ3lXZlNwQjRhSGZHUURRV0R3N1kzayt2TXdIeXBzWWNPMVZ5a2VJTzFGdVF1akpIc3Zvc3RzSS9POXNGR3djSlc2UVpTNFoyVCtrRkFBNHBWTGxzWGlrS2RCMk5IUTdVZEM3TWd6UUF1NFk0NTZUTk4vb2lQWT0": "2a3a2a4581db52c5"
+        "https://karriere.hs-hannover.de/downloads/datei/?dis=2&hash=YzBhMjllNGE0MGU4NzI5MkZxa3V0ZFN0UDdmSkFSQXRSVEoyMHl0b2d3YUZqNGRSaGRlQlVvUjRYbG0vbmFOOEFZREtBQ3lXZlNwQjRhSGZHUURRV0R3N1kzayt2TXdIeXBzWWNPMVZ5a2VJTzFGdVF1akpIc3Zvc3RzSS9POXNGR3djSlc2UVpTNFoyVCtrRkFBNHBWTGxzWGlrS2RCMk5IUTdVZEM3TWd6UUF1NFk0NTZUTk4vb2lQWT0": "d07f4bbd899fe962"
       },
       "main_text_hash": "8631aab9379166a5",
       "main_lines": [
@@ -4801,7 +5149,7 @@
         "https://www.hs-hannover.de/ueber-uns/organisation/schwerbehindertenvertretung/"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "hs-mainz": {
       "resolved_url": "https://www.hs-mainz.de/karriere/professuren/",
@@ -4945,7 +5293,7 @@
         "Die Mitarbeiterinnen und Migtarbeiter der Hochschule Mainz werden auf die Einhaltung der datenschutzrechtlichen Bestimmungen verpflichtet."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "htw-berlin": {
       "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
@@ -4984,16 +5332,15 @@
         "Fachbereich 1:Energie und Information // Bewerbungsschluss: 31.12.2026"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-24T05:59:07Z"
     },
     "kh-kassel": {
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
       "status": "ok",
       "note": "",
-      "total_candidates": 42,
+      "total_candidates": 40,
       "url_hashes": {
-        "https://stellen.uni-kassel.de/jobposting/06ae66f4867e06676151dfb02e993e141fa18d8c0": "b567b2d4c64ad4e3",
         "https://stellen.uni-kassel.de/jobposting/095d5820b8568ff07b1d9b5b925b498925e6214d0": "758cdaed0b3dd3e4",
         "https://stellen.uni-kassel.de/jobposting/0bb824478097b083b1fba1c449ce7c930c5e6a3c0": "5579a1759c0c55a2",
         "https://stellen.uni-kassel.de/jobposting/0d44de65b7677e13b74af54ccae1770fa4dd66d00": "d9f4b22b264af9e6",
@@ -5003,7 +5350,6 @@
         "https://stellen.uni-kassel.de/jobposting/154bdc6cd75a9f354284ff129788a1ff7ae1bf310": "6516c43833a66ae8",
         "https://stellen.uni-kassel.de/jobposting/17bc150dc6620f2c9680b57ff870daa707db22ca0": "d9f4b22b264af9e6",
         "https://stellen.uni-kassel.de/jobposting/246d8890c4268dbad91b98720a36ca1680cbf53b0": "7aacf749cb587589",
-        "https://stellen.uni-kassel.de/jobposting/3443cf943946e96ddc58b9ce94f188aa2921f56f0": "ff63ebed63b9e356",
         "https://stellen.uni-kassel.de/jobposting/3c58fb5abfaebe269633ed59d7bf38e7b602e0ec0": "f4ecdd9377e7a88c",
         "https://stellen.uni-kassel.de/jobposting/4746f153d9978af20315c36b323857e25e2a67230": "60f6b523b7d37886",
         "https://stellen.uni-kassel.de/jobposting/4dac678208c407ff0550eef9f41ff573d6ee5e750": "6516c43833a66ae8",
@@ -5068,7 +5414,7 @@
         "(öffnet neues Fenster)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "kh-mainz": {
@@ -5094,7 +5440,7 @@
         "Professur Zeitbasierte Kunst"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "no-inn-filmskolen": {
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749",
@@ -5113,13 +5459,13 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "no-ntnu": {
       "resolved_url": "https://www.ntnu.no/en/vacancies",
       "status": "ok",
       "note": "",
-      "total_candidates": 103,
+      "total_candidates": 102,
       "url_hashes": {
         "https://www.jobbnorge.no/en/available-jobs/job/307394/ansvarlig-redaktoer-for-universitetsavisa": "103d7c45d5c9e0f1",
         "https://www.jobbnorge.no/en/available-jobs/job/308536/instituttleder-ved-institutt-for-arkeologi-og-kulturhistorie": "a8f088b480110469",
@@ -5157,7 +5503,6 @@
         "https://www.jobbnorge.no/en/available-jobs/job/312092/researcher-in-biometric-security-and-anti-fraud-technologies": "311dcd29089efd66",
         "https://www.jobbnorge.no/en/available-jobs/job/312111/phd-candidate-in-novel-object-representations-for-cultural-heritage-ch-objects": "a089c51079c007eb",
         "https://www.jobbnorge.no/en/available-jobs/job/312151/associate-professor-in-software-engineering-with-focus-on-software-quality": "dc5c42425afb923a",
-        "https://www.jobbnorge.no/en/available-jobs/job/312237/postdoctoral-fellow-in-recognizing-content-generated-with-ai": "dd76553ca8f9b197",
         "https://www.jobbnorge.no/en/available-jobs/job/312238/daglig-leder-for-prosjekt-norge": "f0a7b677d378aa22",
         "https://www.jobbnorge.no/en/available-jobs/job/312269/raadgiver-i-forsknings-og-innovasjonsseksjonen": "4aa1ab8e9935a934",
         "https://www.jobbnorge.no/en/available-jobs/job/312283/universitetslektor-foerstelektor-i-datateknologi": "84c2fd4305355fb7",
@@ -5225,7 +5570,7 @@
         "https://www.jobbnorge.no/en/available-jobs/job/314220/postdoktor-i-sosialt-arbeid": "0532b860dead9172",
         "https://www.ntnu.edu/positions/": "fbca5ba4446d0b89"
       },
-      "main_text_hash": "fc0937812ff15f35",
+      "main_text_hash": "13c24abf4ecb8e2e",
       "main_lines": [
         "At NTNU, we have a clear mission: to create knowledge for a better world. Whether you work in research, education, innovation, art, or support services, you will create value that makes a difference – locally, nationally, and globally.",
         "Discover what it's like to work at NTNU",
@@ -5241,9 +5586,6 @@
         "All at and under Faculty of Economics and Management",
         "open positions on jobbnorge.no",
         "Reset filters",
-        "Postdoctoral Fellow in Recognizing Content Generated with AI",
-        "(jobbnorge.no)",
-        "Department of Computer Science",
         "HR-konsulent",
         "(jobbnorge.no)",
         "The Department of Health Sciences in Gjøvik (IHG)",
@@ -5346,10 +5688,13 @@
         "PhD Candidate in Impendance-Based Modelling and Control for Grid Connected Converters and Machines",
         "(jobbnorge.no)",
         "Department of Electric Energy",
-        "PhD Candidate in Power System State Estimation"
+        "PhD Candidate in Power System State Estimation",
+        "(jobbnorge.no)",
+        "Department of Electric Energy",
+        "Avdelingsingeniør/ overingeniør (mekaniker)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "no-oslomet": {
@@ -5390,7 +5735,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-24T05:59:07Z"
     },
     "no-uib-kmd": {
@@ -5424,7 +5769,7 @@
         "An apprenticeship with fixed pay and close follow-up."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "se-gu-hdk": {
       "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
@@ -5577,14 +5922,14 @@
         "Doctoral student position in Social Work"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-lu-malmo": {
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
       "status": "ok",
       "note": "",
-      "total_candidates": 89,
+      "total_candidates": 88,
       "url_hashes": {
         "https://lu.varbi.com/en/what:job/jobID:1000001/type:job/where:4/apply:1": "d4876c9016a689b3",
         "https://lu.varbi.com/en/what:job/jobID:1000277/type:job/where:4/apply:1": "1727646becca2732",
@@ -5661,7 +6006,6 @@
         "https://lu.varbi.com/en/what:job/jobID:995305/type:job/where:4/apply:1": "7d2cb937ce08f972",
         "https://lu.varbi.com/en/what:job/jobID:996578/type:job/where:4/apply:1": "6c59827777a4ee3e",
         "https://lu.varbi.com/en/what:job/jobID:996666/type:job/where:4/apply:1": "a406e74b44f19929",
-        "https://lu.varbi.com/en/what:job/jobID:997435/type:job/where:4/apply:1": "dc0cec6e62e6c33a",
         "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1": "4ebb0d964c6b948b",
         "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:4/apply:1": "0fbc63cb079585f2",
         "https://lu.varbi.com/en/what:job/jobID:998302/type:job/where:4/apply:1": "1016b464d6731af7",
@@ -5676,7 +6020,7 @@
         "https://www.lunduniversity.lu.se/about-university/work-us/apply-job-lund-university": "142278f2fedd2bb2",
         "https://www.lunduniversity.lu.se/about-university/work-us/working-lund-university": "76dfa4fbd55f0e2d"
       },
-      "main_text_hash": "37f8195e1150066c",
+      "main_text_hash": "0f753a8815b7a0f2",
       "main_lines": [
         "Do you want to work at Lund University and join our 8,500 staff and 46,000 students in understanding, explaining and improving our world and the human condition? We are always looking for new perspectives and talents.",
         "Explore our current vacancies and learn about the application process. Consider subscribing to stay informed about new opportunities. We look forward to receiving your application.",
@@ -5702,10 +6046,6 @@
         "Organisation",
         "Date published",
         "Last application date",
-        "Doctoral student in biology (PA2026/3561)",
-        "Faculty of Science",
-        "Date published: 4 Dec 2026",
-        "Last application date:",
         "Doctoral student in algebra (PA2026/3304)",
         "Centre for Mathematical Sciences, Faculty of Science",
         "Date published: 4 Dec 2026",
@@ -5714,25 +6054,17 @@
         "Faculty of Medicine",
         "Date published: 14 Dec 2026",
         "Last application date:",
-        "Postdoc in comparative literature (PA2026/2900)",
-        "Joint Faculties of Humanities and Theology",
-        "Date published: 30 Oct 2026",
-        "Last application date:",
         "Research assistant within processing of sensory information in neuronal networks (PA2026/3670)",
         "Department of experimental medical science, Faculty of Medicine",
         "Date published: 16 Dec 2026",
         "Last application date:",
+        "Postdoc in comparative literature (PA2026/2900)",
+        "Joint Faculties of Humanities and Theology",
+        "Date published: 30 Oct 2026",
+        "Last application date:",
         "Postdoctoral fellow in Multiparameter Chemical Imaging of Soil Hotspots (PA2026/3453)",
         "Faculty of Science",
         "Date published: 26 Nov 2026",
-        "Last application date:",
-        "Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research (PA2026/3450)",
-        "Faculty of Science",
-        "Date published: 26 Nov 2026",
-        "Last application date:",
-        "Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies (PA2026/3641)",
-        "Faculty of Medicine",
-        "Date published: 10 Dec 2026",
         "Last application date:",
         "Research engineer with focus on functional cell assays (PA2026/3704)",
         "Faculty of Engineering, LTH",
@@ -5742,6 +6074,22 @@
         "Faculty of Medicine",
         "Date published: 17 Dec 2026",
         "Last application date:",
+        "Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies (PA2026/3641)",
+        "Faculty of Medicine",
+        "Date published: 10 Dec 2026",
+        "Last application date:",
+        "Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research (PA2026/3450)",
+        "Faculty of Science",
+        "Date published: 26 Nov 2026",
+        "Last application date:",
+        "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669)",
+        "Department of experimental medical science, Faculty of Medicine",
+        "Date published: 18 Dec 2026",
+        "Last application date:",
+        "Research Coordinator in Medical Humanities (PA2026/3741)",
+        "Department of Experimental Medical Science, Faculty of Medicine",
+        "Date published: 18 Dec 2026",
+        "Last application date:",
         "Associate researcher in Skeletal Biology (PA2026/3707)",
         "Faculty of Medicine",
         "Date published: 18 Dec 2026",
@@ -5749,14 +6097,6 @@
         "Assistant Researcher in Neurodegenerative Disease (PA2026/3691)",
         "Dept. Clinical Sciences, Malmö, Faculty of Medicine",
         "Date published: 17 Dec 2026",
-        "Last application date:",
-        "Research Coordinator in Medical Humanities (PA2026/3741)",
-        "Department of Experimental Medical Science, Faculty of Medicine",
-        "Date published: 18 Dec 2026",
-        "Last application date:",
-        "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669)",
-        "Department of experimental medical science, Faculty of Medicine",
-        "Date published: 18 Dec 2026",
         "Last application date:",
         "Student Worker at MAX IV beamline Balder (part-time, temporary) (PA2026/3629)",
         "MAX IV, Science Division, Other",
@@ -5770,29 +6110,33 @@
         "Faculty of Medicine",
         "Date published: 21 Dec 2026",
         "Last application date:",
-        "Postdoctoral position in Mathematics (PA2026/3333)",
-        "Faculty of Engineering, LTH",
-        "Date published: 16 Nov 2026",
-        "Last application date:",
         "Research engineer within antibody technology and cellular therapies (PA2026/3701)",
         "Faculty of Engineering, LTH",
         "Date published: 15 Dec 2026",
         "Last application date:",
-        "Research assistant at the Department of economics (PA2026/3774)",
-        "Lund University School of Economics and Management, LUSEM",
-        "Date published: 22 Dec 2026",
+        "Postdoctoral position in Mathematics (PA2026/3333)",
+        "Faculty of Engineering, LTH",
+        "Date published: 16 Nov 2026",
         "Last application date:",
         "Postdoctoral position in Electrical Engineering focusing towards joint communication and control (PA2026/3447)",
         "Electrical and Information Technology, Faculty of Engineering, LTH",
         "Date published: 7 Dec 2026",
         "Last application date:",
-        "PhD in Sustainability science (PA2026/3335)",
-        "Faculty of Social Sciences",
-        "Date published: 1 Dec 2026",
+        "Research assistant at the Department of economics (PA2026/3774)",
+        "Lund University School of Economics and Management, LUSEM",
+        "Date published: 22 Dec 2026",
         "Last application date:",
         "Postdoctoral position in de novo antibody and protein binder design (PA2026/3765)",
         "Faculty of Engineering, LTH",
         "Date published: 23 Dec 2026",
+        "Last application date:",
+        "Doctoral student in adipocyte biology (PA2026/3682)",
+        "Department of experimental medical science, Faculty of Medicine",
+        "Date published: 16 Dec 2026",
+        "Last application date:",
+        "PhD in Sustainability science (PA2026/3335)",
+        "Faculty of Social Sciences",
+        "Date published: 1 Dec 2026",
         "Last application date:",
         "Postdoctoral position in Formulation Technology with focus on characterization of soft matter using AF4-SANS. (PA2026/3276)",
         "Faculty of Engineering, LTH",
@@ -5800,7 +6144,7 @@
         "Last application date:"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-umu-uid": {
@@ -5953,7 +6297,7 @@
         "Application deadline 2027-01-31"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "th-koeln-kisd": {
@@ -6078,7 +6422,7 @@
         "Über das Jobportal finden Studierende laufend aktuelle Stellenangebote unterschiedlichster Unternehmen. Unternehmen können hier ihre Stellenangebote selbstständig platzieren."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
+      "fetched_at": "2026-12-26T05:49:14Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "th-nuernberg": {
@@ -6129,8 +6473,7 @@
         "nserer Website"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     },
     "tha-augsburg": {
       "resolved_url": "https://karriere.tha.de/",
@@ -6192,8 +6535,7 @@
         "| Ort: Augsburg"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-25T05:56:02Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-26T05:49:14Z"
     }
   }
 }
