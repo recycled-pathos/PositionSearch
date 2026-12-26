@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T19:12:00Z",
+  "updated_at": "2026-12-26T03:14:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -17,7 +17,7 @@
     "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
     "se-media-art-interaction-labs": "2026-12-24T19:07:24Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
-    "us-sound-xr-game-art": "2026-12-20T19:12:00Z",
+    "us-sound-xr-game-art": "2026-12-26T03:12:30Z",
     "dk-media-art-design-labs": "2026-12-24T19:07:24Z",
     "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
     "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
@@ -40,34 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "recruitingapp-5454.de.umantis.com Prototyping Lab Ambient Intelligence Robotik HfG Schwäbisch Gmünd",
-      "ts": "2026-12-23T19:07:25Z"
-    },
-    {
-      "query": "site:academics.de Elektronik OR Prototyping OR Makerspace OR Physical Computing OR Medienkunst OR Creative Technology 2027",
-      "ts": "2026-12-23T19:07:25Z"
-    },
-    {
-      "query": "site:jobbnorge.no PhD OR technician OR engineer OR design OR media OR interactive OR lab 2027",
-      "ts": "2026-12-23T19:07:25Z"
-    },
-    {
-      "query": "site:aalto.fi/en/open-positions OR site:uniarts.fi media OR design OR art OR lab OR workshop OR AI 2026 OR 2027",
-      "ts": "2026-12-23T19:07:25Z"
-    },
-    {
-      "query": "Canada university makerspace OR prototyping OR electronics lab OR digital fabrication job 2027",
-      "ts": "2026-12-23T19:07:25Z"
-    },
-    {
-      "query": "Stellenausschreibung Laboringenieur OR Technischer Mitarbeiter Elektronikwerkstatt OR Digital Fabrication OR FabLab OR Physical Computing Hochschule 2027",
-      "ts": "2026-12-24T03:09:15Z"
-    },
-    {
-      "query": "York University Digital Fabrication Studio Makerspace Specialist OR Technology Coordinator careers",
-      "ts": "2026-12-24T03:09:30Z"
-    },
     {
       "query": "site:aalto.fi Doctoral Researcher responsible AI in craft Department of Design",
       "ts": "2026-12-24T03:09:30Z"
@@ -195,6 +167,38 @@
     {
       "query": "site:academicpositions.dk OR site:academicpositions.se OR site:academicpositions.no OR site:academicpositions.fi PhD OR researcher OR engineer OR technician robotics OR HCI OR electronics OR AI OR media OR design 2027",
       "ts": "2026-12-25T19:11:20Z"
+    },
+    {
+      "query": "site:umantis.com OR site:dvinci-hr.com OR site:mein-check-in.de Elektronik OR FabLab OR Makerspace OR Prototyping OR Medientechnik OR Laboringenieur OR Werkstattleitung 2027",
+      "ts": "2026-12-26T03:12:30Z"
+    },
+    {
+      "query": "site:candidate.hr-manager.net OR site:emply.com OR site:laura.fi Denmark OR Finland PhD OR technician OR engineer OR lab OR design OR media OR robotics OR electronics 2027",
+      "ts": "2026-12-26T03:12:30Z"
+    },
+    {
+      "query": "site:uwaterloo.ca OR site:ualberta.ca OR site:ucalgary.ca OR site:queensu.ca OR site:akimbo.ca makerspace OR fabrication OR electronics technician OR media art OR creative technology OR physical computing 2026 OR 2027",
+      "ts": "2026-12-26T03:12:30Z"
+    },
+    {
+      "query": "site:.de Stellenausschreibung Bewerbungsfrist 2027 Elektronikwerkstatt OR Medienwerkstatt OR Prototyping OR FabLab OR Physical Computing OR Medienkunst",
+      "ts": "2026-12-26T03:12:45Z"
+    },
+    {
+      "query": "site:.de Wissenschaftlicher Mitarbeiter OR Laboringenieur OR PhD HCI OR Physical Computing OR Sensorik OR Robotik OR Creative AI Bewerbungsfrist 2027",
+      "ts": "2026-12-26T03:12:45Z"
+    },
+    {
+      "query": "site:oraclecloud.com OR site:talentech.com OR site:mynetworkglobal.com OR site:phd.tech.au.dk OR site:rekrytointi.com Denmark OR Sweden OR Norway OR Finland PhD OR technician OR engineer interaction OR robotics OR media OR electronics OR AI 2027",
+      "ts": "2026-12-26T03:12:45Z"
+    },
+    {
+      "query": "site:dayforcehcm.com OR site:njoyn.com OR site:workinculture.ca OR site:taleo.net Canada technician OR coordinator OR faculty OR researcher media OR makerspace OR fabrication OR electronics OR interactive OR sound 2026 OR 2027",
+      "ts": "2026-12-26T03:12:45Z"
+    },
+    {
+      "query": "site:dfki.de OR site:fraunhofer.de OR site:dlr.de OR site:leibniz-gemeinschaft.de OR site:helmholtz.de PhD OR Engineer OR Researcher computer vision OR robotics OR remote sensing OR embedded OR interactive 2027",
+      "ts": "2026-12-26T03:12:45Z"
     }
   ],
   "seen_external_urls": [
@@ -272,6 +276,7 @@
     "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-for-adaptive-robot-manipulation",
     "https://jobs.b-ite.com/jobposting/14144be0ad6dab33706464c2119b81ef729251e92",
     "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
-    "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY"
+    "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY",
+    "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/"
   ]
 }

@@ -1,93 +1,35 @@
 {
   "model": "Gemini (agent)",
-  "web_searches_used": 12,
-  "elapsed_seconds": 90,
+  "web_searches_used": 9,
+  "elapsed_seconds": 60,
   "monitored_decisions": [],
-  "broken_portal_audits": [
-    {
-      "university_id": "hfg-gmuend",
-      "query": "site:hfg-gmuend.de stellenangebote OR stellenausschreibung OR karriere ; site:b-ite.com HfG Schwäbisch Gmünd OR Gestaltung Schwäbisch Gmünd",
-      "discovered_jobs": []
-    }
-  ],
+  "broken_portal_audits": [],
   "proactive_leads": [
     {
-      "institution_name": "Ostbayerische Technische Hochschule Amberg-Weiden",
-      "institution_short": "OTH Amberg-Weiden",
-      "country": "DE",
-      "city": "Amberg",
-      "state": "Bayern",
-      "tier": "proactive_institute",
-      "title": "Informatiker/-in / Ingenieur/-in (m/w/d) – FuE-Projekt AERO-BAY",
-      "title_en": "Computer Scientist / Engineer (m/f/d) – R&D Project AERO-BAY",
-      "url": "https://jobs.b-ite.com/jobposting/14144be0ad6dab33706464c2119b81ef729251e92",
-      "summary_en": "Part-time (50%) R&D engineering role in Faculty of Electrical Engineering, Media & CS building AI/CV workflows for remote sensing and orthophotos.",
-      "categories": [
-        "ai_in_art",
-        "electronics_workshops"
-      ],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "TV-L E10",
-      "deadline": "2027-01-08",
-      "confidence": 78,
-      "fit_score": 68,
-      "fit_note": "50% TV-L E10 R&D role in remote sensing & AI image analysis; German & English required.",
-      "status_tier": "matched",
-      "discovery_query": "site:b-ite.com OR site:softgarden.io OR site:personio.de Elektronikwerkstatt OR Medienkunst OR Medientechnik OR Prototyping OR FabLab OR Makerspace OR Werkstattleitung 2027",
-      "discovery_rationale": "University R&D software/prototyping role in Faculty of Electrical Engineering, Media & CS focused on remote sensing, orthophotos, and AI-based image analysis."
-    },
-    {
-      "institution_name": "University of Turku",
-      "institution_short": "University of Turku",
+      "institution_name": "Aalto University",
+      "institution_short": "Aalto University",
       "country": "FI",
-      "city": "Turku",
-      "state": "Southwest Finland",
+      "city": "Espoo",
+      "state": "Uusimaa",
       "tier": "proactive_institute",
-      "title": "Fully Funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE (DC11)",
-      "title_en": "Doctoral Researcher (PhD) – MSCA INTELLASE: Federated ML & Multi-Sensor Monitoring",
-      "url": "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
-      "summary_en": "3-year MSCA Doctoral Network PhD developing multi-sensor data fusion, edge AI, knowledge graphs, and physics-informed ML for laser process monitoring.",
-      "categories": [
-        "ai_in_art",
-        "electronics_workshops"
-      ],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "MSCA DN (€4,010/mo + €710/mo)",
-      "deadline": "2027-01-25",
-      "confidence": 72,
-      "fit_score": 64,
-      "fit_note": "MSCA PhD in multi-sensor fusion & edge AI; requires MSc & EU mobility rule; English working language.",
-      "status_tier": "matched",
-      "discovery_query": "site:nordmedianetwork.org OR site:talentadore.com OR site:emp.jobylon.com PhD OR technician OR engineer OR designer media OR AI OR fabrication OR sound OR interaction 2027",
-      "discovery_rationale": "Funded English-working PhD fellowship combining multi-sensor integration, signal processing, edge AI, and Python/PyTorch."
-    },
-    {
-      "institution_name": "University of Turku",
-      "institution_short": "University of Turku",
-      "country": "FI",
-      "city": "Turku",
-      "state": "Southwest Finland",
-      "tier": "proactive_institute",
-      "title": "Fully funded Doctoral Researcher position in MSCA Doctoral Network INTELLASE (DC13)",
-      "title_en": "Doctoral Researcher (PhD) – MSCA INTELLASE: Physics-Tailored Sensing Architecture",
-      "url": "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY",
-      "summary_en": "3-year MSCA Doctoral Network PhD designing optical and acoustic sensing architectures, DAQ systems, signal processing, and ML for laser-material monitoring.",
+      "title": "2027 Summer Jobs at the Department of Electronics and Nanoengineering",
+      "title_en": "Summer Trainees (2027) – Department of Electronics and Nanoengineering",
+      "url": "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/",
+      "summary_en": "Summer trainee positions for B.Sc./M.Sc. students in electronics, antenna prototyping, software-defined radio, and RF/sensor lab measurements.",
       "categories": [
         "electronics_workshops",
-        "ai_in_art"
+        "creative_tech"
       ],
-      "role_type": "academic_artistic_staff",
-      "is_student_role": false,
-      "pay_grade": "MSCA DN (€4,010/mo + €710/mo)",
-      "deadline": "2027-03-01",
-      "confidence": 75,
-      "fit_score": 68,
-      "fit_note": "MSCA PhD in optical/acoustic sensing, DAQ & ML; requires MSc & EU mobility rule; English working language.",
-      "status_tier": "matched",
-      "discovery_query": "site:nordmedianetwork.org OR site:talentadore.com OR site:emp.jobylon.com PhD OR technician OR engineer OR designer media OR AI OR fabrication OR sound OR interaction 2027",
-      "discovery_rationale": "Funded English-working PhD fellowship focused on experimental instrumentation, sensor integration, DAQ, optical/acoustic sensing, and Python signal processing."
+      "role_type": "student_assistant",
+      "is_student_role": true,
+      "pay_grade": "2,228+ EUR/month",
+      "deadline": "2027-01-31",
+      "confidence": 62,
+      "fit_score": 16,
+      "fit_note": "Summer research trainee roles strictly for currently enrolled B.Sc./M.Sc. students; English working language.",
+      "status_tier": "borderline",
+      "discovery_query": "site:candidate.hr-manager.net OR site:emply.com OR site:laura.fi Denmark OR Finland PhD OR technician OR engineer interaction OR robotics OR media OR electronics OR AI 2027",
+      "discovery_rationale": "Hands-on electronics, antenna prototyping, software-defined radio, and sensing instrumentation trainee call at Aalto University."
     }
   ]
 }

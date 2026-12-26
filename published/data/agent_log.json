@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T19:12:17Z",
+  "generated_at": "2026-12-26T03:14:29Z",
   "last_full_run_at": "2026-12-25T11:10:10Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-26T03:14:29Z",
+      "run_diff_id": "diff-20261225T055602Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 0,
+      "proactive_active_total": 60,
+      "total_public_jobs": 158,
+      "web_searches_used": 9,
+      "elapsed_seconds": 60
+    },
     {
       "ts": "2026-12-25T19:12:17Z",
       "run_diff_id": "diff-20261225T055602Z",
@@ -2985,8 +2999,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-25T19:12:00Z",
-    "seen_external_urls_count": 75,
+    "updated_at": "2026-12-26T03:14:00Z",
+    "seen_external_urls_count": 76,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -2997,7 +3011,7 @@
         "notes": "German academic job board for art/media/design professorships & research staff.",
         "last_searched": "2026-12-24T03:09:30Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-academics-ai-sensing",
@@ -3041,7 +3055,7 @@
         "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
         "last_searched": "2026-12-24T03:09:30Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-sound-stage-av-tech",
@@ -3052,7 +3066,7 @@
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
         "last_searched": "2026-12-25T03:13:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-game-xr-vfx-film",
@@ -3140,7 +3154,7 @@
         "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
         "last_searched": "2026-12-25T03:13:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "eu-euraxess-ai-sensing-robotics",
@@ -3162,7 +3176,7 @@
         "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
         "last_searched": "2026-12-25T03:13:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "ca-media-workshops-technicians",
@@ -3206,7 +3220,7 @@
         "notes": "German media-art centers, museums, and cultural-tech institutions.",
         "last_searched": "2026-12-24T03:09:15Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-ai-hci-phd-postdoc",
@@ -3239,7 +3253,7 @@
         "notes": "English-working Nordic PhD fellowships in art-tech, HCI, physical computing, and AI.",
         "last_searched": "2026-12-24T03:09:15Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "ca-makerspace-prototyping-labs",
@@ -3250,7 +3264,7 @@
         "notes": "Canadian university makerspaces, electronics prototyping shops, and digital fabrication labs.",
         "last_searched": "2026-12-24T03:09:15Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "us-creative-tech-faculty",
@@ -3292,9 +3306,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
-        "last_searched": "2026-12-20T19:12:00Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-26T03:12:30Z",
+        "ready": false,
+        "days_until_ready": 5
       },
       {
         "id": "kr-english-art-tech-faculty",
@@ -3315,8 +3329,8 @@
         "english_only": true,
         "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
         "last_searched": "2026-12-21T03:02:30Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "kr-english-global-boards",
@@ -3338,7 +3352,7 @@
         "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
         "last_searched": "2026-12-22T03:10:19Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "us-makerspace-prototyping-technicians",
@@ -3360,7 +3374,7 @@
         "notes": "Gradual expansion: US university & museum art-tech fellowships and research roles.",
         "last_searched": "2026-12-24T03:09:15Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-zkm-ars-institutes",
