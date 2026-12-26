@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T03:14:00Z",
+  "updated_at": "2026-12-26T11:11:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -21,7 +21,7 @@
     "dk-media-art-design-labs": "2026-12-24T19:07:24Z",
     "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
     "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
-    "kr-english-ai-design-labs": "2026-12-21T03:02:30Z",
+    "kr-english-ai-design-labs": "2026-12-26T11:09:30Z",
     "de-game-xr-vfx-film": "2026-12-25T11:06:00Z",
     "eu-euraxess-art-tech": "2026-12-25T03:13:00Z",
     "ca-hexagram-research-labs": "2026-12-25T11:06:00Z",
@@ -40,42 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:aalto.fi Doctoral Researcher responsible AI in craft Department of Design",
-      "ts": "2026-12-24T03:09:30Z"
-    },
-    {
-      "query": "site:jobbnorge.no NTNU PhD candidate Artistic Research Digital Environments",
-      "ts": "2026-12-24T03:09:30Z"
-    },
-    {
-      "query": "site:stellenticket.de Elektronik OR FabLab OR Makerspace OR Physical Computing OR Prototyping OR Medientechnik OR Laboringenieur 2026 OR 2027",
-      "ts": "2026-12-24T11:03:00Z"
-    },
-    {
-      "query": "Denmark DTU OR ITU OR Aarhus OR Roskilde vacancy FabLab OR makerspace OR physical computing OR electronics lab OR interaction design OR creative AI 2027",
-      "ts": "2026-12-24T11:03:00Z"
-    },
-    {
-      "query": "site:academics.de/jobs Laboringenieur OR Werkstattleitung OR Elektronik OR Medienkunst OR Interaktionsdesign OR Physical Computing OR FabLab 2027",
-      "ts": "2026-12-24T11:04:00Z"
-    },
-    {
-      "query": "site:jobs.zeit.de/jobs Medienkunst OR Interaktionsdesign OR Werkstattleitung OR Elektronikwerkstatt OR Physical Computing OR Creative Technology 2027",
-      "ts": "2026-12-24T11:04:00Z"
-    },
-    {
-      "query": "Germany Fraunhofer OR Max Planck OR Helmholtz open position electronics prototyping OR robotics OR computer vision OR creative AI OR interactive media 2027",
-      "ts": "2026-12-24T19:07:24Z"
-    },
-    {
-      "query": "site:jobs.fraunhofer.de OR site:helmholtz.de OR site:dlr.de electronics prototyping OR computer vision OR robotics OR sensor systems OR interactive media 2027",
-      "ts": "2026-12-24T19:07:37Z"
-    },
-    {
-      "query": "site:varbi.com OR site:reachmee.com Sweden PhD OR lecturer OR technician OR engineer interaction design OR media OR robotics OR electronics OR FabLab 2027",
-      "ts": "2026-12-24T19:07:37Z"
-    },
     {
       "query": "site:employment.ku.dk OR site:dtu.dk OR site:itu.dk OR site:aau.dk PhD OR technician OR assistant professor media OR interaction OR robotics OR electronics 2027",
       "ts": "2026-12-24T19:07:37Z"
@@ -199,6 +163,42 @@
     {
       "query": "site:dfki.de OR site:fraunhofer.de OR site:dlr.de OR site:leibniz-gemeinschaft.de OR site:helmholtz.de PhD OR Engineer OR Researcher computer vision OR robotics OR remote sensing OR embedded OR interactive 2027",
       "ts": "2026-12-26T03:12:45Z"
+    },
+    {
+      "query": "site:uni-hamburg.de OR site:lmu.de OR site:uni-saarland.de OR site:mpi-inf.mpg.de OR site:uni-ulm.de PhD OR Wissenschaftlicher Mitarbeiter HCI OR robotics OR physical computing OR interactive media OR computer vision 2027",
+      "ts": "2026-12-26T11:09:30Z"
+    },
+    {
+      "query": "site:fu-berlin.de OR site:hu-berlin.de OR site:uni-tuebingen.de OR site:uni-bonn.de OR site:uni-koeln.de Stellenausschreibung OR PhD Elektronik OR Medientechnik OR Computer Vision OR Robotik OR Digital Humanities 2027",
+      "ts": "2026-12-26T11:09:30Z"
+    },
+    {
+      "query": "site:lth.se OR site:umu.se OR site:uit.no OR site:utu.fi OR site:jyu.fi vacancy OR PhD OR engineer OR technician robotics OR computer vision OR sound OR interaction design OR electronics 2027",
+      "ts": "2026-12-26T11:09:30Z"
+    },
+    {
+      "query": "site:ubc.ca OR site:mcmaster.ca OR site:uwo.ca OR site:banffcentre.ca OR site:sat.qc.ca job OR career makerspace OR fabrication OR electronics technician OR media art OR creative technology 2026 OR 2027",
+      "ts": "2026-12-26T11:09:30Z"
+    },
+    {
+      "query": "site:zkm.de OR site:hkw.de OR site:deutsches-museum.de OR site:bauhaus-dessau.de OR site:smb.museum Stellenausschreibung OR Karriere OR Jobs Medientechnik OR Ausstellungstechnik OR Medienkunst OR Elektronik OR Digital 2026 OR 2027",
+      "ts": "2026-12-26T11:10:15Z"
+    },
+    {
+      "query": "site:karriere.tu-berlin.de OR site:karriere.kit.edu OR site:jobs.rwth-aachen.de OR site:karriere.tu-darmstadt.de OR site:stellen.uni-hamburg.de Elektronik OR Prototyping OR Makerspace OR Robotik OR Computer Vision OR Physical Computing 2027",
+      "ts": "2026-12-26T11:10:15Z"
+    },
+    {
+      "query": "site:lu.varbi.com OR site:uu.varbi.com OR site:kth.varbi.com OR site:jobbnorge.no/en/available-jobs/job PhD OR engineer OR technician interaction OR robotics OR electronics OR sound OR media OR AI 2027",
+      "ts": "2026-12-26T11:10:15Z"
+    },
+    {
+      "query": "site:tuni.rekrytointi.com OR site:helsinki.fi/en/about-us/careers OR site:lut.fi/en/about-us/work-us OR site:jobportal.ku.dk PhD OR researcher OR specialist signal processing OR robotics OR interaction OR media OR electronics 2027",
+      "ts": "2026-12-26T11:10:15Z"
+    },
+    {
+      "query": "site:careers.utoronto.ca OR site:jobs.mcgill.ca OR site:yorku.ca/jobs OR site:jobs.dayforcehcm.com Canada makerspace OR fabrication OR electronics technician OR media lab OR creative technology 2026 OR 2027",
+      "ts": "2026-12-26T11:10:15Z"
     }
   ],
   "seen_external_urls": [
@@ -277,6 +277,7 @@
     "https://jobs.b-ite.com/jobposting/14144be0ad6dab33706464c2119b81ef729251e92",
     "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
     "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY",
-    "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/"
+    "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/",
+    "https://www.jobbnorge.no/en/available-jobs/job/311998/phd-candidate-in-multimodal-sensor-data-fusion-for-cultural-heritage"
   ]
 }

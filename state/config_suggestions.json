@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:12:00Z",
+  "updated_at": "2026-12-26T11:11:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -88,8 +88,8 @@
     },
     {
       "university_id": "ca-sfu",
-      "issue": "Taleo endpoint https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37 reports zero_jobs (streak 6).",
-      "suggestion": "Check SIAT department/TA job pages (https://www.sfu.ca/siat/people/work-at-siat.html and FCAT/SIAT TSSU postings) alongside updated SFU HR/Workday/Taleo portals."
+      "issue": "Taleo endpoint returns 212 candidates while secondary sfu.ca/siat crawler extracts 138 non-job /siat/people/, /siat/showcase/, and /siat/programs/ pages.",
+      "suggestion": "Restrict sfu.ca/siat crawling to /siat/people/work-at-siat/ paths and check FCAT/SIAT TSSU job postings alongside Taleo."
     },
     {
       "university_id": "fi-lab",
@@ -110,6 +110,11 @@
       "university_id": "hs-hannover",
       "issue": "Crawler ingested helper document link 'Bedienungshinweise' instead of individual vacancy postings.",
       "suggestion": "Filter out 'Bedienungshinweise' / non-job helper downloads on karriere.hs-hannover.de and extract individual posting links."
+    },
+    {
+      "university_id": "se-kkh",
+      "issue": "KKH lists an active call ('adjunkt med inriktning rörlig bild och konstnärlig digitalitet') inline on /sv/om/arbeta-har/ alongside standard HR info.",
+      "suggestion": "Ensure kkh.se crawler also follows inline vacancy links from /sv/om/arbeta-har/ and /sv/om/arbeta-har/lediga-tjanster/."
     }
   ]
 }
