@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T11:11:00Z",
+  "updated_at": "2026-12-26T19:14:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-24T03:09:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -25,14 +25,14 @@
     "de-game-xr-vfx-film": "2026-12-25T11:06:00Z",
     "eu-euraxess-art-tech": "2026-12-25T03:13:00Z",
     "ca-hexagram-research-labs": "2026-12-25T11:06:00Z",
-    "us-art-ai-hci-boards": "2026-12-21T11:12:00Z",
+    "us-art-ai-hci-boards": "2026-12-26T19:13:00Z",
     "de-interamt-public-media-labs": "2026-12-25T11:07:00Z",
     "de-art-science-speculative": "2026-12-25T11:06:00Z",
     "kr-english-global-boards": "2026-12-21T19:02:00Z",
     "kr-english-sound-game-xr": "2026-12-22T03:10:19Z",
-    "de-university-makerspaces-fablabs": "2026-12-23T19:07:00Z",
-    "nordic-fablab-makerspace-workshops": "2026-12-23T19:07:00Z",
-    "de-ai-hci-phd-postdoc": "2026-12-23T19:07:00Z",
+    "de-university-makerspaces-fablabs": "2026-12-26T19:13:00Z",
+    "nordic-fablab-makerspace-workshops": "2026-12-26T19:13:00Z",
+    "de-ai-hci-phd-postdoc": "2026-12-26T19:13:00Z",
     "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z",
     "de-museums-media-art-tech": "2026-12-24T03:09:15Z",
     "nordic-phd-hci-media-ai": "2026-12-24T03:09:15Z",
@@ -40,30 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:employment.ku.dk OR site:dtu.dk OR site:itu.dk OR site:aau.dk PhD OR technician OR assistant professor media OR interaction OR robotics OR electronics 2027",
-      "ts": "2026-12-24T19:07:37Z"
-    },
-    {
-      "query": "site:myworkdayjobs.com Canada university technician OR engineer OR specialist makerspace OR electronics OR prototyping OR media lab OR fabrication 2026 OR 2027",
-      "ts": "2026-12-24T19:07:37Z"
-    },
-    {
-      "query": "site:interamt.de OR site:service.bund.de Elektronikwerkstatt OR Medientechnik OR Ausstellungstechnik OR Prototyping OR Laboringenieur Bewerbungsfrist 2027",
-      "ts": "2026-12-24T19:07:37Z"
-    },
-    {
-      "query": "site:academicpositions.com Germany OR Sweden OR Denmark OR Norway OR Finland OR Canada PhD OR researcher OR engineer OR technician robotics OR HCI OR electronics OR AI OR media 2027",
-      "ts": "2026-12-25T03:13:00Z"
-    },
-    {
-      "query": "site:myscience.de OR site:akademische-jobs.de OR site:stellenwerk.de Elektronik OR Prototyping OR FabLab OR Makerspace OR Medientechnik OR Physical Computing OR KI Kunst 2027",
-      "ts": "2026-12-25T03:13:25Z"
-    },
-    {
-      "query": "Stellenausschreibung Künstlerische Mitarbeiter OR Wissenschaftliche Mitarbeiter Medienkunst OR Creative Coding OR Interaktionsdesign OR Sound OR Game OR Prototyping 2027 Bewerbungsfrist",
-      "ts": "2026-12-25T03:13:25Z"
-    },
     {
       "query": "site:kth.se OR site:liu.se OR site:gu.se OR site:tuni.fi OR site:oulu.fi vacancy OR lediga jobb PhD OR engineer OR technician interaction OR media OR robotics OR electronics OR FabLab 2027",
       "ts": "2026-12-25T03:13:25Z"
@@ -199,6 +175,30 @@
     {
       "query": "site:careers.utoronto.ca OR site:jobs.mcgill.ca OR site:yorku.ca/jobs OR site:jobs.dayforcehcm.com Canada makerspace OR fabrication OR electronics technician OR media lab OR creative technology 2026 OR 2027",
       "ts": "2026-12-26T11:10:15Z"
+    },
+    {
+      "query": "Canada university electronics technician OR rapid prototyping OR audio visual specialist OR research engineer media OR robotics OR makerspace 2027",
+      "ts": "2026-12-26T19:13:00Z"
+    },
+    {
+      "query": "site:stellenticket.de Elektronik OR Medientechnik OR Prototyping OR FabLab OR Werkstattleitung OR Robotik OR Computer Vision OR KI 2027",
+      "ts": "2026-12-26T19:13:20Z"
+    },
+    {
+      "query": "site:uni-weimar.de OR site:uni-kassel.de OR site:uni-frankfurt.de OR site:uni-leipzig.de OR site:uni-muenster.de Stellenausschreibung OR Bewerbungsfrist Elektronik OR Medien OR Kunst OR Robotik OR AI 2027",
+      "ts": "2026-12-26T19:13:20Z"
+    },
+    {
+      "query": "site:karriere.fraunhofer.de OR site:jobs.fraunhofer.de OR site:desy.de OR site:ptb.de Elektronik OR Sensorik OR Robotik OR Computer Vision OR Prototyping OR Embedded 2027",
+      "ts": "2026-12-26T19:13:20Z"
+    },
+    {
+      "query": "site:web103.reachmee.com OR site:varbi.com OR site:aalto.fi/en/open-positions PhD OR technician OR engineer OR lecturer interaction OR media OR robotics OR electronics OR sound OR fabrication 2027",
+      "ts": "2026-12-26T19:13:20Z"
+    },
+    {
+      "query": "site:uottawa.ca OR site:umanitoba.ca OR site:usask.ca OR site:mun.ca OR site:concordia.ca/hr job OR career makerspace OR fabrication OR electronics technician OR media OR interactive OR sound 2026 OR 2027",
+      "ts": "2026-12-26T19:13:20Z"
     }
   ],
   "seen_external_urls": [
@@ -278,6 +278,7 @@
     "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/mJNxyR",
     "https://ats.talentadore.com/apply/fully-funded-doctoral-researcher-position-in-msca-doctoral-network-intellase/ZzJPKY",
     "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/",
-    "https://www.jobbnorge.no/en/available-jobs/job/311998/phd-candidate-in-multimodal-sensor-data-fusion-for-cultural-heritage"
+    "https://www.jobbnorge.no/en/available-jobs/job/311998/phd-candidate-in-multimodal-sensor-data-fusion-for-cultural-heritage",
+    "https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8762211-industrial-phd-student-spatial-memory-for-spatial-intelligence"
   ]
 }
