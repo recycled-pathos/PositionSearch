@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T03:10:00Z",
+  "updated_at": "2026-12-27T11:17:00Z",
   "targets_last_searched": {
-    "de-academics-media-art": "2026-12-24T03:09:30Z",
+    "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
     "us-creative-tech-faculty": "2026-12-24T19:07:24Z",
-    "de-art-workshops-labs": "2026-12-24T03:09:30Z",
+    "de-art-workshops-labs": "2026-12-27T11:15:30Z",
     "de-academics-ai-sensing": "2026-12-24T11:03:00Z",
     "no-media-art-sound-labs": "2026-12-24T11:03:00Z",
     "us-fabrication-media-labs": "2026-12-25T11:06:00Z",
     "de-zeit-art-media-prof": "2026-12-24T19:07:24Z",
-    "fi-media-art-ai-fabrication": "2026-12-24T11:03:00Z",
+    "fi-media-art-ai-fabrication": "2026-12-27T11:16:10Z",
     "ca-media-workshops-technicians": "2026-12-24T11:04:00Z",
     "kr-english-art-tech-faculty": "2026-12-25T19:11:00Z",
     "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
@@ -29,29 +29,17 @@
     "de-interamt-public-media-labs": "2026-12-25T11:07:00Z",
     "de-art-science-speculative": "2026-12-25T11:06:00Z",
     "kr-english-global-boards": "2026-12-27T03:09:15Z",
-    "kr-english-sound-game-xr": "2026-12-22T03:10:19Z",
+    "kr-english-sound-game-xr": "2026-12-27T11:15:30Z",
     "de-university-makerspaces-fablabs": "2026-12-26T19:13:00Z",
     "nordic-fablab-makerspace-workshops": "2026-12-26T19:13:00Z",
     "de-ai-hci-phd-postdoc": "2026-12-26T19:13:00Z",
     "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z",
-    "de-museums-media-art-tech": "2026-12-24T03:09:15Z",
-    "nordic-phd-hci-media-ai": "2026-12-24T03:09:15Z",
-    "ca-makerspace-prototyping-labs": "2026-12-24T03:09:15Z",
+    "de-museums-media-art-tech": "2026-12-27T11:16:10Z",
+    "nordic-phd-hci-media-ai": "2026-12-27T11:15:30Z",
+    "ca-makerspace-prototyping-labs": "2026-12-27T11:15:30Z",
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:tu-dresden.de OR site:tu-ilmenau.de OR site:tu-chemnitz.de OR site:uni-siegen.de OR site:uni-potsdam.de Stellenausschreibung Elektronik OR FabLab OR Makerspace OR Prototyping OR Physical Computing OR Medientechnik 2027",
-      "ts": "2026-12-25T19:11:00Z"
-    },
-    {
-      "query": "Canada Banff Centre OR SAT Montreal OR Concordia OR OCAD OR Sheridan OR TMU job technician OR lab OR makerspace OR creative technology OR media art OR fabrication 2026 OR 2027",
-      "ts": "2026-12-25T19:11:00Z"
-    },
-    {
-      "query": "site:chalmers.se OR site:lu.se OR site:mau.se OR site:uio.no OR site:uib.no vacancy OR PhD OR engineer OR technician interaction design OR media art OR robotics OR FabLab OR sound 2027",
-      "ts": "2026-12-25T19:11:00Z"
-    },
     {
       "query": "site:b-ite.com OR site:softgarden.io OR site:personio.de Elektronikwerkstatt OR Medienkunst OR Medientechnik OR Prototyping OR FabLab OR Makerspace OR Werkstattleitung 2027",
       "ts": "2026-12-25T19:11:20Z"
@@ -199,6 +187,18 @@
     {
       "query": "site:careers.sfu.ca OR site:jobs.dal.ca OR site:careers.carleton.ca OR site:recruit.concordia.ca OR site:jobs.yorku.ca technician OR coordinator OR engineer OR faculty media OR electronics OR fabrication OR makerspace OR sound 2026 OR 2027",
       "ts": "2026-12-27T03:09:35Z"
+    },
+    {
+      "query": "site:tum.de OR site:uni-stuttgart.de OR site:tu-braunschweig.de OR site:fau.de OR site:tu-dortmund.de Stellenausschreibung Elektronikwerkstatt OR FabLab OR Makerspace OR Prototyping OR Robotik OR Medientechnik 2027",
+      "ts": "2026-12-27T11:15:30Z"
+    },
+    {
+      "query": "site:uni-bremen.de OR site:uni-hannover.de OR site:tu-clausthal.de OR site:uni-paderborn.de OR site:uni-oldenburg.de Stellenausschreibung Elektronik OR Prototyping OR Makerspace OR Robotik OR HCI OR Medien 2027",
+      "ts": "2026-12-27T11:16:10Z"
+    },
+    {
+      "query": "site:dtu.dk OR site:sdu.dk OR site:aau.dk OR site:au.dk vacancy OR PhD OR engineer OR technician robotics OR electronics OR acoustics OR interactive OR AI 2027",
+      "ts": "2026-12-27T11:16:10Z"
     }
   ],
   "seen_external_urls": [
@@ -280,6 +280,10 @@
     "https://laura.fi/en/vacancies/aalto-university/2027-summer-jobs-at-the-department-of-electronics-and-nanoengineering/3974336/",
     "https://www.jobbnorge.no/en/available-jobs/job/311998/phd-candidate-in-multimodal-sensor-data-fusion-for-cultural-heritage",
     "https://huaweiresearchcentergermanyaustria.teamtailor.com/jobs/8762211-industrial-phd-student-spatial-memory-for-spatial-intelligence",
-    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/distributed-and-composable-foundation-model-inference-for-agentic-ai"
+    "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/distributed-and-composable-foundation-model-inference-for-agentic-ai",
+    "https://www.jobbnorge.no/en/available-jobs/job/312846",
+    "https://www.daracademy.dk/fellowship/open-call-text-winter-2026-27",
+    "https://euraxess.ec.europa.eu/jobs/490290",
+    "https://www.aalto.fi/en/open-positions/summer-jobs-at-the-department-of-information-and-communications-engineering-2027"
   ]
 }

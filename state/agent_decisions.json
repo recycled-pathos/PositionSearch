@@ -1,32 +1,677 @@
 {
   "model": "Gemini Flash (agent)",
   "web_searches_used": 10,
-  "elapsed_seconds": 60,
-  "monitored_decisions": [],
-  "broken_portal_audits": [],
-  "proactive_leads": [
+  "elapsed_seconds": 160,
+  "monitored_decisions": [
     {
-      "institution_name": "Aarhus University",
-      "institution_short": "Aarhus University",
-      "country": "DK",
-      "city": "Aarhus",
-      "state": "",
-      "tier": "proactive_institute",
-      "title": "Distributed and Composable Foundation Model Inference for Agentic AI",
-      "title_en": "PhD Fellowship: Distributed and Composable Foundation Model Inference for Agentic AI",
-      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/distributed-and-composable-foundation-model-inference-for-agentic-ai",
-      "summary_en": "PhD fellowship in Electrical and Computer Engineering researching distributed foundation model inference and agentic AI across device-edge-cloud systems.",
+      "job_id": "d026d1049d8a98a3",
+      "decision": "rejected",
+      "reason": "Non-job institutional overview page for HKS Ottersberg."
+    },
+    {
+      "job_id": "93df803c759103e8",
+      "decision": "rejected",
+      "reason": "Non-job campus inauguration news page at HKS Ottersberg."
+    },
+    {
+      "job_id": "26656594f87cee76",
+      "decision": "rejected",
+      "reason": "Non-job studio description page for Arberger Mühle at HKS Ottersberg."
+    },
+    {
+      "job_id": "e23f4487f51a6ca6",
+      "decision": "rejected",
+      "reason": "Non-job research institute overview page (EchoRaum) at HKS Ottersberg."
+    },
+    {
+      "job_id": "a04e0f55f8c5e393",
+      "decision": "rejected",
+      "reason": "Freelance YouTube sports/entertainment video editing outside art/creative-tech/academic scope."
+    },
+    {
+      "job_id": "7f38438d554c141c",
+      "decision": "rejected",
+      "reason": "Student videographer role for a cosmetics school social-media channel, outside scope."
+    },
+    {
+      "job_id": "28dbf49c159589ac",
+      "decision": "rejected",
+      "reason": "Standard Microsoft 365 / IT system administration role unrelated to art, media production, or creative tech."
+    },
+    {
+      "job_id": "31928d5b1b924170",
+      "decision": "rejected",
+      "reason": "Duplicate filter-URL listing for standard Microsoft 365 / IT system administration role."
+    },
+    {
+      "job_id": "3ca6af0ab3260bdd",
+      "decision": "rejected",
+      "reason": "Non-job blog post announcing a film screening at LETsDOK 2026."
+    },
+    {
+      "job_id": "65e2c74066f5d7de",
+      "decision": "rejected",
+      "reason": "Non-job blog post announcing student film award nominations."
+    },
+    {
+      "job_id": "e1ffa5f993f7bc4e",
+      "decision": "rejected",
+      "reason": "Non-job exhibition announcement page."
+    },
+    {
+      "job_id": "ae99bcb88ff72846",
+      "decision": "rejected",
+      "reason": "Non-job literary reading event announcement."
+    },
+    {
+      "job_id": "532e140d0bc7cb35",
+      "decision": "rejected",
+      "reason": "Non-job student design award news article."
+    },
+    {
+      "job_id": "a584a672752f9407",
+      "decision": "rejected",
+      "reason": "Non-job institutional policy statement/news item."
+    },
+    {
+      "job_id": "d9c7f07c7982a395",
+      "decision": "rejected",
+      "reason": "Non-job equal-opportunity committee page."
+    },
+    {
+      "job_id": "a96a80f8f995f6af",
+      "decision": "rejected",
+      "reason": "Non-job university network information page."
+    },
+    {
+      "job_id": "d4ed4ffd6d91fc49",
+      "decision": "rejected",
+      "reason": "Non-job student projects overview page."
+    },
+    {
+      "job_id": "db0111670201e1dc",
+      "decision": "rejected",
+      "reason": "Non-job university teaching-development info page."
+    },
+    {
+      "job_id": "aa411629dd3eb68d",
+      "decision": "rejected",
+      "reason": "Position already filled ('Anställningen är tillsatt') and outside media/tech scope (costume technician)."
+    },
+    {
+      "job_id": "39a6abbfe58a9a89",
+      "decision": "borderline",
+      "confidence": 48,
+      "fit_score": 38,
+      "fit_note": "Senior lecturer in contemporary performing arts/theatre; Swedish for BA/admin, English MA.",
+      "categories": ["tech_and_design"],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Senior Lecturer in Performing Arts – Contemporary Performing Arts Practices",
+      "summary_en": "Senior lecturer in contemporary performing arts and interdisciplinary dramaturgy at Stockholm University of the Arts.",
+      "reason": "Interdisciplinary performing arts lecturer with English-taught MA program, though focused on theatre/dramaturgy."
+    },
+    {
+      "job_id": "b7b4e320553e9595",
+      "decision": "rejected",
+      "reason": "Senior lecturer in theatre costume design outside media art, creative tech, and workshop scope."
+    },
+    {
+      "job_id": "04f3e47843080669",
+      "decision": "rejected",
+      "reason": "Postdoc in computational materials physics (DFT/TCAD semiconductor defects) unrelated to art/media/creative tech."
+    },
+    {
+      "job_id": "b228b0b3c94f9fdc",
+      "decision": "rejected",
+      "reason": "Postdoc in experimental superconducting quantum circuits unrelated to art/media/creative tech."
+    },
+    {
+      "job_id": "b32d3c670bc9c24e",
+      "decision": "rejected",
+      "reason": "Permanent staff scientist in computational water and food systems unrelated to art/media/creative tech."
+    },
+    {
+      "job_id": "e71f43402695849a",
+      "decision": "matched",
+      "confidence": 70,
+      "fit_score": 68,
+      "fit_note": "MSCA PhD positions in optical fiber sensing, photonics, and AI/ML signal processing; English.",
+      "categories": ["electronics_workshops", "ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "PhD Positions under MSCA INSIGHT Doctoral Network (Optical Sensing & AI)",
+      "summary_en": "15 fully funded MSCA PhD positions combining optical fiber environmental sensing, photonics, and ML signal processing.",
+      "reason": "Interdisciplinary sensing, signal processing, and AI/ML doctoral network hosted at Tampere Univ. and European partners."
+    },
+    {
+      "job_id": "87bb2f3649232de9",
+      "decision": "matched",
+      "confidence": 92,
+      "fit_score": 72,
+      "fit_note": "50/50 infrastructure & research Staff Scientist for CIVIT visual lab & Audio Lab; English.",
+      "categories": ["creative_tech", "electronics_workshops", "ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Staff Scientist (Signal Processing – CIVIT Immersive Visual Lab & Audio Lab)",
+      "summary_en": "Operate and develop Tampere University's Centre for Immersive Visual Technologies and Spatial Audio Lab alongside research.",
+      "reason": "Direct fit: 50/50 technical infrastructure lead and researcher for immersive visual display and spatial audio labs."
+    },
+    {
+      "job_id": "2bc6844eed85ea05",
+      "decision": "rejected",
+      "reason": "PhD in VCSEL/laser microelectronics packaging for quantum computing, outside art/media/creative-tech/workshop scope."
+    },
+    {
+      "job_id": "00bd2490e72c30af",
+      "decision": "rejected",
+      "reason": "Tenure-track Assistant Professor in financial accounting unrelated to art/design/media/creative tech."
+    },
+    {
+      "job_id": "e50a57eb30bebc50",
+      "decision": "rejected",
+      "reason": "Tenure-track faculty in power electronics converters and grid stability unrelated to art/design/media/creative tech."
+    },
+    {
+      "job_id": "c694aa794ff9680a",
+      "decision": "rejected",
+      "reason": "Social-sciences research position on right-wing extremism (FORENA) unrelated to art/design/media/creative tech."
+    },
+    {
+      "job_id": "8a6cf727a97cc7fd",
+      "decision": "rejected",
+      "reason": "PhD position in 18th-19th century art history and exhibition history; outside tech/media/creative-tech scope."
+    },
+    {
+      "job_id": "e65d131ace2b1ec3",
+      "decision": "rejected",
+      "reason": "Administrative role in graduate scholarship and funding management unrelated to art/tech/workshops."
+    },
+    {
+      "job_id": "3bec9786d03b89b5",
+      "decision": "borderline",
+      "confidence": 45,
+      "fit_score": 68,
+      "fit_note": "TV-H E13 PhD/research role in power electronics hardware, PCBs, and microcontrollers; German.",
+      "categories": ["electronics_workshops"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "TV-H E13",
+      "deadline": "2027-01-03",
+      "title_en": "Research Associate (TV-H E13) in Power Electronics Hardware & Microcontrollers",
+      "summary_en": "Research associate position at Uni Kassel involving laboratory inverter hardware, PCB design, microcontrollers, and testing.",
+      "reason": "Includes PCB design, microcontroller programming, and electronics test-bench prototyping, though focused on power electronics."
+    },
+    {
+      "job_id": "c1488af538b07f37",
+      "decision": "rejected",
+      "reason": "PhD in marine ship and port battery energy management unrelated to art/design/media/creative tech."
+    },
+    {
+      "job_id": "47466232a57ac8cb",
+      "decision": "borderline",
+      "confidence": 45,
+      "fit_score": 20,
+      "fit_note": "Associate/Full Professor in real-time embedded AI; requires PhD and senior academic record.",
+      "categories": ["ai_in_art", "electronics_workshops"],
+      "role_type": "professorship",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-10",
+      "title_en": "Associate Professor / Professor in Real-Time Embedded AI Systems",
+      "summary_en": "Permanent faculty position in real-time embedded AI systems at NTNU's Department of Engineering Cybernetics.",
+      "reason": "Touches embedded systems and AI, though senior engineering-cybernetics faculty rank."
+    },
+    {
+      "job_id": "96d8d7184748414d",
+      "decision": "rejected",
+      "reason": "Senior faculty role in underwater/marine acoustics engineering outside art/media/creative-tech scope."
+    },
+    {
+      "job_id": "a322ec29fd3a0503",
+      "decision": "borderline",
+      "confidence": 44,
+      "fit_score": 48,
+      "fit_note": "Research assistant in computational linguistics & human-AI interaction; English working language.",
       "categories": ["ai_in_art"],
       "role_type": "academic_artistic_staff",
       "is_student_role": false,
       "pay_grade": null,
-      "deadline": "2027-01-31",
+      "deadline": null,
+      "title_en": "Research Assistant in Computational Linguistics (Human-AI Interaction)",
+      "summary_en": "Research assistantship at University of Gothenburg studying mental health terminology in human-AI interaction and LLMs.",
+      "reason": "Human-AI interaction and LLM evaluation focus, though rooted in computational linguistics/NLP."
+    },
+    {
+      "job_id": "8ac6b2b157c18ae9",
+      "decision": "rejected",
+      "reason": "Biomedical lab research assistant in mitochondrial DNA replication unrelated to art/design/media/tech."
+    },
+    {
+      "job_id": "38f9ee4fc85dfc1b",
+      "decision": "rejected",
+      "reason": "Biomedical lab research assistant in mitochondrial DNA replication unrelated to art/design/media/tech."
+    },
+    {
+      "job_id": "522fa73088765ad4",
+      "decision": "rejected",
+      "reason": "Postdoc-level neuroscience role requiring PhD in biological neuronal networks, outside art/creative-tech scope."
+    },
+    {
+      "job_id": "a89abc634d4db303",
+      "decision": "matched",
+      "confidence": 66,
+      "fit_score": 74,
+      "fit_note": "Analog/digital electronics & motion control engineer at MAX IV; >=3 yrs exp, English.",
+      "categories": ["electronics_workshops"],
+      "role_type": "workshop_lab",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": null,
+      "title_en": "Control System Electronics Engineer for Beamlines (MAX IV)",
+      "summary_en": "Design, build, and commission analog/digital electronics, stepper-motor motion control, and signal systems at MAX IV.",
+      "reason": "Strong analog/digital electronics, motion control, laser/detector hardware, and Python/Linux instrumentation match."
+    },
+    {
+      "job_id": "a4269407f3e6b0a1",
+      "decision": "rejected",
+      "reason": "Medical research grant administration role in immuno-oncology unrelated to art/design/media/tech."
+    },
+    {
+      "job_id": "f2e1964b530175a6",
+      "decision": "rejected",
+      "reason": "Sociology postdoc on AI disinformation and politics requiring PhD, outside art/design/creative-tech/workshop scope."
+    },
+    {
+      "job_id": "534ccdb336958d31",
+      "decision": "rejected",
+      "reason": "Full professorship in comparative political science unrelated to art/design/media/tech."
+    },
+    {
+      "job_id": "0a2915e2e87262a5",
+      "decision": "rejected",
+      "reason": "W2 professorship in data-driven financial controlling unrelated to art/design/media/tech."
+    },
+    {
+      "job_id": "0171bafcdd415a88",
+      "decision": "rejected",
+      "reason": "Vocational carpentry apprenticeship (Ausbildung), not an academic/staff/workshop-lead role."
+    },
+    {
+      "job_id": "e4d6d3518ad9b228",
+      "decision": "rejected",
+      "reason": "Vocational industrial electronics apprenticeship (Ausbildung), not an academic/staff/workshop-lead role."
+    },
+    {
+      "job_id": "4df64e9672a2425e",
+      "decision": "rejected",
+      "reason": "Non-job external funding overview page at Royal Institute of Art."
+    },
+    {
+      "job_id": "916e66046d5aa414",
+      "decision": "rejected",
+      "reason": "Non-job institutional history page at Royal Institute of Art."
+    },
+    {
+      "job_id": "27136e2bfad7bf72",
+      "decision": "rejected",
+      "reason": "Non-job academic areas overview page at Royal Institute of Art."
+    },
+    {
+      "job_id": "0ed4e68c2457e1a6",
+      "decision": "borderline",
+      "confidence": 50,
+      "fit_score": 52,
+      "fit_note": "Part-time adjunct lecturer (4 SWS) in EE fundamentals; requires German & EE degree.",
+      "categories": ["electronics_workshops"],
+      "role_type": "lecturer",
+      "is_student_role": false,
+      "pay_grade": "47 EUR/SWS",
+      "deadline": "2026-12-31",
+      "title_en": "Adjunct Lecturer – Fundamentals of Electrical Engineering 2",
+      "summary_en": "Part-time lecturer (4 SWS) teaching AC circuits, dynamic switching, electromagnetic fields, and transformers at HTW Berlin.",
+      "reason": "Electrical engineering teaching role matching B.Sc. EE background, though foundational engineering rather than media/art."
+    },
+    {
+      "job_id": "8de38b91cc53ef6b",
+      "decision": "rejected",
+      "reason": "Adjunct lecturer in mechanical fluid mechanics unrelated to art/design/media/electronics."
+    },
+    {
+      "job_id": "51b3850e45e1f80e",
+      "decision": "rejected",
+      "reason": "Administrative learning-design and pedagogical support advisor in Norwegian unrelated to art/tech/workshops."
+    },
+    {
+      "job_id": "84939e7b3e121825",
+      "decision": "borderline",
+      "confidence": 45,
+      "fit_score": 22,
+      "fit_note": "Academic program head (Studieleder) for Art, Design, Fashion; requires Norwegian & leadership.",
+      "categories": ["tech_and_design"],
+      "role_type": "other",
+      "is_student_role": false,
+      "pay_grade": null,
+      "deadline": "2027-01-19",
+      "title_en": "Head of Studies – Department of Aesthetic Studies (Art, Design, Fashion)",
+      "summary_en": "Academic leadership role overseeing study programs in art, design, fashion, and communication at OsloMet.",
+      "reason": "Senior academic leadership in art & design department, though administrative and Norwegian-language."
+    },
+    {
+      "job_id": "8c8c8d0e05ddc535",
+      "decision": "rejected",
+      "reason": "R&D research adviser/administrative role unrelated to creative-tech/art/workshop practice."
+    },
+    {
+      "job_id": "53698748f056311a",
+      "decision": "rejected",
+      "reason": "Umantis ATS extended-search form page, not a job posting."
+    },
+    {
+      "job_id": "df70c5047e356f79",
+      "decision": "rejected",
+      "reason": "Non-job SIAT Teaching Assistants navigation/overview page with no active posting details."
+    },
+    {
+      "job_id": "fafabb6d6b9cbfe4",
+      "decision": "rejected",
+      "reason": "Non-job SIAT art installations and exhibitions showcase page."
+    },
+    {
+      "job_id": "f0962751115697bb",
+      "decision": "rejected",
+      "reason": "Non-job SIAT research news page."
+    },
+    {
+      "job_id": "07515ffa3e563360",
+      "decision": "rejected",
+      "reason": "Non-job SIAT people directory page."
+    },
+    {
+      "job_id": "4ce3177e1a8c174d",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "2717fbb902cdf8b9",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "945323762449c259",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "831bbca5cb476940",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "9b174508c0cef37c",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "0d46ddac97c206a8",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "a1243d0799836ed9",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "154963184c43d589",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "74603db659b96c09",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "18c3f11c0d983713",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "c832adf0139e42a9",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "9f411d1e5e5a7da3",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "3819325282327009",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "46c846bc72aa4f78",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "21c6a86ab66b971f",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "9a17e2316a54cb0e",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "d8b0a3dcbe74530b",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT student project showcase page."
+    },
+    {
+      "job_id": "307d16d78ee633e5",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT showcase submission form page."
+    },
+    {
+      "job_id": "d862ba8ca98215d3",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "9aec18cef5656535",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "56b2fd70ef60c529",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase photo gallery page."
+    },
+    {
+      "job_id": "cde4603311a07db3",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "ed9f0784dccce7bf",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "54a3773b58b16d28",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "2265ea9950e16b56",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "25e4e169e15cac23",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "4c2acd78ff01d0b9",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT project showcase archive page."
+    },
+    {
+      "job_id": "378b37267345c1a3",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT spaces and equipment info page."
+    },
+    {
+      "job_id": "48753cc12ce8990d",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT staff and faculty resources page."
+    },
+    {
+      "job_id": "c59acd3583d27e86",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT StudioSIAT courses and funding info page."
+    },
+    {
+      "job_id": "76ee9a4c666874da",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT StudioSIAT editing suites info page."
+    },
+    {
+      "job_id": "94c30d207b5f3365",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT Cappuverse VTuber program info page."
+    },
+    {
+      "job_id": "5f50311c9f7dd3a6",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT VTuber character page."
+    },
+    {
+      "job_id": "30a13afe7fe94828",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT VTuber character page."
+    },
+    {
+      "job_id": "1c8f1612abd34db5",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT VTuber character page."
+    },
+    {
+      "job_id": "beec545587500ef5",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT VTuber student auditions page."
+    },
+    {
+      "job_id": "dde3a5e847b9f075",
+      "decision": "rejected",
+      "reason": "Non-job SFU SIAT VTuber character page."
+    }
+  ],
+  "broken_portal_audits": [],
+  "proactive_leads": [
+    {
+      "institution_name": "University of Stavanger",
+      "institution_short": "UiS Stavanger",
+      "country": "NO",
+      "city": "Stavanger",
+      "state": "Rogaland",
+      "tier": "proactive_institute",
+      "title": "PhD Fellowship in Computer Science",
+      "title_en": "PhD Fellowship in Computer Science (LLMs & Generative AI for Non-Invasive EEG BCIs)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312846",
+      "summary_en": "3-year PhD fellowship developing LLMs and generative AI methods to decode non-invasive EEG brain-computer interface signals.",
+      "categories": ["ai_in_art", "creative_tech"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "NOK 580,000/yr",
+      "deadline": "2027-01-24",
+      "confidence": 78,
+      "fit_score": 76,
+      "fit_note": "PhD fellowship using LLMs/generative AI for non-invasive EEG BCIs; English working language.",
+      "status_tier": "matched",
+      "discovery_query": "nordic-phd-hci-media-ai",
+      "discovery_rationale": "Combines generative AI, LLMs, and brain-computer interfaces in an English-working Norwegian PhD program."
+    },
+    {
+      "institution_name": "Danish Advanced Research Academy (DARA)",
+      "institution_short": "DARA Denmark",
+      "country": "DK",
+      "city": "Copenhagen / Nationwide",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "DARA PhD Fellowship Call - Winter 2026/27",
+      "title_en": "DARA PhD Fellowship Call – Winter 2026/27 (48 Funded PhDs in AI, Data & Tech Sciences)",
+      "url": "https://www.daracademy.dk/fellowship/open-call-text-winter-2026-27",
+      "summary_en": "48 fully funded Danish PhD fellowships across AI, data science, and technical sciences; requires host supervisor endorsement.",
+      "categories": ["ai_in_art", "creative_tech", "electronics_workshops"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "DKK 2,157,000 grant",
+      "deadline": "2027-02-10",
+      "confidence": 74,
+      "fit_score": 75,
+      "fit_note": "Open Danish PhD fellowship call (48 grants) in AI/data/tech sciences; requires host supervisor.",
+      "status_tier": "matched",
+      "discovery_query": "nordic-phd-hci-media-ai",
+      "discovery_rationale": "Open call for self-proposed PhD projects in AI, data science, and technical sciences across Danish universities."
+    },
+    {
+      "institution_name": "Aalto University – Department of Computer Science",
+      "institution_short": "Aalto CS",
+      "country": "FI",
+      "city": "Espoo",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Doctoral Researcher (Faithful Justifications for Automated Decision-making)",
+      "title_en": "Doctoral Researcher in Interpretable AI & Computational Argumentation",
+      "url": "https://euraxess.ec.europa.eu/jobs/490290",
+      "summary_en": "4-year funded PhD position at Aalto CS researching interpretable AI, computational argumentation, and symbolic ML.",
+      "categories": ["ai_in_art"],
+      "role_type": "academic_artistic_staff",
+      "is_student_role": false,
+      "pay_grade": "~3,168 EUR/mo",
+      "deadline": "2027-02-07",
       "confidence": 55,
-      "fit_score": 55,
-      "fit_note": "PhD fellowship in ECE & agentic AI edge inference; English working language",
+      "fit_score": 62,
+      "fit_note": "PhD in interpretable/argumentative AI at Aalto CS; English working language.",
       "status_tier": "borderline",
-      "discovery_query": "site:employment.ku.dk OR site:phd.tech.au.dk OR site:stillinger.aau.dk OR site:vacancies.ntnu.no OR site:jobbnorge.no PhD OR engineer OR technician robotics OR electronics OR sound OR media OR interaction OR AI 2027",
-      "discovery_rationale": "Open English-language PhD fellowship in ECE and agentic/edge AI architectures at Aarhus University with 2027-01-31 deadline."
+      "discovery_query": "fi-media-art-ai-fabrication",
+      "discovery_rationale": "English-working Aalto AI/computational-reasoning doctoral position with open deadline in Feb 2027."
+    },
+    {
+      "institution_name": "Aalto University – Department of Information and Communications Engineering",
+      "institution_short": "Aalto DICE",
+      "country": "FI",
+      "city": "Espoo",
+      "state": "",
+      "tier": "proactive_institute",
+      "title": "Summer Jobs at the Department of Information and Communications Engineering 2027",
+      "title_en": "Summer Research Assistantships 2027 (Audio DSP, Psychoacoustics, FPGA, Wearable Sensors, HRI)",
+      "url": "https://www.aalto.fi/en/open-positions/summer-jobs-at-the-department-of-information-and-communications-engineering-2027",
+      "summary_en": "18 student summer research positions covering psychoacoustics, FFT audio tools, FPGA AI-hardware, textile sensors, and robotics.",
+      "categories": ["creative_tech", "electronics_workshops", "ai_in_art"],
+      "role_type": "student_assistant",
+      "is_student_role": true,
+      "pay_grade": "2,228-2,622 EUR/mo",
+      "deadline": "2027-01-31",
+      "confidence": 80,
+      "fit_score": 15,
+      "fit_note": "Student-only summer research assistantships (BSc/MSc enrolled) in audio/FPGA/AI.",
+      "status_tier": "matched",
+      "discovery_query": "fi-media-art-ai-fabrication",
+      "discovery_rationale": "Strong audio DSP, psychoacoustics, FPGA, and wearable-sensor topics for enrolled BSc/MSc students."
     }
   ]
 }

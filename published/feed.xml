@@ -3,9 +3,45 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-27T03:10:26Z</updated>
+  <updated>2026-12-27T11:17:56Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:87bb2f3649232de9</id>
+    <title>[FI · Tampere Univ.] Staff Scientist (Signal Processing – CIVIT Immersive Visual Lab &amp; Audio Lab)</title>
+    <link href="https://tuni.rekrytointi.com/paikat/?o=A_RJ&amp;jgid=3&amp;jid=3265" rel="alternate" />
+    <updated>2026-12-27T11:17:56Z</updated>
+    <author>
+      <name>Tampere University – Media, Games &amp; Computing</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Original: Staff Scientist (Signal Processing) / Tutkimusympäristöasiantuntija (Signaalinkäsittely) | Location: Tampere | Operate and develop Tampere University's Centre for Immersive Visual Technologies and Spatial Audio Lab alongside research.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:e71f43402695849a</id>
+    <title>[FI · Tampere Univ.] PhD Positions under MSCA INSIGHT Doctoral Network (Optical Sensing &amp; AI)</title>
+    <link href="https://tuni.rekrytointi.com/paikat/?o=A_RJ&amp;jgid=3&amp;jid=3220" rel="alternate" />
+    <updated>2026-12-27T11:17:56Z</updated>
+    <author>
+      <name>Tampere University – Media, Games &amp; Computing</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Original: PhD Positions Available under the MSCA INSIGHT Doctoral Network | EURAXESS | Location: Tampere | 15 fully funded MSCA PhD positions combining optical fiber environmental sensing, photonics, and ML signal processing.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:a89abc634d4db303</id>
+    <title>[SE · Lund / Malmö Art] Control System Electronics Engineer for Beamlines (MAX IV)</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:1000970/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-27T11:17:56Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Original: Control System Electronics Engineer for Beamlines, MAX IV (PA2026/3676) | Location: Malmö / Lund | Design, build, and commission analog/digital electronics, stepper-motor motion control, and signal systems at MAX IV.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:9bd2172a2d810d26</id>
     <title>[DE · HfG Gmünd] Project Staff in Prototyping Lab: Modular Toolkit for Ambient Intelligence &amp; Robotics</title>
@@ -858,17 +894,6 @@
     <summary>Original: Doktorand*in im Teilprojekt "Digitale Souveränität in der mobilen Human-Computer Interaction" Bewerbungsfrist: 14.01.2027 | Location: Köln | Pay grade: TV-L E13 | Deadline: 2027-01-14 | Part-time EG 13 TV-L doctoral position at TH Köln researching digital sovereignty in mobile HCI until Dec 2030.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:e4d6d3518ad9b228</id>
-    <title>[DE · TH Köln / KISD] Apprenticeship as Electronics Technician for Operational Technology</title>
-    <link href="https://karriere.th-koeln.de/job/view/1698/ausbildung-elektroniker-in-fuer-betriebstechnik-start-2027?page_lang=de" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>TH Köln – KISD &amp; Cologne Game Lab</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Original: Ausbildung Elektroniker*in für Betriebstechnik - Start 2027 Bewerbungsfrist: 17.01.2027 | Location: Köln | Deadline: 2027-01-17 | Vocational apprenticeship training program for operational technology electronics at TH Köln.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:61604b5f6eed98c9</id>
     <title>[DE · TH Köln / KISD] Professor of Scenography</title>
     <link href="https://karriere.th-koeln.de/job/view/1713/professur-fuer-szenenbild?page_lang=de" rel="alternate" />
@@ -902,18 +927,6 @@
     <category term="tech_and_design" />
     <category term="ai_in_art" />
     <summary>Original: Doktorand*in im Teilprojekt "Digitale Souveränität als Bildungs- und Gestaltungsaufgabe" Bewerbungsfrist: 14.01.2027 | Location: Köln | Pay grade: TV-L E13 | Deadline: 2027-01-14 | Part-time PhD position (EG 13 TV-L, until Dec 2030) at TH Köln investigating digital sovereignty in education and design.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0171bafcdd415a88</id>
-    <title>[DE · TH Köln / KISD] Carpentry Apprenticeship with Focus on Design-Oriented Furniture Making</title>
-    <link href="https://karriere.th-koeln.de/job/view/1696/ausbildung-tischler-in-schwerpunkt-gestaltungsorientierter-moebelbau-start-2027?page_lang=de" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>TH Köln – KISD &amp; Cologne Game Lab</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="tech_and_design" />
-    <summary>Original: Ausbildung Tischler*in - Schwerpunkt gestaltungsorientierter Möbelbau - Start 2027 Bewerbungsfrist: 17.01.2027 | Location: Köln | Deadline: 2027-01-17 | Apprenticeship for a carpenter specializing in design-oriented furniture construction.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:3285f7c5cacb3e6a</id>
@@ -952,28 +965,6 @@
     <summary>Original: Holmen 2027-01-03 Studieadjunkt/studielektor i digitalt beklædningsdesign og modedesign søges til Det Kongelige Akademi - Arkitektur, Design, Konservering | Location: Copenhagen | Deadline: 2027-01-03 | Four-year part-time teaching role in digital design methods including 3D simulation, digital fabrication, 3D scanning, and AI.</summary>
   </entry>
   <entry>
-    <id>urn:art-uni-jobs-de:28dbf49c159589ac</id>
-    <title>[DE · ifs Köln] Professorship for Production Design (Szenenbild)</title>
-    <link href="https://www.filmschule.de/de/aktuelles?content=All" rel="alternate" />
-    <updated>2026-12-18T13:02:18Z</updated>
-    <author>
-      <name>ifs Internationale Filmschule Köln</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Professur für Szenenbild | Location: Köln | Pay grade: W 2 | A part-time professorship for production design and film scenography at the ifs Internationale Filmschule Köln.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:31928d5b1b924170</id>
-    <title>[DE · ifs Köln] Professor for Production Design / Scenography</title>
-    <link href="https://www.filmschule.de/de/aktuelles?content=event" rel="alternate" />
-    <updated>2026-12-18T13:02:18Z</updated>
-    <author>
-      <name>ifs Internationale Filmschule Köln</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Professur für Szenenbild | Location: Köln | Pay grade: W 2 | Professorship position for Production Design (Szenenbild) at the International Film School Cologne.</summary>
-  </entry>
-  <entry>
     <id>urn:art-uni-jobs-de:94fa12a165feb8b1</id>
     <title>[DE · ifs Köln] Professor for Production Design / Scenography</title>
     <link href="https://www.filmschule.de/de/aktuelles?content=news" rel="alternate" />
@@ -983,5 +974,17 @@
     </author>
     <category term="tech_and_design" />
     <summary>Original: Professur für Szenenbild | Location: Köln | Pay grade: W 2 | Professorship position for Production Design (Szenenbild) at the International Film School Cologne.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:2922dc0e6d34a903</id>
+    <title>[CA · Banff Centre] Assistant Head of Lighting</title>
+    <link href="https://phe.tbe.taleo.net/phe02/ats/careers/v2/viewRequisition?org=BANFFCENTRE&amp;cws=39&amp;rid=6316" rel="alternate" />
+    <updated>2026-12-18T00:23:35Z</updated>
+    <author>
+      <name>Banff Centre for Arts and Creativity</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="tech_and_design" />
+    <summary>Location: Banff | Technical production and lighting design role maintaining fixtures, dimmers, control systems, and rigging for Performing Arts at Banff Centre.</summary>
   </entry>
 </feed>
