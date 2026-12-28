@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T19:12:00Z",
+  "updated_at": "2026-12-28T03:01:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -14,11 +14,11 @@
     "fi-media-art-ai-fabrication": "2026-12-27T11:16:10Z",
     "ca-media-workshops-technicians": "2026-12-27T19:11:00Z",
     "kr-english-art-tech-faculty": "2026-12-25T19:11:00Z",
-    "de-zkm-fraunhofer-dfki": "2026-12-24T11:04:00Z",
+    "de-zkm-fraunhofer-dfki": "2026-12-28T03:00:40Z",
     "se-media-art-interaction-labs": "2026-12-24T19:07:24Z",
-    "eu-euraxess-ai-sensing-robotics": "2026-12-24T11:04:00Z",
+    "eu-euraxess-ai-sensing-robotics": "2026-12-28T03:00:40Z",
     "us-sound-xr-game-art": "2026-12-26T03:12:30Z",
-    "dk-media-art-design-labs": "2026-12-24T19:07:24Z",
+    "dk-media-art-design-labs": "2026-12-28T03:00:40Z",
     "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
     "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
     "kr-english-ai-design-labs": "2026-12-26T11:09:30Z",
@@ -40,30 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:candidate.hr-manager.net OR site:emply.com OR site:laura.fi Denmark OR Finland PhD OR technician OR engineer OR lab OR design OR media OR robotics OR electronics 2027",
-      "ts": "2026-12-26T03:12:30Z"
-    },
-    {
-      "query": "site:uwaterloo.ca OR site:ualberta.ca OR site:ucalgary.ca OR site:queensu.ca OR site:akimbo.ca makerspace OR fabrication OR electronics technician OR media art OR creative technology OR physical computing 2026 OR 2027",
-      "ts": "2026-12-26T03:12:30Z"
-    },
-    {
-      "query": "site:.de Stellenausschreibung Bewerbungsfrist 2027 Elektronikwerkstatt OR Medienwerkstatt OR Prototyping OR FabLab OR Physical Computing OR Medienkunst",
-      "ts": "2026-12-26T03:12:45Z"
-    },
-    {
-      "query": "site:.de Wissenschaftlicher Mitarbeiter OR Laboringenieur OR PhD HCI OR Physical Computing OR Sensorik OR Robotik OR Creative AI Bewerbungsfrist 2027",
-      "ts": "2026-12-26T03:12:45Z"
-    },
-    {
-      "query": "site:oraclecloud.com OR site:talentech.com OR site:mynetworkglobal.com OR site:phd.tech.au.dk OR site:rekrytointi.com Denmark OR Sweden OR Norway OR Finland PhD OR technician OR engineer interaction OR robotics OR media OR electronics OR AI 2027",
-      "ts": "2026-12-26T03:12:45Z"
-    },
-    {
-      "query": "site:dayforcehcm.com OR site:njoyn.com OR site:workinculture.ca OR site:taleo.net Canada technician OR coordinator OR faculty OR researcher media OR makerspace OR fabrication OR electronics OR interactive OR sound 2026 OR 2027",
-      "ts": "2026-12-26T03:12:45Z"
-    },
     {
       "query": "site:dfki.de OR site:fraunhofer.de OR site:dlr.de OR site:leibniz-gemeinschaft.de OR site:helmholtz.de PhD OR Engineer OR Researcher computer vision OR robotics OR remote sensing OR embedded OR interactive 2027",
       "ts": "2026-12-26T03:12:45Z"
@@ -199,6 +175,30 @@
     {
       "query": "site:auarts.ca OR site:nscad.ca OR site:phi.ca OR site:sheridancollege.ca OR site:emilycarr.ca job OR career OR faculty OR technician 2026 OR 2027 media OR fabrication OR electronics OR interactive",
       "ts": "2026-12-27T19:11:30Z"
+    },
+    {
+      "query": "site:service.bund.de OR site:myscience.de Elektronikwerkstatt OR Medientechnik OR Medienkunst OR Prototyping OR Sensorik OR Robotik OR KI 2027",
+      "ts": "2026-12-28T03:00:40Z"
+    },
+    {
+      "query": "site:jobs.dfki.de OR site:stellen.mpg.de OR site:b-ite.com OR site:softgarden.io Elektronik OR Prototyping OR Robotik OR Sensorik OR Computer Vision OR KI OR Medientechnik 2027",
+      "ts": "2026-12-28T03:01:00Z"
+    },
+    {
+      "query": "site:academicpositions.se OR site:academicpositions.dk OR site:academicpositions.no OR site:academicpositions.fi OR site:academicpositions.de 2027 PhD OR engineer OR technician OR lecturer media OR design OR robotics OR electronics OR AI",
+      "ts": "2026-12-28T03:01:00Z"
+    },
+    {
+      "query": "site:careers.mcgill.ca OR site:jobs.utoronto.ca OR site:workinculture.ca OR site:akimbo.ca 2027 OR 2026 technician OR coordinator OR engineer OR faculty makerspace OR fabrication OR electronics OR media art OR sound",
+      "ts": "2026-12-28T03:01:00Z"
+    },
+    {
+      "query": "site:nordmedianetwork.org/latest/vacant-positions OR site:thehub.io OR site:graduateland.com Denmark OR Sweden OR Norway OR Finland 2027 PhD OR engineer OR designer creative tech OR AI OR robotics OR sound OR media",
+      "ts": "2026-12-28T03:01:00Z"
+    },
+    {
+      "query": "site:hs-furtwangen.de OR site:h-ka.de OR site:hs-esslingen.de OR site:hs-heilbronn.de OR site:hs-ulm.de Stellenausschreibung Bewerbungsfrist 2027 Labor OR Elektronik OR Prototyping OR Medien OR KI OR Robotik",
+      "ts": "2026-12-28T03:01:00Z"
     }
   ],
   "seen_external_urls": [
