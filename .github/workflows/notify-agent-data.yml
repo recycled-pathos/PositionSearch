@@ -1,0 +1,14 @@
+name: Notify Agent Data Push
+
+on:
+  push:
+    branches: ["agent-data"]
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Signal agent-data update
+        run: echo "agent-data updated"
