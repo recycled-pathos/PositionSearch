@@ -29,7 +29,7 @@ TRANSIENT_RETENTION_HOURS = 72
 PROACTIVE_DATELESS_TTL_DAYS = 28
 LEDGER_RETENTION_DAYS = 90
 MAX_NEW_PROACTIVE_PER_RUN = 8
-MAX_TOTAL_PROACTIVE = 60
+MAX_TOTAL_PROACTIVE = 200
 MAX_LOG_RECENT_RUNS = 25
 MAX_LOG_PENDING_FETCH = 80
 MAX_LOG_RECENT_REJECTIONS = 250
@@ -564,13 +564,11 @@ def publish_agent_run(
         proactive_jobs.append(kept)
         seen_canonical_urls.add(ourl)
 
-    proactive_added = 0
+    new_proactive_jobs: list[dict[str, Any]] = []
     for lead in decisions_doc.get("proactive_leads") or []:
         if not isinstance(lead, dict):
             continue
-        if proactive_added >= MAX_NEW_PROACTIVE_PER_RUN:
-            break
-        if len(proactive_jobs) >= MAX_TOTAL_PROACTIVE:
+        if len(new_proactive_jobs) >= MAX_NEW_PROACTIVE_PER_RUN:
             break
         safe_url = sanitize_proactive_url(str(lead.get("url") or ""))
         if not safe_url or safe_url in seen_canonical_urls:
@@ -641,9 +639,21 @@ def publish_agent_run(
             "fit_score": _normalize_optional_score(lead.get("fit_score")),
             "fit_note": sanitize_text_field(lead.get("fit_note") or "", max_len=140),
         }
-        proactive_jobs.append(proactive_rec)
+        new_proactive_jobs.append(proactive_rec)
         seen_canonical_urls.add(safe_url)
-        proactive_added += 1
+
+    proactive_added = len(new_proactive_jobs)
+    if len(proactive_jobs) + proactive_added > MAX_TOTAL_PROACTIVE:
+        keep_existing = max(0, MAX_TOTAL_PROACTIVE - proactive_added)
+        proactive_jobs.sort(
+            key=lambda j: (
+                int(j["fit_score"]) if isinstance(j.get("fit_score"), (int, float)) else int(j.get("llm_confidence") or 50),
+                str(j.get("first_seen") or ""),
+            ),
+            reverse=True,
+        )
+        proactive_jobs = proactive_jobs[:keep_existing]
+    proactive_jobs.extend(new_proactive_jobs)
 
     raw_public_jobs = _sort_jobs(list(final_jobs_by_id.values()) + proactive_jobs)
     all_public_jobs: list[dict[str, Any]] = []

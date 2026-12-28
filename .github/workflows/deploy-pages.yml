@@ -1,9 +1,12 @@
 name: Validate & Deploy GitHub Pages
 
 on:
+  workflow_run:
+    # Fires ~30-45s after any Cloud Agent push to agent-data (runs strictly from trusted main).
+    workflows: ["Notify Agent Data Push"]
+    types: [completed]
   schedule:
-    # Check hourly at off-peak minute :23 so deploys & Discord alerts land within ~1h
-    # of any Cloud Agent push. Skips immediately if live Pages already matches.
+    # Fallback hourly check at off-peak minute :23. Skips immediately if live Pages already matches.
     - cron: "23 * * * *"
   push:
     branches: ["main"]
@@ -83,7 +86,7 @@ jobs:
 
           curl -fsSL --max-time 10 "${SITE_URL}/data/jobs.json" -o prev_live_jobs.json || true
 
-          if [ "$EVENT_NAME" = "schedule" ] && [ "$FORCE_DEPLOY" != "true" ] && [ -f prev_live_jobs.json ]; then
+          if { [ "$EVENT_NAME" = "schedule" ] || [ "$EVENT_NAME" = "workflow_run" ]; } && [ "$FORCE_DEPLOY" != "true" ] && [ -f prev_live_jobs.json ]; then
             LIVE_TS=$(python -c 'import json; print(json.load(open("prev_live_jobs.json")).get("generated_at", ""))' 2>/dev/null || true)
             NEW_TS=$(python -c 'import json; print(json.load(open("agent_data/published/data/jobs.json")).get("generated_at", ""))' 2>/dev/null || true)
             if [ -n "$LIVE_TS" ] && [ "$LIVE_TS" = "$NEW_TS" ]; then

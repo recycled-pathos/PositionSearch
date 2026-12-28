@@ -940,6 +940,77 @@ universities:
         self.assertNotIn('"config", "user.name"', sync_src)
         self.assertIn("positionsearch-agent@users.noreply.invalid", sync_src)
 
+    def test_proactive_cap_evicts_lowest_fit_existing_instead_of_dropping_new_leads(self) -> None:
+        from scraper import publish_agent_run as par
+
+        with tempfile.TemporaryDirectory() as tmp:
+            wt = Path(tmp) / "wt"
+            state_dir = wt / "state"
+            pub_data = wt / "published" / "data"
+            state_dir.mkdir(parents=True)
+            pub_data.mkdir(parents=True)
+            now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+            existing = [
+                {
+                    "job_id": f"old-{i}",
+                    "university_id": f"proactive-{i}",
+                    "university_name": f"Institute {i}",
+                    "university_short": f"Inst {i}",
+                    "country": "DE",
+                    "tier": "proactive_institute",
+                    "title": f"Existing Role {i}",
+                    "url": f"https://inst{i}.example.org/jobs/{i}",
+                    "snippet": "Existing role.",
+                    "categories": ["creative_tech"],
+                    "role_type": "workshop_lab",
+                    "is_student_role": False,
+                    "llm_classified": True,
+                    "llm_relevant": True,
+                    "llm_confidence": 80,
+                    "fit_score": 20 if i == 0 else 75,
+                    "status_tier": "matched",
+                    "first_seen": now_iso,
+                    "last_seen": now_iso,
+                    "source": "proactive_discovery",
+                }
+                for i in range(par.MAX_TOTAL_PROACTIVE)
+            ]
+            (pub_data / "jobs.json").write_text(json.dumps({"schema_version": 5, "jobs": existing}), encoding="utf-8")
+            (state_dir / "run_diff.json").write_text(
+                json.dumps({"run_diff_id": "diff-evict", "generated_at": now_iso, "changed_universities": [], "unchanged_ids": [], "deferred_uni_ids": [], "broken_or_suspicious": []}),
+                encoding="utf-8",
+            )
+            (state_dir / "pending_fetch_snapshots.json").write_text(json.dumps({"universities": {}}), encoding="utf-8")
+            (state_dir / "agent_decisions.json").write_text(
+                json.dumps({
+                    "monitored_decisions": [],
+                    "broken_portal_audits": [],
+                    "proactive_leads": [{
+                        "institution_name": "Fresh Lab",
+                        "institution_short": "Fresh Lab",
+                        "country": "DE",
+                        "title": "Brand New FabLab Lead",
+                        "title_en": "Brand New FabLab Lead",
+                        "url": "https://freshlab.example.org/jobs/new-1",
+                        "summary_en": "New fabrication lab position.",
+                        "categories": ["electronics_workshops"],
+                        "role_type": "workshop_lab",
+                        "confidence": 90,
+                        "fit_score": 88,
+                        "status_tier": "matched",
+                    }],
+                }),
+                encoding="utf-8",
+            )
+
+            telemetry = publish_agent_run(state_worktree_dir=wt)
+            self.assertEqual(telemetry["proactive_added"], 1)
+            self.assertEqual(telemetry["proactive_active_total"], par.MAX_TOTAL_PROACTIVE)
+            out_doc = json.loads((pub_data / "jobs.json").read_text(encoding="utf-8"))
+            urls = {j["url"] for j in out_doc["jobs"]}
+            self.assertIn("https://freshlab.example.org/jobs/new-1", urls)
+            self.assertNotIn("https://inst0.example.org/jobs/0", urls)
+
 
 if __name__ == "__main__":
     unittest.main()
