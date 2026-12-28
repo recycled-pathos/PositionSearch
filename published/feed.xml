@@ -3,9 +3,34 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-28T11:17:57Z</updated>
+  <updated>2026-12-28T19:12:49Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:2e8cd77a9e48ad0b</id>
+    <title>[US · Texas A&amp;M] Assistant Professor in Artificial Intelligence and Animation</title>
+    <link href="https://apply.interfolio.com/195058" rel="alternate" />
+    <updated>2026-12-28T19:12:49Z</updated>
+    <author>
+      <name>Texas A&amp;M University</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Tenure-Track: Assistant Professor in Artificial Intelligence and Animation | Location: College Station | Tenure-track Assistant Professor at PVFA &amp; Virtual Production Institute researching AI-driven animation, motion capture, and realtime interactive systems.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:ee65cac98f76a676</id>
+    <title>[US · Texas A&amp;M] Assistant Professor of Scenic and Technical Design</title>
+    <link href="https://apply.interfolio.com/195055" rel="alternate" />
+    <updated>2026-12-28T19:12:49Z</updated>
+    <author>
+      <name>Texas A&amp;M University</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Tenure-Track: Assistant Professor of Scenic and Technical Design | Location: College Station | Tenure-track Assistant Professor in PVFA focusing on digital stage, interactive systems, robotics, and mixed-reality performance.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:c0e3a148339ca2ba</id>
     <title>[SE · SKH Stockholm] PhD Positions in Performative and Media Practices (5 positions)</title>
@@ -966,29 +991,5 @@
     </author>
     <category term="tech_and_design" />
     <summary>Original: Künstlerische*r Mitarbeiter*in (w/m/d/x) Kommunikationsdesign/Informationsdesign | Location: Halle (Saale) | Deadline: 2027-01-17 | Part-time (50%, 3-year) artistic staff role in Communication Design and Information Design (BA/MA) at Burg Halle.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:28f2ddb03b08ffce</id>
-    <title>[DE · TH Köln / KISD] Professorship (W2) for Creative Technologies in 3D Animation and VFX</title>
-    <link href="https://karriere.th-koeln.de/job/view/1704/professur-fuer-kreativtechnologien-in-3d-animation-und-vfx?page_lang=de" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>TH Köln – KISD &amp; Cologne Game Lab</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Professur für Kreativtechnologien in 3D Animation und VFX Bewerbungsfrist: 18.01.2027 | Location: Köln | Pay grade: W 2 | Deadline: 2027-01-18 | Fixed-term part-time W2 professorship in creative technologies for 3D animation and VFX at TH Köln.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:1bc010437a7f3751</id>
-    <title>[DE · TH Köln / KISD] PhD Candidate in Digital Sovereignty in Mobile Human-Computer Interaction</title>
-    <link href="https://karriere.th-koeln.de/job/view/1690/doktorand-in-im-teilprojekt-digitale-souveraenitaet-in-der-mobilen-human-computer-interaction?page_lang=de" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>TH Köln – KISD &amp; Cologne Game Lab</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Original: Doktorand*in im Teilprojekt "Digitale Souveränität in der mobilen Human-Computer Interaction" Bewerbungsfrist: 14.01.2027 | Location: Köln | Pay grade: TV-L E13 | Deadline: 2027-01-14 | Part-time EG 13 TV-L doctoral position at TH Köln researching digital sovereignty in mobile HCI until Dec 2030.</summary>
   </entry>
 </feed>

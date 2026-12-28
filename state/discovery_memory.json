@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T11:17:00Z",
+  "updated_at": "2026-12-28T19:12:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -22,48 +22,24 @@
     "ca-art-tech-faculty": "2026-12-28T11:16:10Z",
     "de-sound-stage-av-tech": "2026-12-28T11:16:10Z",
     "kr-english-ai-design-labs": "2026-12-26T11:09:30Z",
-    "de-game-xr-vfx-film": "2026-12-25T11:06:00Z",
+    "de-game-xr-vfx-film": "2026-12-28T19:11:05Z",
     "eu-euraxess-art-tech": "2026-12-28T11:15:30Z",
-    "ca-hexagram-research-labs": "2026-12-25T11:06:00Z",
+    "ca-hexagram-research-labs": "2026-12-28T19:11:05Z",
     "us-art-ai-hci-boards": "2026-12-26T19:13:00Z",
-    "de-interamt-public-media-labs": "2026-12-25T11:07:00Z",
+    "de-interamt-public-media-labs": "2026-12-28T19:11:05Z",
     "de-art-science-speculative": "2026-12-28T11:16:10Z",
     "kr-english-global-boards": "2026-12-27T03:09:15Z",
     "kr-english-sound-game-xr": "2026-12-27T11:15:30Z",
     "de-university-makerspaces-fablabs": "2026-12-26T19:13:00Z",
     "nordic-fablab-makerspace-workshops": "2026-12-26T19:13:00Z",
     "de-ai-hci-phd-postdoc": "2026-12-26T19:13:00Z",
-    "us-makerspace-prototyping-technicians": "2026-12-23T19:07:00Z",
+    "us-makerspace-prototyping-technicians": "2026-12-28T19:11:05Z",
     "de-museums-media-art-tech": "2026-12-27T11:16:10Z",
     "nordic-phd-hci-media-ai": "2026-12-27T11:15:30Z",
     "ca-makerspace-prototyping-labs": "2026-12-27T11:15:30Z",
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:ubc.ca OR site:mcmaster.ca OR site:uwo.ca OR site:banffcentre.ca OR site:sat.qc.ca job OR career makerspace OR fabrication OR electronics technician OR media art OR creative technology 2026 OR 2027",
-      "ts": "2026-12-26T11:09:30Z"
-    },
-    {
-      "query": "site:zkm.de OR site:hkw.de OR site:deutsches-museum.de OR site:bauhaus-dessau.de OR site:smb.museum Stellenausschreibung OR Karriere OR Jobs Medientechnik OR Ausstellungstechnik OR Medienkunst OR Elektronik OR Digital 2026 OR 2027",
-      "ts": "2026-12-26T11:10:15Z"
-    },
-    {
-      "query": "site:karriere.tu-berlin.de OR site:karriere.kit.edu OR site:jobs.rwth-aachen.de OR site:karriere.tu-darmstadt.de OR site:stellen.uni-hamburg.de Elektronik OR Prototyping OR Makerspace OR Robotik OR Computer Vision OR Physical Computing 2027",
-      "ts": "2026-12-26T11:10:15Z"
-    },
-    {
-      "query": "site:lu.varbi.com OR site:uu.varbi.com OR site:kth.varbi.com OR site:jobbnorge.no/en/available-jobs/job PhD OR engineer OR technician interaction OR robotics OR electronics OR sound OR media OR AI 2027",
-      "ts": "2026-12-26T11:10:15Z"
-    },
-    {
-      "query": "site:tuni.rekrytointi.com OR site:helsinki.fi/en/about-us/careers OR site:lut.fi/en/about-us/work-us OR site:jobportal.ku.dk PhD OR researcher OR specialist signal processing OR robotics OR interaction OR media OR electronics 2027",
-      "ts": "2026-12-26T11:10:15Z"
-    },
-    {
-      "query": "site:careers.utoronto.ca OR site:jobs.mcgill.ca OR site:yorku.ca/jobs OR site:jobs.dayforcehcm.com Canada makerspace OR fabrication OR electronics technician OR media lab OR creative technology 2026 OR 2027",
-      "ts": "2026-12-26T11:10:15Z"
-    },
     {
       "query": "Canada university electronics technician OR rapid prototyping OR audio visual specialist OR research engineer media OR robotics OR makerspace 2027",
       "ts": "2026-12-26T19:13:00Z"
@@ -199,6 +175,30 @@
     {
       "query": "site:universityaffairs.ca OR site:universityaffairs.ca/search-job new media OR creative technology OR digital media OR fabrication OR sound OR interaction design 2026 OR 2027",
       "ts": "2026-12-28T11:16:10Z"
+    },
+    {
+      "query": "site:tu-dresden.de OR site:uni-freiburg.de OR site:uni-tuebingen.de OR site:uni-bonn.de OR site:uni-saarland.de Stellenausschreibung Elektronik OR Prototyping OR Robotik OR Computer Vision OR KI OR Medientechnik 2027",
+      "ts": "2026-12-28T19:11:05Z"
+    },
+    {
+      "query": "site:uni-freiburg.de 00005331 OR 00005330 OR 00005287 OR 00005321 OR \"Elektronik Service Center\" OR Neurorobotics",
+      "ts": "2026-12-28T19:11:30Z"
+    },
+    {
+      "query": "site:academics.de OR site:jobs.zeit.de Bewerbungsfrist 2027 Elektronik OR Prototyping OR FabLab OR Werkstattleitung OR Sound OR Game OR XR",
+      "ts": "2026-12-28T19:11:30Z"
+    },
+    {
+      "query": "site:uio.no OR site:uib.no OR site:umu.se OR site:oulu.fi OR site:gu.se vacancy OR PhD OR engineer OR technician interaction OR media OR robotics OR AI OR sound OR electronics 2027",
+      "ts": "2026-12-28T19:11:30Z"
+    },
+    {
+      "query": "site:torontomu.ca OR site:ocadu.ca OR site:uwaterloo.ca OR site:ualberta.ca OR site:uoguelph.ca job OR posting makerspace OR fabrication OR electronics technician OR media lab OR creative technology 2027",
+      "ts": "2026-12-28T19:11:30Z"
+    },
+    {
+      "query": "site:apply.interfolio.com creative technology OR new media OR physical computing OR interaction design OR digital fabrication OR sound art 2027",
+      "ts": "2026-12-28T19:11:30Z"
     }
   ],
   "seen_external_urls": [
@@ -291,6 +291,12 @@
     "https://euraxess.ec.europa.eu/jobs/485765",
     "https://jobs.zeit.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-m-w-d-75-100-fuer-das-themenfeld-datengetriebene-verfahrensinnovation-sensorik-und-ki-universitaet-stuttgart-1113461",
     "https://www.academics.com/jobs/professorship-m-f-d-w2-with-tenure-track-to-w3-of-computer-vision-technische-universitaet-nuernberg-1113047",
-    "https://www.academics.com/jobs/research-associate-phd-candidate-m-f-d-leibniz-institut-fuer-wissensmedien-iwm-1113467"
+    "https://www.academics.com/jobs/research-associate-phd-candidate-m-f-d-leibniz-institut-fuer-wissensmedien-iwm-1113467",
+    "https://apply.interfolio.com/195055",
+    "https://apply.interfolio.com/195058",
+    "https://apply.interfolio.com/196043",
+    "https://www.academics.de/jobs/professur-w-m-d-analog-und-digitalelektronik-hochschule-fuer-angewandte-wissenschaften-kempten-1113496",
+    "https://hiring.jhu.edu/careers/job/1133915853708",
+    "https://www.sfu.ca/fass/research/scholars-in-residence/shadbolt-fellowship.html"
   ]
 }
