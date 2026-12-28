@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T03:01:30Z",
+  "updated_at": "2026-12-28T11:17:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -10,24 +10,24 @@
     "de-academics-ai-sensing": "2026-12-27T19:11:00Z",
     "no-media-art-sound-labs": "2026-12-27T19:11:00Z",
     "us-fabrication-media-labs": "2026-12-25T11:06:00Z",
-    "de-zeit-art-media-prof": "2026-12-24T19:07:24Z",
+    "de-zeit-art-media-prof": "2026-12-28T11:15:30Z",
     "fi-media-art-ai-fabrication": "2026-12-27T11:16:10Z",
     "ca-media-workshops-technicians": "2026-12-27T19:11:00Z",
     "kr-english-art-tech-faculty": "2026-12-25T19:11:00Z",
     "de-zkm-fraunhofer-dfki": "2026-12-28T03:00:40Z",
-    "se-media-art-interaction-labs": "2026-12-24T19:07:24Z",
+    "se-media-art-interaction-labs": "2026-12-28T11:15:30Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-28T03:00:40Z",
     "us-sound-xr-game-art": "2026-12-26T03:12:30Z",
     "dk-media-art-design-labs": "2026-12-28T03:00:40Z",
-    "ca-art-tech-faculty": "2026-12-25T03:13:00Z",
-    "de-sound-stage-av-tech": "2026-12-25T03:13:00Z",
+    "ca-art-tech-faculty": "2026-12-28T11:16:10Z",
+    "de-sound-stage-av-tech": "2026-12-28T11:16:10Z",
     "kr-english-ai-design-labs": "2026-12-26T11:09:30Z",
     "de-game-xr-vfx-film": "2026-12-25T11:06:00Z",
-    "eu-euraxess-art-tech": "2026-12-25T03:13:00Z",
+    "eu-euraxess-art-tech": "2026-12-28T11:15:30Z",
     "ca-hexagram-research-labs": "2026-12-25T11:06:00Z",
     "us-art-ai-hci-boards": "2026-12-26T19:13:00Z",
     "de-interamt-public-media-labs": "2026-12-25T11:07:00Z",
-    "de-art-science-speculative": "2026-12-25T11:06:00Z",
+    "de-art-science-speculative": "2026-12-28T11:16:10Z",
     "kr-english-global-boards": "2026-12-27T03:09:15Z",
     "kr-english-sound-game-xr": "2026-12-27T11:15:30Z",
     "de-university-makerspaces-fablabs": "2026-12-26T19:13:00Z",
@@ -40,22 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-24T03:09:15Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:dfki.de OR site:fraunhofer.de OR site:dlr.de OR site:leibniz-gemeinschaft.de OR site:helmholtz.de PhD OR Engineer OR Researcher computer vision OR robotics OR remote sensing OR embedded OR interactive 2027",
-      "ts": "2026-12-26T03:12:45Z"
-    },
-    {
-      "query": "site:uni-hamburg.de OR site:lmu.de OR site:uni-saarland.de OR site:mpi-inf.mpg.de OR site:uni-ulm.de PhD OR Wissenschaftlicher Mitarbeiter HCI OR robotics OR physical computing OR interactive media OR computer vision 2027",
-      "ts": "2026-12-26T11:09:30Z"
-    },
-    {
-      "query": "site:fu-berlin.de OR site:hu-berlin.de OR site:uni-tuebingen.de OR site:uni-bonn.de OR site:uni-koeln.de Stellenausschreibung OR PhD Elektronik OR Medientechnik OR Computer Vision OR Robotik OR Digital Humanities 2027",
-      "ts": "2026-12-26T11:09:30Z"
-    },
-    {
-      "query": "site:lth.se OR site:umu.se OR site:uit.no OR site:utu.fi OR site:jyu.fi vacancy OR PhD OR engineer OR technician robotics OR computer vision OR sound OR interaction design OR electronics 2027",
-      "ts": "2026-12-26T11:09:30Z"
-    },
     {
       "query": "site:ubc.ca OR site:mcmaster.ca OR site:uwo.ca OR site:banffcentre.ca OR site:sat.qc.ca job OR career makerspace OR fabrication OR electronics technician OR media art OR creative technology 2026 OR 2027",
       "ts": "2026-12-26T11:09:30Z"
@@ -199,6 +183,22 @@
     {
       "query": "site:hs-furtwangen.de OR site:h-ka.de OR site:hs-esslingen.de OR site:hs-heilbronn.de OR site:hs-ulm.de Stellenausschreibung Bewerbungsfrist 2027 Labor OR Elektronik OR Prototyping OR Medien OR KI OR Robotik",
       "ts": "2026-12-28T03:01:00Z"
+    },
+    {
+      "query": "site:jobs.helmholtz.de OR site:karriere.dlr.de OR site:fz-juelich.de OR site:kit.edu Elektronik OR Sensorik OR Robotik OR Computer Vision OR Embedded OR Prototyping 2027",
+      "ts": "2026-12-28T11:15:30Z"
+    },
+    {
+      "query": "site:mcgill.ca OR site:uwaterloo.ca OR site:queensu.ca OR site:utoronto.ca OR site:ucalgary.ca technician OR engineer OR specialist makerspace OR electronics OR fabrication OR robotics OR media 2027",
+      "ts": "2026-12-28T11:15:30Z"
+    },
+    {
+      "query": "site:academics.com Germany PhD OR researcher OR engineer OR technician robotics OR computer vision OR AI OR electronics OR media OR interaction 2027",
+      "ts": "2026-12-28T11:16:10Z"
+    },
+    {
+      "query": "site:universityaffairs.ca OR site:universityaffairs.ca/search-job new media OR creative technology OR digital media OR fabrication OR sound OR interaction design 2026 OR 2027",
+      "ts": "2026-12-28T11:16:10Z"
     }
   ],
   "seen_external_urls": [
@@ -289,6 +289,8 @@
     "https://euraxess.ec.europa.eu/jobs/488155",
     "https://job-boards.eu.greenhouse.io/constructorknowledgelabs/jobs/5073226101",
     "https://euraxess.ec.europa.eu/jobs/485765",
-    "https://jobs.zeit.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-m-w-d-75-100-fuer-das-themenfeld-datengetriebene-verfahrensinnovation-sensorik-und-ki-universitaet-stuttgart-1113461"
+    "https://jobs.zeit.de/jobs/wissenschaftliche-r-mitarbeiter-in-doktorand-in-m-w-d-75-100-fuer-das-themenfeld-datengetriebene-verfahrensinnovation-sensorik-und-ki-universitaet-stuttgart-1113461",
+    "https://www.academics.com/jobs/professorship-m-f-d-w2-with-tenure-track-to-w3-of-computer-vision-technische-universitaet-nuernberg-1113047",
+    "https://www.academics.com/jobs/research-associate-phd-candidate-m-f-d-leibniz-institut-fuer-wissensmedien-iwm-1113467"
   ]
 }
