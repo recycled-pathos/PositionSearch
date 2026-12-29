@@ -1,6 +1,6 @@
 {
-  "run_diff_id": "diff-20261228T062026Z",
-  "generated_at": "2026-12-28T06:20:26Z",
+  "run_diff_id": "diff-20261229T070033Z",
+  "generated_at": "2026-12-29T07:00:33Z",
   "universities_meta": {
     "abk-karlsruhe": {
       "id": "abk-karlsruhe",
@@ -1444,7 +1444,7 @@
         "Datenschutzhinweise"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "abk-stuttgart": {
       "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
@@ -1474,7 +1474,7 @@
         "mark.weiss@abk-stuttgart.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "adbk-muenchen": {
       "resolved_url": "https://www.adbk.de/de/aktuell/stellenangebote.html",
@@ -1489,7 +1489,7 @@
         "Stellenangebote"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "adbk-nuernberg": {
       "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
@@ -1500,17 +1500,17 @@
         "https://karriere.adbk-nuernberg.de/jobposting/cd4ee1d85cbba68154fe5c883556f718dbc5729e0": "20700acb572f3c05",
         "https://karriere.adbk-nuernberg.de/jobposting/d4f50ec283ae233b1e65f39954805f0ddbfdf4170": "cdf354ad675e2d4f"
       },
-      "main_text_hash": "2b68b434079e96e8",
+      "main_text_hash": "ab06ad3d9b641900",
       "main_lines": [
         "Zum Schließen scrollen",
         "Stellenanzeigen",
         "aktuelle Stellenausschreibungen an der Akademie",
         "© AdBK Nürnberg",
         "Zum Schließen scrollen",
-        "Für Studieninteressierte",
-        "Mappenberatungen in allen Klassen!",
         "Zwecklos, unüberwacht, synthetisch",
         "14. — 15. Januar 2027",
+        "Für Studieninteressierte",
+        "Mappenberatungen in allen Klassen!",
         "Doris Gerstl",
         "in stiller Trauer",
         "aktuelle Stellenausschreibungen",
@@ -1624,7 +1624,7 @@
         "Hochschulleitung"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "alanus-hochschule": {
       "resolved_url": "https://www.alanus.edu/karriere/",
@@ -1680,7 +1680,7 @@
         "JETZT ANMELDEN"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "burg-halle": {
       "resolved_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
@@ -1717,7 +1717,7 @@
         "Besoldungsordnung W"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-auarts": {
       "resolved_url": "https://www.auarts.ca/about-auarts/careers-at-auarts",
@@ -1752,7 +1752,7 @@
         "or 403.284.7647."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-banff": {
       "resolved_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
@@ -1811,7 +1811,7 @@
         "Toggle Accordion"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-concordia": {
       "resolved_url": "https://www.concordia.ca/finearts/about/jobs.html",
@@ -1845,7 +1845,7 @@
         "please visit Human Resources"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-ecuad": {
       "resolved_url": "https://ecuad.ca/careers-at-ecu/",
@@ -1856,7 +1856,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-nscad": {
       "resolved_url": "https://nscad.ca/careers/",
@@ -1884,7 +1884,7 @@
         "Hiring Practices"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-ocad": {
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
@@ -1960,7 +1960,7 @@
         "Toggle Accordion"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dffb-berlin": {
       "resolved_url": "https://www.dffb.de/service/jobs/",
@@ -1988,7 +1988,7 @@
         "Momentan haben wir leider keine Stelle ausgeschrieben. Schau doch einfach später noch einmal vorbei."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-aarch": {
       "resolved_url": "https://aarch.varbi.com/",
@@ -2013,7 +2013,7 @@
         "Zur Startseite"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-designskolen-kolding": {
       "resolved_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
@@ -2043,7 +2043,7 @@
         "Få mere at vide om Designskolen Kolding som organisation"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-filmskolen": {
       "resolved_url": "https://www.filmskolen.dk/ledige-stillinger",
@@ -2063,7 +2063,7 @@
         "Den Dansle Filmskole søger en faglærer til dokumentarinstruktøruddannelsen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-itu": {
       "resolved_url": "https://en.itu.dk/about-itu/vacancies",
@@ -2138,7 +2138,7 @@
         "Meet Fei Fei, an accountant at the IT University of Copenhagen. Hear her share her journey from starting with no prior experience to finding professional growth, flexibility, and a strong sense of community. A story about a workplace that supports both ambition and work-life balance."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-kunstakademiet": {
       "resolved_url": "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger",
@@ -2152,8 +2152,8 @@
         "På denne side slås ledige stillinger op. Hvis der er ledige stillinger, kan du klikke på stillings-linket, og du vil komme videre til jobopslaget i statens digitale rekrutteringssystem.",
         "Foto: Jan Søndergaard"
       ],
-      "zero_streak": 9,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 10,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-royal-academy": {
       "resolved_url": "https://royaldanishacademy.com/en/vacancies",
@@ -2183,7 +2183,7 @@
         "Vision and strategy"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-uniarts": {
       "resolved_url": "https://www.uniarts.fi/en/open-positions/",
@@ -2225,7 +2225,7 @@
         "Business unit: Yhteiset toiminnot"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "filmakademie-bw": {
       "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
@@ -2264,7 +2264,7 @@
         "veronika.heyden@filmakademie.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "filmuniversitaet-babelsberg": {
       "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
@@ -2283,7 +2283,7 @@
         "Hochschulorganisation"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "folkwang-essen": {
       "resolved_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
@@ -2427,7 +2427,7 @@
         "Gleichstellung"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hbk-braunschweig": {
       "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
@@ -2454,7 +2454,7 @@
         "professionalisierung@hbk-bs.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hbk-essen": {
       "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
@@ -2474,7 +2474,7 @@
         "Derzeit sind keine Berufungsverfahren offen."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hbksaar": {
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
@@ -2493,7 +2493,7 @@
         "Hochschule für Musik Saar (HfM Saar)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hdm-stuttgart": {
       "resolved_url": "https://hdm-stuttgart.de/karriere/stellenangebote",
@@ -2533,7 +2533,7 @@
         "Mehr erfahren"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfbk-dresden": {
       "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
@@ -2551,7 +2551,7 @@
         "datenschutz©hfbk-dresden.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfbk-hamburg": {
       "resolved_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
@@ -2566,7 +2566,7 @@
         "Stellenausschreibungen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hff-muenchen": {
       "resolved_url": "https://www.hff-muc.de/de_DE/jobs",
@@ -2594,7 +2594,7 @@
         "i.bauer@hff-muc.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfg-gmuend": {
       "resolved_url": "https://recruitingapp-5454.de.umantis.com/Jobs/All",
@@ -2636,7 +2636,7 @@
         "Jetzt bewerben"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfg-karlsruhe": {
       "resolved_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen/",
@@ -2655,7 +2655,7 @@
         "Stellenausschreibung: Künstlerischer Mitarbeiter / Künstlerische Mitarbeiterin Künstlerische Fotografie (m/w/d) - Bewerbungsschluss 25.1.27"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfg-offenbach": {
       "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
@@ -2669,15 +2669,15 @@
         "jobs@hfg-offenbach.de",
         "Die Texte der Stellenangebote werden von den ausschreibenden Unternehmen zur Verfügung gestellt und geben nicht die Meinung der Redaktion wieder. Die Verantwortung für Inhalt und Richtigkeit der Angebote liegt bei den Inserenten. Eine Haftung jeglicher Art insbesondere für die Inhalte von weiterführ",
         "Jobbörse 2026",
-        "vor 11 Tagen",
+        "vor 12 Tagen",
         "Freiberufliche Kursleitung (m/w/d) für Kinderzeichenkurse",
         "auf Honorarbasis, vor Ort",
-        "vor 14 Tagen",
+        "vor 15 Tagen",
         "Visuelle Identität für ein unabhängiges Filmstudio",
-        "vor 18 Tagen",
+        "vor 19 Tagen",
         "Fotograf/in gesucht Lifestyle- und Editorial-Projekt",
         "Rhein-Main-Gebiet, auf Honorarbasis",
-        "vor 18 Tagen",
+        "vor 19 Tagen",
         "Werkstudent_in (m/w/d) Industrial Designtem",
         "Idstein/Taunus, bzw. remote",
         "Werkstudent_in Marketing & Kommunikation (m/w/d)",
@@ -2735,8 +2735,8 @@
         "Hochschule für Gestaltung Offenbach am Main, Schlossstraße 31, 63065 Offenbach/M,",
         "Tel. 069.80059-0"
       ],
-      "zero_streak": 5,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 6,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfk-bremen": {
       "resolved_url": "https://www.hfk-bremen.de/de/stellenausschreibungen",
@@ -2792,7 +2792,7 @@
         "www.dsn-group.de"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfm-karlsruhe": {
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
@@ -2867,27 +2867,29 @@
         "=>> Stellenausschreibung Meister/-in Veranstaltungstechnik (m/w/d) Schwerpunkt Bühne [pdf]"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfmt-hamburg": {
       "resolved_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
       "status": "ok",
       "note": "",
-      "total_candidates": 2,
+      "total_candidates": 3,
       "url_hashes": {
-        "https://stelle.pro/jobposting/3d8bbf62d6c804a5e54a1ef00850e317749086ce0": "50268eca5bac066d",
-        "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0": "256b775fd5a16707"
+        "https://stelle.pro/jobposting/3d8bbf62d6c804a5e54a1ef00850e317749086ce0": "1ae05fc2ffe267fb",
+        "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0": "41a8645eda761a46",
+        "https://stelle.pro/jobposting/98bb0d590f35eaec036482ff11a4c9fc03ee67c20": "cb2842ac3353f427"
       },
-      "main_text_hash": "fb1b82fa0be27b32",
+      "main_text_hash": "e554dc158cf7dcb2",
       "main_lines": [
         "Stellenausschreibungen und Vergabe von Lehraufträgen",
         "Wir freuen uns, dass Sie sich für die Mitarbeit an der Hochschule für Musik und Theater Hamburg interessieren!",
         "Folgende Stellen bzw. Lehraufträge sind zurzeit ausgeschrieben:",
         "Professur für das Fach Sprechbildung",
+        "Promotionsstelle im Forschungsfeld Kultur- und Medienmanagement (Dr. phil.)",
         "Promovend:in für das Fach Musikwissenschaft"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hgb-leipzig": {
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
@@ -2913,7 +2915,7 @@
         "zwischen Hochschule und Personalrat zur Umsetzung des Rahmenkodex an der HGB Leipzig."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hks-ottersberg": {
       "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
@@ -3114,14 +3116,14 @@
         "ab sofort, 33 Std./Wo. (Teilzeit), Mo-Fr im Tagdienst, unbefristet"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "ifs-koeln": {
       "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "status": "ok",
       "note": "",
-      "total_candidates": 18,
+      "total_candidates": 19,
       "url_hashes": {
         "https://www.filmschule.de/de/aktuelles/jobs/ausbildung-fachinformatiker-systemintegration-mwd": "96d5428cad6ee735",
         "https://www.filmschule.de/de/aktuelles/jobs/ausbildung-veranstaltungskaufleute-mwd": "44e7f361f3a489a4",
@@ -3130,11 +3132,12 @@
         "https://www.filmschule.de/de/aktuelles/jobs/microsoft-365-fachinformatiker-fuer-systemintegration-mwd": "60e7a81cee630eff",
         "https://www.filmschule.de/de/aktuelles/jobs/professur-fuer-kreativtechnologien-3d-animation-und-vfx": "b902d8f6fb917fcd",
         "https://www.filmschule.de/de/aktuelles/jobs/professur-fuer-szenenbild": "91a1fccdbd0ef098",
+        "https://www.filmschule.de/de/aktuelles/jobs/referent-mwd-der-abteilung-creative-europe-desk-nrw": "4fdcee734ccfd7dd",
         "https://www.filmschule.de/de/aktuelles/jobs/video-editor-cutter-mwd-fuer-youtube-freie-mitarbeit": "023c7799f2cc6afb",
         "https://www.filmschule.de/de/aktuelles/jobs/werkstudent-videograf-filmmaker-mwd": "5c18d8cfb8e39592",
-        "https://www.filmschule.de/de/aktuelles?content=All": "dcf554f284620d36",
-        "https://www.filmschule.de/de/aktuelles?content=event": "dcf554f284620d36",
-        "https://www.filmschule.de/de/aktuelles?content=news": "dcf554f284620d36",
+        "https://www.filmschule.de/de/aktuelles?content=All": "be8d35684b5cde6a",
+        "https://www.filmschule.de/de/aktuelles?content=event": "be8d35684b5cde6a",
+        "https://www.filmschule.de/de/aktuelles?content=news": "be8d35684b5cde6a",
         "https://www.filmschule.de/de/aktuelles/jobs/arkenzora-ehemals-talentiq-entertainment-sucht-einen-acting-coach": "726882c49006e6f6",
         "https://www.filmschule.de/de/aktuelles/jobs/bewirb-dich-fuer-das-asa-programm-2027-und-setze-dich-den-bereichen-theater-und-film": "d5a6b0b34d3b25cc",
         "https://www.filmschule.de/de/aktuelles/jobs/projekt-imagefilm-fuer-die-koelsch-haetz-nachbarschaftshilfen": "3cb0d4c13a5d6775",
@@ -3142,20 +3145,24 @@
         "https://www.filmschule.de/de/jobs/inserat": "a76ee7b4ac40ce3f",
         "https://www.filmschule.de/de/newsletter-programm": "7ecc218c1ff693e5"
       },
-      "main_text_hash": "2e9d5b83b5e909eb",
+      "main_text_hash": "3633bd3a9b81990a",
       "main_lines": [
         "Content type",
         "Intern/Extern",
         "unentgeltliche Projektarbeit",
+        "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+        "Ab sofort, befristet bis zum 30.06.2028",
+        "Film- und Medienstiftung NRW GmbH",
+        "| Anstellung",
         "Microsoft 365 Fachinformatiker für Systemintegration (m/w/d)",
         "Schwerpunkt Microsoft 365, Cloud-Administration & IT-Infrastruktur ; Ab 01.02.2027",
         "Film- und Medienstiftung NRW GmbH",
         "| Anstellung",
+        "Jobangebot einstellen",
         "Ausbildung Veranstaltungskaufleute (m/w/d)",
         "Ausbildungsstart: 01.08.2027",
         "Film- und Medienstiftung NRW GmbH",
         "| Anstellung",
-        "Jobangebot einstellen",
         "Ausbildung Fachinformatiker Systemintegration (m/w/d)",
         "Ausbildungsstart: 01.08.2027",
         "Film- und Medienstiftung NRW GmbH",
@@ -3210,8 +3217,7 @@
         "Mit unserem Newsletter"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "kh-berlin": {
       "resolved_url": "https://kh-berlin.de/bewerbung/stellenangebote",
@@ -3241,7 +3247,7 @@
         "§ 100 des Berliner Hochschulgesetzes."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "khm-koeln": {
       "resolved_url": "https://www.khm.de/jobs/",
@@ -3290,7 +3296,7 @@
         "+49 221 20189 - 0"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "kunstakademie-duesseldorf": {
       "resolved_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
@@ -3309,7 +3315,7 @@
         "Klicken Sie auf den Pfeil, um die Stellenausschreibung zu öffnen."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "kunstakademie-muenster": {
       "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
@@ -3352,7 +3358,7 @@
         "Ernennung/Einstellung zum: Sommersemester 2027"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "merz-akademie": {
       "resolved_url": "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/",
@@ -3388,7 +3394,7 @@
         "Studienberatung Master"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "muthesius-kiel": {
       "resolved_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
@@ -3481,8 +3487,7 @@
         "Alle Arbeiten in der Galerie >"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "no-aho": {
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1646",
@@ -3499,25 +3504,141 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "no-khio": {
       "resolved_url": "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1",
       "status": "ok",
       "note": "",
-      "total_candidates": 5,
+      "total_candidates": 1,
       "url_hashes": {
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/308167/professor-foersteamanuensis-i-opera-avdeling-operahoegskolen": "d1399c3eb8070d4a",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/308421/professor-foersteamanuensis-i-koreografi": "5cea9727cd148ba9",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309262/dekan-ved-avdeling-dans": "207632c499ad58a6",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309600/programkoordinator-avdeling-operahoegskolen": "a8aedb0ef74c3c43",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/312468/foerstekonsulent-seniorkonsulent-i-studieadministrasjonen": "d64b19e9959c1d62"
+        "https://khio.no/avdelinger/dans": "a5e1c99b7aecfe67"
       },
-      "main_text_hash": "",
-      "main_lines": [],
+      "main_text_hash": "f2f2ab664903eeb4",
+      "main_lines": [
+        "Ledige stillinger",
+        "https://www.jobbnorge.no",
+        "Kunsthøgskolen i Oslo",
+        "<![CDATA[ Professor/førsteamanuensis i opera - avdeling Operahøgskolen ]]>",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/308167/professor-foersteamanuensis-i-opera-avdeling-operahoegskolen",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/308167/professor-foersteamanuensis-i-opera-avdeling-operahoegskolen",
+        "Fri, 27 Nov 2026 00:00:00 GMT",
+        "Thu, 10 Sep 2026 13:18:08 GMT",
+        "Tirsdag 5. januar 2027",
+        "Kunsthøgskolen i Oslo (KHiO)",
+        "Kunsthøgskolen i Oslo (KHiO",
+        ") er en nasjonalt ledende, vitenskapelig høgskole og er landets største statlige utdanningsinstitusjon for kunstnere og designere. Det faglige miljøet er aktivt i utdanning, forskning, kunstnerisk utviklingsarbeid og formidling.",
+        "KHiO består av seks avdelinger: Design, Kunstakademiet, Kunst og håndverk, Operahøgskolen, Teaterhøgskolen og Dans, samt fem seksjoner for felles administrativ forvaltning. KHiO har cirka 600 studenter, 200 årsverk og rundt 750 time- og gjestelærere.",
+        "KHiO tilbyr utdanninger på bachelor- og masternivå, samt doktorgradsprogram (ph.d.) i kunstnerisk utviklingsarbeid. KHiO holder til i den gamle Seilduksfabrikken på Grünerløkka i Oslo, og er ett av Nord-Europas største anlegg for kunst- og designutdanning.",
+        "Operahøgskolen har ansvar for utdanning, formidling og kunstnerisk utviklingsarbeid innen opera og utdanner operasangere på høyt kunstnerisk nivå.",
+        "Avdelingen tilbyr årsstudium og master i opera i tillegg til en master med spesialisering i operaregi i samarbeid med Teaterhøgskolen. Utdanningen kombinerer individuell kunstnerisk utvikling, faglig kompetanse med arbeid i et profesjonelt scenekunstmiljø. Avdelingen har også stipendiater innen kuns",
+        "Operahøgskolen samarbeider tett med Den Norske Opera & Ballett og arrangerer operaprosjekter med flere andre profesjonelle aktører både nasjonalt og internasjonalt. Avdelingen har et internasjonalt fagmiljø med både faste ansatte og gjestelærere.",
+        "Nærmere opplysninger om avdelingen finner du på:",
+        "http://www.khio.no/studier/operahogskolen",
+        "Om stillingen",
+        "Ved Operahøgskolen er det ledig en 35% fast stilling som professor/førsteamanuensis i opera.",
+        "Stilling er ledig fra 1. august 2027.",
+        "Arbeidsoppgaver og ansvarsområder",
+        "Undervisning og veiledning i klassisk sang på bachelor- og masternivå",
+        "Deltakelse i programråd",
+        "Delta i avdelingens planlegging av sceniske prosjekter, mesterklasser, konserter og repertoar",
+        "Følge opp studenternes sceneprøver",
+        "Bidra til utviklingen av fagmiljøet",
+        "Fagadministrative oppgaver må påregnes",
+        "Det forutsettes at den som ansettes, deltar aktivt i avdelingens og fagområdets strategiske utvikling, bidrar i den faglige debatten og er med på å profilere institusjonen eksternt.",
+        "Deltakelse i regelmessige kollegiemøter ved Operahøgskolen er obligatorisk. Undervisningen foregår på norsk/skandinavisk og engelsk",
+        "Kvalifikasjonskrav",
+        "Du må dokumentere:",
+        "Utdanning innen opera fra Norge eller tilsvarende utdanning fra utlandet",
+        "Dyptgående kunnskap om operakunsten, herunder forståelse for ulike stilarter",
+        "Erfaring med og interesse for planlegging og fagadministrasjon",
+        "Det vil for øvrig bli lagt vekt på:",
+        "Evne til å skape et stimulerende, åpent og trygt læringsmiljø og bidra til et godt arbeidsmiljø",
+        "Gode samarbeidsevner",
+        "Evne til å arbeide strukturert og langsiktig.",
+        "Kvalifikasjonskrav for førsteamanuensis",
+        "Doktorgrad innen relevant fagområde, eller kompetanse på tilsvarende nivå dokumentert enten ved vitenskapelig arbeid eller kunstnerisk arbeid av samme omfang og kvalitet,",
+        "Utdanningsfaglig kompetanse jf.",
+        "Kvalifikasjonskrav for professor",
+        "Doktorgrad innen relevant fagområde, eller kompetanse på tilsvarende nivå dokumentert enten ved vitenskapelig arbeid eller kunstnerisk arbeid av samme omfang og kvalitet,",
+        "Utdanningsfaglig kompetanse jf.",
+        "Vesentlige bidrag til forskning eller kunstnerisk utviklingsarbeid på høyeste nivå, i samsvar med internasjonale eller nasjonale standarder innen fagområdet.",
+        "For begge stillingsnivåene gjelder:",
+        "Relevant og omfattende kunstnerisk erfaring som utøver innen opera på høyt nivå",
+        "Dyptgående kunnskap om operakunsten og forståelse for ulike stilarter",
+        "Erfaring med undervisning av klassisk sang på høyeste nivå",
+        "Evne til å formidle forskjellige metoder og praksiser til studenter",
+        "Reflektert og bevisst holdning til egen undervisnings- og veiledervirksomhet",
+        "God kunnskap om fagområdet og et relevant nasjonalt og internasjonalt nettverk innen opera og beslektede kunstneriske uttrykk",
+        "Muntlige og skriftlige ferdigheter i norsk eller et annet skandinavisk språk på minimum nivå B2, samt gode ferdigheter i engelsk.",
+        "Det kan gjøres unntak fra enkelte kvalifikasjonskrav ved ansettelse, jf. § 3-9.",
+        "Personlige egenskaper",
+        "Svært gode kommunikasjons- og samarbeidsevner.",
+        "Evne til å skape et stimulerende, åpent og trygt læringsmiljø.",
+        "Evne til å utvikle studentenes kreativitet og tekniske ferdigheter i et helhetlig perspektiv.",
+        "Evne til å bidra til et åpent og godt arbeidsmiljø.",
+        "Kunsthøgskolen tilbyr",
+        "Et kreativt og engasjerende arbeidsmiljø i flotte lokaler på Grünerløkka",
+        "Gode utviklingsmuligheter",
+        "Stort kunst- og kulturtilbud",
+        "Trening i arbeidstiden",
+        "God pensjonsordning og mulighet for gunstig lån i Statens Pensjonskasse",
+        "Lønn etter statens regulativ - brutto som Professor: kr 800 000-940 000, som Førsteamanuensis kr 720 000-820 000 i 100% stilling, avhengig av kvalifikasjoner. Til fradrag i lønn går 2 % lovfestet innskudd i Statens pensjonskasse.",
+        "Søknaden bør formuleres slik at kompetanse ut ifra kvalifikasjonskrav som nevnt over kommer tydelig fram. Søknaden bør videre inneholde en redegjørelse og refleksjon rundt egen undervisningsfilosofi i tilknytning til kunstnerisk praksis, samt motivasjon for stillingen.",
+        "Som vedlegg til søknaden skal følge:",
+        "Vitnemål og attester",
+        "Fyldig dokumentert oversikt over kunstnerisk virksomhet / utviklingsarbeid - se neste avsnitt",
+        "Dokumentasjon av pedagogisk virksomhet",
+        "Annet materiale som har relevans for stillingen",
+        "Dokumentasjon av kunstnerisk virksomhet/utviklingsarbeid skal bestå av:",
+        "Dokumentasjon av konserter, forestillinger o.a. ved for eksempel program, katalog, turnéliste, samt omtaler eller kritikker i anerkjente publikasjoner",
+        "Publikasjoner basert på søkerens skapende og/eller utøvende virksomhet Kunstneriske priser og/eller konsertengasjement",
+        "Søker har mulighet å henvise til hjemmesider som viser dokumentasjon av kunstnerisk virksomhet/utviklingsarbeid. Det er da viktig at søker uthever hva som ønskes vurdert.",
+        "Det er anledning til å levere inntil 10 kunstneriske arbeider. Søker skal sende inn et eget vedlegg til søknaden med oversikt over innsendte vedlegg / arbeid.",
+        "Søknad, CV og dokumentasjon skal sendes inn via vårt elektroniske rekrutteringsverktøy Jobbnorge. Annet søknadsmateriale som ikke kan lastes opp elektronisk ettersendes pr post i 4 eksemplarer, og skal være innsendt HR, innen søknadsfristens utløp.",
+        "Postadresse: Kunsthøgskolen i Oslo v/HR, Postboks 6853 St. Olavs plass, 0130 Oslo, Norge.",
+        "Vurderingsprosedyre",
+        "Søkerens kvalifikasjoner vurderes av en sakkyndig komité oppnevnt av avdelingen. Komiteen vurderer ikke søknader og dokumentasjon sendt etter fristens utløp. Etter at sakkyndig komiteen har avgitt sin uttalelse vil innstillingsutvalget foreta en vurdering av de av søkerne som komiteen har funnet fag",
+        "Kvalifiserte søkere kan bli bedt om å holde en prøveforelesning/gjennomføre en vstudentveiledning.",
+        "Ansettelsesutvalget for faglige stillinger har ansettelsesmyndighet.",
+        "Generelle krav",
+        "Den som ansettes, må rette seg etter de lover og regler som til enhver tid gjelder for statlig virksomhet generelt, og universiteter og høgskoler spesielt, og må være forberedt på organisatoriske og arbeidsmessige endringer. Det kan være aktuelt med endring av arbeidsoppgaver på grunn av fremtidig u",
+        "Den statlige arbeidsstyrken skal i størst mulig grad gjenspeile mangfoldet i befolkningen.",
+        "KHiO oppfordrer alle kvalifiserte kandidater til å søke uansett alder, kjønn, nedsatt funksjonsevne, hull i CV, religion, nasjonal eller etnisk bakgrunn.",
+        "Vi gjør oppmerksom på at søkeres navn kan bli offentlig selv om søkeren ber om ikke å bli ført opp på søkerliste (jf.Offl. § 25). Søkeren vil i så fall bli varslet om dette og gitt anledning til å trekke søknaden.",
+        "Høgskolens ansettelsesutvalget er tilsettingsmyndighet.",
+        "UN1 - Undervisnings- og forskerstillinger",
+        "<![CDATA[ Programkoordinator - avdeling Operahøgskolen ]]>",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/309600/programkoordinator-avdeling-operahoegskolen",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/309600/programkoordinator-avdeling-operahoegskolen",
+        "Fri, 27 Nov 2026 00:00:00 GMT",
+        "Tue, 06 Oct 2026 10:05:59 GMT",
+        "Tirsdag 5. januar 2027",
+        "Om Kunsthøgskolen i Oslo (KHiO)",
+        "Kunsthøgskolen i Oslo (KHiO",
+        ") er en nasjonalt ledende, vitenskapelig høgskole og er landets største statlige utdanningsinstitusjon for kunstnere og designere. Det faglige miljøet er aktivt i utdanning, forskning, kunstnerisk utviklingsarbeid og formidling.",
+        "KHiO består av seks avdelinger: Design, Kunstakademiet, Kunst og håndverk, Operahøgskolen, Teaterhøgskolen og Dans, samt fem seksjoner for felles administrativ forvaltning. KHiO har cirka 600 studenter, 200 årsverk og rundt 750 time- og gjestelærere.",
+        "KHiO tilbyr utdanninger på bachelor- og masternivå, samt doktorgradsprogram (ph.d.) i kunstnerisk utviklingsarbeid. KHiO holder til i den gamle Seilduksfabrikken på Grünerløkka i Oslo, og er ett av Nord-Europas største anlegg for kunst- og designutdanning.",
+        "Operahøgskolen har ansvar for utdanning, formidling og kunstnerisk utviklingsarbeid innen opera og utdanner operasangere på høyt kunstnerisk nivå.",
+        "Avdelingen tilbyr årsstudium og master i opera i tillegg til en master med spesialisering i operaregi i samarbeid med Teaterhøgskolen. Utdanningen kombinerer individuell kunstnerisk utvikling, faglig kompetanse med arbeid i et profesjonelt scenekunstmiljø. Avdelingen har også stipendiater innen kuns",
+        "Operahøgskolen samarbeider tett med Den Norske Opera & Ballett og arrangerer operaprosjekter med flere andre profesjonelle aktører både nasjonalt og internasjonalt. Avdelingen har et internasjonalt fagmiljø med både faste ansatte og gjestelærere.",
+        "Nærmere opplysninger om avdelingen finner du på:",
+        "http://www.khio.no/studier/operahogskolen",
+        "Om stillingen",
+        "Ved Operahøgskolen er det ledig en 65 % fast stilling som programkoordinator for Operahøgskolens studietilbud, årsenhet i opera og masterstudium i opera.",
+        "Programkoordinatoren har en sentral rolle i den administrative gjennomføringen av studieprogrammene. Stillingen er organisatorisk plassert ved Operahøgskolen og rapporterer til dekan. Programkoordinatoren samarbeider tett med dekan, fagansatte, studenter og administrative tjenester for å sikre god k",
+        "Stillingen er ledig fra 1. august 2027 eller etter nærmere avtale",
+        "Arbeidsoppgaver og ansvarsområder",
+        "Ansvar for planlegging, koordinering og utforming av semester- og undervisningsplan i henhold til studieplanene.",
+        "Ansvar for gjennomføring av studentvurderinger, oppnevning av sensor og eksamen i henhold til studieplanen.",
+        "Bistå dekan med å fordeling og oppfølging av fagansattes undervisningsoppgaver i henhold til arbeidsplaner.",
+        "Engasjere gjestelærere, timelærere og veiledere i samråd med programmets fagmiljø.",
+        "Ansvar for logistikk og administrasjon knyttet til programmet, avdelingen og utviklingsprosjekter.",
+        "Forefallende oppgaver knyttet til den daglige driften av avdelingen.",
+        "Tett samarbeid med dekan, ansatte, gjestelærere, studenter og programråd."
+      ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "rsh-duesseldorf": {
       "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
@@ -3673,7 +3794,7 @@
         "Kirchenmusik"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-beckmans": {
@@ -3685,7 +3806,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "se-kkh": {
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
@@ -3740,8 +3861,7 @@
         "Kungl. Konsthögskolan söker adjunkt med inriktning rörlig bild och konstnärlig digitalitet"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-24T05:59:07Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "se-konstfack": {
       "resolved_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
@@ -3776,7 +3896,7 @@
         "Sista ansökningsdag:"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "se-skh": {
       "resolved_url": "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE",
@@ -3826,8 +3946,7 @@
         "Adjunkt i film och media med inriktning immersiva medier"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "staedelschule-frankfurt": {
       "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
@@ -3837,8 +3956,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 9,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 10,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "udk-berlin": {
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
@@ -3853,8 +3972,8 @@
         "Seite per E-Mail weiterempfehlen",
         "Seite auf Facebook weiterempfehlen"
       ],
-      "zero_streak": 9,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 10,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "bauhaus-weimar": {
       "resolved_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
@@ -3884,7 +4003,7 @@
         "99425 Weimar"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-sfu": {
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
@@ -4229,7 +4348,7 @@
         "IAT 313 The Tavern"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-26T05:49:14Z"
     },
     "ca-tmu": {
@@ -4367,7 +4486,7 @@
         "Terms & Conditions"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "ca-york": {
       "resolved_url": "https://www.yorku.ca/about/careers/",
@@ -4432,7 +4551,7 @@
         "Connect with York University"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "dk-aau": {
       "resolved_url": "https://www.stillinger.aau.dk/",
@@ -4479,7 +4598,7 @@
         "Skal AAU være din næste arbejdsplads?"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fh-muenster-msd": {
       "resolved_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
@@ -4489,8 +4608,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 9,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 10,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fh-potsdam": {
       "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
@@ -4535,8 +4654,8 @@
         "anke.vetter@fh-potsdam.de",
         "+49 331 580-3400"
       ],
-      "zero_streak": 1,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 2,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-aalto": {
       "resolved_url": "https://www.aalto.fi/en/open-positions",
@@ -4544,28 +4663,28 @@
       "note": "",
       "total_candidates": 20,
       "url_hashes": {
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Associate-Professor--Sustainable-Industrial-Production_R48669": "13cc107688988147",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Associate-Professor-Furniture-Design_R48750": "106b8989c85042b4",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor--Contemporary-Graphic-Design-Practices_R48856": "78da11379cc796e0",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor-in-Computer-Science_R48623-1": "7042796bc48223f5",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Doctoral-Researcher-in-Experimental-Physics-of-Soft-Interfaces-and-Adhesion_R48955": "11fcbdef41f03659",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Doctoral-Researcher-in-Responsible-AI-in-Craft_R48811": "4be87ce9df923f6c",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/OLED-Technology-Business-Developer_R49089": "2d120dfd8db32e7e",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Opintoneuvoja_R48827-2": "09d632fe9968588d",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Biochemistry---Enzymes_R48869": "650f68b9bd877415",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Data-driven-protein-design-and-analysis_R48787": "62760f89a1c6cebc",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--SFQ-Electronics-for-Superconducting-Autonomous-Quantum-Processor_R48831": "bec380dc5e94b268",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher-in-Autonomous-Superconducting-Quantum-Processors--Cryogenic-Measurements-and-Readout_R48822-2": "ae2db81ee2a53ea0",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher-in-Entrepreneurship_R48912": "2e2c6e59aaec6d04",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-researcher-in-Cloud-and-Network-Computing_R48427-2": "7cddb0000f9ffa6f",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits_R47444": "2ac0577cc08db21a",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4": "b7b17322f4e706bf",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Manager--AI-Research_R48792": "27b1635c89275ebe",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Students-Wanted-for-Summer-Jobs-at-the-School-of-Chemical-Engineering-2027_R49053": "6698909ad91d240c",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/XMLNAME-2027-Summer-Jobs-at-the-Department-of-Electronics-and-Nanoengineering_R48940-4": "a286343bade57976",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi/Visiting-Researcher-in-Aalto-University-School-of-Arts--Design-and-Architecture--unfunded-position-_R32051": "331c83ed2cb45eb1"
+        "https://www.aalto.fi/en/open-positions/doctoral-researcher-for-atomic-layer-deposition-and-heterogeneous-catalysis": "59d1362edf2dd36f",
+        "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-future-ice-conditions-related-risks-on-offshore-wind-and-related-energy": "cc3671924ccef014",
+        "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-theoretical-quantum-materials-0": "2a2088f85c72faa5",
+        "https://www.aalto.fi/en/open-positions/open-application-for-aalto-university": "6c857038e673c36b",
+        "https://www.aalto.fi/en/open-positions/opintoneuvoja-8": "c025250553290f03",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-data-driven-protein-design-and-analysis": "5545a16771af993b",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-cloud-and-network-computing": "e14fd617d2fea621",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-entrepreneurship": "6ca088f2f9a32c4c",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-computational-materials-science-0": "bde63e8a2a381676",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits": "9de4c6be24904da2",
+        "https://www.aalto.fi/en/open-positions/project-controller-10": "c597466bbb7b5044",
+        "https://www.aalto.fi/en/open-positions/staff-scientist-in-computational-water-and-food-systems-research": "e4d4a2b5a4affe0c",
+        "https://www.aalto.fi/en/careers-at-aalto/career-levels-at-aalto": "b8d28339a9b0c5f9",
+        "https://www.aalto.fi/en/careers-at-aalto/for-international-staff": "dcb6b10be306778b",
+        "https://www.aalto.fi/en/careers-at-aalto/recruiting-at-aalto": "b568b4343204b058",
+        "https://www.aalto.fi/en/careers-at-aalto/working-at-aalto": "d91892c4b988a671",
+        "https://www.aalto.fi/en/node/1287346": "919fae52c71fcb04",
+        "https://www.aalto.fi/en/node/414946": "224f5e909c9cfeca",
+        "https://www.aalto.fi/en/node/553356": "41dcd55084ea3dfb",
+        "https://www.aalto.fi/en/node/581796": "a318f61e94edb9c7"
       },
-      "main_text_hash": "f50aac3cf43dbf6a",
+      "main_text_hash": "df4364ca6ccb37a4",
       "main_lines": [
         "Close side navigation",
         "Open side navigation",
@@ -4600,14 +4719,12 @@
         "Students (assisting teaching and research)",
         "University Units",
         "Open application for Aalto University",
-        "School of Engineering",
-        "Doctoral Researcher in Physics-Enhanced Machine Learning for Floating Offshore Wind Digital Twins",
         "School of Electrical Engineering",
         "Postdoctoral researcher in Cloud and Network Computing",
-        "School of Science",
-        "Postdoctoral researcher in the field of superconducting quantum circuits",
         "School of Engineering",
         "Doctoral Researcher in future ice conditions related risks on offshore wind and related energy systems",
+        "School of Science",
+        "Postdoctoral researcher in the field of superconducting quantum circuits",
         "School of Chemical Engineering",
         "Doctoral Researcher for atomic layer deposition and heterogeneous catalysis",
         "University Units",
@@ -4622,6 +4739,8 @@
         "Opintoneuvoja",
         "School of Science",
         "Postdoctoral Researcher in the field of computational materials science",
+        "School of Business",
+        "Postdoctoral Researcher in Entrepreneurship",
         "More about Aalto recruitment process, possible positions and units and about working at Aalto",
         "Recruiting at Aalto",
         "Working at Aalto",
@@ -4633,8 +4752,7 @@
         "Learn how we work towards our shared future"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-lab": {
       "resolved_url": "https://ats.talentadore.com/positions/33nFJS4/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
@@ -4644,8 +4762,8 @@
       "url_hashes": {},
       "main_text_hash": "",
       "main_lines": [],
-      "zero_streak": 9,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "zero_streak": 10,
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-lapland": {
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
@@ -4658,7 +4776,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-metropolia": {
       "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
@@ -4723,7 +4841,7 @@
         "Avoin oppiminen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "fi-tuni": {
       "resolved_url": "https://www.tuni.fi/en/tau/work-with-us/open-positions",
@@ -4793,7 +4911,7 @@
         "See also the open positions at Tampere University of Applied Sciences TAMK"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "haw-hamburg": {
       "resolved_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
@@ -4849,7 +4967,7 @@
         "Single sign on"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hawk-hildesheim": {
       "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
@@ -4871,7 +4989,7 @@
         "Anzeige verkürzen"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hfu-furtwangen": {
       "resolved_url": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote",
@@ -4896,7 +5014,7 @@
         "www.kmk.org/zab"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hs-darmstadt": {
       "resolved_url": "https://h-da.de/stellen",
@@ -4916,7 +5034,7 @@
         "64295 Darmstadt"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hs-duesseldorf-pbsa": {
       "resolved_url": "https://jobs.hs-duesseldorf.de/",
@@ -4984,7 +5102,7 @@
         "Bewerben Sie sich initiativ für einen Lehrauftrag an der HSD im Umfang von 4-8 Semesterwochenstunden."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hs-hannover": {
       "resolved_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
@@ -5030,7 +5148,7 @@
         "https://www.hs-hannover.de/ueber-uns/organisation/schwerbehindertenvertretung/"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "hs-mainz": {
       "resolved_url": "https://www.hs-mainz.de/karriere/professuren/",
@@ -5174,7 +5292,7 @@
         "Die Mitarbeiterinnen und Migtarbeiter der Hochschule Mainz werden auf die Einhaltung der datenschutzrechtlichen Bestimmungen verpflichtet."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "htw-berlin": {
       "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
@@ -5213,13 +5331,13 @@
         "Fachbereich 1:Energie und Information // Bewerbungsschluss: 31.12.2026"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "kh-kassel": {
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
       "status": "ok",
       "note": "",
-      "total_candidates": 40,
+      "total_candidates": 39,
       "url_hashes": {
         "https://stellen.uni-kassel.de/jobposting/095d5820b8568ff07b1d9b5b925b498925e6214d0": "758cdaed0b3dd3e4",
         "https://stellen.uni-kassel.de/jobposting/0bb824478097b083b1fba1c449ce7c930c5e6a3c0": "5579a1759c0c55a2",
@@ -5259,7 +5377,6 @@
         "https://stellen.uni-kassel.de/jobposting/dc70b38e9c1c42ea8732d65beff09eabcdce22ab0": "1e299a03ad6b9291",
         "https://stellen.uni-kassel.de/jobposting/eb0061533c01ed44d081cf124c6c95b8490220470": "0f21bf9a6d2331be",
         "https://stellen.uni-kassel.de/jobposting/f3a1fc9f66dfbcf982c94d8c0fb647fa1e834cc50": "0158aaef4aef5701",
-        "https://stellen.uni-kassel.de/jobposting/f57ca24481832f6bf9b855149292b81a214c66ee0": "cdb13aed67a56781",
         "https://stellen.uni-kassel.de/jobposting/f63fcd5ec3e0140ccc8140bd01e37a05913932040": "cb4c214c9e03eb0e"
       },
       "main_text_hash": "c42a6424dd3e9758",
@@ -5294,8 +5411,7 @@
         "(öffnet neues Fenster)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
-      "triage_waiting_since": "2026-12-22T14:17:45Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "kh-mainz": {
       "resolved_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
@@ -5320,7 +5436,7 @@
         "Professur Zeitbasierte Kunst"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "no-inn-filmskolen": {
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749",
@@ -5339,7 +5455,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "no-ntnu": {
       "resolved_url": "https://www.ntnu.no/en/vacancies",
@@ -5446,11 +5562,11 @@
         "https://www.jobbnorge.no/en/available-jobs/job/314033/phd-candidate-in-marine-bioacoustics-and-ecological-modeling": "756a08ea3ad40bab",
         "https://www.jobbnorge.no/en/available-jobs/job/314180/researcher-position-in-statistical-mechanics-of-multiphase-flow-in-porous-media": "716376e7d805e205",
         "https://www.jobbnorge.no/en/available-jobs/job/314205/stipendiat-i-sosialt-arbeid": "9f517e0324eed6eb",
-        "https://www.jobbnorge.no/en/available-jobs/job/314212/professor-associate-professor-in-contemporary-art-focus-on-performative-practices-and-technologies": "a3e7b5dd5c878de4",
+        "https://www.jobbnorge.no/en/available-jobs/job/314212/professor-associate-professor-in-contemporary-art-focus-on-performative-practices-and-technologies": "8202fe0b88e0ad01",
         "https://www.jobbnorge.no/en/available-jobs/job/314220/postdoktor-i-sosialt-arbeid": "0532b860dead9172",
         "https://www.ntnu.edu/positions/": "fbca5ba4446d0b89"
       },
-      "main_text_hash": "13c24abf4ecb8e2e",
+      "main_text_hash": "82b4fa6a429de004",
       "main_lines": [
         "At NTNU, we have a clear mission: to create knowledge for a better world. Whether you work in research, education, innovation, art, or support services, you will create value that makes a difference – locally, nationally, and globally.",
         "Discover what it's like to work at NTNU",
@@ -5484,9 +5600,6 @@
         "PhD Candidate in Marine Cybernetics on AI-based Energy and Battery Management for Ships and Ports",
         "(jobbnorge.no)",
         "Department of Marine Technology",
-        "Professor/Associate Professor in Contemporary Art - focus on Performative Practices and Technologies",
-        "(jobbnorge.no)",
-        "Trondheim Academy of Fine Art",
         "Researcher in Socio-Technical Fraud Systems",
         "(jobbnorge.no)",
         "Department of Information Security and Communication Technology",
@@ -5571,10 +5684,13 @@
         "PhD Candidate in Power System State Estimation",
         "(jobbnorge.no)",
         "Department of Electric Energy",
-        "Avdelingsingeniør/ overingeniør (mekaniker)"
+        "Avdelingsingeniør/ overingeniør (mekaniker)",
+        "(jobbnorge.no)",
+        "Department of Chemical Engineering",
+        "Førsteamanuensis/universitetslektor i helsevitenskap (anestesisykepleie)"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "no-oslomet": {
@@ -5615,7 +5731,7 @@
       "main_text_hash": "",
       "main_lines": [],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "no-uib-kmd": {
       "resolved_url": "https://www.uib.no/en/about-uib/career-at-uib",
@@ -5648,7 +5764,7 @@
         "An apprenticeship with fixed pay and close follow-up."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "se-gu-hdk": {
       "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
@@ -5801,20 +5917,19 @@
         "Doctoral student position in Social Work"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-lu-malmo": {
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
       "status": "ok",
       "note": "",
-      "total_candidates": 88,
+      "total_candidates": 90,
       "url_hashes": {
         "https://lu.varbi.com/en/what:job/jobID:1000001/type:job/where:4/apply:1": "d4876c9016a689b3",
         "https://lu.varbi.com/en/what:job/jobID:1000277/type:job/where:4/apply:1": "1727646becca2732",
         "https://lu.varbi.com/en/what:job/jobID:1000343/type:job/where:4/apply:1": "5944f73f33a4b6f4",
         "https://lu.varbi.com/en/what:job/jobID:1000344/type:job/where:4/apply:1": "ccf7fe93981c75f4",
-        "https://lu.varbi.com/en/what:job/jobID:1000394/type:job/where:4/apply:1": "dde13b9d556c025f",
         "https://lu.varbi.com/en/what:job/jobID:1000659/type:job/where:4/apply:1": "3178ac3f139cedba",
         "https://lu.varbi.com/en/what:job/jobID:1000858/type:job/where:4/apply:1": "e880bb48ad0bea4c",
         "https://lu.varbi.com/en/what:job/jobID:1000863/type:job/where:4/apply:1": "15b47cc1cda6f97b",
@@ -5837,6 +5952,8 @@
         "https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:4/apply:1": "8ce32403ceb3ea85",
         "https://lu.varbi.com/en/what:job/jobID:1004957/type:job/where:4/apply:1": "5703d0a2cb28523b",
         "https://lu.varbi.com/en/what:job/jobID:1005543/type:job/where:4/apply:1": "e84ede1fc6f5a31e",
+        "https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:4/apply:1": "6fb1cb8eeb8edb79",
+        "https://lu.varbi.com/en/what:job/jobID:1006486/type:job/where:4/apply:1": "3366fad93cbf3316",
         "https://lu.varbi.com/en/what:job/jobID:902067/type:job/where:4/apply:1": "f851ec6e6cd230e5",
         "https://lu.varbi.com/en/what:job/jobID:918979/type:job/where:4/apply:1": "1b137123e15f0aab",
         "https://lu.varbi.com/en/what:job/jobID:943433/type:job/where:4/apply:1": "8b2d45379b32912a",
@@ -5863,7 +5980,6 @@
         "https://lu.varbi.com/en/what:job/jobID:989313/type:job/where:4/apply:1": "d3ed6415ec5f33d7",
         "https://lu.varbi.com/en/what:job/jobID:989663/type:job/where:4/apply:1": "3d6f48b1d2285d0a",
         "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1": "aa5fc2a3b8976ae3",
-        "https://lu.varbi.com/en/what:job/jobID:990028/type:job/where:4/apply:1": "5d4f82b4906c3468",
         "https://lu.varbi.com/en/what:job/jobID:990716/type:job/where:4/apply:1": "e54666561549b11c",
         "https://lu.varbi.com/en/what:job/jobID:990917/type:job/where:4/apply:1": "50af25b3740b4fca",
         "https://lu.varbi.com/en/what:job/jobID:990918/type:job/where:4/apply:1": "c8cfebdb7e4be83d",
@@ -5884,6 +6000,8 @@
         "https://lu.varbi.com/en/what:job/jobID:995006/type:job/where:4/apply:1": "036535f84c5ce7d6",
         "https://lu.varbi.com/en/what:job/jobID:995305/type:job/where:4/apply:1": "7d2cb937ce08f972",
         "https://lu.varbi.com/en/what:job/jobID:996578/type:job/where:4/apply:1": "6c59827777a4ee3e",
+        "https://lu.varbi.com/en/what:job/jobID:996580/type:job/where:4/apply:1": "c82d59f54a678f74",
+        "https://lu.varbi.com/en/what:job/jobID:996583/type:job/where:4/apply:1": "4ffe75080dcc434c",
         "https://lu.varbi.com/en/what:job/jobID:996666/type:job/where:4/apply:1": "a406e74b44f19929",
         "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1": "4ebb0d964c6b948b",
         "https://lu.varbi.com/en/what:job/jobID:997539/type:job/where:4/apply:1": "0fbc63cb079585f2",
@@ -5899,7 +6017,7 @@
         "https://www.lunduniversity.lu.se/about-university/work-us/apply-job-lund-university": "142278f2fedd2bb2",
         "https://www.lunduniversity.lu.se/about-university/work-us/working-lund-university": "76dfa4fbd55f0e2d"
       },
-      "main_text_hash": "0f753a8815b7a0f2",
+      "main_text_hash": "81fe8710c525856d",
       "main_lines": [
         "Do you want to work at Lund University and join our 8,500 staff and 46,000 students in understanding, explaining and improving our world and the human condition? We are always looking for new perspectives and talents.",
         "Explore our current vacancies and learn about the application process. Consider subscribing to stay informed about new opportunities. We look forward to receiving your application.",
@@ -5925,14 +6043,6 @@
         "Organisation",
         "Date published",
         "Last application date",
-        "Doctoral student in algebra (PA2026/3304)",
-        "Centre for Mathematical Sciences, Faculty of Science",
-        "Date published: 4 Dec 2026",
-        "Last application date:",
-        "Research Assistant: AI-Assisted Analysis of SAXS/SANS & Cryo-TEM Data for mRNA-LNPs (PA2026/3647)",
-        "Faculty of Medicine",
-        "Date published: 14 Dec 2026",
-        "Last application date:",
         "Research assistant within processing of sensory information in neuronal networks (PA2026/3670)",
         "Department of experimental medical science, Faculty of Medicine",
         "Date published: 16 Dec 2026",
@@ -5941,33 +6051,25 @@
         "Joint Faculties of Humanities and Theology",
         "Date published: 30 Oct 2026",
         "Last application date:",
-        "Postdoctoral fellow in Multiparameter Chemical Imaging of Soil Hotspots (PA2026/3453)",
-        "Faculty of Science",
-        "Date published: 26 Nov 2026",
-        "Last application date:",
-        "Research engineer with focus on functional cell assays (PA2026/3704)",
-        "Faculty of Engineering, LTH",
-        "Date published: 17 Dec 2026",
-        "Last application date:",
         "Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)",
         "Faculty of Medicine",
         "Date published: 17 Dec 2026",
-        "Last application date:",
-        "Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies (PA2026/3641)",
-        "Faculty of Medicine",
-        "Date published: 10 Dec 2026",
         "Last application date:",
         "Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research (PA2026/3450)",
         "Faculty of Science",
         "Date published: 26 Nov 2026",
         "Last application date:",
-        "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669)",
-        "Department of experimental medical science, Faculty of Medicine",
-        "Date published: 18 Dec 2026",
+        "Postdoctoral fellow in Multiparameter Chemical Imaging of Soil Hotspots (PA2026/3453)",
+        "Faculty of Science",
+        "Date published: 26 Nov 2026",
         "Last application date:",
-        "Research Coordinator in Medical Humanities (PA2026/3741)",
-        "Department of Experimental Medical Science, Faculty of Medicine",
-        "Date published: 18 Dec 2026",
+        "Doctoral student in Microglial Modulation of Neural Circuits in Alzheimer’s Disease: Mechanisms and Therapeutic Strategies (PA2026/3641)",
+        "Faculty of Medicine",
+        "Date published: 10 Dec 2026",
+        "Last application date:",
+        "Research engineer with focus on functional cell assays (PA2026/3704)",
+        "Faculty of Engineering, LTH",
+        "Date published: 17 Dec 2026",
         "Last application date:",
         "Associate researcher in Skeletal Biology (PA2026/3707)",
         "Faculty of Medicine",
@@ -5977,6 +6079,14 @@
         "Dept. Clinical Sciences, Malmö, Faculty of Medicine",
         "Date published: 17 Dec 2026",
         "Last application date:",
+        "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue (PA2026/3669)",
+        "Department of experimental medical science, Faculty of Medicine",
+        "Date published: 18 Dec 2026",
+        "Last application date:",
+        "Research Coordinator in Medical Humanities (PA2026/3741)",
+        "Department of Experimental Medical Science, Faculty of Medicine",
+        "Date published: 18 Dec 2026",
+        "Last application date:",
         "Student Worker at MAX IV beamline Balder (part-time, temporary) (PA2026/3629)",
         "MAX IV, Science Division, Other",
         "Date published: 18 Dec 2026",
@@ -5985,45 +6095,53 @@
         "Department of Laboratory Medicine, Faculty of Medicine",
         "Date published: 16 Dec 2026",
         "Last application date:",
-        "Associate Researcher in Neural Circuits Underlying Safety Representation and Action Selection (PA2026/3784)",
-        "Faculty of Medicine",
-        "Date published: 21 Dec 2026",
-        "Last application date:",
         "Research engineer within antibody technology and cellular therapies (PA2026/3701)",
         "Faculty of Engineering, LTH",
         "Date published: 15 Dec 2026",
+        "Last application date:",
+        "Associate Researcher in Neural Circuits Underlying Safety Representation and Action Selection (PA2026/3784)",
+        "Faculty of Medicine",
+        "Date published: 21 Dec 2026",
         "Last application date:",
         "Postdoctoral position in Mathematics (PA2026/3333)",
         "Faculty of Engineering, LTH",
         "Date published: 16 Nov 2026",
         "Last application date:",
-        "Postdoctoral position in Electrical Engineering focusing towards joint communication and control (PA2026/3447)",
-        "Electrical and Information Technology, Faculty of Engineering, LTH",
-        "Date published: 7 Dec 2026",
-        "Last application date:",
         "Research assistant at the Department of economics (PA2026/3774)",
         "Lund University School of Economics and Management, LUSEM",
         "Date published: 22 Dec 2026",
         "Last application date:",
-        "Postdoctoral position in de novo antibody and protein binder design (PA2026/3765)",
-        "Faculty of Engineering, LTH",
-        "Date published: 23 Dec 2026",
+        "Postdoctoral position in Electrical Engineering focusing towards joint communication and control (PA2026/3447)",
+        "Electrical and Information Technology, Faculty of Engineering, LTH",
+        "Date published: 7 Dec 2026",
         "Last application date:",
         "Doctoral student in adipocyte biology (PA2026/3682)",
         "Department of experimental medical science, Faculty of Medicine",
         "Date published: 16 Dec 2026",
         "Last application date:",
+        "Postdoctoral position in Formulation Technology with focus on characterization of soft matter using AF4-SANS. (PA2026/3276)",
+        "Faculty of Engineering, LTH",
+        "Date published: 19 Nov 2026",
+        "Last application date:",
+        "Postdoctoral position in de novo antibody and protein binder design (PA2026/3765)",
+        "Faculty of Engineering, LTH",
+        "Date published: 23 Dec 2026",
+        "Last application date:",
+        "Assistant Professor in Fire Safety Engineering focusing on fire dynamics and material behaviour (PA2026/2748)",
+        "Department of Building and Environmental Technology, LTH, Faculty of Engineering, LTH",
+        "Date published: 3 Nov 2026",
+        "Last application date:",
         "PhD in Sustainability science (PA2026/3335)",
         "Faculty of Social Sciences",
         "Date published: 1 Dec 2026",
         "Last application date:",
-        "Postdoctoral position in Formulation Technology with focus on characterization of soft matter using AF4-SANS. (PA2026/3276)",
-        "Faculty of Engineering, LTH",
-        "Date published: 19 Nov 2026",
+        "Doctoral position in medical radiation physics (PA2026/3712)",
+        "unit for medical radiation physics, Faculty of Science",
+        "Date published: 16 Dec 2026",
         "Last application date:"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z",
+      "fetched_at": "2026-12-29T07:00:33Z",
       "triage_waiting_since": "2026-12-22T14:17:45Z"
     },
     "se-umu-uid": {
@@ -6176,7 +6294,7 @@
         "Application deadline 2027-01-31"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "th-koeln-kisd": {
       "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
@@ -6300,7 +6418,7 @@
         "Über das Jobportal finden Studierende laufend aktuelle Stellenangebote unterschiedlichster Unternehmen. Unternehmen können hier ihre Stellenangebote selbstständig platzieren."
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "th-nuernberg": {
       "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
@@ -6351,7 +6469,7 @@
         "nserer Website"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     },
     "tha-augsburg": {
       "resolved_url": "https://karriere.tha.de/",
@@ -6413,7 +6531,7 @@
         "| Ort: Augsburg"
       ],
       "zero_streak": 0,
-      "fetched_at": "2026-12-28T06:20:26Z"
+      "fetched_at": "2026-12-29T07:00:33Z"
     }
   }
 }
