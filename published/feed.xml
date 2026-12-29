@@ -3,9 +3,73 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-29T03:12:12Z</updated>
+  <updated>2026-12-29T11:15:42Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:cd3bd2e64bcb3c01</id>
+    <title>[US · Georgia Tech AECT] Assistant / Associate Professor in Arts, Entertainment &amp; Creative Technologies</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179630166" rel="alternate" />
+    <updated>2026-12-29T11:15:42Z</updated>
+    <author>
+      <name>Georgia Institute of Technology</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Location: Atlanta | Deadline: 2027-01-15 | Cluster hire of three faculty positions in Physical Computing/Creative Fabrication &amp; Social Robotics, Gaming/Spatial Media &amp; XR, and Generative AI/Virtual Production.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:f402e32c272b2789</id>
+    <title>[US · Alfred University] Assistant Professor of Electronic Art &amp; Time-Based Media</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179619244" rel="alternate" />
+    <updated>2026-12-29T11:15:42Z</updated>
+    <author>
+      <name>Alfred University – NYSCC School of Art and Design</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Assistant Professor of Electronic Art &amp; Time Based Media | Location: Alfred | Deadline: 2027-01-18 | Tenure-track faculty role uniting experimental video and sonic art, analog/digital signal processing, electronic sound systems, and IEA residency collaboration.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:bc4a1bc3894d8323</id>
+    <title>[DE · KhKassel] Lecturer for Special Tasks in Animation &amp; Studio Technology (EG 11 TV-H)</title>
+    <link href="https://stellen.uni-kassel.de/jobposting/c2382434e825e7f0ebca18888454e1541f75b7540" rel="alternate" />
+    <updated>2026-12-29T11:15:42Z</updated>
+    <author>
+      <name>Kunsthochschule Kassel</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <summary>Original: Lehrkraft für besondere Aufgaben (m/w/d), bis EG 11 TV-H, Kunsthochschule - Visuelle Kommunikation | Location: Kassel | Pay grade: EG 11 TV-H | Deadline: 2027-01-18 | Permanent part-time (20h/wk) teaching and workshop/IT technology role in analog/digital animation, compositing, 3D tools, and studio hardware at Kunsthochschule Kassel.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:6dc36621e2c28721</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Hyperspectral Imaging for Cultural Heritage</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312633/phd-candidate-in-hyperspectral-imaging-for-cultural-heritage" rel="alternate" />
+    <updated>2026-12-29T11:15:42Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <category term="tech_and_design" />
+    <summary>Original: PhD Candidate in Hyperspectral Imaging for Cultural Heritage (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-31 | Full-time PhD position at NTNU Computer Science (Gjøvik) developing hyperspectral imaging and computational sensing for cultural heritage.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:6cdbf11f33ca4e15</id>
+    <title>[US · RISD] Continuing Education, Pre-College Art + Technology Instructor (Summer 2027)</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179618271" rel="alternate" />
+    <updated>2026-12-29T11:15:42Z</updated>
+    <author>
+      <name>Rhode Island School of Design (RISD)</name>
+    </author>
+    <category term="tech_and_design" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Original: Continuing Education, Pre-College Art + Technology Instructor | Location: Providence | Summer 2027 studio instructor teaching Art + Technology across physical making, digital media, open-source tools, sound, AI, and projection.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:39f76e752d37dc0b</id>
     <title>[CA · UBC] Soundscape Research Assistant/Technician 2</title>
@@ -116,18 +180,6 @@
     </author>
     <category term="electronics_workshops" />
     <summary>Original: Wissenschaftliche:r Mitarbeiter:in (m/w/d), EG 13 TV-H, Fachbereich Elektrotechnik / Informatik - Fachgebiet Leistungselektronik | Location: Kassel | Pay grade: TV-H E13 | Deadline: 2027-01-04 | Full-time EE research associate role at Uni Kassel involving power electronics hardware, PCB design, module assembly/testing, and lab tutoring.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:bffcf644fdf26437</id>
-    <title>[FI · Aalto ARTS] Assistant Professor, Contemporary Graphic Design Practices</title>
-    <link href="https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor--Contemporary-Graphic-Design-Practices_R48856" rel="alternate" />
-    <updated>2026-12-28T11:17:57Z</updated>
-    <author>
-      <name>Aalto University – School of Arts, Design and Architecture (ARTS)</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="new_media_art" />
-    <summary>Location: Espoo / Helsinki | Deadline: 2027-02-15 | 5-year tenure-track Assistant Professor in Aalto's Department of Art and Media exploring visual communication, tools, and media systems.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:af19741a0c827816</id>
@@ -943,55 +995,5 @@
     <category term="ai_in_art" />
     <category term="tech_and_design" />
     <summary>Proactive discovery | Original: Assistant Professor - Digital Media | Location: Houston | Tenure-track Assistant Professor in Digital Media covering AI/ML, human-computer/robot interaction, data visualization, and UX/UI design (review open until filled).</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:c5ed53051f6f3359</id>
-    <title>[DE · TH Nürnberg] W2 Professorship in Electrical Measurement Technology &amp; Sensor Systems</title>
-    <link href="https://karriere.service.th-nuernberg.de/jobposting/2647457d16e352476a07c2f75bf849a8f442c04f0" rel="alternate" />
-    <updated>2026-12-19T02:37:11Z</updated>
-    <author>
-      <name>TH Nürnberg Georg Simon Ohm – Fakultät Design</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Original: Professur für Elektrische Messtechnik und Sensorik (W2) | Location: Nürnberg | Pay grade: W2 | Deadline: 2027-01-14 | W2 professorship leading measurement lab, sensor electronics, sensor fusion, and sensor-near AI/Python.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:2b85ebf2b8e9f5a8</id>
-    <title>[SE · KKH Stockholm] Lecturer in Fine Art – Moving Image and Artistic Digitality (4D Workshop Lead)</title>
-    <link href="https://kkh.se/sv/lediga-tjanster/kungl-konsthogskolan-soker-adjunkt-med-inriktning-rorlig-bild-och-konstnarlig-digitalitet/" rel="alternate" />
-    <updated>2026-12-19T02:37:11Z</updated>
-    <author>
-      <name>Royal Institute of Art (Kungl. Konsthögskolan)</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Kungl. Konsthögskolan söker adjunkt med inriktning rörlig bild och konstnärlig digitalitet | Location: Stockholm | Deadline: 2027-01-05 | Lecturer position at KKH Stockholm teaching moving image and artistic digitality with technical workshop responsibility in the 4D area.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:cddc54e6ae121d86</id>
-    <title>[DE · HsH Hannover] Research Associate (PhD/Postdoc) in AI Fall Detection &amp; Local LLM Assistant</title>
-    <link href="https://karriere.hs-hannover.de/bewerbung/beschreibung-900000492-10057.html?gruppe_id=0&amp;anstellungsart_id=-1" rel="alternate" />
-    <updated>2026-12-19T02:37:11Z</updated>
-    <author>
-      <name>Hochschule Hannover – Fakultät Medien, Information und Design</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Original: Wissenschaftliche*r Mitarbeiter*in (Doktorand*in oder Postdoc) für KI-gestützte Sturzerkennung und dialogbasierte Assistenz (m/w/d), PM 1133-2026 | Location: Hannover | Pay grade: TV-L E13 | Full-time E13 role combining audio/radar/camera/ambient sensors with local LLM dialog assistants.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:8cee6a93b9445143</id>
-    <title>[DE · KhMainz] W2 Professorship in Time-Based Art</title>
-    <link href="https://kunsthochschule-mainz.de/stellenangebote-job-offers-professur-zeitbasierte-kunst/" rel="alternate" />
-    <updated>2026-12-19T02:37:11Z</updated>
-    <author>
-      <name>Kunsthochschule Mainz</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: Professur Zeitbasierte Kunst | Location: Mainz | Pay grade: W2 | Deadline: 2027-01-15 | Tenured W2 professorship leading the Time-Based Art class (digital media, spatial practice, video, sound).</summary>
   </entry>
 </feed>

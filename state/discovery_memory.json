@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T03:12:00Z",
+  "updated_at": "2026-12-29T11:14:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -40,46 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:kadk.dk OR site:konstfack.se OR site:uniarts.fi OR site:khio.no OR site:itu.dk vacancy OR job OR PhD OR technician OR lecturer design OR media OR sound OR fabrication 2027",
-      "ts": "2026-12-27T03:09:15Z"
-    },
-    {
-      "query": "site:myworkdayjobs.com Canada university makerspace OR electronics technician OR fabrication lab OR media lab OR physical computing 2026 OR 2027",
-      "ts": "2026-12-27T03:09:15Z"
-    },
-    {
-      "query": "site:akademische-jobs.de Elektronik OR Prototyping OR Robotik OR Sensorik OR Computer Vision OR Medientechnik OR KI 2027",
-      "ts": "2026-12-27T03:09:35Z"
-    },
-    {
-      "query": "site:haw-hamburg.de OR site:hsbi.de OR site:hs-bremen.de OR site:hs-mainz.de OR site:hs-offenburg.de Stellenausschreibung Elektronik OR Medien OR Design OR Prototyping OR KI OR Sound 2027",
-      "ts": "2026-12-27T03:09:35Z"
-    },
-    {
-      "query": "site:employment.ku.dk OR site:phd.tech.au.dk OR site:stillinger.aau.dk OR site:vacancies.ntnu.no OR site:jobbnorge.no PhD OR engineer OR technician robotics OR electronics OR sound OR media OR interaction OR AI 2027",
-      "ts": "2026-12-27T03:09:35Z"
-    },
-    {
-      "query": "site:academicpositions.com Germany OR Denmark OR Sweden OR Norway OR Finland PhD OR engineer OR lecturer interaction design OR physical computing OR robotics OR media OR sound OR electronics 2027",
-      "ts": "2026-12-27T03:09:35Z"
-    },
-    {
-      "query": "site:careers.sfu.ca OR site:jobs.dal.ca OR site:careers.carleton.ca OR site:recruit.concordia.ca OR site:jobs.yorku.ca technician OR coordinator OR engineer OR faculty media OR electronics OR fabrication OR makerspace OR sound 2026 OR 2027",
-      "ts": "2026-12-27T03:09:35Z"
-    },
-    {
-      "query": "site:tum.de OR site:uni-stuttgart.de OR site:tu-braunschweig.de OR site:fau.de OR site:tu-dortmund.de Stellenausschreibung Elektronikwerkstatt OR FabLab OR Makerspace OR Prototyping OR Robotik OR Medientechnik 2027",
-      "ts": "2026-12-27T11:15:30Z"
-    },
-    {
-      "query": "site:uni-bremen.de OR site:uni-hannover.de OR site:tu-clausthal.de OR site:uni-paderborn.de OR site:uni-oldenburg.de Stellenausschreibung Elektronik OR Prototyping OR Makerspace OR Robotik OR HCI OR Medien 2027",
-      "ts": "2026-12-27T11:16:10Z"
-    },
-    {
-      "query": "site:dtu.dk OR site:sdu.dk OR site:aau.dk OR site:au.dk vacancy OR PhD OR engineer OR technician robotics OR electronics OR acoustics OR interactive OR AI 2027",
-      "ts": "2026-12-27T11:16:10Z"
-    },
     {
       "query": "site:filmuniversitaet.de OR site:kh-berlin.de OR site:hgb-leipzig.de OR site:hfk-bremen.de OR site:folkwang-uni.de Stellenausschreibung OR Werkstatt OR Labor OR Professur 2026 OR 2027",
       "ts": "2026-12-27T19:11:00Z"
@@ -199,6 +159,46 @@
     {
       "query": "site:karriere.kit.edu OR site:jobs.uni-tuebingen.de OR site:stellen.uni-konstanz.de OR site:karriere.tu-darmstadt.de OR site:karriere.fau.de 2027 Elektronik OR Prototyping OR Robotik OR Sensorik OR Computer Vision OR KI OR Medientechnik",
       "ts": "2026-12-29T03:10:55Z"
+    },
+    {
+      "query": "site:uni-bielefeld.de OR site:rptu.de OR site:tu-chemnitz.de OR site:uni-hamburg.de OR site:uni-potsdam.de Stellenausschreibung Elektronik OR Prototyping OR Robotik OR Sensorik OR Computer Vision OR Medientechnik 2027",
+      "ts": "2026-12-29T11:13:20Z"
+    },
+    {
+      "query": "site:fraunhofer.de OR site:futurium.de OR site:deutsches-museum.de OR site:hellerau.org OR site:kampnagel.de Stellenausschreibung Medientechnik OR Ausstellungstechnik OR Prototyping OR Elektronik OR Interaktion OR KI 2027",
+      "ts": "2026-12-29T11:13:20Z"
+    },
+    {
+      "query": "site:ltu.se OR site:his.se OR site:oru.se OR site:sintef.no OR site:vtt.fi vacancy OR PhD OR engineer OR technician robotics OR electronics OR interaction OR game OR sensor OR AI 2027",
+      "ts": "2026-12-29T11:13:20Z"
+    },
+    {
+      "query": "site:banffcentre.ca OR site:ecuad.ca OR site:uottawa.ca OR site:mun.ca OR site:ingeniumcanada.org job OR career OR technician OR coordinator OR faculty media OR fabrication OR electronics OR audio OR exhibition 2026 OR 2027",
+      "ts": "2026-12-29T11:13:20Z"
+    },
+    {
+      "query": "KAIST OR UNIST OR GIST OR POSTECH OR Yonsei OR Korea University English faculty OR researcher OR postdoc OR lab engineer robotics OR physical computing OR interactive media OR AI design 2027",
+      "ts": "2026-12-29T11:13:20Z"
+    },
+    {
+      "query": "site:ltu.se OR site:varbi.com 6116-2026 OR 6523-2026 OR 6511-2026 OR 6513-2026 OR 6248-2026 Robotics OR Musical Performance",
+      "ts": "2026-12-29T11:13:45Z"
+    },
+    {
+      "query": "site:jobs.fraunhofer.de OR site:stellenticket.de OR site:jobs.b-ite.com 2027 Prototyping OR Elektronik OR FabLab OR Makerspace OR Medientechnik OR Robotik OR Sensorik",
+      "ts": "2026-12-29T11:13:45Z"
+    },
+    {
+      "query": "site:uni-weimar.de OR site:htw-dresden.de OR site:fh-aachen.de OR site:th-luebeck.de OR site:ovgu.de Stellenausschreibung Bewerbungsfrist 2027 Elektronik OR Medien OR Design OR Prototyping OR Robotik OR KI",
+      "ts": "2026-12-29T11:13:45Z"
+    },
+    {
+      "query": "site:myworkdayjobs.com OR site:dayforcehcm.com Canada 2027 OR 2026 technician OR specialist OR coordinator makerspace OR fabrication OR electronics OR media OR audio",
+      "ts": "2026-12-29T11:13:45Z"
+    },
+    {
+      "query": "site:higheredjobs.com/faculty/details.cfm OR site:higheredjobs.com/admin/details.cfm 2027 creative technology OR media art OR makerspace OR fabrication OR physical computing OR sound",
+      "ts": "2026-12-29T11:13:45Z"
     }
   ],
   "seen_external_urls": [
@@ -302,6 +302,11 @@
     "https://jobs.utoronto.ca/job/Mississauga-2027-Winter-Sessional-Lecturer-Emergency-Position-ON/609162717/",
     "https://uu.varbi.com/en/what:job/jobID:1001451/",
     "https://kth.varbi.com/en/what:job/jobID:1003586/",
-    "https://interamt.de/koop/app/stelle?id=1406274"
+    "https://interamt.de/koop/app/stelle?id=1406274",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179630166",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179619244",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179618271",
+    "https://www.sintef.no/karriere-i-sintef/ledige-stillinger-i-sintef/stilling/145830/",
+    "https://uni-bremen.stellenticket.de/en/job-offers/209088"
   ]
 }

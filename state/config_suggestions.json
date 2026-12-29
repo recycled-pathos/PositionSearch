@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:11:00Z",
+  "updated_at": "2026-12-29T11:14:30Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -63,8 +63,8 @@
     },
     {
       "university_id": "hfg-offenbach",
-      "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
-      "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
+      "issue": "Configured jobs_url https://www.hfg-offenbach.de/de/pages/jobboerse is an external student/alumni board (and crawler extracts 16 sidebar nav links), whereas official HfG staff/faculty calls are posted under /de/news/ausschreibung-... and featured on the homepage.",
+      "suggestion": "Point hfg-offenbach crawler to https://www.hfg-offenbach.de/de/pages/stellenausschreibungen or homepage feature links matching /de/news/ausschreibung-..., and restrict /de/pages/jobboerse to actual postings rather than sidebar nav links."
     },
     {
       "university_id": "htw-berlin",

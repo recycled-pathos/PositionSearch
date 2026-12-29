@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:12:12Z",
+  "updated_at": "2026-12-29T11:15:42Z",
   "universities": {
     "abk-karlsruhe": {
       "main_text_hash": "ded14f0088779264",
@@ -14,7 +14,7 @@
       "resolved_url": "https://www.kunstakademie-karlsruhe.de/informationen/stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "abk-stuttgart": {
       "main_text_hash": "bf35264857d750ad",
@@ -42,7 +42,7 @@
       "resolved_url": "https://www.abk-stuttgart.de/hochschule/stellen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "adbk-muenchen": {
       "main_text_hash": "37e924fa0b25c786",
@@ -55,20 +55,20 @@
       "resolved_url": "https://www.adbk.de/de/aktuell/stellenangebote.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "adbk-nuernberg": {
-      "main_text_hash": "2b68b434079e96e8",
+      "main_text_hash": "ab06ad3d9b641900",
       "main_lines": [
         "Zum Schließen scrollen",
         "Stellenanzeigen",
         "aktuelle Stellenausschreibungen an der Akademie",
         "© AdBK Nürnberg",
         "Zum Schließen scrollen",
-        "Für Studieninteressierte",
-        "Mappenberatungen in allen Klassen!",
         "Zwecklos, unüberwacht, synthetisch",
         "14. — 15. Januar 2027",
+        "Für Studieninteressierte",
+        "Mappenberatungen in allen Klassen!",
         "Doris Gerstl",
         "in stiller Trauer",
         "aktuelle Stellenausschreibungen",
@@ -188,7 +188,7 @@
       "resolved_url": "https://adbk-nuernberg.de/akademie/stellenanzeigen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "alanus-hochschule": {
       "main_text_hash": "8c4fa75545377087",
@@ -242,7 +242,7 @@
       "resolved_url": "https://www.alanus.edu/karriere/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "burg-halle": {
       "main_text_hash": "b54ada318d41ee82",
@@ -277,7 +277,7 @@
       "resolved_url": "https://www.burg-halle.de/institution/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ca-auarts": {
       "main_text_hash": "92ca97668a13b8db",
@@ -310,7 +310,7 @@
       "resolved_url": "https://www.auarts.ca/about-auarts/careers-at-auarts",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ca-banff": {
       "main_text_hash": "23dc5eeb33afc82d",
@@ -367,7 +367,7 @@
       "resolved_url": "https://phe.tbe.taleo.net/phe02/ats/careers/v2/searchResults?org=BANFFCENTRE&cws=39",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ca-concordia": {
       "main_text_hash": "f6a07f1726f2f127",
@@ -399,14 +399,14 @@
       "resolved_url": "https://www.concordia.ca/finearts/about/jobs.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ca-ecuad": {
       "url_hashes": {},
       "resolved_url": "https://ecuad.ca/careers-at-ecu/",
       "status": "http_error",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "ca-nscad": {
@@ -433,7 +433,7 @@
       "resolved_url": "https://nscad.ca/careers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ca-ocad": {
       "url_hashes": {
@@ -451,7 +451,7 @@
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=OCADU&cws=37",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "967a88bc51f2e33c",
       "main_lines": [
         "Search Results",
@@ -518,7 +518,7 @@
       "resolved_url": "https://www.dffb.de/service/jobs/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "0e40b378bf0ca458",
       "main_lines": [
         "Auf unse­rem Job­por­tal fin­det ihr alle Infor­ma­tio­nen zu offe­nen Stel­len an der DFFB:",
@@ -542,7 +542,7 @@
       "resolved_url": "https://aarch.varbi.com/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "3db9a1f058304b5a",
       "main_lines": [
         "Ledige stillinger hos Arkitektskolen Aarhus",
@@ -566,7 +566,7 @@
       "resolved_url": "https://www.designskolenkolding.dk/skolen/ledige-stillinger",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "a1461886f2223b20",
       "main_lines": [
         "Job på Designskolen Kolding",
@@ -594,7 +594,7 @@
       "resolved_url": "https://www.filmskolen.dk/ledige-stillinger",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "94ee8b33b542624a",
       "main_lines": [
         "Vil du gerne arbejde på Filmskolen i et hyggeligt og inspirerende miljø på Holmen, hvor kreativitet og kunstnerisk faglighed vægtes højt?",
@@ -624,7 +624,7 @@
       "resolved_url": "https://en.itu.dk/about-itu/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "3b41e060592c3f60",
       "main_lines": [
         "/ Vacancies",
@@ -681,8 +681,8 @@
       "url_hashes": {},
       "resolved_url": "https://kunstakademiet.dk/om-kunstakademiet/ledige-stillinger",
       "status": "zero_jobs",
-      "zero_streak": 9,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 10,
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-25T11:10:10Z"
     },
     "dk-royal-academy": {
@@ -698,7 +698,7 @@
       "resolved_url": "https://royaldanishacademy.com/en/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "51a6429d4efa1960",
       "main_lines": [
         "We wish to attract and retain the most talented and best qualified staff. The Royal Danish Academy is an international workplace, which stimulates innovation, originality and the desire to experiment. We support the development opportunities of each of our staff members through an educational enviro",
@@ -717,16 +717,16 @@
       "url_hashes": {
         "https://taiy.varbi.com/en/what:job/jobID:1004543/type:job/where:4/apply:1": "2de7caf978b34f77",
         "https://taiy.varbi.com/en/what:job/jobID:1004583/type:job/where:4/apply:1": "25673078b5116e8a",
+        "https://taiy.varbi.com/en/what:job/jobID:1004614/type:job/where:4/apply:1": "fa80e6ed341f392a",
         "https://taiy.varbi.com/en/what:job/jobID:1005188/type:job/where:4/apply:1": "722b04ecdd679514",
         "https://taiy.varbi.com/en/what:job/jobID:994242/type:job/where:4/apply:1": "f997c072a41f48c3",
         "https://taiy.varbi.com/en/what:job/jobID:998031/type:job/where:4/apply:1": "3eb5e5687a8e1d3c",
-        "https://taiy.varbi.com/en/what:job/jobID:998639/type:job/where:4/apply:1": "9beb594246ee910b",
-        "https://taiy.varbi.com/en/what:job/jobID:1004614/type:job/where:4/apply:1": "fa80e6ed341f392a"
+        "https://taiy.varbi.com/en/what:job/jobID:998639/type:job/where:4/apply:1": "9beb594246ee910b"
       },
       "resolved_url": "https://www.uniarts.fi/en/open-positions/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "bece9c9e5f26b332",
       "main_lines": [
         "7 open positions",
@@ -762,7 +762,7 @@
       "resolved_url": "https://www.filmakademie.de/de/ueber-die-fabw/ausschreibungen-jobs",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "6c97b70c9a2c4b43",
       "main_lines": [
         "Stellenausschreibungen",
@@ -799,7 +799,7 @@
       "resolved_url": "https://www.filmuniversitaet.de/ueber-uns/aktuelles/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "4425ffe62841de6a",
       "main_lines": [
         "Stellenausschreibungen",
@@ -824,7 +824,7 @@
       "resolved_url": "https://www.folkwang-uni.de/home/hochschule/aktuell/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "10670ab64830b95c",
       "main_lines": [
         "Über Folkwang",
@@ -957,7 +957,7 @@
       "resolved_url": "https://www.hbk-bs.de/hochschule/stellenausschreibungen-1/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "beae8a1d9ececd9c",
       "main_lines": [
         "Personaldezernat",
@@ -981,7 +981,7 @@
       "resolved_url": "https://www.hbk-essen.de/de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "ab5ce2c019adee21",
       "main_lines": [
         "Beratungs­termin vereinbaren",
@@ -999,7 +999,7 @@
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "2d70b6d0e784156e",
       "main_lines": [
         "Offene Stellen an der HBKsaar",
@@ -1024,7 +1024,7 @@
       "resolved_url": "https://hdm-stuttgart.de/karriere/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "871c48e679e0cc2c",
       "main_lines": [
         "Stellenangebote",
@@ -1056,7 +1056,7 @@
       "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "e4f6d700f4a575c3",
       "main_lines": [
         "Die Hochschule für Bildende Künste Dresden (HfBK Dresden), Güntzstraße 34, in 01307 Dresden, nutzt Bewerberdaten ausschließlich für die Durchführung des Bewerbungsverfahrens. Rechtsgrundlage ist § 11 des Sächsischen Datenschutzdurchführungsgesetzes (SächsDSDG). Die Daten werden den Mitgliedern der A",
@@ -1070,7 +1070,7 @@
       "resolved_url": "https://hfbk-hamburg.de/de/informationen/aktuelles/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "2795c88ab92b96e3",
       "main_lines": [
         "Stellenausschreibungen"
@@ -1083,7 +1083,7 @@
       "resolved_url": "https://www.hff-muc.de/de_DE/jobs",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "987e70fac97764ac",
       "main_lines": [
         "Vorlesungsverzeichnis",
@@ -1111,7 +1111,7 @@
       "resolved_url": "https://recruitingapp-5454.de.umantis.com/Jobs/All",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-25T19:12:17Z",
       "main_text_hash": "e1185dd49626ddf3",
       "main_lines": [
@@ -1151,7 +1151,7 @@
       "resolved_url": "https://hfg-karlsruhe.de/aktuelles/offene-stellen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "4cb4ee1a271291ab",
       "main_lines": [
         "Offene Stellen",
@@ -1181,8 +1181,8 @@
       },
       "resolved_url": "https://www.hfg-offenbach.de/de/pages/jobboerse",
       "status": "zero_jobs",
-      "zero_streak": 5,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 6,
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "2f476605e54d1293",
       "main_lines": [
         "Jobangebote?",
@@ -1264,7 +1264,8 @@
         "Und nach dem Studium? Berufsbilder",
         "Hochschule für Gestaltung Offenbach am Main, Schlossstraße 31, 63065 Offenbach/M,",
         "Tel. 069.80059-0"
-      ]
+      ],
+      "last_audited_at": "2026-12-29T11:15:42Z"
     },
     "hfk-bremen": {
       "url_hashes": {
@@ -1275,7 +1276,7 @@
       "resolved_url": "https://www.hfk-bremen.de/de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "0347b44df9405397",
       "main_lines": [
         "Stellenausschreibungen",
@@ -1328,7 +1329,7 @@
       "resolved_url": "https://hfm-karlsruhe.de/hochschule/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T04:11:34Z",
       "main_text_hash": "0688ba394b64bcf7",
       "main_lines": [
@@ -1396,19 +1397,21 @@
     },
     "hfmt-hamburg": {
       "url_hashes": {
-        "https://stelle.pro/jobposting/3d8bbf62d6c804a5e54a1ef00850e317749086ce0": "50268eca5bac066d",
-        "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0": "256b775fd5a16707"
+        "https://stelle.pro/jobposting/3d8bbf62d6c804a5e54a1ef00850e317749086ce0": "1ae05fc2ffe267fb",
+        "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0": "41a8645eda761a46",
+        "https://stelle.pro/jobposting/98bb0d590f35eaec036482ff11a4c9fc03ee67c20": "cb2842ac3353f427"
       },
       "resolved_url": "https://www.hfmt-hamburg.de/hochschule/aktuelles/offene-stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
-      "main_text_hash": "fb1b82fa0be27b32",
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "e554dc158cf7dcb2",
       "main_lines": [
         "Stellenausschreibungen und Vergabe von Lehraufträgen",
         "Wir freuen uns, dass Sie sich für die Mitarbeit an der Hochschule für Musik und Theater Hamburg interessieren!",
         "Folgende Stellen bzw. Lehraufträge sind zurzeit ausgeschrieben:",
         "Professur für das Fach Sprechbildung",
+        "Promotionsstelle im Forschungsfeld Kultur- und Medienmanagement (Dr. phil.)",
         "Promovend:in für das Fach Musikwissenschaft"
       ]
     },
@@ -1420,7 +1423,7 @@
       "resolved_url": "https://www.hgb-leipzig.de/hochschule/stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "ae757e3a1c55a2d2",
       "main_lines": [
         "Sächsisches Hochschulgesetz",
@@ -1484,12 +1487,19 @@
         "https://www.hks-ottersberg.de/hochschule/forum-positionen.php": "425c96a951c3df90",
         "https://www.hks-ottersberg.de/hochschule/hochschulrat.php": "072bdf11635445e7",
         "https://www.hks-ottersberg.de/hochschule/heilpraktiker-psychotherapie-intensivkurs.php": "a526691b1f98ab53",
-        "https://www.hks-ottersberg.de/hochschule/gleichstellung/": "d89b60ea1970c03e"
+        "https://www.hks-ottersberg.de/hochschule/gleichstellung/": "d89b60ea1970c03e",
+        "https://www.hks-ottersberg.de/hochschule/hochschultag.php": "b62ef3087265b8bd",
+        "https://www.hks-ottersberg.de/hochschule/international/stibet.php": "55d27a1106c55c65",
+        "https://www.hks-ottersberg.de/hochschule/hochschultraeger.php": "c4e2373bd93fa013",
+        "https://www.hks-ottersberg.de/hochschule/international/promos.php": "13b163625a631e83",
+        "https://www.hks-ottersberg.de/hochschule/institut.php": "c0e929d245056017",
+        "https://www.hks-ottersberg.de/hochschule/international/erasmus.php": "0c704e65862b494a",
+        "https://www.hks-ottersberg.de/hochschule/international/wege_ins_ausland.php": "7c04eaff0273fb7a"
       },
       "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "ifs-koeln": {
       "url_hashes": {
@@ -1502,17 +1512,92 @@
         "https://www.filmschule.de/de/aktuelles/jobs/professur-fuer-kreativtechnologien-3d-animation-und-vfx": "b902d8f6fb917fcd",
         "https://www.filmschule.de/de/aktuelles/jobs/video-editor-cutter-mwd-fuer-youtube-freie-mitarbeit": "023c7799f2cc6afb",
         "https://www.filmschule.de/de/aktuelles/jobs/werkstudent-videograf-filmmaker-mwd": "5c18d8cfb8e39592",
-        "https://www.filmschule.de/de/aktuelles?content=event": "dcf554f284620d36",
-        "https://www.filmschule.de/de/aktuelles?content=All": "dcf554f284620d36",
+        "https://www.filmschule.de/de/aktuelles?content=event": "be8d35684b5cde6a",
+        "https://www.filmschule.de/de/aktuelles?content=All": "be8d35684b5cde6a",
         "https://www.filmschule.de/de/aktuelles/jobs/arkenzora-ehemals-talentiq-entertainment-sucht-einen-acting-coach": "726882c49006e6f6",
-        "https://www.filmschule.de/de/aktuelles?content=news": "dcf554f284620d36",
+        "https://www.filmschule.de/de/aktuelles?content=news": "be8d35684b5cde6a",
         "https://www.filmschule.de/de/aktuelles/jobs/projekt-imagefilm-fuer-die-koelsch-haetz-nachbarschaftshilfen": "3cb0d4c13a5d6775",
-        "https://www.filmschule.de/de/aktuelles/jobs/bewirb-dich-fuer-das-asa-programm-2027-und-setze-dich-den-bereichen-theater-und-film": "d5a6b0b34d3b25cc"
+        "https://www.filmschule.de/de/aktuelles/jobs/bewirb-dich-fuer-das-asa-programm-2027-und-setze-dich-den-bereichen-theater-und-film": "d5a6b0b34d3b25cc",
+        "https://www.filmschule.de/de/newsletter-programm": "7ecc218c1ff693e5",
+        "https://www.filmschule.de/de/aktuelles/jobs/workshop-bzw-kursleitung-fuer-film-und-foto-siegburg-gesucht": "9668b83f1575b623",
+        "https://www.filmschule.de/de/aktuelles/jobs/referent-mwd-der-abteilung-creative-europe-desk-nrw": "4fdcee734ccfd7dd",
+        "https://www.filmschule.de/de/jobs/inserat": "a76ee7b4ac40ce3f"
       },
       "resolved_url": "https://www.filmschule.de/de/aktuelles?content=job",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "3633bd3a9b81990a",
+      "main_lines": [
+        "Content type",
+        "Intern/Extern",
+        "unentgeltliche Projektarbeit",
+        "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+        "Ab sofort, befristet bis zum 30.06.2028",
+        "Film- und Medienstiftung NRW GmbH",
+        "| Anstellung",
+        "Microsoft 365 Fachinformatiker für Systemintegration (m/w/d)",
+        "Schwerpunkt Microsoft 365, Cloud-Administration & IT-Infrastruktur ; Ab 01.02.2027",
+        "Film- und Medienstiftung NRW GmbH",
+        "| Anstellung",
+        "Jobangebot einstellen",
+        "Ausbildung Veranstaltungskaufleute (m/w/d)",
+        "Ausbildungsstart: 01.08.2027",
+        "Film- und Medienstiftung NRW GmbH",
+        "| Anstellung",
+        "Ausbildung Fachinformatiker Systemintegration (m/w/d)",
+        "Ausbildungsstart: 01.08.2027",
+        "Film- und Medienstiftung NRW GmbH",
+        "| Anstellung",
+        "Professur für Szenenbild",
+        "W 2 | befristet drei Jahre* | Teilzeit mit 50% | ifs Internationale Filmschule Köln | Köln-Mülheim",
+        "ifs Internationale Filmschule Köln",
+        "| Anstellung",
+        "Werkstudent Videograf / Filmmaker (m/w/d)",
+        "Beauty & Education | Köln",
+        "J.SIN Kosmetikschule GmbH",
+        "| Anstellung",
+        "Bewirb dich für das ASA-Programm 2027 und setze dich in den Bereichen Theater und Film ein",
+        "Mit Stipendium ins Ausland – Projekterfahrung weltweit.",
+        "Engagement Global",
+        "Cutter / Video Editor (m/w/d) aus Köln für den YouTube-Kanal Paintomancy",
+        "Werkstudentenjob oder freie Mitarbeit | Schnitt von zu Hause möglich",
+        "| Anstellung",
+        "Lehrauftrag Regie / Showreel-Produktion für Absolvent:innen",
+        "Showreel-Produktion für Absolvent:innen",
+        "| Anstellung",
+        "Video Editor / Cutter (m/w/d) für YouTube – freie Mitarbeit",
+        "Longform-Videos für Sport, Entertainment und Challenges | Remote",
+        "Kai - @kai.tricking auf YouTube",
+        "Professur für Kreativtechnologien in 3D Animation und VFX",
+        "W 2 | befristet für 3 Jahre* | Teilzeit mit 50 % | ifs Internationale Filmschule Köln | Köln-Mülheim",
+        "ifs Internationale Filmschule Köln",
+        "| Anstellung",
+        "Projekt: Imagefilm für die Kölsch Hätz Nachbarschaftshilfen",
+        "Wir suchen Studierende, die einen neuen Imagefilm für die Kölsch Hätz Nachbarschaftshilfen in Köln entwickeln und drehen.",
+        "Caritasverband für die Stadt Köln e.V.",
+        "| unentgeltliche Projektarbeit",
+        "Workshop- bzw Kursleitung für Film und Foto in Siegburg gesucht",
+        "Jugendkunstschule Theater Tollhaus",
+        "Arkenzora (ehemals TalenTiQ) Entertainment sucht einen Acting Coach",
+        "Arkenzora (ehemals TalenTiQ) Entertainment",
+        "Mi. 19:00–21:30 Uhr",
+        "ifs-Begegnung mit »Ich verstehe Ihren Unmut«",
+        "18.01.27–20.01.27",
+        "Mo. 16:00–Mi. 18:00 Uhr",
+        "Infoveranstaltung",
+        "BA Film: Online-Infotermine im Januar 2027",
+        "Sa. 10:00–16:00 Uhr",
+        "ifs informiert auf der Stuzubi Messe in Mainz",
+        "Mo. 17:00–18:30 Uhr",
+        "Infoveranstaltung",
+        "Online Info Hour - MA 3D Animation for Film & Games January 2027",
+        "Mo. 17:00–18:30 Uhr",
+        "Infoveranstaltung",
+        "Online Info Hour - MA 3D Animation for Film & Games February 2027",
+        "Wir informieren dich",
+        "Mit unserem Newsletter"
+      ]
     },
     "kh-berlin": {
       "url_hashes": {
@@ -1521,7 +1606,7 @@
       "resolved_url": "https://kh-berlin.de/bewerbung/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "24312e1826f0bb06",
       "main_lines": [
         "Stellenangebote",
@@ -1549,7 +1634,7 @@
       "resolved_url": "https://www.khm.de/jobs/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "4be8f85f5977241d",
       "main_lines": [
         "Alle Termine",
@@ -1596,7 +1681,7 @@
       "resolved_url": "https://kunstakademie-duesseldorf.de/stellenanzeigen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "d5f689f103892574",
       "main_lines": [
         "Kunstakademie Düsseldorf",
@@ -1615,7 +1700,7 @@
       "resolved_url": "https://www.kunstakademie-muenster.de/stellenausschreibungen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "aa08ecde8943f032",
       "main_lines": [
         "Dezernatsleitung (m/w/d) für Finanzen und Beschaffung",
@@ -1662,7 +1747,7 @@
       "resolved_url": "https://www.merz-akademie.de/gut-zu-wissen/aktuelle-stellenangebote-an-der-merz-akademie/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T04:11:34Z",
       "main_text_hash": "376358477fabc683",
       "main_lines": [
@@ -1698,12 +1783,80 @@
         "https://muthesius-kunsthochschule.de/2026/12/16/neue-impulse-fuer-die-lehrkraeftebildung/": "39d831763ef92557",
         "https://muthesius-kunsthochschule.de/2026/12/18/irina-koerdt-ist-vertretungsprofessorin-im-studiengang-raumstrategien/": "2375950be7d12e08",
         "https://muthesius-kunsthochschule.de/artikel-archiv/": "1cf3af6dcf7b51bf",
-        "https://muthesius-kunsthochschule.de/arbeiten/": "dfa90dc8953a0b02"
+        "https://muthesius-kunsthochschule.de/arbeiten/": "dfa90dc8953a0b02",
+        "https://muthesius-kunsthochschule.de/doppelfach-master-kunst-fuer-lehramt-an-gymnasien/": "a314c09a431a9ba7"
       },
       "resolved_url": "https://muthesius-kunsthochschule.de/im-fokus/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "684a5057244e03b0",
+      "main_lines": [
+        "Irina Koerdt ist Vertretungsprofessorin im Studiengang Raumstrategien",
+        "Seit Beginn des Wintersemesters ist Irina Koerdt Vertretungsprofessorin im Studiengang Raumstrategien. Welche Aufgaben sie dort übernommen hat und wie sie selbst zur Ausstellungsgestaltung gekommen ist, darüber spricht die Architektin aus Wien im Interview.",
+        "Frau Koerdt, Sie sind seit Beginn des Wintersemesters 2026/2027 an der Muthesius Kunsthochschule als Vertretungsprofessorin tätig – welche Aufgaben haben Sie übernommen?",
+        "„Ich arbeite als Vertretungsprofessorin mit dem Schwerpunkt Ausstellungsgestaltung. In diesem Semester biete ich ein Seminar und ein Projekt an. In dem Seminar „Revisiting Exhibition“ beschäftigen sich die Studierenden damit, Beispiele bekannter Ausstellungsdisplays zu analysieren und sie mit eigene",
+        "Neue Impulse für die Lehrkräftebildung",
+        "Für alle, die Kunst oder Design studieren möchten, oder die sich für ein Lehramtsstudium im Fach Kunst interessieren, gibt es an der Muthesius Kunsthochschule zwei neue Projekte, die zum Wintersemester 2026/27 sind: den",
+        "neuen Master-Studiengang „Kunst für Lehramt an Gymnasien im Doppelfach“",
+        "und das Projekt „Kunst hoch 3“. Gemeinsames Ziel beider Initiativen: Sie sollen den Kunstunterricht in Schleswig-Holstein nachhaltig verbessern und Impulse in die künstlerische Ausbildung an Schulen senden. Zudem eröffnen sie neue Perspektiven, damit angehende Kunstlehrkräfte lebendig, praxisnah und",
+        "Zur Wahl des Ministerpräsidenten in Sachsen-Anhalt",
+        "Allianz der Wissenschaftsorganisationen zur Wahl des neuen Ministerpräsidenten in Sachsen-Anhalt",
+        "Die Allianz der Wissenschaftsorganisationen erwartet auch von einer AfD-geführten Landesregierung, dass sie die rechtlichen und finanziellen Grundlagen für Forschung und Lehre sichert. Unverhandelbar sind dabei die Wissenschaftsfreiheit, die Unabhängigkeit der wissenschaftlichen Einrichtungen und di",
+        "Wissenschaft braucht Offenheit, Fakten, Perspektivenvielfalt und freien Diskurs. Internationale Zusammenarbeit, Mobilität und Austausch über Grenzen hinweg sind kein Beiwerk, sondern Kern wissenschaftlicher Qualität und unverzichtbar, um globale Herausforderungen zu bewältigen. Nur so kann Wissensch",
+        "Die Wissenschaftsorganisationen werden die wissenschaftspolitische Entwicklung aufmerksam verfolgen und jedem Angriff auf die Wissenschaftsfreiheit entschieden entgegentreten.",
+        "Weitere Meldungen",
+        "Lina Steinbock erhält zwei Auszeichnungen für ihr Masterprojekt",
+        "Wie fühlt es sich an, nach einem verregneten Tag nach Hause zu kommen und die Schuhe nicht ausziehen zu können? Mit diesem Problem konfrontiert sind in Deutschland rund 2,9 Millionen Menschen, die einen Rollstuhl nutzen. Lina Steinbock, Absolventin des Masterstudiengangs Medical Design an der Muthes",
+        "Mia-Seeger-Preises",
+        "als auch bei dem",
+        "„(be aware)-Designpreis für Inklusion“",
+        "Hochkarätige Gäste in der Literaturreihe „Sprachkunst“: Ronja von Rönne, Ingo Schulze und Lukas Bärfuss",
+        "Die Muthesius Kunsthochschule präsentiert erneut prominente Schriftsteller*innen in der Literaturreihe „Sprachkunst“: Im Wintersemester werden Ronja von Rönne, Lukas Bärfuss und Ingo Schulze zu Lesungen auf",
+        "Diese Absolvent*innen erhalten den Arthur-Petersen-Preis",
+        "Die Muthesius Kunsthochschule hat die mit insgesamt 10.000 Euro dotierten Arthur-Petersen-Preise vergeben: Ausgezeichnet worden sind Jo Anneke Mückel (Kunst-Lehramt) für ihre Arbeit „Hey Süße –",
+        "„I AM THE PRETTIEST GIRL IN THE WHOLE WORLD“",
+        "Was ist typisch weiblich, was männlich – wer entscheidet darüber? Was bedeutet feministisch heute? Die Arbeiten der meist jungen Künstlerinnen und Künstler stellen solche Fragen",
+        "Ältere Artikel im Archiv >",
+        "Aktuelle Arbeiten",
+        "Sie sehen gerade einen Platzhalterinhalt von",
+        ". Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.",
+        "Mehr Informationen",
+        "Inhalt entsperren",
+        "Erforderlichen Service akzeptieren und Inhalte entsperren",
+        "Shifting Coastlines",
+        "Christian Krüger, 2026",
+        "Sie sehen gerade einen Platzhalterinhalt von",
+        ". Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.",
+        "Mehr Informationen",
+        "Inhalt entsperren",
+        "Erforderlichen Service akzeptieren und Inhalte entsperren",
+        "Recoast Sandbox",
+        "Phie Humber & Lennart Saken, 2026",
+        "Sie sehen gerade einen Platzhalterinhalt von",
+        ". Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.",
+        "Mehr Informationen",
+        "Inhalt entsperren",
+        "Erforderlichen Service akzeptieren und Inhalte entsperren",
+        "Recoast Sandbox",
+        "Phie Humber & Lennart Saken, 2026",
+        "Sie sehen gerade einen Platzhalterinhalt von",
+        ". Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden.",
+        "Mehr Informationen",
+        "Inhalt entsperren",
+        "Erforderlichen Service akzeptieren und Inhalte entsperren",
+        "Recoast Sandbox",
+        "Phie Humber & Lennart Saken, 2026",
+        "Johanna Lofing, 2026",
+        "Johanna Lofing, 2026",
+        "Coastal Topias",
+        "Katharina Fedde und Vivien Serve , 2026",
+        "glân – Reinigungstool für Rollstuhlreifen",
+        "Lina Steinbock, 2026",
+        "SOLUM – Soil Based Forest Intelligence",
+        "Hannes Latour, Sebastian Tettenborn, John Feldmann, 2026",
+        "Alle Arbeiten in der Galerie >"
+      ]
     },
     "no-aho": {
       "url_hashes": {
@@ -1716,23 +1869,19 @@
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1646",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T04:11:34Z",
       "main_text_hash": "",
       "main_lines": []
     },
     "no-khio": {
       "url_hashes": {
-        "https://khio.no/avdelinger/dans": "a5e1c99b7aecfe67",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309600/programkoordinator-avdeling-operahoegskolen": "a8aedb0ef74c3c43",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/308421/professor-foersteamanuensis-i-koreografi": "5cea9727cd148ba9",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/308167/professor-foersteamanuensis-i-opera-avdeling-operahoegskolen": "d1399c3eb8070d4a",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309262/dekan-ved-avdeling-dans": "207632c499ad58a6"
+        "https://khio.no/avdelinger/dans": "a5e1c99b7aecfe67"
       },
       "resolved_url": "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "f2f2ab664903eeb4",
       "main_lines": [
         "Ledige stillinger",
@@ -1873,19 +2022,26 @@
         "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/music-career-center/mcc-days-nrw-2026": "cfc50576de1d77bc",
         "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/befragungen-feedback-evaluation": "c0fc12d99ac387c7",
         "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/music-career-center": "4cc1d590884ca930",
-        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/angebote": "a40867047895e852"
+        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/angebote": "a40867047895e852",
+        "https://www.rsh-duesseldorf.de/partner/internationale-kooperationen": "58f7d548a3ad5020",
+        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/portraet": "2d12e479a3b96720",
+        "https://www.rsh-duesseldorf.de/partner/hochschulkooperationen": "f2ee144695e4932c",
+        "https://www.rsh-duesseldorf.de/partner": "125259b9ec163a50",
+        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/wir-gegen-machtmissbrauch": "19b0d57cf45dc2a0",
+        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/newsletter": "5ee64d4ff3aa8434",
+        "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/music-career-center/service-und-beratung": "7eba2f9b443ac6a9"
       },
       "resolved_url": "https://www.rsh-duesseldorf.de/musikhochschule/personen/stellenanzeigen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "se-beckmans": {
       "url_hashes": {},
       "resolved_url": "https://beckmans.se/sv/studenter-och-personal/lediga-tjanster",
       "status": "http_error",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "se-kkh": {
@@ -1900,12 +2056,46 @@
         "https://kkh.se/sv/om/samverkan/": "58e0b4d8a35dadc1",
         "https://kkh.se/sv/om/personuppgifter-gdpr/": "acf917117318bb2f",
         "https://kkh.se/sv/om/studera-har/": "0a54bf75ad08c1ce",
-        "https://kkh.se/sv/om/personal/": "811e6e761b7ab1f1"
+        "https://kkh.se/sv/om/personal/": "811e6e761b7ab1f1",
+        "https://kkh.se/sv/om/vision/": "9f3ca37b07d86536"
       },
       "resolved_url": "https://kkh.se/sv/om/arbeta-har/lediga-tjanster/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "20a4af05a9d32e98",
+      "main_lines": [
+        "Organisation",
+        "Institution och institutionsnämnd",
+        "Forskningsråd",
+        "Biblioteksnämnd",
+        "Övriga nämnder och råd",
+        "Kvalitetsarbete",
+        "Dokumentarkiv",
+        "Årsredovisning",
+        "Visselblåsarfunktion",
+        "Ekonomi och bostad",
+        "Studentkår och ombud",
+        "Lediga tjänster",
+        "Tillsatta tjänster",
+        "Hälsa och utveckling",
+        "Arbete och pension",
+        "Personuppgifter (GDPR)",
+        "Utbildning och samverkan",
+        "Återkommande utställningar och publika evenemang",
+        "Forskningssamverkan",
+        "Nätverk och medlemskap",
+        "Internationellt utbyte",
+        "Samarbeten och strategiska partnerskap",
+        "Campus totalförsvar",
+        "Extern finansiering",
+        "På Kungl. Konsthögskolan är alla roller viktiga. Vi behöver erfarna och motiverade medarbetare som vill utvecklas tillsammans med oss.",
+        "Information till utländska medarbetare",
+        "Vi har många internationella medarbetare. Den som inte är svensk medborgare behöver lösa viss administration innan anställningen börjar, till exempel uppehållstillstånd. Vår hr-avdelning hjälper gärna till med mer information.",
+        "Information for international applicants",
+        "16 december 2026–5 januari 2027",
+        "Kungl. Konsthögskolan söker adjunkt med inriktning rörlig bild och konstnärlig digitalitet"
+      ]
     },
     "se-konstfack": {
       "url_hashes": {
@@ -1916,7 +2106,7 @@
       "resolved_url": "https://web106.reachmee.com/ext/I008/510/main?site=9&validator=f949a836a22fabf63933ffacc66fab3a&lang=SE",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "6e656acaa03d35d9",
       "main_lines": [
         "Hej du potentiella framtida kollega! Vill du arbeta med engagerade kollegor i en kreativ arbetsmiljö? Då blir vi glada av att höra ifrån dig! Som anställd på Konstfack bidrar du till samhällets konst- och kulturutveckling, oavsett var i organisationen du arbetar. Konstfack är Sveriges största konstn",
@@ -1954,27 +2144,57 @@
         "https://web103.reachmee.com/ext/I012/2963/auth?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5": "8aef99457bc67173",
         "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=13": "c32b6925db8398c5",
         "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=14": "ee52e05ddef51e59",
-        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=19": "44792b1b89211def"
+        "https://web103.reachmee.com/ext/I012/2963/job?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&job_id=19": "44792b1b89211def",
+        "https://web103.reachmee.com/ext/I012/2963/subscribe?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5": "078473c06e4c808b",
+        "https://www.skh.se/om-skh/jobba-pa-skh/": "72e1119f5eb7e5fe"
       },
       "resolved_url": "https://web103.reachmee.com/ext/I012/2963/main?site=7&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5&lang=SE",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "16be9e93990220b1",
+      "main_lines": [
+        "Här ser du alla lediga jobb på Stockholms konstnärliga högskola.",
+        "Gå tillbaka till",
+        "Jobba på SKH",
+        "Logga in eller registrera dig",
+        "Lista på tillgängliga jobb. Rubrikerna kan sorteras genom att klicka på dem.",
+        "Sista ansökningsdag",
+        "Doktorandplatser i performativa och mediala praktiker, 5 st.",
+        "Sista ansökningsdag:",
+        "Lektor i Scenkonst med inriktning kostymdesign",
+        "Sista ansökningsdag:",
+        "Lektor i Scenkonst med inriktning samtida scenkonstpraktiker",
+        "Sista ansökningsdag:",
+        "Lektor i dans med uppdrag som ämneschef",
+        "Sista ansökningsdag:",
+        "Lektor i scenkonst med uppdrag som ämneschef",
+        "Sista ansökningsdag:",
+        "Tillsatta tjänster",
+        "Här ser du alla beslut om anställningar på Stockholms konstnärliga högskola.",
+        "Hur du överklagar ett beslut",
+        "Eventuellt överklagande av beslutet ska ha inkommit till myndigheten senast tre veckor från nedanstående anslagsdatum och överklagandet ska ställas till Överklagandenämnden för högskolan (ÖNH) men skickas till Stockholms konstnärliga högskola, Registrator, Box 24045 104 50 Stockholm, eller skickas v",
+        "Gå tillbaka till",
+        "Jobba på SKH",
+        "Lista på tillgängliga jobb. Rubrikerna kan sorteras genom att klicka på dem.",
+        "Kostymtekniker",
+        "Adjunkt i film och media med inriktning immersiva medier"
+      ]
     },
     "staedelschule-frankfurt": {
       "url_hashes": {},
       "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "status": "js_shell",
-      "zero_streak": 9,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 10,
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "udk-berlin": {
       "url_hashes": {},
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "status": "js_shell",
-      "zero_streak": 9,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 10,
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "bauhaus-weimar": {
@@ -1985,7 +2205,7 @@
       "resolved_url": "https://www.uni-weimar.de/de/aktuell/stellenausschreibungen/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "a35d7d62f0ae75b1",
       "main_lines": [
         "Stellenausschreibungen",
@@ -2194,12 +2414,18 @@
         "https://www.sfu.ca/siat/programs/graduate.html": "776615587efdc2c3",
         "https://www.sfu.ca/siat/people/research-faculty.html": "39e2cd463993839f",
         "https://www.sfu.ca/siat/programs/graduate/AI_Use_Policies.html": "178f549eb8eafa15",
-        "https://www.sfu.ca/siat/programs.html": "3b65a63db3dda926"
+        "https://www.sfu.ca/siat/programs.html": "3b65a63db3dda926",
+        "https://www.sfu.ca/siat/programs/micro-credentials/creative-technology.html": "1d19ec93452cd25e",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Creative-Product-Strategy-and-Innovation-for-Digital-Leaders.html": "49d1e2804741402a",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-.html": "a764dc011714af21",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/leadership---management-in-digital-media-production.html": "82509a335f12f42e",
+        "https://www.sfu.ca/siat/programs/micro-credentials.html": "78a5a0d70b797d66",
+        "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Demystifying-AI-for-Business-Professionals.html": "104421837ec8c11f"
       },
       "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-25T11:10:10Z"
     },
     "ca-tmu": {
@@ -2233,7 +2459,7 @@
       "resolved_url": "https://hr.cf.torontomu.ca/ams/faculty/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "ff3002fc0a9b3300",
       "main_lines": [
         "my.torontomu.ca",
@@ -2351,7 +2577,7 @@
       "resolved_url": "https://www.yorku.ca/about/careers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "6dae65668b8015e5",
       "main_lines": [
         "Why work at York?",
@@ -2410,7 +2636,7 @@
       "resolved_url": "https://www.stillinger.aau.dk/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "bd2245216deb49c0",
       "main_lines": [
         "Aalborg Universitet",
@@ -2449,16 +2675,16 @@
       "url_hashes": {},
       "resolved_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
       "status": "js_shell",
-      "zero_streak": 9,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 10,
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-20T11:13:05Z"
     },
     "fh-potsdam": {
       "url_hashes": {},
       "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
       "status": "zero_jobs",
-      "zero_streak": 1,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 2,
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "d2b47915f1e0e701",
       "main_lines": [
         "Stellenangebote",
@@ -2521,19 +2747,18 @@
         "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-computational-materials-science-0": "bde63e8a2a381676",
         "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits": "9de4c6be24904da2",
         "https://www.aalto.fi/en/open-positions/staff-scientist-in-computational-water-and-food-systems-research": "e4d4a2b5a4affe0c",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Associate-Professor-Furniture-Design_R48750": "106b8989c85042b4",
         "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4": "b7b17322f4e706bf",
         "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Students-Wanted-for-Summer-Jobs-at-the-School-of-Chemical-Engineering-2027_R49053": "6698909ad91d240c",
         "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/OLED-Technology-Business-Developer_R49089": "2d120dfd8db32e7e",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor--Contemporary-Graphic-Design-Practices_R48856": "78da11379cc796e0",
         "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Opintoneuvoja_R48827-2": "09d632fe9968588d",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Associate-Professor--Sustainable-Industrial-Production_R48669": "13cc107688988147"
+        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Associate-Professor--Sustainable-Industrial-Production_R48669": "13cc107688988147",
+        "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-entrepreneurship": "6ca088f2f9a32c4c"
       },
       "resolved_url": "https://www.aalto.fi/en/open-positions",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
-      "main_text_hash": "f50aac3cf43dbf6a",
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "df4364ca6ccb37a4",
       "main_lines": [
         "Close side navigation",
         "Open side navigation",
@@ -2568,14 +2793,12 @@
         "Students (assisting teaching and research)",
         "University Units",
         "Open application for Aalto University",
-        "School of Engineering",
-        "Doctoral Researcher in Physics-Enhanced Machine Learning for Floating Offshore Wind Digital Twins",
         "School of Electrical Engineering",
         "Postdoctoral researcher in Cloud and Network Computing",
-        "School of Science",
-        "Postdoctoral researcher in the field of superconducting quantum circuits",
         "School of Engineering",
         "Doctoral Researcher in future ice conditions related risks on offshore wind and related energy systems",
+        "School of Science",
+        "Postdoctoral researcher in the field of superconducting quantum circuits",
         "School of Chemical Engineering",
         "Doctoral Researcher for atomic layer deposition and heterogeneous catalysis",
         "University Units",
@@ -2590,6 +2813,8 @@
         "Opintoneuvoja",
         "School of Science",
         "Postdoctoral Researcher in the field of computational materials science",
+        "School of Business",
+        "Postdoctoral Researcher in Entrepreneurship",
         "More about Aalto recruitment process, possible positions and units and about working at Aalto",
         "Recruiting at Aalto",
         "Working at Aalto",
@@ -2607,8 +2832,8 @@
       "url_hashes": {},
       "resolved_url": "https://ats.talentadore.com/positions/33nFJS4/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_ad&categories=tags_and_extras",
       "status": "zero_jobs",
-      "zero_streak": 9,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "zero_streak": 10,
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-25T11:10:10Z"
     },
     "fi-lapland": {
@@ -2618,7 +2843,7 @@
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "",
       "main_lines": []
     },
@@ -2641,7 +2866,7 @@
       "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "943cf2eb881c3344",
       "main_lines": [
         "This is how we work",
@@ -2687,52 +2912,31 @@
     },
     "fi-tuni": {
       "url_hashes": {
-        "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-uas": "3e8e9586347489fe",
-        "https://www.tuni.fi/en/node/37421?channel=main_site": "da1911960697968e",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/open-positions-at-tampere-university": "8f7395fa17dca397",
-        "https://www.tuni.fi/en/about-us/tampere-university/strategy-and-key-information": "6cb2867ee3d87078",
-        "https://www.tuni.fi/en/study-with-us/open-higher-education-studies/open-university": "84fe03ffae86847a",
-        "https://projects.tuni.fi/hiddengems/": "2c33cc2eb7213913",
-        "https://sites.tuni.fi/sportuni-en/": "0d9362740b861f4c",
-        "https://www.tuni.fi/en/node/37384?channel=main_site": "c5472fd4cb570894",
-        "https://www.tuni.fi/en/node/37385?channel=main_site": "526b8e6dcb311cd6",
-        "https://www.tuni.fi/en/node/37376?channel=main_site": "a37a2ac40cff6a92",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/principles-of-recruitment": "ce19e52dc01635a5",
-        "https://www.tuni.fi/en/node/66982?channel=main_site": "57ac52f0994f5bd1",
-        "https://www.tuni.fi/en/node/37419?channel=main_site": "46aa5033bd655fa0",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/career-stories?navref=liftup-links-link": "3882500e05127a02",
-        "https://www.tuni.fi/en/node/63956?channel=main_site": "e56072faf1f093b4",
-        "https://www.tuni.fi/en/node/70801?channel=main_site": "9c66feefc7e985ad",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/research-work-aiming-phd-tampere-university": "6520a07901cc853c",
-        "https://www.tuni.fi/en/node/37458?channel=main_site": "18b0bae6777e61b8",
-        "https://sites.tuni.fi/tlc-en/": "02ca766e8bbafa48",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/hrs4r-quality-work": "f453ec9692789535",
-        "https://www.tuni.fi/en/research/research-tampere-university/researcher-mobility": "2cf29fc01dcb4339",
+        "https://content-webapi.tuni.fi/proxy/public/2022-05/applicant20instructions20laura204-2021.pdf": "e72bfe11970a966f",
+        "https://content-webapi.tuni.fi/proxy/public/2025-02/assessment-matrix-for-teaching-competence.pdf": "146e63cd89a0b96c",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3216": "d89d0a3e7b20299f",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer": "c7a72c242c467e4d",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3237": "249c8d7d61f54380",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3238": "5909a709677d2e11",
-        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3265": "912bf4fff1e92608",
-        "https://content-webapi.tuni.fi/proxy/public/2022-05/applicant20instructions20laura204-2021.pdf": "e72bfe11970a966f",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-applied-sciences-as-an-employer/open-positions-at-tamk": "60b2f14408e36dcc",
-        "https://www.tuni.fi/en/tau/work-with-us/career-stories": "f8b4921d9e85ef2a",
-        "https://content-webapi.tuni.fi/proxy/public/2025-02/assessment-matrix-for-teaching-competence.pdf": "146e63cd89a0b96c",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3239": "bfc91520ae0f2258",
-        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/assessment-of-teaching-competence": "b7701bf6528b5641",
-        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3220": "c02e07250ccf8424",
-        "https://www.tuni.fi/en/node/37398?channel=main_site": "8a1993b5006ad2f3",
-        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3252": "edab034391e58425",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3245": "4a10c44c42d78737",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3252": "edab034391e58425",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3262": "db55db7d3d2568b7",
-        "https://www.tuni.fi/en/node/37424?channel=main_site": "b2869167f5cd448f",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3263": "113b39bb9e0f574b",
         "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3268": "b83e0c02cefde659",
-        "https://www.tuni.fi/en/node/58444?channel=main_site": "6034a7b6d35c21a9"
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3220": "c02e07250ccf8424",
+        "https://tuni.rekrytointi.com/paikat/?o=A_RJ&jgid=3&jid=3265": "912bf4fff1e92608",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-applied-sciences-as-an-employer/open-positions-at-tamk": "60b2f14408e36dcc",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer": "c7a72c242c467e4d",
+        "https://www.tuni.fi/en/about-us/working-at-tampere-universities/tampere-university-as-an-employer/assessment-of-teaching-competence": "b7701bf6528b5641",
+        "https://www.tuni.fi/en/node/37398?channel=main_site": "8a1993b5006ad2f3",
+        "https://www.tuni.fi/en/node/37424?channel=main_site": "b2869167f5cd448f",
+        "https://www.tuni.fi/en/node/58444?channel=main_site": "6034a7b6d35c21a9",
+        "https://www.tuni.fi/en/tau/work-with-us/career-stories": "f8b4921d9e85ef2a"
       },
       "resolved_url": "https://www.tuni.fi/en/tau/work-with-us/open-positions",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "3afe7b9cf8c628ca",
       "main_lines": [
         "Open positions at Tampere University",
@@ -2785,7 +2989,7 @@
       "resolved_url": "https://www.haw-hamburg.de/hochschule/stellenangebote/professuren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "8081a9d572db59ba",
       "main_lines": [
         "Nachfolgend erhalten Sie eine Übersicht über unsere aktuellen Professurausschreibungen. Über unseren",
@@ -2837,7 +3041,7 @@
       "resolved_url": "https://www.hawk.de/de/hochschule/arbeitsplatz/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "d8905dfcc6fe81ec",
       "main_lines": [
         "Wissenschaftliche Hilfskraft",
@@ -2855,7 +3059,7 @@
       "resolved_url": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family/stellenangebote",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-21T19:02:54Z",
       "main_text_hash": "2ca7f250cd42c149",
       "main_lines": [
@@ -2879,7 +3083,7 @@
       "resolved_url": "https://h-da.de/stellen",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "16332408947acb5a",
       "main_lines": [
         "Stellenangebote",
@@ -2908,7 +3112,7 @@
       "resolved_url": "https://jobs.hs-duesseldorf.de/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "cd8987a98c05401c",
       "main_lines": [
         "Gestalten Sie die Zukunft mit uns – Ihre Karriere an der HSD",
@@ -2968,7 +3172,7 @@
       "resolved_url": "https://karriere.hs-hannover.de/aktuelle-stellenangebote/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "8631aab9379166a5",
       "main_lines": [
         "Aktuelle Stellenangebote",
@@ -3017,7 +3221,7 @@
       "resolved_url": "https://www.hs-mainz.de/karriere/professuren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "383624ae60ed4a51",
       "main_lines": [
         "This content is only partially available in English.",
@@ -3154,7 +3358,7 @@
       "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-22T19:16:32Z",
       "main_text_hash": "98ce6ab0a0a36488",
       "main_lines": [
@@ -3225,12 +3429,48 @@
         "https://stellen.uni-kassel.de/jobposting/8f7f02e5f82ca6de86e08ab1ec07d50dfd26669d0": "8a3baa54338b42b6",
         "https://stellen.uni-kassel.de/jobposting/6f7e7ae8146ba5daeeffb2c2a667fde00a3d774b0": "cb4c214c9e03eb0e",
         "https://stellen.uni-kassel.de/jobposting/bc6ab41f98a58965f78f650edc83775fdd6cc9ca0": "11731332f1e0f349",
-        "https://stellen.uni-kassel.de/jobposting/ba5db49b96d2dab9461ea239699a336ba96222be0": "162dbfd34ba7f6e2"
+        "https://stellen.uni-kassel.de/jobposting/ba5db49b96d2dab9461ea239699a336ba96222be0": "162dbfd34ba7f6e2",
+        "https://stellen.uni-kassel.de/jobposting/eb0061533c01ed44d081cf124c6c95b8490220470": "0f21bf9a6d2331be",
+        "https://stellen.uni-kassel.de/jobposting/f63fcd5ec3e0140ccc8140bd01e37a05913932040": "cb4c214c9e03eb0e",
+        "https://stellen.uni-kassel.de/jobposting/d183bf1049c57739abefb71c6614959eea2e744f0": "b6ce0b757ce45343",
+        "https://stellen.uni-kassel.de/jobposting/c2382434e825e7f0ebca18888454e1541f75b7540": "4211c2e98df7e364",
+        "https://stellen.uni-kassel.de/jobposting/d4694fa36c175b7dcf5cd27e478edc3900f6dde50": "3d1beb099bb15e20"
       },
       "resolved_url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z",
+      "main_text_hash": "c42a6424dd3e9758",
+      "main_lines": [
+        "Stellenangebote",
+        "Wissenschaftliche Beschäftigte",
+        "Administrativ-Technische Beschäftigte",
+        "Ausbildung und Berufspraktika",
+        "In­ter­ne Stel­len­an­ge­bo­te (nur in­tern auf­ruf­bar)",
+        "Studierende und Absolventen: Externe Praktika + Jobs",
+        "FAQ zur Bewerbung",
+        "Wie bewerbe ich mich auf ein Stellenangebot? Tipps und Hinweise",
+        "FAQ zur Bewerbung:",
+        "Wissenschaftliche Beschäftigte",
+        "Administrativ-Technische Beschäftigte",
+        "Ausbildung und Berufspraktika",
+        "Hochschulpakt: Einstellungs- und Übernahmechancen bleiben hoch",
+        "Der hessische Hochschulpakt stellt eine große finanzielle Herausforderung für die Universitäten dar. Einstellungs- und Übernahmechancen im Rahmen unserer Ausbildung sind jedoch unabhängig von den Kürzungen, die durch den Hochschulpakt entstehen. Die Universität wird auch in den kommenden Jahren eine",
+        "Die Ausbildungsangebote der Universität Kassel",
+        "(öffnet neues Fenster)",
+        "Ausschreibungstitel",
+        "Bewerbungsfrist",
+        "Exposé-Stipendien für Promotionswillige der Universität Kassel",
+        "Forschungs- und Graduiertenförderung",
+        "Überblick über die Stipendienangebote",
+        "(öffnet neues Fenster)",
+        "In­ter­ne Stel­len­an­ge­bo­te (nur in­tern auf­ruf­bar)",
+        "Weiterleitung zu den internen Stellenangeboten",
+        "(öffnet neues Fenster)",
+        "Studierende und Absolventen: Externe Praktika + Jobs",
+        "Angebote für Praktika, Jobs und Werkstudierenden-Tätigkeiten",
+        "(öffnet neues Fenster)"
+      ]
     },
     "kh-mainz": {
       "url_hashes": {
@@ -3240,7 +3480,7 @@
       "resolved_url": "https://kunsthochschule-mainz.de/category/stellenangebote-job-offers/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "3d4f2e63b1a81b22",
       "main_lines": [
         "Stellenangebote / Job offers",
@@ -3268,7 +3508,7 @@
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=1749",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-22T19:16:32Z",
       "main_text_hash": "",
       "main_lines": []
@@ -3344,50 +3584,57 @@
         "https://www.jobbnorge.no/en/available-jobs/job/312092/researcher-in-biometric-security-and-anti-fraud-technologies": "311dcd29089efd66",
         "https://www.jobbnorge.no/en/available-jobs/job/311998/phd-candidate-in-multimodal-sensor-data-fusion-for-cultural-heritage": "20940fed3e54eba2",
         "https://www.jobbnorge.no/en/available-jobs/job/312111/phd-candidate-in-novel-object-representations-for-cultural-heritage-ch-objects": "a089c51079c007eb",
-        "https://www.jobbnorge.no/en/available-jobs/job/311894/associate-professor-within-quantum-computing": "c9c24d24dc640551"
+        "https://www.jobbnorge.no/en/available-jobs/job/311894/associate-professor-within-quantum-computing": "c9c24d24dc640551",
+        "https://www.jobbnorge.no/en/available-jobs/job/312744/vitenskapelig-assistent-innen-arkitektur-og-byforming": "2e8b10208eb6daac",
+        "https://www.jobbnorge.no/en/available-jobs/job/312534/phd-candidate-in-reliability-science-for-ai-enabled-systems": "1a08beba71609f41",
+        "https://www.jobbnorge.no/en/available-jobs/job/312652/researcher-in-distributed-acoustic-sensing-related-to-co2-storage-monitoring": "89676ac6e1e65181",
+        "https://www.jobbnorge.no/en/available-jobs/job/312151/associate-professor-in-software-engineering-with-focus-on-software-quality": "dc5c42425afb923a",
+        "https://www.jobbnorge.no/en/available-jobs/job/312430/associate-professor-in-parallel-computing": "fffe79d23bae5c62",
+        "https://www.jobbnorge.no/en/available-jobs/job/312571/phd-candidate-in-controlled-turbulence-acoustic-interactions-in-hydrogen-flames": "30b6f68fe7f4459f",
+        "https://www.jobbnorge.no/en/available-jobs/job/312633/phd-candidate-in-hyperspectral-imaging-for-cultural-heritage": "1685a7109d38922e"
       },
       "resolved_url": "https://www.ntnu.no/en/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "no-oslomet": {
-      "main_text_hash": "bf5926d387004c76",
+      "main_text_hash": "",
       "main_lines": [],
       "url_hashes": {
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/312552": "e0729a3a1905a208",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/302064": "17d4f697fd1484c3",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/302735": "140d24991c7ef1ab",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/309646": "d0e9ca9d91ffcd99",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/309783": "e3881d85569e432b",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/310444": "f0db365cd1ffdc00",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/310487": "7eb4f05cd5bc6928",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/310806": "942fe836c52d3b6a",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/311288": "28fbf10205d7a58d",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/311606": "6275accc239b3edd",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/312712": "48a542785a9c2480",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/302064": "17d4f697fd1484c3",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313118": "17ac4259749ec955",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313955": "0f66e91ad949bac0",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313906": "3172b91961a77cfa",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313092": "e19cb77c8bf31226",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309646": "d0e9ca9d91ffcd99",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/310444": "f0db365cd1ffdc00",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/310806": "942fe836c52d3b6a",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/302735": "140d24991c7ef1ab",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313933": "723f4abaa3fc5d7d",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313966": "16e55572cf5fa5df",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313113": "dd1e12032054acb5",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/309783": "e3881d85569e432b",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/310487": "7eb4f05cd5bc6928",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313294": "e50591dc4a2cd291",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313431": "115bae7833cbb7d7",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/312882": "91d8d9e0a64a6ef8",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/311649": "f1726b058b13d64b",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/311651": "e051649f18cf3cca",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/312552": "e0729a3a1905a208",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/312712": "48a542785a9c2480",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/312740": "461b23e779dd8fe8",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313457": "a96ffc35f37742d3",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313381": "8dff16d10d796a6e",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/312882": "91d8d9e0a64a6ef8",
         "https://www.jobbnorge.no/ledige-stillinger/stilling/312960": "1f1428cb2a2ad1fa",
-        "https://www.jobbnorge.no/ledige-stillinger/stilling/313776": "516a6422f2b0f585"
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313092": "e19cb77c8bf31226",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313113": "dd1e12032054acb5",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313118": "17ac4259749ec955",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313294": "e50591dc4a2cd291",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313381": "8dff16d10d796a6e",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313431": "115bae7833cbb7d7",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313457": "a96ffc35f37742d3",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313776": "516a6422f2b0f585",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313906": "3172b91961a77cfa",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313933": "723f4abaa3fc5d7d",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313955": "0f66e91ad949bac0",
+        "https://www.jobbnorge.no/ledige-stillinger/stilling/313966": "16e55572cf5fa5df"
       },
       "resolved_url": "https://publicapi.jobbnorge.no/v2/Jobs?employer=2899",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "no-uib-kmd": {
       "url_hashes": {
@@ -3401,7 +3648,7 @@
       "resolved_url": "https://www.uib.no/en/about-uib/career-at-uib",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "d05ebfc5159513c9",
       "main_lines": [
         "Career at UiB",
@@ -3460,12 +3707,19 @@
         "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42260": "01acc2346e4e552b",
         "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42183": "88fd51494aaca107",
         "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42206": "c479a48e3278f98a",
-        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42208": "09bfd43479ef4d75"
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42208": "09bfd43479ef4d75",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42313": "c9fadb4794937d1f",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296": "64b54e94e67e942c",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42308": "e99c83a19dcef47c",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42316": "149ddfd22c350dd2",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42290": "20efcd42e9e51552",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42284": "58a1253b0eb4940b",
+        "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42329": "a16978f7fc541aff"
       },
       "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "last_audited_at": "2026-12-19T18:09:06Z"
     },
     "se-lu-malmo": {
@@ -3541,12 +3795,19 @@
         "https://lu.varbi.com/en/what:job/jobID:1001760/type:job/where:4/apply:1": "44b5681b6cb0657f",
         "https://lu.varbi.com/en/what:job/jobID:1001512/type:job/where:4/apply:1": "223e2c7933b82147",
         "https://lu.varbi.com/en/what:job/jobID:1001750/type:job/where:4/apply:1": "f2cfb9f852c2c02c",
-        "https://lu.varbi.com/en/what:job/jobID:1001795/type:job/where:4/apply:1": "dca417b82e151d81"
+        "https://lu.varbi.com/en/what:job/jobID:1001795/type:job/where:4/apply:1": "dca417b82e151d81",
+        "https://lu.varbi.com/en/what:job/jobID:1004957/type:job/where:4/apply:1": "5703d0a2cb28523b",
+        "https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:4/apply:1": "6fb1cb8eeb8edb79",
+        "https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:4/apply:1": "8ce32403ceb3ea85",
+        "https://lu.varbi.com/en/what:job/jobID:1005543/type:job/where:4/apply:1": "e84ede1fc6f5a31e",
+        "https://lu.varbi.com/en/what:job/jobID:1003521/type:job/where:4/apply:1": "81dd3eb4fc5e8f62",
+        "https://lu.varbi.com/en/what:job/jobID:996580/type:job/where:4/apply:1": "c82d59f54a678f74",
+        "https://lu.varbi.com/en/what:job/jobID:1003176/type:job/where:4/apply:1": "b0765e20aa2c94cb"
       },
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z"
+      "updated_at": "2026-12-29T11:15:42Z"
     },
     "se-umu-uid": {
       "url_hashes": {
@@ -3573,7 +3834,7 @@
       "resolved_url": "https://www.umu.se/en/work-with-us/open-positions/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "3048b106a68040f3",
       "main_lines": [
         "Open positions at Umeå University",
@@ -3700,30 +3961,30 @@
     },
     "th-koeln-kisd": {
       "url_hashes": {
-        "https://www.th-koeln.de/hochschule/tipps-rund-um-ihre-bewerbung_8819.php": "b94e29b9ced31ddd",
-        "https://karriere.th-koeln.de/job/view/1686/referent-in-bauplanung-und-flaechenmanagement?page_lang=de": "e8aeb6bc2742c70c",
-        "https://karriere.th-koeln.de/job/view/1697/ausbildung-kaufleute-m-w-d-fuer-bueromanagement-start-2027?page_lang=de": "5f7dc02a24fdbf87",
-        "https://www.th-koeln.de/hochschule/praktikum_59103.php": "05348444e76eba42",
-        "https://karriere.th-koeln.de/job/view/1694/ausbildung-baustoffpruefer-in-fachrichtung-moertel-und-betontechnologie-start-2027?page_lang=de": "37f9ba169f8a8a8b",
-        "https://karriere.th-koeln.de/job/view/1680/professur-fuer-raumplanung?page_lang=de": "d5351c350de793f5",
-        "https://karriere.th-koeln.de/job/view/1701/wissenschaftliche-r-mitarbeiter-in-im-bereich-sustainable-finance-promotion?page_lang=de": "fa6201140d4f391b",
-        "https://karriere.th-koeln.de/job/view/1703/wissenschaftliche-r-mitarbeiter-in-im-bereich-lieferketten-kommunikation-und-risikomanagement?page_lang=de": "adece802cf3424b4",
-        "https://karriere.th-koeln.de/job/view/1695/ausbildung-fachinformatiker-in-fuer-anwendungsentwicklung-start-2027?page_lang=de": "3684d5de0f7f17ee",
-        "https://karriere.th-koeln.de/job/view/1702/wissenschaftliche-r-mitarbeiter-in-im-bereich-fruehwarnung-und-risikomanagement?page_lang=de": "b8285859f2cad17f",
         "https://karriere.th-koeln.de/job/view/1669/teamleitung-m-w-d-projekt-und-prozessmanagement-schwerpunkt-elektronische-verwaltung?page_lang=de": "471131654f888b20",
+        "https://karriere.th-koeln.de/job/view/1680/professur-fuer-raumplanung?page_lang=de": "d5351c350de793f5",
+        "https://karriere.th-koeln.de/job/view/1686/referent-in-bauplanung-und-flaechenmanagement?page_lang=de": "e8aeb6bc2742c70c",
         "https://karriere.th-koeln.de/job/view/1689/doktorand-in-im-teilprojekt-digitale-souveraenitaet-als-bildungs-und-gestaltungsaufgabe?page_lang=de": "d03209a4f1243776",
-        "https://karriere.th-koeln.de/job/view/1692/doktorand-in-im-teilprojekt-interaktionsdesign-als-praxis-der-aushandlung?page_lang=de": "03845f4f6561c3dd",
         "https://karriere.th-koeln.de/job/view/1690/doktorand-in-im-teilprojekt-digitale-souveraenitaet-in-der-mobilen-human-computer-interaction?page_lang=de": "c8aa3873d1fefc1a",
-        "https://karriere.th-koeln.de/job/view/1696/ausbildung-tischler-in-schwerpunkt-gestaltungsorientierter-moebelbau-start-2027?page_lang=de": "6638812b676ffb48",
+        "https://karriere.th-koeln.de/job/view/1692/doktorand-in-im-teilprojekt-interaktionsdesign-als-praxis-der-aushandlung?page_lang=de": "03845f4f6561c3dd",
         "https://karriere.th-koeln.de/job/view/1693/professur-fuer-data-driven-controlling?page_lang=de": "a1cb81d559ab0deb",
+        "https://karriere.th-koeln.de/job/view/1694/ausbildung-baustoffpruefer-in-fachrichtung-moertel-und-betontechnologie-start-2027?page_lang=de": "37f9ba169f8a8a8b",
+        "https://karriere.th-koeln.de/job/view/1695/ausbildung-fachinformatiker-in-fuer-anwendungsentwicklung-start-2027?page_lang=de": "3684d5de0f7f17ee",
+        "https://karriere.th-koeln.de/job/view/1696/ausbildung-tischler-in-schwerpunkt-gestaltungsorientierter-moebelbau-start-2027?page_lang=de": "6638812b676ffb48",
+        "https://karriere.th-koeln.de/job/view/1697/ausbildung-kaufleute-m-w-d-fuer-bueromanagement-start-2027?page_lang=de": "5f7dc02a24fdbf87",
         "https://karriere.th-koeln.de/job/view/1698/ausbildung-elektroniker-in-fuer-betriebstechnik-start-2027?page_lang=de": "d27c443529bb5543",
+        "https://karriere.th-koeln.de/job/view/1701/wissenschaftliche-r-mitarbeiter-in-im-bereich-sustainable-finance-promotion?page_lang=de": "fa6201140d4f391b",
+        "https://karriere.th-koeln.de/job/view/1702/wissenschaftliche-r-mitarbeiter-in-im-bereich-fruehwarnung-und-risikomanagement?page_lang=de": "b8285859f2cad17f",
+        "https://karriere.th-koeln.de/job/view/1703/wissenschaftliche-r-mitarbeiter-in-im-bereich-lieferketten-kommunikation-und-risikomanagement?page_lang=de": "adece802cf3424b4",
         "https://karriere.th-koeln.de/job/view/1704/professur-fuer-kreativtechnologien-in-3d-animation-und-vfx?page_lang=de": "70d9e3cfa29d079b",
-        "https://karriere.th-koeln.de/job/view/1713/professur-fuer-szenenbild?page_lang=de": "71a5cb1fb4235992"
+        "https://karriere.th-koeln.de/job/view/1713/professur-fuer-szenenbild?page_lang=de": "71a5cb1fb4235992",
+        "https://www.th-koeln.de/hochschule/praktikum_59103.php": "05348444e76eba42",
+        "https://www.th-koeln.de/hochschule/tipps-rund-um-ihre-bewerbung_8819.php": "b94e29b9ced31ddd"
       },
       "resolved_url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "97e069c62ca64aa3",
       "main_lines": [
         "Stellenangebote der TH Köln",
@@ -3826,15 +4087,15 @@
         "https://karriere.service.th-nuernberg.de/jobposting/1db5d08ff9d05a073948636f15067872a4d015d60": "74c85474359d5017",
         "https://karriere.service.th-nuernberg.de/jobposting/2647457d16e352476a07c2f75bf849a8f442c04f0": "54db708fa39886fa",
         "https://karriere.service.th-nuernberg.de/jobposting/2a0171b558ccd3ba3b8bac6413fd5e493f3736f20": "728e1801020a3a5c",
+        "https://karriere.service.th-nuernberg.de/jobposting/4c3dadeec28b2dac5aed25d78f100ed28b03b4530": "c7ab1dc3898a1661",
         "https://karriere.service.th-nuernberg.de/jobposting/9199f3acc8d176146be1c3d59c9ea556d024d0220": "51784fa421d11ea0",
         "https://karriere.service.th-nuernberg.de/jobposting/c166c343ac89b4edde10e05f227693d88abc26cb0": "1455a390cb80306e",
-        "https://karriere.service.th-nuernberg.de/jobposting/dfcd685b6ca6dd00f143f67e6c73a9a7b04bbebe0": "b48e9d679fec726d",
-        "https://karriere.service.th-nuernberg.de/jobposting/4c3dadeec28b2dac5aed25d78f100ed28b03b4530": "c7ab1dc3898a1661"
+        "https://karriere.service.th-nuernberg.de/jobposting/dfcd685b6ca6dd00f143f67e6c73a9a7b04bbebe0": "b48e9d679fec726d"
       },
       "resolved_url": "https://karriere.th-nuernberg.de/stellenangebote/stellenangebot-professoren/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "e98bef606ddb1c13",
       "main_lines": [
         "Ausgeschriebene Professuren",
@@ -3886,7 +4147,7 @@
       "resolved_url": "https://karriere.tha.de/",
       "status": "ok",
       "zero_streak": 0,
-      "updated_at": "2026-12-29T03:12:12Z",
+      "updated_at": "2026-12-29T11:15:42Z",
       "main_text_hash": "7978b86ba89d1d3c",
       "main_lines": [
         "Aktuelle Stellenangebote",

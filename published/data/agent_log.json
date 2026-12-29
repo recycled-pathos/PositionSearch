@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T03:12:12Z",
-  "last_full_run_at": "2026-12-28T11:17:57Z",
+  "generated_at": "2026-12-29T11:15:42Z",
+  "last_full_run_at": "2026-12-29T11:15:42Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-29T11:15:42Z",
+      "run_diff_id": "diff-20261229T070033Z",
+      "run_mode": "full_daily",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 6,
+      "monitored_rejected_new": 53,
+      "broken_portals_audited": 1,
+      "proactive_added": 5,
+      "proactive_active_total": 74,
+      "total_public_jobs": 190,
+      "web_searches_used": 12,
+      "elapsed_seconds": 120
+    },
     {
       "ts": "2026-12-29T03:12:12Z",
       "run_diff_id": "diff-20261228T062026Z",
@@ -338,23 +352,19 @@
       "total_public_jobs": 138,
       "web_searches_used": 9,
       "elapsed_seconds": 75
-    },
-    {
-      "ts": "2026-12-21T03:03:01Z",
-      "run_diff_id": "diff-20261220T151335Z",
-      "run_mode": "proactive_and_fixes_only",
-      "model": "Gemini Flash (agent)",
-      "monitored_matched_new": 0,
-      "monitored_rejected_new": 0,
-      "broken_portals_audited": 0,
-      "proactive_added": 4,
-      "proactive_active_total": 22,
-      "total_public_jobs": 132,
-      "web_searches_used": 9,
-      "elapsed_seconds": 65
     }
   ],
   "pending_detail_fetch": [
+    {
+      "job_id": "41b6257333be0695",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral position in Electrical Engineering with focus on radio-based sensing and positioning (PA2026/3533)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:996580/type:job/where:4/apply:1",
+      "reason": "Title-only Electrical Engineering and spatial/radio sensing posting; request full-text detail fetch.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
     {
       "job_id": "d8cdae528e011c89",
       "university_id": "fi-aalto",
@@ -397,6 +407,536 @@
     }
   ],
   "recent_rejections": [
+    {
+      "job_id": "e3057d8e9246da4c",
+      "university_id": "se-skh",
+      "university_short": "SKH Stockholm",
+      "country": "SE",
+      "title": "Jobba på SKH",
+      "url": "https://www.skh.se/om-skh/jobba-pa-skh/",
+      "reason": "Non-job general careers landing page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "3cdeeab8844bfcd3",
+      "university_id": "se-skh",
+      "university_short": "SKH Stockholm",
+      "country": "SE",
+      "title": "Prenumerera",
+      "url": "https://web103.reachmee.com/ext/I012/2963/subscribe?site=7&lang=SE&validator=f6c1f1b7cc36bb5d79d88d5de763cbc5",
+      "reason": "Index/subscription page rather than an individual job posting.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "ea3cabb46e276992",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral position in de novo antibody and protein binder design (PA2026/3765)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1004550/type:job/where:4/apply:1",
+      "reason": "Biomedical antibody/protein engineering postdoc unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e68ff33e470390d3",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral position in viral immunology at Lund University Virus Centre (PA2026/3732)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1003176/type:job/where:4/apply:1",
+      "reason": "Clinical virology/immunology postdoc unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "b135add8ebe4f2ae",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Associate Researcher in Neural Circuits Underlying Safety Representation and Action Selection (PA2026/3784)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1005543/type:job/where:4/apply:1",
+      "reason": "Neuroscience postdoc unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "5f683b3d7014ee7d",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Research Engineer in Advanced Cancer Research (PA2026/3799)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1006479/type:job/where:4/apply:1",
+      "reason": "Clinical oncology pathology role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "49010ea16f3e3f91",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Research assistant at the Department of economics (PA2026/3774)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:1004957/type:job/where:4/apply:1",
+      "reason": "Economics data assistant role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "cf5bf3a5d43489fd",
+      "university_id": "se-kkh",
+      "university_short": "KKH Stockholm",
+      "country": "SE",
+      "title": "Vision",
+      "url": "https://kkh.se/sv/om/vision/",
+      "reason": "Non-job institutional vision page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "fc868695b4668545",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "PhD Position in Polar Oceanography with a Focus on Ice-Ocean Interactions",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42313",
+      "reason": "Physical oceanography PhD unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e628ad103872b054",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "Associate Researcher",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42290",
+      "reason": "Clinical medicine and genetics postdoc unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "a8511dd1142b97c7",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "Researcher",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42308",
+      "reason": "Biomedical immunology role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "64f8288e75d9afeb",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296",
+      "reason": "Social sciences PhD unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "45408ba5297a7f6c",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "Researcher",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42316",
+      "reason": "Biomedical cell genomics role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "3149369c3e67f98f",
+      "university_id": "se-gu-hdk",
+      "university_short": "GU / HDK-Valand",
+      "country": "SE",
+      "title": "Research assistants for fieldwork and in the plant growth facilities, spring and summer season 2027",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42284",
+      "reason": "Plant ecology and biology fieldwork unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e8c3b162bb22d48b",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Service Beratung Workshops",
+      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/hochschul-und-lehrentwicklung/music-career-center/service-und-beratung",
+      "reason": "Non-job student service page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e49d4a050a36fea8",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Internationale Kooperationen",
+      "url": "https://www.rsh-duesseldorf.de/partner/internationale-kooperationen",
+      "reason": "Non-job cooperations overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "df10ceb3c8b3ab7d",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Hochschulkooperationen",
+      "url": "https://www.rsh-duesseldorf.de/partner/hochschulkooperationen",
+      "reason": "Non-job cooperations overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "8e0d5e4d356021ba",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Robert Schumann Hochschule Düsseldorf",
+      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/newsletter",
+      "reason": "Non-job newsletter page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "542d20dbe391bf93",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Partner",
+      "url": "https://www.rsh-duesseldorf.de/partner",
+      "reason": "Non-job partners overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "42e409c4cedbb965",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Musikhochschule",
+      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/portraet",
+      "reason": "Non-job institutional overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "340e0e9d35735b79",
+      "university_id": "rsh-duesseldorf",
+      "university_short": "RSH Düsseldorf",
+      "country": "DE",
+      "title": "Wir gegen Machtmissbrauch",
+      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/wir-gegen-machtmissbrauch",
+      "reason": "Non-job policy page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e0549f1e83376e80",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Associate Professor in Software Engineering with focus on Software Quality (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312151/associate-professor-in-software-engineering-with-focus-on-software-quality",
+      "reason": "General software engineering faculty role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "ce0ce988a61e8589",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Vitenskapelig assistent innen arkitektur og byforming (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312744/vitenskapelig-assistent-innen-arkitektur-og-byforming",
+      "reason": "Traditional architecture and urban planning role without media-tech, fabrication lab, or AI angle.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "bed01d8eaee190e3",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Associate Professor in Parallel Computing (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312430/associate-professor-in-parallel-computing",
+      "reason": "Parallel/HPC computing faculty role unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "7bad28f4b02cf841",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "PhD Candidate in Controlled turbulence–acoustic interactions in hydrogen flames (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312571/phd-candidate-in-controlled-turbulence-acoustic-interactions-in-hydrogen-flames",
+      "reason": "Combustion/hydrogen thermoacoustics engineering PhD unrelated to art, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "2e303ac9719eb585",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "PhD Candidate in Reliability Science for AI-Enabled Systems (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312534/phd-candidate-in-reliability-science-for-ai-enabled-systems",
+      "reason": "Mechanical/industrial reliability engineering PhD unrelated to art, design, media, or creative AI.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "7e3f82f137bd384f",
+      "university_id": "muthesius-kiel",
+      "university_short": "Muthesius Kiel",
+      "country": "DE",
+      "title": "neuen Master-Studiengang „Kunst für Lehramt an Gymnasien im Doppelfach“",
+      "url": "https://muthesius-kunsthochschule.de/doppelfach-master-kunst-fuer-lehramt-an-gymnasien/",
+      "reason": "Non-job degree program announcement page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "4e216e2c8be55771",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "W2-Professur Ingenieurgeodäsie",
+      "url": "https://stellen.uni-kassel.de/jobposting/d4694fa36c175b7dcf5cd27e478edc3900f6dde50",
+      "reason": "Civil engineering geodesy professorship unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "40c89b8ddf2d7492",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "Wissenschaftliche:r Mitarbeiter:in (m/w/d), EG 13 TV-H, Institut für Germanistik – Fachgebiet Kunst und Gesellschaft",
+      "url": "https://stellen.uni-kassel.de/jobposting/eb0061533c01ed44d081cf124c6c95b8490220470",
+      "reason": "Art history/literature Habilitation postdoc without media-tech, AI, or workshop component.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "21b0bec9b2f10344",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "Wissenschaftliche:r Mitarbeiter:in (m/w/d), EG 13 TV-H, Institut für Chemie – Fachgebiet Computational Chemistry of Nanomaterials",
+      "url": "https://stellen.uni-kassel.de/jobposting/d183bf1049c57739abefb71c6614959eea2e744f0",
+      "reason": "Computational chemistry PhD at Uni Kassel unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "1b5b654a01a71bd1",
+      "university_id": "kh-kassel",
+      "university_short": "KhKassel",
+      "country": "DE",
+      "title": "Wissenschaftliche:r Mitarbeiter:in (m/w/d), EG 13 TV-H, Fachbereich Elektrotechnik / Informatik - Fachgebiet Leistungselektronik",
+      "url": "https://stellen.uni-kassel.de/jobposting/f63fcd5ec3e0140ccc8140bd01e37a05913932040",
+      "reason": "Industrial power-electronics converter research unrelated to media art, prototyping labs, or sensing.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "94fa12a165feb8b1",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+      "url": "https://www.filmschule.de/de/aktuelles?content=news",
+      "reason": "Non-job filter overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "562170f7d6a2096c",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+      "url": "https://www.filmschule.de/de/aktuelles/jobs/referent-mwd-der-abteilung-creative-europe-desk-nrw",
+      "reason": "EU funding/grant administration role with no creative-tech, workshop, or research component.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "4e6e988a121961d8",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Wir informieren dich Mit unserem Newsletter",
+      "url": "https://www.filmschule.de/de/newsletter-programm",
+      "reason": "Non-job newsletter signup page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "31928d5b1b924170",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+      "url": "https://www.filmschule.de/de/aktuelles?content=event",
+      "reason": "Non-job filter overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "2b36ccada4e97076",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Jobangebot einstellen",
+      "url": "https://www.filmschule.de/de/jobs/inserat",
+      "reason": "Non-job submission form page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "28dbf49c159589ac",
+      "university_id": "ifs-koeln",
+      "university_short": "ifs Köln",
+      "country": "DE",
+      "title": "Referent (m/w/d) der Abteilung Creative Europe Desk NRW",
+      "url": "https://www.filmschule.de/de/aktuelles?content=All",
+      "reason": "Non-job filter overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "fecee8ffedd3fd75",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "STIBET",
+      "url": "https://www.hks-ottersberg.de/hochschule/international/stibet.php",
+      "reason": "Non-job scholarship information page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "cf386cfa33478d27",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "Institut für künstlerische Therapien & Forschung",
+      "url": "https://www.hks-ottersberg.de/hochschule/institut.php",
+      "reason": "Non-job institute overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "b196aaee0cc426d4",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "PROMOS",
+      "url": "https://www.hks-ottersberg.de/hochschule/international/promos.php",
+      "reason": "Non-job scholarship information page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "a9e7e010bf2934dd",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "ERASMUS+",
+      "url": "https://www.hks-ottersberg.de/hochschule/international/erasmus.php",
+      "reason": "Non-job student/staff mobility info page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "a8990361f90a8c84",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "Open Campus Day",
+      "url": "https://www.hks-ottersberg.de/hochschule/hochschultag.php",
+      "reason": "Non-job event announcement page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "84b692d7a779b62a",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "Träger der Hochschulgesellschaft",
+      "url": "https://www.hks-ottersberg.de/hochschule/hochschultraeger.php",
+      "reason": "Non-job institutional governance page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "2ede7cff4fe33dae",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "Internationales",
+      "url": "https://www.hks-ottersberg.de/hochschule/international/wege_ins_ausland.php",
+      "reason": "Non-job office overview page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "f12752c790d82750",
+      "university_id": "hfmt-hamburg",
+      "university_short": "HfMT Hamburg",
+      "country": "DE",
+      "title": "Promotionsstelle im Forschungsfeld Kultur- und Medienmanagement (Dr. phil.)",
+      "url": "https://stelle.pro/jobposting/98bb0d590f35eaec036482ff11a4c9fc03ee67c20",
+      "reason": "Organizational psychology / media management PhD without creative-tech or artistic practice component.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "d620b78af1313def",
+      "university_id": "hfmt-hamburg",
+      "university_short": "HfMT Hamburg",
+      "country": "DE",
+      "title": "Professur für das Fach Sprechbildung",
+      "url": "https://stelle.pro/jobposting/8892442e97ad5cf6465605d204d112d7380bff7d0",
+      "reason": "Acting voice/speech pedagogy professorship unrelated to media art, audio engineering, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "b8693891919e80e9",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral Researcher in Entrepreneurship",
+      "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-entrepreneurship",
+      "reason": "Business school entrepreneurship postdoc unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "e1c752a4c04d42aa",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Leadership & Management in Digital Media Production",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/leadership---management-in-digital-media-production.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "ac84a9855eee812f",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Building Blocks of Digital Media (CDM)",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "919c32ab07fb5ac6",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Micro-credentials",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "538a396ab23bfe91",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Demystifying AI for Business Professionals",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Demystifying-AI-for-Business-Professionals.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "22ac9f7bec5a8534",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Creative Product Strategy & Innovation for Digital Leaders",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials/building-blocks-of-digital-media--cdm-/Creative-Product-Strategy-and-Innovation-for-Digital-Leaders.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
+    {
+      "job_id": "102f5a9e9c589177",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Creative Technology",
+      "url": "https://www.sfu.ca/siat/programs/micro-credentials/creative-technology.html",
+      "reason": "Non-job educational program page.",
+      "decided_at": "2026-12-29T11:15:42Z"
+    },
     {
       "job_id": "7560b70354507255",
       "university_id": "th-nuernberg",
@@ -715,16 +1255,6 @@
       "title": "Arkenzora (ehemals TalenTiQ) Entertainment sucht einen Acting Coach",
       "url": "https://www.filmschule.de/de/aktuelles/jobs/arkenzora-ehemals-talentiq-entertainment-sucht-einen-acting-coach",
       "reason": "Acting coach role for film/theatre actors; no media-art/tech/workshop angle.",
-      "decided_at": "2026-12-28T11:17:57Z"
-    },
-    {
-      "job_id": "94fa12a165feb8b1",
-      "university_id": "ifs-koeln",
-      "university_short": "ifs Köln",
-      "country": "DE",
-      "title": "Microsoft 365 Fachinformatiker für Systemintegration (m/w/d)",
-      "url": "https://www.filmschule.de/de/aktuelles?content=news",
-      "reason": "Pure Microsoft 365 / cloud IT sysadmin item on news filter page.",
       "decided_at": "2026-12-28T11:17:57Z"
     },
     {
@@ -1195,26 +1725,6 @@
       "title": "Werkstudent Videograf / Filmmaker (m/w/d)",
       "url": "https://www.filmschule.de/de/aktuelles/jobs/werkstudent-videograf-filmmaker-mwd",
       "reason": "Student videographer role for a cosmetics school social-media channel, outside scope.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "31928d5b1b924170",
-      "university_id": "ifs-koeln",
-      "university_short": "ifs Köln",
-      "country": "DE",
-      "title": "Microsoft 365 Fachinformatiker für Systemintegration (m/w/d)",
-      "url": "https://www.filmschule.de/de/aktuelles?content=event",
-      "reason": "Duplicate filter-URL listing for standard Microsoft 365 / IT system administration role.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "28dbf49c159589ac",
-      "university_id": "ifs-koeln",
-      "university_short": "ifs Köln",
-      "country": "DE",
-      "title": "Microsoft 365 Fachinformatiker für Systemintegration (m/w/d)",
-      "url": "https://www.filmschule.de/de/aktuelles?content=All",
-      "reason": "Standard Microsoft 365 / IT system administration role unrelated to art, media production, or creative tech.",
       "decided_at": "2026-12-27T11:17:56Z"
     },
     {
@@ -2396,511 +2906,11 @@
       "url": "https://www.sfu.ca/siat/people/staff/j-tseng.html",
       "reason": "Non-job staff profile page.",
       "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d883ceebaa4e8eb8",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 312 Take the Reins",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-312-take-the-reins.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d629f31c5c4c9b8e",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Costs & funding",
-      "url": "https://www.sfu.ca/siat/programs/graduate/costs-and-funding.html",
-      "reason": "Non-job degree program funding page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d332e843dd87f79c",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 355 Delivered",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-delivered.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d2d9e0899ad962ca",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Ernst Kruijff",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty/ernst-kruijff.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d07494a6ea79a261",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 380 Charlotte Destivelle",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-380-Charlotte-Destivelle.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d0346e1781cd3390",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 312 End of the World",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-312-End-of-the-World.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "cb097028812e934a",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Clare Slipiec",
-      "url": "https://www.sfu.ca/siat/people/staff/clare-slipiec.html",
-      "reason": "Non-job staff profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "ca89c2e8d6ffdbf0",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Susan Clements-Vivian",
-      "url": "https://www.sfu.ca/siat/people/teaching-faculty/susan-clements-vivian.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c9a59d588b433a4e",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 355 Youtube Trending Analysis",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-355-Youtube-Trending-Analysis.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c9918deabb34287f",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 459 Mixtape",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-459-Mixtape.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c9515bf662f126e9",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Ö. Nilay Yalçin",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/o-nilay-yalcin.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c923c3bdfc454e3a",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Markus von der Heyde",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty/markus-von-der-heyde.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c745f9a7ccae146b",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Sylvain Moreno",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/sylvain-moreno.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c65409a182fcf05d",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Juan Pablo Alperin",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty/Juan-Pablo-Alperin.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c38af829df133364",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Eric Yang",
-      "url": "https://www.sfu.ca/siat/people/teaching-faculty/eric-yang.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c33ae2b1f50f5303",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Sara Diamond",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty/sara-diamond.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "c19dfa74006905b3",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 235 CMC Pet",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-235-cmc-pet.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "bed27fc7feb55571",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 459 UniBazaar",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-459-UniBazaar.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "bdbf4a67ee58b038",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Jon Corbett",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/jon-corbett.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "bdab69f787ce7d15",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Degrees",
-      "url": "https://www.sfu.ca/siat/programs/graduate/degrees.html",
-      "reason": "Non-job degree program page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b970fd879273bbe2",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Adjunct Faculty",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty.html",
-      "reason": "Non-job faculty directory page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b73c22a673afe7fb",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 313 The Tavern",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-313-The-Tavern.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b513120eb8aeff21",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Admissions & transfers",
-      "url": "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/admissions-and-transfers.html",
-      "reason": "Non-job degree admissions page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b4955aff9e94ed5e",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Elif Sezen Yagmur-Kilimci",
-      "url": "https://www.sfu.ca/siat/people/adjunct-faculty/elif-sezen-yagmur-kilimci.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b48d78110286a1e7",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 343 Under Pressure",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-Under-Pressure.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b3db989cf7d83221",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Parmit Chilana",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/parmit-chilana.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b39dd6f6bfecaff0",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 233 The Voronial Pavilion",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-233-the-voronial-pavilion.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b25ee40d78d0ed34",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 410 AstrOh-No!",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-410-AstrOh-No.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "adaee484730942bb",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 265 Aquarium Life",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-265-aquarium-life.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "aa5b3f91a1e83214",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 343 Pot Bound",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-343-Pot-Bound.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a92e51a0418e0e61",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Podcasts",
-      "url": "https://www.sfu.ca/siat/media/podcasts.html",
-      "reason": "Non-job media page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a7b792eacecdf42b",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Meet our students",
-      "url": "https://www.sfu.ca/siat/programs/graduate/meet-our-students.html",
-      "reason": "Non-job student directory page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a696738ea134049e",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Concentration Application Form",
-      "url": "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees/concentration-application-form.html",
-      "reason": "Non-job student academic form.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a3cb5c5d4ef3a263",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Degrees",
-      "url": "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees.html",
-      "reason": "Non-job degree program page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a3ae96bc91140c58",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Mauve Pagé",
-      "url": "https://www.sfu.ca/siat/people/teaching-faculty/mauve-page.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a3659207987e4521",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Themes",
-      "url": "https://www.sfu.ca/siat/research/themes.html",
-      "reason": "Non-job research overview page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "a11a709a1527a71b",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Kate Hennessy",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/kate-hennessy.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9fcacdd0f1113cbe",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Diane Gromala",
-      "url": "https://www.sfu.ca/siat/people/emeritus-faculty/diane-gromala.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9e500707228812c6",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Jim Bizzocchi",
-      "url": "https://www.sfu.ca/siat/people/emeritus-faculty/jim-bizzocchi.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9ce3553b18482424",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Concentrations",
-      "url": "https://www.sfu.ca/siat/programs/undergraduate/prospective-students/degrees/concentrations.html",
-      "reason": "Non-job academic program page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9a6eb04fe50da6f7",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Fall 2025 Project Showcase",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "97e648a3c3148735",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Mark Nazemi",
-      "url": "https://www.sfu.ca/siat/people/teaching-faculty/mark-nazemi.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "96d2136b8f4075f1",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 238 Jazzdor Festival Microsite",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-238-jazzdor-festival-microsite.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9315c833f340dbf4",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Ken Zupan",
-      "url": "https://www.sfu.ca/siat/people/teaching-faculty/ken-zupan.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "877b3cff9d781b1d",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 380 Lumi & Pip",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-380-Lumi-Pip.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "87795bc9ff16d251",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Steve DiPaola",
-      "url": "https://www.sfu.ca/siat/people/research-faculty/steve-dipaola.html",
-      "reason": "Non-job faculty profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "866a63f0d4fabdf5",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Leadership & Staff",
-      "url": "https://www.sfu.ca/siat/people/staff.html",
-      "reason": "Non-job staff directory page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "8449e3ae0d18dc61",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Fall 2020 Project Showcase",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2020-project-showcase.html",
-      "reason": "Non-job student showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "80e8d0186f08af5c",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 312 Nightborder",
-      "url": "https://www.sfu.ca/siat/showcase/Spring-2026-project-showcase/iat-312-Nightborder.html",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "7f369a36fb400483",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Naomi Loo",
-      "url": "https://www.sfu.ca/siat/people/staff/naomi-loo.html",
-      "reason": "Non-job staff profile page.",
-      "decided_at": "2026-12-26T11:13:32Z"
     }
   ],
-  "rejections_total": 906,
+  "rejections_total": 954,
   "config_suggestions": {
-    "updated_at": "2026-12-26T11:11:00Z",
+    "updated_at": "2026-12-29T11:14:30Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -2990,8 +3000,8 @@
         "university_id": "hfg-offenbach",
         "university_short": "HfG Offenbach",
         "country": "DE",
-        "issue": "HTML crawler on https://www.hfg-offenbach.de/de/pages/jobboerse extracts 16 non-job sidebar/navigation pages (/de/pages/wohnen, /de/pages/ecampus-1, etc.).",
-        "suggestion": "Restrict HTML link extraction on hfg-offenbach.de to actual job postings/PDFs rather than general /de/pages/ navigation links."
+        "issue": "Configured jobs_url https://www.hfg-offenbach.de/de/pages/jobboerse is an external student/alumni board (and crawler extracts 16 sidebar nav links), whereas official HfG staff/faculty calls are posted under /de/news/ausschreibung-... and featured on the homepa",
+        "suggestion": "Point hfg-offenbach crawler to https://www.hfg-offenbach.de/de/pages/stellenausschreibungen or homepage feature links matching /de/news/ausschreibung-..., and restrict /de/pages/jobboerse to actual postings rather than sidebar nav links."
       },
       {
         "university_id": "htw-berlin",
@@ -3066,8 +3076,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-29T03:12:00Z",
-    "seen_external_urls_count": 101,
+    "updated_at": "2026-12-29T11:14:30Z",
+    "seen_external_urls_count": 106,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -3078,7 +3088,7 @@
         "notes": "German academic job board for art/media/design professorships & research staff.",
         "last_searched": "2026-12-27T11:16:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-academics-ai-sensing",
@@ -3100,7 +3110,7 @@
         "notes": "DIE ZEIT academic job board for German art, design, film, and media universities.",
         "last_searched": "2026-12-28T11:15:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-zkm-fraunhofer-dfki",
@@ -3122,7 +3132,7 @@
         "notes": "Workshop/lab lead roles at German art & design institutions not always on main boards.",
         "last_searched": "2026-12-27T11:15:30Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-sound-stage-av-tech",
@@ -3133,7 +3143,7 @@
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
         "last_searched": "2026-12-28T11:16:10Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-game-xr-vfx-film",
@@ -3166,7 +3176,7 @@
         "notes": "Art & Science, speculative design, biomedia, and artistic research positions in Germany.",
         "last_searched": "2026-12-28T11:16:10Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "dk-media-art-design-labs",
@@ -3188,7 +3198,7 @@
         "notes": "Swedish universities (Konstfack, KTH, Chalmers, Lulea, Malmo, Umea, Gothenburg).",
         "last_searched": "2026-12-28T11:15:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "no-media-art-sound-labs",
@@ -3210,7 +3220,7 @@
         "notes": "Finnish universities and media/fabrication labs.",
         "last_searched": "2026-12-27T11:16:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "eu-euraxess-art-tech",
@@ -3221,7 +3231,7 @@
         "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
         "last_searched": "2026-12-28T11:15:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "eu-euraxess-ai-sensing-robotics",
@@ -3243,7 +3253,7 @@
         "notes": "Canadian universities faculty and lecturer roles in art-tech and media.",
         "last_searched": "2026-12-28T11:16:10Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "ca-media-workshops-technicians",
@@ -3287,7 +3297,7 @@
         "notes": "German media-art centers, museums, and cultural-tech institutions.",
         "last_searched": "2026-12-27T11:16:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-ai-hci-phd-postdoc",
@@ -3320,7 +3330,7 @@
         "notes": "English-working Nordic PhD fellowships in art-tech, HCI, physical computing, and AI.",
         "last_searched": "2026-12-27T11:15:30Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "ca-makerspace-prototyping-labs",
@@ -3331,7 +3341,7 @@
         "notes": "Canadian university makerspaces, electronics prototyping shops, and digital fabrication labs.",
         "last_searched": "2026-12-27T11:15:30Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "us-creative-tech-faculty",
@@ -3353,7 +3363,7 @@
         "notes": "Gradual expansion: US university fabrication, electronics, and media lab lead roles.",
         "last_searched": "2026-12-25T11:06:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "us-art-ai-hci-boards",
@@ -3397,7 +3407,7 @@
         "notes": "Gradual expansion: South Korea .ac.kr labs — STRICTLY English-language postings only.",
         "last_searched": "2026-12-26T11:09:30Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "kr-english-global-boards",
@@ -3419,7 +3429,7 @@
         "notes": "Gradual expansion: South Korea sound/game/XR English-taught roles — STRICTLY English-only.",
         "last_searched": "2026-12-27T11:15:30Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "us-makerspace-prototyping-technicians",
