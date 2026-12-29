@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:15:42Z",
+  "generated_at": "2026-12-29T19:13:13Z",
   "last_full_run_at": "2026-12-29T11:15:42Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-29T19:13:13Z",
+      "run_diff_id": "diff-20261229T070033Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 4,
+      "proactive_active_total": 78,
+      "total_public_jobs": 194,
+      "web_searches_used": 9,
+      "elapsed_seconds": 90
+    },
     {
       "ts": "2026-12-29T11:15:42Z",
       "run_diff_id": "diff-20261229T070033Z",
@@ -338,20 +352,6 @@
       "total_public_jobs": 134,
       "web_searches_used": 11,
       "elapsed_seconds": 120
-    },
-    {
-      "ts": "2026-12-21T11:11:48Z",
-      "run_diff_id": "diff-20261220T151335Z",
-      "run_mode": "proactive_and_fixes_only",
-      "model": "Gemini Flash (agent)",
-      "monitored_matched_new": 0,
-      "monitored_rejected_new": 0,
-      "broken_portals_audited": 0,
-      "proactive_added": 6,
-      "proactive_active_total": 28,
-      "total_public_jobs": 138,
-      "web_searches_used": 9,
-      "elapsed_seconds": 75
     }
   ],
   "pending_detail_fetch": [
@@ -3076,8 +3076,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-29T11:14:30Z",
-    "seen_external_urls_count": 106,
+    "updated_at": "2026-12-29T19:13:00Z",
+    "seen_external_urls_count": 110,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -3099,7 +3099,7 @@
         "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
         "last_searched": "2026-12-27T19:11:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-zeit-art-media-prof",
@@ -3154,7 +3154,7 @@
         "notes": "Game art/design, XR/VR/AR, realtime graphics, and VFX roles in Germany.",
         "last_searched": "2026-12-28T19:11:05Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-interamt-public-media-labs",
@@ -3165,7 +3165,7 @@
         "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
         "last_searched": "2026-12-28T19:11:05Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-art-science-speculative",
@@ -3209,7 +3209,7 @@
         "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
         "last_searched": "2026-12-27T19:11:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "fi-media-art-ai-fabrication",
@@ -3264,7 +3264,7 @@
         "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
         "last_searched": "2026-12-27T19:11:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "ca-hexagram-research-labs",
@@ -3275,7 +3275,7 @@
         "notes": "Canadian research-creation networks and interdisciplinary media labs.",
         "last_searched": "2026-12-28T19:11:05Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-university-makerspaces-fablabs",
@@ -3285,8 +3285,8 @@
         "english_only": false,
         "notes": "German TU/FH/art university makerspaces, FabLabs, prototyping & electronics workshops.",
         "last_searched": "2026-12-26T19:13:00Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-museums-media-art-tech",
@@ -3307,8 +3307,8 @@
         "english_only": false,
         "notes": "English-friendly German PhD & research staff roles in HCI, physical computing, and creative AI.",
         "last_searched": "2026-12-26T19:13:00Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "nordic-fablab-makerspace-workshops",
@@ -3318,8 +3318,8 @@
         "english_only": false,
         "notes": "Nordic university FabLabs, makerspaces, and electronics/prototyping workshops.",
         "last_searched": "2026-12-26T19:13:00Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "nordic-phd-hci-media-ai",
@@ -3350,9 +3350,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US university faculty roles in creative technology & new media.",
-        "last_searched": "2026-12-24T19:07:24Z",
+        "last_searched": "2026-12-29T19:11:45Z",
         "ready": false,
-        "days_until_ready": 1
+        "days_until_ready": 5
       },
       {
         "id": "us-fabrication-media-labs",
@@ -3374,7 +3374,7 @@
         "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
         "last_searched": "2026-12-26T19:13:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "us-sound-xr-game-art",
@@ -3396,7 +3396,7 @@
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
         "last_searched": "2026-12-25T19:11:00Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "kr-english-ai-design-labs",
@@ -3440,7 +3440,7 @@
         "notes": "Gradual expansion: US university makerspaces, rapid prototyping & electronics lab roles.",
         "last_searched": "2026-12-28T19:11:05Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "us-art-tech-fellowships-postdocs",

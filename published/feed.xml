@@ -3,9 +3,21 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-29T11:15:42Z</updated>
+  <updated>2026-12-29T19:13:13Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:b6fa5144f5f169df</id>
+    <title>[CA · York University] Technician - Mechatronics</title>
+    <link href="https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=14902&amp;language=E" rel="alternate" />
+    <updated>2026-12-29T19:13:13Z</updated>
+    <author>
+      <name>York University — Lassonde School of Engineering</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: Toronto | Pay grade: $80,330 CAD/yr (Grade 12) | Permanent full-time laboratory technician supporting mechatronics, sensors, embedded systems (Arduino/ESP32/RPi), DAQ, analog/digital electronics, and prototyping labs.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:cd3bd2e64bcb3c01</id>
     <title>[US · Georgia Tech AECT] Assistant / Associate Professor in Arts, Entertainment &amp; Creative Technologies</title>
@@ -982,18 +994,5 @@
     <category term="electronics_workshops" />
     <category term="new_media_art" />
     <summary>Proactive discovery | Original: W2-Professur "Future of Sound – Acoustics and Audio Technology" | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Permanent W2 professorship teaching acoustics, electroacoustics, Python audio programming, DSP, and leading the Spatial Audio Lab for audiovisual media.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:c9bcff31881a853e</id>
-    <title>[US · Univ. of Houston] Tenure-Track Assistant Professor in Digital Media</title>
-    <link href="https://careers.uh.edu/jobs/assistant-professor-digital-media-houston-texas-united-states" rel="alternate" />
-    <updated>2026-12-19T18:09:06Z</updated>
-    <author>
-      <name>University of Houston</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <category term="tech_and_design" />
-    <summary>Proactive discovery | Original: Assistant Professor - Digital Media | Location: Houston | Tenure-track Assistant Professor in Digital Media covering AI/ML, human-computer/robot interaction, data visualization, and UX/UI design (review open until filled).</summary>
   </entry>
 </feed>
