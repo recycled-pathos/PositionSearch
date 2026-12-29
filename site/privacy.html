@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="text-scale" content="scale">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script';">
+  <script src="./theme-init.js?v=14"></script>
+  <title>Privacy Policy | KunstTech Jobs (PositionSearch)</title>
+  <link rel="icon" href="./favicon.ico?v=14" sizes="32x32">
+  <link rel="icon" href="./favicon.svg?v=14" type="image/svg+xml">
+  <meta name="description" content="Privacy and data collection policy for KunstTech Jobs (PositionSearch).">
+  <link rel="stylesheet" href="./styles.css?v=14">
+</head>
+<body>
+  <div class="page-wrap" id="top">
+    <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+    <header>
+      <div class="banner-row">
+        <h1>KunstTech Jobs &mdash; Privacy &amp; Data Policy</h1>
+      </div>
+      <p class="tagline policy-updated">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
+      <nav class="meta-bar" aria-label="Page navigation">
+        <a href="./">&larr; Back to KunstTech Jobs</a>
+        | <a href="https://github.com/recycled-pathos/PositionSearch" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+      </nav>
+    </header>
+
+    <hr>
+
+    <main id="main-content" tabindex="-1" class="policy-doc">
+      <section>
+        <h2>1. Overview</h2>
+        <p><strong>KunstTech Jobs</strong> (<code>PositionSearch</code>) is a static, zero-backend job index hosted on GitHub Pages. It does not require user accounts, does not collect personal visitor data, and uses <strong>zero analytics, zero tracking pixels, zero advertising, zero cookies, and zero external web fonts or third-party scripts</strong>.</p>
+        <p>This same-origin-only architecture is enforced in the browser by a strict Content Security Policy (<code>default-src 'self'</code>) and <code>Referrer-Policy: strict-origin-when-cross-origin</code>.</p>
+      </section>
+
+      <section>
+        <h2>2. Data Stored Locally in Your Browser</h2>
+        <p>Optional convenience features store state strictly in your browser's <code>localStorage</code> on your own device. This data is never transmitted to any server:</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="storage-table-caption">
+          <table class="classic-table">
+            <caption id="storage-table-caption">Browser localStorage keys used by KunstTech Jobs</caption>
+            <thead>
+              <tr>
+                <th scope="col">Key</th>
+                <th scope="col">Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>kunsttech-triage-v1</code></td>
+                <td>Stores job IDs you mark as Saved, Applied, or Hidden, along with your <code>lastSeenAt</code> timestamp for &ldquo;NEW&rdquo; indicators.</td>
+              </tr>
+              <tr>
+                <td><code>kunsttech-compact</code></td>
+                <td>Remembers whether compact row density (<code>[Compact]</code>) is enabled.</td>
+              </tr>
+              <tr>
+                <td><code>kunsttech-invert</code></td>
+                <td>Remembers whether inverted dark mode (<code>[Invert]</code>) is enabled.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Active filter parameters (such as country, category, search query, or tab) may appear in the page URL query string so you can bookmark or share filtered views; they are processed entirely client-side.</p>
+      </section>
+
+      <section>
+        <h2>3. Exports, Imports, and Clipboard</h2>
+        <ul>
+          <li><strong>Triage Export &amp; Import:</strong> Clicking <code>[Export]</code> generates a local JSON download of your saved/applied/hidden job IDs in your browser. Clicking <code>[Import]</code> reads a JSON file you select locally without uploading it anywhere.</li>
+          <li><strong>Clipboard:</strong> Clicking a copy button (<code>[Copy fix prompt]</code>, per-university <code>[Copy]</code>, or <code>[Copy rubric note]</code>) writes text to your device clipboard (via <code>navigator.clipboard.writeText</code>, or a browser copy fallback) solely in response to your click.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. External Links to Universities &amp; Job Portals</h2>
+        <p>Job postings, university career pages, and source links point to external HTTPS websites operated by universities, research institutes, and their applicant tracking systems. External links open in a new tab with <code>rel="noopener noreferrer"</code>. Once you leave this site, those third-party sites are governed by their own privacy policies and may set cookies or log visits.</p>
+      </section>
+
+      <section>
+        <h2>5. Publicly Indexed Job Listings &amp; Removal Requests</h2>
+        <p>This site publishes automated indexes of publicly available job postings and portal status metadata (<code>jobs.json</code>, <code>status.json</code>, <code>agent_log.json</code>, and <code>feed.xml</code>) gathered from monitored university job boards (enforcing per-institution domain allowlists and <code>robots.txt</code> on HTML/RSS/PDF crawls, alongside public ATS JSON endpoints) and proactive web discovery validated for HTTPS and SSRF safety. No visitor profiles or personal resumes are collected or published.</p>
+        <p>If an institution or individual notices inaccurate information or inadvertent personal contact details in an indexed listing and would like it corrected or removed, please open an issue at <a href="https://github.com/recycled-pathos/PositionSearch/issues" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/PositionSearch/issues</a>.</p>
+      </section>
+
+      <section>
+        <h2>6. Hosting Provider (GitHub Pages)</h2>
+        <p>This website is served statically via <strong>GitHub Pages</strong> (<code>recycled-pathos.github.io</code>). When your browser requests pages, stylesheets, or JSON data files, GitHub (GitHub, Inc.) may process standard technical connection data (such as IP address, browser user agent, and timestamps) to deliver and protect the service, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
+      </section>
+
+      <section>
+        <h2>7. Deleting Local Data</h2>
+        <p>You can remove all locally saved triage flags and display preferences at any time by clearing site data / <code>localStorage</code> for <code>recycled-pathos.github.io</code> in your browser settings.</p>
+      </section>
+
+      <section>
+        <h2>8. Source Code &amp; Contact</h2>
+        <p>Source code is publicly auditable at <a href="https://github.com/recycled-pathos/PositionSearch" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/PositionSearch</a>. Privacy questions or takedown/correction requests may be submitted via GitHub Issues on that repository.</p>
+      </section>
+    </main>
+
+    <hr>
+    <footer class="site-footer">
+      <a href="./">&larr; Back to KunstTech Jobs</a> |
+      <a href="./data/jobs.json">jobs.json</a> |
+      <a href="./feed.xml">feed.xml</a> |
+      <a href="#top">Back to top</a>
+    </footer>
+  </div>
+</body>
+</html>

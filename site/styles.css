@@ -1407,6 +1407,51 @@ table.classic-table th.num {
   line-height: 1.7;
 }
 
+/* Privacy & Policy Document */
+.policy-doc {
+  max-width: 76ch;
+}
+
+.policy-doc section {
+  margin-bottom: 18px;
+}
+
+.policy-doc h2 {
+  margin: 0 0 6px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border-strong);
+  padding-bottom: 3px;
+}
+
+.policy-doc p,
+.policy-doc ul {
+  margin: 0 0 8px;
+}
+
+.policy-doc ul {
+  padding-left: 1.3rem;
+}
+
+.policy-doc li {
+  margin-bottom: 4px;
+}
+
+.policy-doc table.classic-table {
+  margin: 8px 0 10px;
+}
+
+.policy-doc table.classic-table caption {
+  text-align: left;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.72rem;
+  color: var(--fg-muted);
+  margin-bottom: 4px;
+}
+
 @media (max-width: 40em) {
   .page-wrap {
     border-left: none;
@@ -1419,6 +1464,9 @@ table.classic-table th.num {
   }
   .tagline {
     display: none;
+  }
+  .tagline.policy-updated {
+    display: block;
   }
   .country-tabs,
   .nav-links,
