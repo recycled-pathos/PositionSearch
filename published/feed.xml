@@ -3,9 +3,34 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-28T19:12:49Z</updated>
+  <updated>2026-12-29T03:12:12Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:39f76e752d37dc0b</id>
+    <title>[CA · UBC] Soundscape Research Assistant/Technician 2</title>
+    <link href="https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Soundscape-Research-Assistant-Technician-2_JR27060" rel="alternate" />
+    <updated>2026-12-29T03:12:12Z</updated>
+    <author>
+      <name>University of British Columbia</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Location: Vancouver | Pay grade: CAD 4,696-5,140/mo (25% FTE) | Deadline: 2027-01-04 | Part-time (25%) staff role developing original music, soundscapes, and immersive audio for museum exhibitions and guided visitor experiences.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:bc9f7609db221969</id>
+    <title>[CA · U of T Mississauga] Sessional Lecturer in Web Development and Design I (Winter 2027)</title>
+    <link href="https://jobs.utoronto.ca/job/Mississauga-2027-Winter-Sessional-Lecturer-Emergency-Position-ON/609162717/" rel="alternate" />
+    <updated>2026-12-29T03:12:12Z</updated>
+    <author>
+      <name>University of Toronto Mississauga</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Original: 2027 Winter Sessional Lecturer Emergency Position (CCT260H5S Web Development and Design I) | Location: Mississauga | Pay grade: CAD 9,997-11,229 (0.5 FCE) | Deadline: 2027-01-05 | Sessional lecturer teaching human-centered web development, responsive interfaces, prototyping, and rich media production at ICCIT.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:2e8cd77a9e48ad0b</id>
     <title>[US · Texas A&amp;M] Assistant Professor in Artificial Intelligence and Animation</title>
@@ -968,28 +993,5 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Professur Zeitbasierte Kunst | Location: Mainz | Pay grade: W2 | Deadline: 2027-01-15 | Tenured W2 professorship leading the Time-Based Art class (digital media, spatial practice, video, sound).</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:669437f730ee04b1</id>
-    <title>[DE · HfG Karlsruhe] Academic Staff in Product Design (50%, E13)</title>
-    <link href="https://hfg-karlsruhe.de/aktuelles/stellenausschreibung-akademische-mitarbeit-produktdesign-mwithd-50/" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>Staatliche Hochschule für Gestaltung Karlsruhe</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="electronics_workshops" />
-    <summary>Original: Stellenausschreibung: Akademische Mitarbeit Produktdesign (m/w/d) – 50 % – Bewerbungsfrist 17.01.2027 | Location: Karlsruhe | Pay grade: TV-L E13 | Deadline: 2027-01-17 | 50% academic/artistic qualification position teaching design, prototyping, and digital modeling at HfG Karlsruhe.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:ae8c45016fdab100</id>
-    <title>[DE · Burg Halle] Artistic Staff Member in Communication Design / Information Design</title>
-    <link href="https://www.burg-halle.de/artikel/a/kuenstlerischer-mitarbeiterin-w-m-d-x-kommunikationsdesign-informationsdesign" rel="alternate" />
-    <updated>2026-12-19T02:16:42Z</updated>
-    <author>
-      <name>Burg Giebichenstein Kunsthochschule Halle</name>
-    </author>
-    <category term="tech_and_design" />
-    <summary>Original: Künstlerische*r Mitarbeiter*in (w/m/d/x) Kommunikationsdesign/Informationsdesign | Location: Halle (Saale) | Deadline: 2027-01-17 | Part-time (50%, 3-year) artistic staff role in Communication Design and Information Design (BA/MA) at Burg Halle.</summary>
   </entry>
 </feed>
