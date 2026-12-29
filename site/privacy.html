@@ -22,8 +22,8 @@
       <div class="banner-row">
         <h1>KunstTech Jobs &mdash; Privacy &amp; Data Policy</h1>
       </div>
-      <p class="tagline">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
-      <nav class="meta-bar" aria-label="Breadcrumb">
+      <p class="tagline policy-updated">Last updated: <time datetime="2026-12-28">December 28, 2026</time></p>
+      <nav class="meta-bar" aria-label="Page navigation">
         <a href="./">&larr; Back to KunstTech Jobs</a>
         | <a href="https://github.com/recycled-pathos/PositionSearch" target="_blank" rel="noopener noreferrer">[GitHub]</a>
       </nav>
@@ -73,7 +73,7 @@
         <h2>3. Exports, Imports, and Clipboard</h2>
         <ul>
           <li><strong>Triage Export &amp; Import:</strong> Clicking <code>[Export]</code> generates a local JSON download of your saved/applied/hidden job IDs in your browser. Clicking <code>[Import]</code> reads a JSON file you select locally without uploading it anywhere.</li>
-          <li><strong>Clipboard:</strong> Clicking <code>[Copy fix prompt]</code> writes text to your device clipboard via <code>navigator.clipboard.writeText</code> solely in response to your click.</li>
+          <li><strong>Clipboard:</strong> Clicking a copy button (<code>[Copy fix prompt]</code>, per-university <code>[Copy]</code>, or <code>[Copy rubric note]</code>) writes text to your device clipboard (via <code>navigator.clipboard.writeText</code>, or a browser copy fallback) solely in response to your click.</li>
         </ul>
       </section>
 
@@ -84,7 +84,7 @@
 
       <section>
         <h2>5. Publicly Indexed Job Listings &amp; Removal Requests</h2>
-        <p>This site publishes automated indexes of publicly available job postings and portal status metadata (<code>jobs.json</code>, <code>status.json</code>, <code>agent_log.json</code>, and <code>feed.xml</code>) gathered from public university and institution job boards in compliance with domain allowlists and <code>robots.txt</code>. No visitor profiles or personal resumes are collected or published.</p>
+        <p>This site publishes automated indexes of publicly available job postings and portal status metadata (<code>jobs.json</code>, <code>status.json</code>, <code>agent_log.json</code>, and <code>feed.xml</code>) gathered from monitored university job boards (enforcing per-institution domain allowlists and <code>robots.txt</code> on HTML/RSS/PDF crawls, alongside public ATS JSON endpoints) and proactive web discovery validated for HTTPS and SSRF safety. No visitor profiles or personal resumes are collected or published.</p>
         <p>If an institution or individual notices inaccurate information or inadvertent personal contact details in an indexed listing and would like it corrected or removed, please open an issue at <a href="https://github.com/recycled-pathos/PositionSearch/issues" target="_blank" rel="noopener noreferrer">github.com/recycled-pathos/PositionSearch/issues</a>.</p>
       </section>
 

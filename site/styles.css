@@ -1465,6 +1465,9 @@ table.classic-table th.num {
   .tagline {
     display: none;
   }
+  .tagline.policy-updated {
+    display: block;
+  }
   .country-tabs,
   .nav-links,
   .cat-bar {
