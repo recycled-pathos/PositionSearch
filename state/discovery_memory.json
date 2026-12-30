@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T11:15:00Z",
+  "updated_at": "2026-12-30T19:06:00Z",
   "targets_last_searched": {
-    "de-academics-media-art": "2026-12-27T11:16:10Z",
+    "de-academics-media-art": "2026-12-30T19:05:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
     "dk-se-nordic-media-art": "2026-12-19T18:07:30Z",
     "us-creative-tech-faculty": "2026-12-29T19:11:45Z",
-    "de-art-workshops-labs": "2026-12-27T11:15:30Z",
+    "de-art-workshops-labs": "2026-12-30T19:05:00Z",
     "de-academics-ai-sensing": "2026-12-27T19:11:00Z",
     "no-media-art-sound-labs": "2026-12-27T19:11:00Z",
     "us-fabrication-media-labs": "2026-12-30T11:13:40Z",
@@ -35,39 +35,11 @@
     "de-ai-hci-phd-postdoc": "2026-12-30T03:01:10Z",
     "us-makerspace-prototyping-technicians": "2026-12-28T19:11:05Z",
     "de-museums-media-art-tech": "2026-12-27T11:16:10Z",
-    "nordic-phd-hci-media-ai": "2026-12-27T11:15:30Z",
-    "ca-makerspace-prototyping-labs": "2026-12-27T11:15:30Z",
+    "nordic-phd-hci-media-ai": "2026-12-30T19:05:00Z",
+    "ca-makerspace-prototyping-labs": "2026-12-30T19:05:00Z",
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:rwth-aachen.de OR site:tu-darmstadt.de OR site:tu-berlin.de OR site:uni-jena.de OR site:uni-heidelberg.de Stellenausschreibung Elektronik OR Prototyping OR Sensorik OR Robotik OR Computer Vision OR Medientechnik 2027",
-      "ts": "2026-12-29T03:10:35Z"
-    },
-    {
-      "query": "site:kth.se OR site:lu.se OR site:ri.se OR site:tuni.fi OR site:aalto.fi PhD OR engineer OR technician OR researcher interaction OR robotics OR electronics OR sound OR fabrication OR AI 2027",
-      "ts": "2026-12-29T03:10:35Z"
-    },
-    {
-      "query": "site:uwo.ca OR site:mcmaster.ca OR site:uvic.ca OR site:nrc-cnrc.gc.ca job OR career OR technician OR engineer OR researcher makerspace OR electronics OR prototyping OR media OR robotics 2027",
-      "ts": "2026-12-29T03:10:35Z"
-    },
-    {
-      "query": "site:rwth-aachen.de OR site:jobs.tu-berlin.de/stellenausschreibungen 2027 Ingenieur OR Techniker OR Computer Vision OR Robotics OR Elektronik OR Medien",
-      "ts": "2026-12-29T03:10:55Z"
-    },
-    {
-      "query": "site:interamt.de/koop/app/stelle 2027 Elektronik OR Medientechnik OR Medienkunst OR Prototyping OR Veranstaltungstechnik OR Ausstellungstechnik OR Ton",
-      "ts": "2026-12-29T03:10:55Z"
-    },
-    {
-      "query": "site:laura.fi/en/vacancies OR site:varbi.com/en/what:job OR site:web103.reachmee.com/ext 2027 electronics OR robotics OR media OR interaction OR fabrication OR sound OR AI",
-      "ts": "2026-12-29T03:10:55Z"
-    },
-    {
-      "query": "site:jobs.utoronto.ca/job OR site:careers.mcgill.ca/job OR site:ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job OR site:uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job 2027 electronics OR fabrication OR makerspace OR media OR robotics OR audio",
-      "ts": "2026-12-29T03:10:55Z"
-    },
     {
       "query": "site:karriere.kit.edu OR site:jobs.uni-tuebingen.de OR site:stellen.uni-konstanz.de OR site:karriere.tu-darmstadt.de OR site:karriere.fau.de 2027 Elektronik OR Prototyping OR Robotik OR Sensorik OR Computer Vision OR KI OR Medientechnik",
       "ts": "2026-12-29T03:10:55Z"
@@ -199,6 +171,34 @@
     {
       "query": "site:b-ite.com/jobposting OR site:stellenticket.de/stellenangebote OR site:stellenticket.de/en/job-offers 2027 Elektronik OR Medien OR Prototyping OR FabLab OR Werkstatt OR Robotik",
       "ts": "2026-12-30T11:13:52Z"
+    },
+    {
+      "query": "site:tu-dresden.de OR site:uni-saarland.de OR site:uni-freiburg.de OR site:lmu.de OR site:haw-hamburg.de Stellenausschreibung 2027 Elektronik OR Prototyping OR Robotik OR Sensorik OR Medien OR FabLab",
+      "ts": "2026-12-30T19:05:00Z"
+    },
+    {
+      "query": "site:mau.se OR site:umu.se OR site:bth.se OR site:ku.dk OR site:uniarts.fi 2027 vacancy OR job OR PhD OR technician OR lecturer interaction OR media OR robotics OR AI OR sound OR electronics",
+      "ts": "2026-12-30T19:05:00Z"
+    },
+    {
+      "query": "site:bth.se/english/vacancies/job 2026-12-31 OR 2027-01-31 OR 2027-01-03 signal processing OR intelligent realities OR XR OR radar",
+      "ts": "2026-12-30T19:05:30Z"
+    },
+    {
+      "query": "site:uwaterloo.wd3.myworkdayjobs.com Research-Microfabrication-Equipment-Technologist OR electronics OR fabrication OR makerspace 2026 OR 2027",
+      "ts": "2026-12-30T19:05:30Z"
+    },
+    {
+      "query": "site:academics.de/jobs Medienkunst OR Medientechnik OR Elektronik OR Werkstattleitung OR FabLab OR Interaktionsdesign OR Sound OR Sensorik 2027",
+      "ts": "2026-12-30T19:05:30Z"
+    },
+    {
+      "query": "site:muthesius-kunsthochschule.de OR site:hfbk-hamburg.de OR site:hfk-bremen.de OR site:hgb-leipzig.de OR site:burg-halle.de Stellenausschreibung Bewerbungsfrist 2027",
+      "ts": "2026-12-30T19:05:30Z"
+    },
+    {
+      "query": "site:b-ite.com/jobposting OR site:stellenticket.de/stellenangebote OR site:jobs.zeit.de/jobs Bewerbungsfrist Januar 2027 OR Februar 2027 Elektronik OR Prototyping OR Medien OR Robotik OR Werkstatt OR Sensorik",
+      "ts": "2026-12-30T19:05:30Z"
     }
   ],
   "seen_external_urls": [
@@ -323,6 +323,9 @@
     "https://liu.se/en/work-at-liu/vacancies/30212",
     "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Nanofabrication-Process-Engineer_JR26810",
     "https://jobs.sandiego.edu/jobs/engineering-laboratory-technician-san-diego-california-united-states",
-    "https://careers.harvard.edu/job/electronics-shop-manager-in-cambridge-ma-united-states-jid-1516"
+    "https://careers.harvard.edu/job/electronics-shop-manager-in-cambridge-ma-united-states-jid-1516",
+    "https://uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job/Research-Microfabrication-Equipment-Technologist_2026-02398-1",
+    "https://uwaterloo.wd3.myworkdayjobs.com/en-US/uw_careers/job/CNC-Machinist-Technician_2026-03459-1",
+    "https://jobs.zeit.de/jobs/universitaetsprofessur-w3-ai-methods-in-chip-design-karlsruher-institut-fuer-technologie-kit-1113035"
   ]
 }
