@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T03:02:15Z",
+  "updated_at": "2026-12-30T11:15:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -9,7 +9,7 @@
     "de-art-workshops-labs": "2026-12-27T11:15:30Z",
     "de-academics-ai-sensing": "2026-12-27T19:11:00Z",
     "no-media-art-sound-labs": "2026-12-27T19:11:00Z",
-    "us-fabrication-media-labs": "2026-12-25T11:06:00Z",
+    "us-fabrication-media-labs": "2026-12-30T11:13:40Z",
     "de-zeit-art-media-prof": "2026-12-28T11:15:30Z",
     "fi-media-art-ai-fabrication": "2026-12-27T11:16:10Z",
     "ca-media-workshops-technicians": "2026-12-27T19:11:00Z",
@@ -40,34 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:universityaffairs.ca OR site:universityaffairs.ca/search-job new media OR creative technology OR digital media OR fabrication OR sound OR interaction design 2026 OR 2027",
-      "ts": "2026-12-28T11:16:10Z"
-    },
-    {
-      "query": "site:tu-dresden.de OR site:uni-freiburg.de OR site:uni-tuebingen.de OR site:uni-bonn.de OR site:uni-saarland.de Stellenausschreibung Elektronik OR Prototyping OR Robotik OR Computer Vision OR KI OR Medientechnik 2027",
-      "ts": "2026-12-28T19:11:05Z"
-    },
-    {
-      "query": "site:uni-freiburg.de 00005331 OR 00005330 OR 00005287 OR 00005321 OR \"Elektronik Service Center\" OR Neurorobotics",
-      "ts": "2026-12-28T19:11:30Z"
-    },
-    {
-      "query": "site:academics.de OR site:jobs.zeit.de Bewerbungsfrist 2027 Elektronik OR Prototyping OR FabLab OR Werkstattleitung OR Sound OR Game OR XR",
-      "ts": "2026-12-28T19:11:30Z"
-    },
-    {
-      "query": "site:uio.no OR site:uib.no OR site:umu.se OR site:oulu.fi OR site:gu.se vacancy OR PhD OR engineer OR technician interaction OR media OR robotics OR AI OR sound OR electronics 2027",
-      "ts": "2026-12-28T19:11:30Z"
-    },
-    {
-      "query": "site:torontomu.ca OR site:ocadu.ca OR site:uwaterloo.ca OR site:ualberta.ca OR site:uoguelph.ca job OR posting makerspace OR fabrication OR electronics technician OR media lab OR creative technology 2027",
-      "ts": "2026-12-28T19:11:30Z"
-    },
-    {
-      "query": "site:apply.interfolio.com creative technology OR new media OR physical computing OR interaction design OR digital fabrication OR sound art 2027",
-      "ts": "2026-12-28T19:11:30Z"
-    },
     {
       "query": "site:rwth-aachen.de OR site:tu-darmstadt.de OR site:tu-berlin.de OR site:uni-jena.de OR site:uni-heidelberg.de Stellenausschreibung Elektronik OR Prototyping OR Sensorik OR Robotik OR Computer Vision OR Medientechnik 2027",
       "ts": "2026-12-29T03:10:35Z"
@@ -199,6 +171,34 @@
     {
       "query": "site:recruit.ucdavis.edu OR site:recruit.ucsb.edu OR site:recruit.ucla.edu OR site:recruit.ucsd.edu OR site:recruit.uci.edu 2027 assistant professor OR lecturer OR specialist creative technology OR media art OR physical computing OR robotics OR sound",
       "ts": "2026-12-30T03:01:25Z"
+    },
+    {
+      "query": "site:service.bund.de OR site:stellenticket.de OR site:hm.edu OR site:hs-offenburg.de OR site:hs-furtwangen.de Elektronik OR Medientechnik OR Prototyping OR FabLab OR Werkstattleitung 2027",
+      "ts": "2026-12-30T11:13:40Z"
+    },
+    {
+      "query": "site:kit.edu OR site:tu-dortmund.de OR site:uni-bremen.de OR site:uni-augsburg.de OR site:uni-rostock.de Bewerbungsfrist 2027 Wissenschaftlicher Mitarbeiter OR Elektronik OR Robotik OR Prototyping OR Medien",
+      "ts": "2026-12-30T11:13:40Z"
+    },
+    {
+      "query": "site:chalmers.se OR site:liu.se OR site:sdu.dk OR site:oulu.fi OR site:gu.se vacancy OR PhD OR engineer OR technician 2027 electronics OR robotics OR media OR interaction OR fabrication OR sound",
+      "ts": "2026-12-30T11:13:40Z"
+    },
+    {
+      "query": "site:queensu.ca OR site:ucalgary.ca OR site:usask.ca OR site:acadiau.ca OR site:trentu.ca job OR career OR technician OR specialist 2027 makerspace OR fabrication OR electronics OR audio OR media",
+      "ts": "2026-12-30T11:13:40Z"
+    },
+    {
+      "query": "site:tu-dortmund.de OR site:uni-augsburg.de w67-26 OR w60-26 OR w63-26 OR Informationstechnik OR Angewandte Informatik Bewerbungsschluss 2027",
+      "ts": "2026-12-30T11:13:52Z"
+    },
+    {
+      "query": "site:chalmers.se OR site:reachmee.com OR site:liu.se OR site:varbi.com 20260604 OR 20260603 OR LiU-2026-05785 OR IDA-2026-00321",
+      "ts": "2026-12-30T11:13:52Z"
+    },
+    {
+      "query": "site:b-ite.com/jobposting OR site:stellenticket.de/stellenangebote OR site:stellenticket.de/en/job-offers 2027 Elektronik OR Medien OR Prototyping OR FabLab OR Werkstatt OR Robotik",
+      "ts": "2026-12-30T11:13:52Z"
     }
   ],
   "seen_external_urls": [
@@ -318,6 +318,11 @@
     "https://euraxess.ec.europa.eu/jobs/486902",
     "https://akademische-jobs.de/job/professorship-embedded-systems-hardware-software-co-design-f-m-d-salary-level-w2-embedded-systems-hardware-software-co-design-application-deadline-10-02-2027-salary-level-w2-fulltime/",
     "https://www.jobbnorge.no/en/available-jobs/job/314076",
-    "https://euraxess.ec.europa.eu/jobs/489369"
+    "https://euraxess.ec.europa.eu/jobs/489369",
+    "https://jobs.b-ite.com/jobposting/18f04b0f42a856f44de680919510b9868542f47b",
+    "https://liu.se/en/work-at-liu/vacancies/30212",
+    "https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Nanofabrication-Process-Engineer_JR26810",
+    "https://jobs.sandiego.edu/jobs/engineering-laboratory-technician-san-diego-california-united-states",
+    "https://careers.harvard.edu/job/electronics-shop-manager-in-cambridge-ma-united-states-jid-1516"
   ]
 }

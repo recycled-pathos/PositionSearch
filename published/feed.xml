@@ -3,9 +3,186 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-30T03:02:58Z</updated>
+  <updated>2026-12-30T11:15:26Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:c5d13fb713d48739</id>
+    <title>[US · Harvard SEAS / Physics] Electronics Shop Manager</title>
+    <link href="https://careers.harvard.edu/job/electronics-shop-manager-in-cambridge-ma-united-states-jid-1516" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Harvard University – SEAS / Department of Physics</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Cambridge | Manager of shared electronics shop designing custom PCBs, low-noise analog/mixed-signal instrumentation, FPGAs, and embedded sensor systems.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:21d96435ad7c1883</id>
+    <title>[US · Univ. of San Diego] Engineering Laboratory Technician</title>
+    <link href="https://jobs.sandiego.edu/jobs/engineering-laboratory-technician-san-diego-california-united-states" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>University of San Diego</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Location: San Diego | Lab technician managing electrical laboratories, machine shop CNC tools, laser cutter, robot arm, and computer vision equipment.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:d47c0d97000faeca</id>
+    <title>[SE · Lund / Malmö Art] Postdoc in Cognitive Science: Extending Human Thinking through AI Collaboration</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:975211/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <summary>Original: Postdoc in Cognitive Science: Extending Human Thinking through AI Collaboration (PA2026/2861) | Location: Malmö / Lund | 3-year WASP-HS postdoc at Lund University prototyping agentic AI systems and experimental human-AI interaction.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:59491c5322d8d71b</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Spectral Imaging for Conservation Science</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312838/phd-candidate-in-spectral-imaging-for-conservation-science" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <category term="tech_and_design" />
+    <summary>Original: PhD Candidate in Spectral Imaging for Conservation Science (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-31 | Full-time PhD fellowship at NTNU Gjøvik applying spectral imaging and optical sensing to art/heritage conservation.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:13413f5f47fd169f</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Material Appearance Modelling</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312942/phd-candidate-in-material-appearance-modelling" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="ai_in_art" />
+    <summary>Original: PhD Candidate in Material Appearance Modelling (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-24 | Full-time PhD fellowship at NTNU Gjøvik in computational rendering and material appearance modelling.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:05b2d394fd815db2</id>
+    <title>[SE · GU / HDK-Valand] Research Assistant in the ERC-funded Project THINGSTIGATE</title>
+    <link href="https://web103.reachmee.com/ext/I005/1035/job?site=7&amp;lang=UK&amp;validator=9b89bead79bb7258ad55c8d75228e5b7&amp;job_id=42348" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>University of Gothenburg – HDK-Valand Academy of Art and Design</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Original: Research Assistant in the ERC‑funded project THINGSTIGATE | Location: Gothenburg | Deadline: 2027-01-07 | Hourly research assistant at HDK-Valand Academy of Art and Design supporting artistic production, data workflows, and fieldwork.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:d6b23d1580ef60e8</id>
+    <title>[DE · Hochschule Biberach] Laboratory and Development Engineer (m/f/d) Engineering Surveying / Robotics / Automation</title>
+    <link href="https://jobs.b-ite.com/jobposting/18f04b0f42a856f44de680919510b9868542f47b" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Biberach University of Applied Sciences</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Labor- und Entwicklungsingenieur (m/w/d) Ingenieurvermessung | Robotik | Baustellenautomatisierung | Location: Biberach an der Riß | Pay grade: TV-L E11 | Deadline: 2027-01-10 | Permanent TV-L E11 lab and development engineer (70%) supporting robotics, digital measurement/sensing, Python tooling, and student lab teaching.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:2bbd96803f203496</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Material Appearance Capture</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312826/phd-candidate-in-material-appearance-capture" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <summary>Original: PhD Candidate in Material Appearance Capture (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-24 | Full-time PhD fellowship in Computer Science at NTNU Gjøvik focusing on optical material appearance capture.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:d4ef61ecb642ed4d</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Applied Perception and Appearance</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312907/phd-candidate-in-applied-perception-and-appearance" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <summary>Original: PhD Candidate in Applied Perception and Appearance (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-24 | Full-time PhD fellowship at NTNU Gjøvik researching human/computational visual perception and appearance.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:d743d1c124691577</id>
+    <title>[SE · Linköping Univ. / IDA] Postdoc in Generative AI for Science and Engineering</title>
+    <link href="https://liu.se/en/work-at-liu/vacancies/30212" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Linköping University – Department of Computer and Information Science (IDA)</name>
+    </author>
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Linköping | Deadline: 2027-01-15 | 2-year postdoctoral research position at Linköping University developing generative diffusion and flow-based AI models in English.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:7110f60ba53e962b</id>
+    <title>[CA · UBC / Blusson QMI] Nanofabrication Process Engineer</title>
+    <link href="https://ubc.wd10.myworkdayjobs.com/en-US/ubcstaffjobs/job/Nanofabrication-Process-Engineer_JR26810" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>University of British Columbia – Blusson Quantum Matter Institute</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Vancouver | Pay grade: CAD 7727-11112/mo | Deadline: 2027-01-10 | Staff fabrication process engineer developing micro/nanofabrication lab equipment, maintaining tools, and training facility users.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:346848b82a70b7bc</id>
+    <title>[DE · Burg Halle] Professorship (W2) Design Fundamentals / Color in Context</title>
+    <link href="https://www.burg-halle.de/artikel/a/professur-w2-grundlagen-der-gestaltung-farbe-im-kontext" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Burg Giebichenstein Kunsthochschule Halle</name>
+    </author>
+    <category term="tech_and_design" />
+    <summary>Original: Professur (W2) Grundlagen der Gestaltung / Farbe im Kontext | Location: Halle (Saale) | Pay grade: W2 | Deadline: 2027-02-03 | W2 professorship at Burg Giebichenstein Halle teaching cross-media color and design fundamentals across digital and analog materials.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:baf5ab5fe8ce95d5</id>
+    <title>[NO · NTNU Trondheim] PhD Candidate in Autonomous Habitat Mapping and Adaptive Sampling with Underwater Robots</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/313083/phd-candidate-in-autonomous-habitat-mapping-and-adaptive-sampling-with-underwater-robots" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Original: PhD Candidate in autonomous habitat mapping and adaptive sampling with underwater robots (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-25 | Full-time PhD fellowship at NTNU combining autonomous robotics and environmental sensing/mapping.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:41b6257333be0695</id>
+    <title>[SE · Lund / Malmö Art] Postdoctoral Position in Electrical Engineering: Radio-Based Sensing and Positioning</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:996580/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Original: Postdoctoral position in Electrical Engineering with focus on radio-based sensing and positioning (PA2026/3533) | Location: Malmö / Lund | Postdoctoral research at Lund University LTH on distributed radio sensing, environment mapping, and hardware testbeds.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:98285a615652fb8f</id>
+    <title>[NO · NTNU Trondheim] Postdoctoral Fellow in Underwater Robotic Perception and Autonomy</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/312833/postdoctoral-fellow-in-underwater-robotic-perception-and-autonomy" rel="alternate" />
+    <updated>2026-12-30T11:15:26Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Original: Postdoctoral Fellow in Underwater Robotic Perception and Autonomy (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-01 | Postdoctoral fellowship at NTNU Department of Marine Technology on robotic perception and autonomous sensing.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:b308edd90bdf4069</id>
     <title>[DE · TU Dresden] Research Associate in Robotics and System Integration (w26-323)</title>
@@ -812,187 +989,5 @@
     <category term="creative_tech" />
     <category term="new_media_art" />
     <summary>Proactive discovery | Location: Santa Cruz | Pay grade: $10,912-$12,650/course | Deadline: 2027-08-06 | Ongoing lecturer pool in Games and Playable Media seeking artists/designers with interactive art, physical computing, and sound expertise.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:58d98067d1700edc</id>
-    <title>[NL · TU Delft] PhD Position World Models and Control for Complex Robot Embodiments</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/486351" rel="alternate" />
-    <updated>2026-12-21T11:11:48Z</updated>
-    <author>
-      <name>Delft University of Technology (TU Delft)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Location: Delft | Pay grade: €3204-€4051/mo | Deadline: 2027-01-31 | 4-year PhD combining ML world models, nonlinear control, tactile sensing, and hardware prototyping on soft and shape-shifting robots.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:a132a9388abfdc82</id>
-    <title>[NO · NTNU] PhD Candidate in underwater hyperspectral perception and mapping for marine robotics</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/486119" rel="alternate" />
-    <updated>2026-12-21T11:11:48Z</updated>
-    <author>
-      <name>NTNU Norwegian University of Science and Technology</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Location: Trondheim | Deadline: 2027-01-25 | 36-month MSCA PhD fellowship developing hyperspectral imaging, sensor fusion, SLAM, and 3D mapping on marine robots.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:7b907b03cb2ea9a4</id>
-    <title>[NL · TU Delft] PhD Position Human-Machine Coordination in Intelligent Buildings</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/485830" rel="alternate" />
-    <updated>2026-12-21T11:11:48Z</updated>
-    <author>
-      <name>Delft University of Technology (TU Delft)</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Location: Delft | Pay grade: €3204-€4051/mo | Deadline: 2027-01-15 | 4-year PhD in Architecture &amp; Built Environment prototyping human-machine interaction, AI agents, and cyber-physical sensing systems.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:34b2bd46e22f6fc8</id>
-    <title>[DK · Aarhus Univ. ECE] PhD in Physical AI &amp; Robot Learning</title>
-    <link href="https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-robot-learning" rel="alternate" />
-    <updated>2026-12-21T03:03:01Z</updated>
-    <author>
-      <name>Aarhus University (Department of Electrical and Computer Engineering)</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Proactive discovery | Location: Aarhus | Deadline: 2027-01-31 | Three-year PhD fellowship at Aarhus University's A3 Lab developing vision-language-action models, sim-to-real transfer, and tactile/force robotics.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:9c6111650343cb64</id>
-    <title>[CA · AUArts Calgary] Assistant Professor, Creative Industries (Permanent Faculty)</title>
-    <link href="https://jobs.dayforcehcm.com/en-US/auarts/CANDIDATEPORTAL/jobs/2134" rel="alternate" />
-    <updated>2026-12-21T03:03:01Z</updated>
-    <author>
-      <name>Alberta University of the Arts (AUArts)</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Original: Assistant Professor Creative Industries (Permanent Faculty) | Location: Calgary | Deadline: 2027-01-08 | Permanent full-time Assistant Professor at AUArts teaching multidisciplinary studio and digital lab courses in the new Bachelor of Creative Industries.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:c167eb082275003d</id>
-    <title>[US · Texas A&amp;M PVFA] Assistant Professor of Art &amp; Design in Intelligent Systems &amp; Computational Design</title>
-    <link href="https://apply.interfolio.com/195034" rel="alternate" />
-    <updated>2026-12-20T19:13:58Z</updated>
-    <author>
-      <name>Texas A&amp;M University – College of Performance, Visualization &amp; Fine Arts</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <category term="new_media_art" />
-    <summary>Proactive discovery | Original: Tenure-Track: Assistant Professor of Art &amp; Design in Intelligent Systems and Computational Design | Location: College Station | Tenure-track Assistant Professor blending intelligent systems, AI, creative coding, computational design, and digital fabrication / hybrid physical-digital works.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0845fc0ff24159dc</id>
-    <title>[US · Vanderbilt SF] Associate/Full Professor of Practice in Art (New Media &amp; Digital Fabrication)</title>
-    <link href="https://apply.interfolio.com/198908" rel="alternate" />
-    <updated>2026-12-20T19:13:58Z</updated>
-    <author>
-      <name>Vanderbilt University – Huang College of Art, Architecture and Design</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="electronics_workshops" />
-    <category term="tech_and_design" />
-    <summary>Proactive discovery | Original: Multiple Faculty Positions in Art at The Jen-Hsun and Lori Huang College of Art, Architecture and Design | Location: San Francisco | Pay grade: $125,000-$200,000 | Deadline: 2027-01-08 | Three-year renewable Professor of Practice faculty roles in San Francisco covering digital fabrication, sculpture/installation, sound, and time-based/new media art.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:069e4396c467c72d</id>
-    <title>[DK · SDU Robotics] Research Assistant in Biomedical Sensing &amp; Mechatronics for Medical Robots</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487017" rel="alternate" />
-    <updated>2026-12-20T19:13:58Z</updated>
-    <author>
-      <name>University of Southern Denmark (SDU Robotics)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Original: Research Assistant Positions within Biomedical Sensing for Medical Robots at SDU Robotics | Location: Odense | Deadline: 2027-01-18 | 1-year research assistant position developing analog/digital electronics, sensor prototypes, embedded systems, and Python signal processing at SDU Robotics.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:94b9164674d443de</id>
-    <title>[SE · LTU Robotics] Postdoctoral Researcher in Robotics, Sensor Systems, and AI</title>
-    <link href="https://euraxess.ec.europa.eu/jobs/487422" rel="alternate" />
-    <updated>2026-12-20T19:13:58Z</updated>
-    <author>
-      <name>Luleå University of Technology (Robotics &amp; AI Group)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Original: Postdoc position in Robotics and Artificial Intelligence | Location: Luleå | Deadline: 2027-01-15 | 2-year postdoc developing cold-hardened sensor payloads (lidar, radar, thermal/event cameras) and autonomous drone perception in C++/Python/ROS.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:df19374fb5b644e9</id>
-    <title>[AT · Mozarteum Salzburg] Senior Artist in Product/Process Documentation, New Formats &amp; Media Workshop Supervision</title>
-    <link href="https://jobs.zeit.de/jobs/senior-artist-im-bereich-produkt-und-prozessdokumentation-und-neue-formate-und-medienwerkstattbetreuung-w-m-d-universitaet-mozarteum-salzburg-1113341" rel="alternate" />
-    <updated>2026-12-20T11:13:05Z</updated>
-    <author>
-      <name>Universität Mozarteum Salzburg</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="tech_and_design" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Original: Senior Artist im Bereich Produkt- und Prozessdokumentation und neue Formate und Medienwerkstattbetreuung (w/m/d) | Location: Salzburg | Pay grade: B1 | Part-time (2-year) Senior Artist role combining BA/MA Technik und Design teaching and media workshop supervision at Mozarteum Salzburg.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:f6baefca91adc493</id>
-    <title>[DE · Barkhausen Institut] Workshop and Electronics Lab Specialist (f/m/d)</title>
-    <link href="https://tu-dresden.stellenticket.de/stellenangebote/209083" rel="alternate" />
-    <updated>2026-12-20T04:11:34Z</updated>
-    <author>
-      <name>Barkhausen Institut gGmbH</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Original: „Fachkraft Werkstatt und Elektronik-Labor” (m/w/d) | Location: Dresden | Pay grade: TV-L E9b | 75% specialist role managing the workshop and electronics lab (laser cutter, CNC, 3D printing, prototyping) for networked robotics and IoT demos.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:6f0e02343d43afad</id>
-    <title>[US · UMass Amherst] Technical Assistant III (Makerspace Supervisor)</title>
-    <link href="https://careers.umass.edu/jobs/technical-assistant-iii-makerspace-supervisor-amherst-massachusetts-united-states-7f942bfa-db5a-4a63-beaf-b2b0c9154690" rel="alternate" />
-    <updated>2026-12-20T04:11:34Z</updated>
-    <author>
-      <name>University of Massachusetts Amherst</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Location: Amherst | Pay grade: USA/MTA Grade 15 | Deadline: 2027-02-13 | Part-time makerspace supervisor leading workshops, 3D printing, laser cutting, electronics, CNC/wood/metal operations, and student staff supervision.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:52146ce3bf71469d</id>
-    <title>[US · UMass Amherst] Technical Specialist I (Fabrication Technician)</title>
-    <link href="https://careers.umass.edu/jobs/technical-specialist-i-fabrication-technician-amherst-massachusetts-united-states-bdaaf946-40dc-4121-81d7-effc5288ced0" rel="alternate" />
-    <updated>2026-12-20T04:11:34Z</updated>
-    <author>
-      <name>University of Massachusetts Amherst</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Proactive discovery | Location: Amherst | Pay grade: USA/MTA Grade 15 | Deadline: 2027-02-13 | Part-time makerspace fabrication technician training users on CNC mills, lathes, wood/metal tools, maintaining equipment, and supervising student staff.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:3dba0cb7885815b7</id>
-    <title>[NO · NTNU] PhD Candidate in Material Appearance Modelling</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/joblisting/pdf/312942" rel="alternate" />
-    <updated>2026-12-20T04:11:34Z</updated>
-    <author>
-      <name>Norwegian University of Science and Technology (NTNU)</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Location: Gjøvik | Pay grade: NOK 580,000/year | Deadline: 2027-01-24 | 3-year MSCA PhD fellowship at NTNU Colourlab developing machine learning models of material appearance (colour, gloss, texture) for cultural heritage and digital media.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:b8afb9c1ac87cb6d</id>
-    <title>[DE · HSBI] Research &amp; Teaching Staff in Electronics</title>
-    <link href="https://www.academics.de/jobs/wissenschaftliche-r-mitarbeiter-in-im-bereich-elektronik-hochschule-bielefeld-1113398" rel="alternate" />
-    <updated>2026-12-20T04:11:34Z</updated>
-    <author>
-      <name>Hochschule Bielefeld</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Proactive discovery | Original: Wissenschaftliche:r Mitarbeiter:in im Bereich Elektronik | Location: Bielefeld | Pay grade: TV-L E13 | Deadline: 2027-01-12 | Permanent TV-L E13 academic staff position maintaining and developing the electronics lab, building demonstrators, and supporting student lab courses.</summary>
   </entry>
 </feed>
