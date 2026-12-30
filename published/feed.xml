@@ -3,9 +3,48 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-29T19:13:13Z</updated>
+  <updated>2026-12-30T03:02:58Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:b308edd90bdf4069</id>
+    <title>[DE · TU Dresden] Research Associate in Robotics and System Integration (w26-323)</title>
+    <link href="https://akademische-jobs.de/job/research-associate-m-f-x-robotics-and-system-integration/" rel="alternate" />
+    <updated>2026-12-30T03:02:58Z</updated>
+    <author>
+      <name>Technische Universität Dresden</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Original: Research Associate (m/f/x) Robotics and System Integration | Location: Dresden | Pay grade: TV-L E13 | Deadline: 2027-01-10 | Full-time TV-L E13 research associate developing and integrating experimental robotic systems, sensors, and physical AI pipelines in Python and C++.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:a2958c280856d676</id>
+    <title>[DE · HS Bremerhaven] Lecturer in Motion Design (8 SWS, Summer Semester 2027)</title>
+    <link href="https://akademische-jobs.de/job/lehrauftrag-motion-design-motion-design-8-sws-im-sommersemester-2027-verguetung-auf-honorarbasis/" rel="alternate" />
+    <updated>2026-12-30T03:02:58Z</updated>
+    <author>
+      <name>Hochschule Bremerhaven</name>
+    </author>
+    <category term="creative_tech" />
+    <category term="tech_and_design" />
+    <category term="new_media_art" />
+    <summary>Proactive discovery | Original: Lehrauftrag Motion Design (8 SWS im Sommersemester 2027) | Location: Bremerhaven | Pay grade: Honorarbasis | Fee-based lecturer position teaching motion design lectures and 6 SWS hands-on lab courses in the Digital Media Production bachelor program.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:aac61fb4763e32fc</id>
+    <title>[FI · Aalto University] Project Employee – Portable Optical &amp; Electronic Readout Systems</title>
+    <link href="https://www.aalto.fi/en/open-positions/project-employee-for-developing-a-portable-readout-for-anti-counterfeit-labels-0" rel="alternate" />
+    <updated>2026-12-30T03:02:58Z</updated>
+    <author>
+      <name>Aalto University</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <category term="creative_tech" />
+    <summary>Proactive discovery | Original: Project Employee for developing a portable readout for anti-counterfeit labels | Location: Espoo | Pay grade: ~3,500 EUR/month | Deadline: 2027-02-15 | Full-time R2B research-to-business prototyping role at Aalto building portable hardware/optical readout setups, sensor integration, and machine vision.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:b6fa5144f5f169df</id>
     <title>[CA · York University] Technician - Mechatronics</title>
@@ -955,44 +994,5 @@
     </author>
     <category term="electronics_workshops" />
     <summary>Proactive discovery | Original: Wissenschaftliche:r Mitarbeiter:in im Bereich Elektronik | Location: Bielefeld | Pay grade: TV-L E13 | Deadline: 2027-01-12 | Permanent TV-L E13 academic staff position maintaining and developing the electronics lab, building demonstrators, and supporting student lab courses.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:7ee2a5742f3ef19a</id>
-    <title>[US · UC Santa Cruz] Assistant Teaching Professor of Sound and Media Art</title>
-    <link href="https://recruit.ucsc.edu/JPF02127" rel="alternate" />
-    <updated>2026-12-19T18:09:06Z</updated>
-    <author>
-      <name>University of California, Santa Cruz</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="creative_tech" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Original: Assistant Teaching Professor of Sound and Media Art (JPF02127) | Location: Santa Cruz | Pay grade: USD 89,400-116,500 | Deadline: 2027-06-30 | Full-time Assistant Teaching Professor in UCSC Music &amp; Creative Technologies teaching creative coding, Max/MSP, SuperCollider, physical computing, and sound/media art.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:d6639a383a67a2fc</id>
-    <title>[DE · Filmuniversität Babelsberg] W2 Professorship in Visual Storyworlds (Generative AI &amp; VFX)</title>
-    <link href="https://www.academics.de/jobs/w2-professur-visual-storyworlds-filmuniversitaet-babelsberg-konrad-wolf-1112702" rel="alternate" />
-    <updated>2026-12-19T18:09:06Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="creative_tech" />
-    <category term="new_media_art" />
-    <summary>Proactive discovery | Original: W2-Professur "Visual Storyworlds" | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Tenure-track W2 professorship focusing on generative AI image/video production, VFX, virtual production, and interactive media storytelling.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:0109dcbfd9ecf7da</id>
-    <title>[DE · Filmuniversität Babelsberg] W2 Professorship in Future of Sound – Acoustics and Audio Technology</title>
-    <link href="https://www.academics.de/jobs/w2-professur-future-of-sound-acoustics-and-audio-technology-filmuniversitaet-babelsberg-konrad-wolf-1112704" rel="alternate" />
-    <updated>2026-12-19T18:09:06Z</updated>
-    <author>
-      <name>Filmuniversität Babelsberg KONRAD WOLF</name>
-    </author>
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <category term="new_media_art" />
-    <summary>Proactive discovery | Original: W2-Professur "Future of Sound – Acoustics and Audio Technology" | Location: Potsdam | Pay grade: W2 | Deadline: 2027-01-13 | Permanent W2 professorship teaching acoustics, electroacoustics, Python audio programming, DSP, and leading the Spatial Audio Lab for audiovisual media.</summary>
   </entry>
 </feed>

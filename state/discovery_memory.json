@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T19:13:00Z",
+  "updated_at": "2026-12-30T03:02:15Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-27T11:16:10Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -30,9 +30,9 @@
     "de-art-science-speculative": "2026-12-28T11:16:10Z",
     "kr-english-global-boards": "2026-12-27T03:09:15Z",
     "kr-english-sound-game-xr": "2026-12-27T11:15:30Z",
-    "de-university-makerspaces-fablabs": "2026-12-26T19:13:00Z",
-    "nordic-fablab-makerspace-workshops": "2026-12-26T19:13:00Z",
-    "de-ai-hci-phd-postdoc": "2026-12-26T19:13:00Z",
+    "de-university-makerspaces-fablabs": "2026-12-30T03:01:10Z",
+    "nordic-fablab-makerspace-workshops": "2026-12-30T03:01:10Z",
+    "de-ai-hci-phd-postdoc": "2026-12-30T03:01:10Z",
     "us-makerspace-prototyping-technicians": "2026-12-28T19:11:05Z",
     "de-museums-media-art-tech": "2026-12-27T11:16:10Z",
     "nordic-phd-hci-media-ai": "2026-12-27T11:15:30Z",
@@ -40,34 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:academicpositions.se OR site:academicpositions.dk OR site:academicpositions.no OR site:academicpositions.fi OR site:academicpositions.de 2027 PhD OR engineer OR technician OR lecturer media OR design OR robotics OR electronics OR AI",
-      "ts": "2026-12-28T03:01:00Z"
-    },
-    {
-      "query": "site:careers.mcgill.ca OR site:jobs.utoronto.ca OR site:workinculture.ca OR site:akimbo.ca 2027 OR 2026 technician OR coordinator OR engineer OR faculty makerspace OR fabrication OR electronics OR media art OR sound",
-      "ts": "2026-12-28T03:01:00Z"
-    },
-    {
-      "query": "site:nordmedianetwork.org/latest/vacant-positions OR site:thehub.io OR site:graduateland.com Denmark OR Sweden OR Norway OR Finland 2027 PhD OR engineer OR designer creative tech OR AI OR robotics OR sound OR media",
-      "ts": "2026-12-28T03:01:00Z"
-    },
-    {
-      "query": "site:hs-furtwangen.de OR site:h-ka.de OR site:hs-esslingen.de OR site:hs-heilbronn.de OR site:hs-ulm.de Stellenausschreibung Bewerbungsfrist 2027 Labor OR Elektronik OR Prototyping OR Medien OR KI OR Robotik",
-      "ts": "2026-12-28T03:01:00Z"
-    },
-    {
-      "query": "site:jobs.helmholtz.de OR site:karriere.dlr.de OR site:fz-juelich.de OR site:kit.edu Elektronik OR Sensorik OR Robotik OR Computer Vision OR Embedded OR Prototyping 2027",
-      "ts": "2026-12-28T11:15:30Z"
-    },
-    {
-      "query": "site:mcgill.ca OR site:uwaterloo.ca OR site:queensu.ca OR site:utoronto.ca OR site:ucalgary.ca technician OR engineer OR specialist makerspace OR electronics OR fabrication OR robotics OR media 2027",
-      "ts": "2026-12-28T11:15:30Z"
-    },
-    {
-      "query": "site:academics.com Germany PhD OR researcher OR engineer OR technician robotics OR computer vision OR AI OR electronics OR media OR interaction 2027",
-      "ts": "2026-12-28T11:16:10Z"
-    },
     {
       "query": "site:universityaffairs.ca OR site:universityaffairs.ca/search-job new media OR creative technology OR digital media OR fabrication OR sound OR interaction design 2026 OR 2027",
       "ts": "2026-12-28T11:16:10Z"
@@ -199,6 +171,34 @@
     {
       "query": "site:apply.interfolio.com 2027 assistant teaching professor OR lecturer OR visiting professor creative technology OR physical computing OR sound art OR experimental media OR digital fabrication",
       "ts": "2026-12-29T19:12:00Z"
+    },
+    {
+      "query": "site:sfu.ca OR site:ubc.ca OR site:nscad.ca OR site:etsmtl.ca OR site:uqam.ca job OR career OR technician OR specialist OR lecturer 2027 makerspace OR fabrication OR electronics OR media OR robotics OR audio",
+      "ts": "2026-12-30T03:01:10Z"
+    },
+    {
+      "query": "site:tu-ilmenau.de OR site:uni-paderborn.de OR site:fh-potsdam.de OR site:hs-mainz.de OR site:uni-kassel.de Stellenausschreibung 2027 Elektronik OR Medien OR Prototyping OR Design OR Robotik OR KI",
+      "ts": "2026-12-30T03:01:10Z"
+    },
+    {
+      "query": "site:academics.de/jobs/ OR site:jobs.zeit.de/jobs/ 2027 Bewerbungsfrist Gestaltung OR Medienkunst OR Medientechnik OR Elektronik OR Robotik OR Interaktion OR Sound",
+      "ts": "2026-12-30T03:01:25Z"
+    },
+    {
+      "query": "site:euraxess.ec.europa.eu/jobs/ 2027 January OR February OR March Germany OR Denmark OR Sweden OR Norway OR Finland robotics OR electronics OR interaction OR media OR sound OR AI",
+      "ts": "2026-12-30T03:01:25Z"
+    },
+    {
+      "query": "site:jobbnorge.no/en/available-jobs/job/ OR site:aalto.fi/en/open-positions/ OR site:academicpositions.com/ad/ 2027 January OR February electronics OR robotics OR media OR interaction OR sound OR fabrication",
+      "ts": "2026-12-30T03:01:25Z"
+    },
+    {
+      "query": "site:timeshighereducation.com/unijobs/listing/ OR site:akademische-jobs.de/job/ OR site:interamt.de/koop/app/stelle 2027 electronics OR robotics OR media OR design OR fabrication OR prototyping OR sound",
+      "ts": "2026-12-30T03:01:25Z"
+    },
+    {
+      "query": "site:recruit.ucdavis.edu OR site:recruit.ucsb.edu OR site:recruit.ucla.edu OR site:recruit.ucsd.edu OR site:recruit.uci.edu 2027 assistant professor OR lecturer OR specialist creative technology OR media art OR physical computing OR robotics OR sound",
+      "ts": "2026-12-30T03:01:25Z"
     }
   ],
   "seen_external_urls": [
@@ -311,6 +311,13 @@
     "https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=14902&language=E",
     "https://jobs.tum.de/stellen/31-scalable-validation-sim2real-virtuelle-absicherung-der-fahrfunktionen-fur-einen-",
     "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8681",
-    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8750/"
+    "https://efzu.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/8750/",
+    "https://akademische-jobs.de/job/research-associate-m-f-x-robotics-and-system-integration/",
+    "https://www.aalto.fi/en/open-positions/project-employee-for-developing-a-portable-readout-for-anti-counterfeit-labels-0",
+    "https://akademische-jobs.de/job/lehrauftrag-motion-design-motion-design-8-sws-im-sommersemester-2027-verguetung-auf-honorarbasis/",
+    "https://euraxess.ec.europa.eu/jobs/486902",
+    "https://akademische-jobs.de/job/professorship-embedded-systems-hardware-software-co-design-f-m-d-salary-level-w2-embedded-systems-hardware-software-co-design-application-deadline-10-02-2027-salary-level-w2-fulltime/",
+    "https://www.jobbnorge.no/en/available-jobs/job/314076",
+    "https://euraxess.ec.europa.eu/jobs/489369"
   ]
 }
