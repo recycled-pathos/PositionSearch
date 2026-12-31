@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T03:04:25Z",
-  "last_full_run_at": "2026-12-30T11:15:26Z",
+  "generated_at": "2026-12-31T11:06:10Z",
+  "last_full_run_at": "2026-12-31T11:06:10Z",
   "recent_runs": [
+    {
+      "ts": "2026-12-31T11:06:10Z",
+      "run_diff_id": "diff-20261231T061346Z",
+      "run_mode": "full_daily",
+      "model": "Gemini Flash (agent)",
+      "monitored_matched_new": 9,
+      "monitored_rejected_new": 33,
+      "broken_portals_audited": 1,
+      "proactive_added": 0,
+      "proactive_active_total": 99,
+      "total_public_jobs": 234,
+      "web_searches_used": 12,
+      "elapsed_seconds": 135
+    },
     {
       "ts": "2026-12-31T03:04:25Z",
       "run_diff_id": "diff-20261230T061608Z",
@@ -338,43 +352,9 @@
       "total_public_jobs": 127,
       "web_searches_used": 0,
       "elapsed_seconds": 42
-    },
-    {
-      "ts": "2026-12-23T03:07:06Z",
-      "run_diff_id": "diff-20261222T141745Z",
-      "run_mode": "proactive_and_fixes_only",
-      "model": "Gemini Flash (agent)",
-      "monitored_matched_new": 0,
-      "monitored_rejected_new": 0,
-      "broken_portals_audited": 0,
-      "proactive_added": 0,
-      "proactive_active_total": 30,
-      "total_public_jobs": 127,
-      "web_searches_used": 0,
-      "elapsed_seconds": 45
     }
   ],
   "pending_detail_fetch": [
-    {
-      "job_id": "c31eb5eed1b417d0",
-      "university_id": "fi-lapland",
-      "university_short": "Univ. of Lapland",
-      "country": "FI",
-      "title": "Järjestelmäasiantuntija",
-      "url": "https://ats.talentadore.com/apply/jarjestelmaasiantuntija/mexJXR",
-      "reason": "Ambiguous title-only Systems Specialist role at University of Lapland.",
-      "decided_at": "2026-12-30T11:15:26Z"
-    },
-    {
-      "job_id": "d8cdae528e011c89",
-      "university_id": "fi-aalto",
-      "university_short": "Aalto ARTS",
-      "country": "FI",
-      "title": "Project Employee for developing a portable readout for anti-counterfeit labels",
-      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4",
-      "reason": "Title-only Workday item indicating hardware/device prototyping; requesting detail fetch.",
-      "decided_at": "2026-12-28T11:17:57Z"
-    },
     {
       "job_id": "255c357c323d08b9",
       "university_id": "se-umu-uid",
@@ -407,6 +387,336 @@
     }
   ],
   "recent_rejections": [
+    {
+      "job_id": "f330e4275b2d3bee",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Project assistant the Medical Radiation Physics research group (PA2026/3587)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:998302/type:job/where:4/apply:1",
+      "reason": "Clinical medical radiation physics role requiring Swedish security clearance, unrelated to target domains.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "e1629c66110f6542",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Professor in Industrial Biotechnology (PA2026/3191)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:986580/type:job/where:4/apply:1",
+      "reason": "Industrial biotechnology and microbial chemistry professorship, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "cc9f50247f99be7c",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:991326/type:job/where:4/apply:1",
+      "reason": "Clinical oncology and cancer genomics bioinformatics role, unrelated to art, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "909de5e0a21d1d2f",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "PhD students in physics on theory for quantum sensors (PA2026/3607)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:998903/type:job/where:4/apply:1",
+      "reason": "Theoretical quantum and attosecond physics PhD, unrelated to art, design, media, or practical electronics/sensing.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "5f3c4b2d6784993d",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral research fellow position in computational biology (PA2026/3404)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:992837/type:job/where:4/apply:1",
+      "reason": "Computational biology and spatial tumor omics postdoc, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "55051fd59e4451d7",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Assistant professor in Logistics and supply chain management with a focus on digitalisation of sustainable distribution, warehousing and materials handling (PA2026/3217)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:987165/type:job/where:4/apply:1",
+      "reason": "Logistics and supply chain management faculty position, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "36cee5a1aef589e2",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Assistant researcher within Computational Biology with a focus on Precision Medicine (PA2026/3469)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1",
+      "reason": "Computational biology and precision oncology lab leadership role, unrelated to art, design, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "1696307308a66bfd",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials (PA2026/3225)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:987542/type:job/where:4/apply:1",
+      "reason": "Postdoctoral biochemistry and semiconductor nanomaterials role focused on AI protein design, unrelated to target domains.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "0e3368b28050c72b",
+      "university_id": "se-lu-malmo",
+      "university_short": "Lund / Malmö Art",
+      "country": "SE",
+      "title": "Postdoctoral position in symbolic automated reasoning and/or theoretical computer science (PA2026/3472)",
+      "url": "https://lu.varbi.com/en/what:job/jobID:995006/type:job/where:4/apply:1",
+      "reason": "Theoretical computer science and SAT-solver verification postdoc, unrelated to art, design, media, or creative tech.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "e31e0d65a5a6b91f",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Rådgiver innen etter- og videreutdanning (EVU) (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313829/raadgiver-innen-etter-og-videreutdanning-evu",
+      "reason": "Administrative continuing-education coordinator role unrelated to artistic practice, media, or lab technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "c6279877cc217e21",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "PhD Candidate in Advancing Corrosion Science Through AI and High-Throughput Experimentation (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313855/phd-candidate-in-advancing-corrosion-science-through-ai-and-high-throughput-experimentation",
+      "reason": "Materials/corrosion science and mechanical engineering PhD unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "a075e0789dbc5b08",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Researcher position in statistical mechanics of multiphase flow in porous media (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/314180/researcher-position-in-statistical-mechanics-of-multiphase-flow-in-porous-media",
+      "reason": "Theoretical/computational physics researcher position in porous-media fluid mechanics, unrelated to target fields.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "9a343233eb71f35a",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Researcher in textile recycling using synthetic biology approaches - THREADS project (60 %) (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313699/researcher-in-textile-recycling-using-synthetic-biology-approaches-threads-project-60",
+      "reason": "Synthetic biology and chemical textile recycling research in Natural Sciences, unrelated to art, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "5487058081390687",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313759/phd-candidate-in-biological-inspired-ai-approaches-for-mitigating-the-spread-of-misinformation",
+      "reason": "Computer science PhD on bio-inspired AI for misinformation mitigation without an art, design, media, or sensing focus.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "53430e130ed0e5fe",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313626/phd-candidate-in-safe-design-and-operation-of-liquid-hydrogen-carrier-ships",
+      "reason": "Mechanical and marine engineering PhD focused on liquid hydrogen ships, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "45d22924f9b1044f",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Forskningsrådgiver (jobbnorge.no)",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313828/forskningsraadgiver",
+      "reason": "Administrative research adviser (grant/admin support) role rather than an artistic, teaching, or technical lab position.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "212e29e3f1121f29",
+      "university_id": "no-ntnu",
+      "university_short": "NTNU Trondheim",
+      "country": "NO",
+      "title": "Discover what it's like to work at NTNU",
+      "url": "https://www.ntnu.edu/positions/",
+      "reason": "General university careers information page rather than a specific open job posting.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "248dcdebb0c7549f",
+      "university_id": "hks-ottersberg",
+      "university_short": "HKS Ottersberg",
+      "country": "DE",
+      "title": "Projekte",
+      "url": "https://www.hks-ottersberg.de/projekte/",
+      "reason": "Non-job projects overview page listing student and faculty projects rather than a job posting.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "c31eb5eed1b417d0",
+      "university_id": "fi-lapland",
+      "university_short": "Univ. of Lapland",
+      "country": "FI",
+      "title": "Järjestelmäasiantuntija",
+      "url": "https://ats.talentadore.com/apply/jarjestelmaasiantuntija/mexJXR",
+      "reason": "Standard enterprise IT network and firewall infrastructure specialist role requiring fluent Finnish, unrelated to art/media/workshops.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "f66b18d1252b1b54",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Staff Scientist in Computational Water and Food Systems Research",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Staff-Scientist-in-Computational-Water-and-Food-Systems-Research_R48925-1",
+      "reason": "Senior Staff Scientist in water/food systems modeling requiring a PhD and domain publications, outside target art/media/tech scope.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "eb2813bb7e2902f9",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Assistant Professor, Experimental Quantum Physics",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor--Experimental-Quantum-Physics_R48064-3",
+      "reason": "Tenure-track Assistant Professor in experimental quantum physics requiring a physics doctorate, outside target fields.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "e81f34deea8e8314",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral researcher in the field of superconducting quantum circuits",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits_R47444",
+      "reason": "Postdoctoral superconducting circuit QED physics position requiring a PhD, outside target art/design/media/workshop scope.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "c89be9b548f556de",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--SFQ-Electronics-for-Superconducting-Autonomous-Quantum-Processor_R48831",
+      "reason": "Postdoctoral superconducting quantum processor physics/SFQ electronics role requiring a PhD, outside target art/media/workshop scope.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "597aec5bfc071e93",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher-in-Autonomous-Superconducting-Quantum-Processors--Cryogenic-Measurements-and-Readout_R48822-2",
+      "reason": "Postdoctoral cryogenic superconducting quantum computing role requiring a PhD, outside target art/design/media/workshop scope.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "375a143609a28fcd",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral Researcher, Data-driven protein design and analysis",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Data-driven-protein-design-and-analysis_R48787",
+      "reason": "Bioinformatics and protein design postdoctoral position, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "1150563c85c6b24f",
+      "university_id": "fi-aalto",
+      "university_short": "Aalto ARTS",
+      "country": "FI",
+      "title": "Postdoctoral Researcher, Biochemistry / Enzymes",
+      "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Biochemistry---Enzymes_R48869",
+      "reason": "Biochemistry and enzymology postdoctoral position, unrelated to art, design, media, or creative technology.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "f060f45113e1adf1",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "IAT 344 Moving Images Film Screening",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-344-moving-images.html",
+      "reason": "Non-job student course screening page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "a20e28859ed1d985",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "Photo gallery",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery.html",
+      "reason": "Non-job student showcase gallery page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "9ffab3fc72b472f9",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "IAT 336 Materials in Design Showcase",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-336-materials-in-design-showcase.html",
+      "reason": "Non-job student course showcase page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "7737bebf35c074cd",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "IAT 313 Narrative and New Media Showcase",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-313-narrative-and-new-media-showcase.html",
+      "reason": "Non-job student course showcase page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "70e751e98bc2f44a",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "IAT 222 Interactive Arts Showcase",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-222-interactive-arts-showcase.html",
+      "reason": "Non-job student course showcase page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "65ec894c6cd13ca0",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "StudioSIAT",
+      "url": "https://www.sfu.ca/siat/studiosiat.html",
+      "reason": "Non-job studio facilities overview page rather than an open job posting.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
+    {
+      "job_id": "51557c31d70aa312",
+      "university_id": "ca-sfu",
+      "university_short": "SFU / SIAT",
+      "country": "CA",
+      "title": "IAT 445 Immersive Environments Showcase",
+      "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-445-immersive-environments-showcase.html",
+      "reason": "Non-job student course showcase page.",
+      "decided_at": "2026-12-31T11:06:10Z"
+    },
     {
       "job_id": "fbbc8a2f0a821474",
       "university_id": "se-lu-malmo",
@@ -2576,341 +2886,11 @@
       "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-359-consistency.html",
       "reason": "Non-job SFU SIAT student project showcase page.",
       "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "378b37267345c1a3",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Spaces & Equipment",
-      "url": "https://www.sfu.ca/siat/spaces.html",
-      "reason": "Non-job SFU SIAT spaces and equipment info page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "30a13afe7fe94828",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Faye Ayato",
-      "url": "https://www.sfu.ca/siat/studiosiat/vambassador-program/faye-ayato.html",
-      "reason": "Non-job SFU SIAT VTuber character page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "307d16d78ee633e5",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Showcase Submission Form",
-      "url": "https://www.sfu.ca/siat/showcase/showcase-submission.html",
-      "reason": "Non-job SFU SIAT showcase submission form page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "2717fbb902cdf8b9",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 333 Mastercard Fraud Analysis Dashboard",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-333-mastercard-fraud-analysis-dashboard.html",
-      "reason": "Non-job SFU SIAT student project showcase page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "25e4e169e15cac23",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Spring 2025 Project Showcase",
-      "url": "https://www.sfu.ca/siat/showcase/spring-2025-project-showcase.html",
-      "reason": "Non-job SFU SIAT project showcase archive page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "2265ea9950e16b56",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Spring 2024 Project Showcase",
-      "url": "https://www.sfu.ca/siat/showcase/spring-2024-project-showcase.html",
-      "reason": "Non-job SFU SIAT project showcase archive page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "21c6a86ab66b971f",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 445 Santa's Little Helper",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-445-santa-s-little-helper.html",
-      "reason": "Non-job SFU SIAT student project showcase page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "1c8f1612abd34db5",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "Mo Ayato",
-      "url": "https://www.sfu.ca/siat/studiosiat/vambassador-program/mo-ayato.html",
-      "reason": "Non-job SFU SIAT VTuber character page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "18c3f11c0d983713",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 355 The Housing Crisis",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-355-the-housing-crisis.html",
-      "reason": "Non-job SFU SIAT student project showcase page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "154963184c43d589",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 351 Anchor Funds",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-351-anchor-funds.html",
-      "reason": "Non-job SFU SIAT student project showcase page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "0d46ddac97c206a8",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "IAT 343 Autoviscera",
-      "url": "https://www.sfu.ca/siat/showcase/fall-2025-project-showcase/iat-343-autoviscera.html",
-      "reason": "Non-job SFU SIAT student project showcase page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "07515ffa3e563360",
-      "university_id": "ca-sfu",
-      "university_short": "SFU / SIAT",
-      "country": "CA",
-      "title": "People",
-      "url": "https://www.sfu.ca/siat/people.html",
-      "reason": "Non-job SIAT people directory page.",
-      "decided_at": "2026-12-27T11:17:56Z"
-    },
-    {
-      "job_id": "d6cba708323b95dc",
-      "university_id": "tha-augsburg",
-      "university_short": "TH Augsburg",
-      "country": "DE",
-      "title": "Projektmanager Digitalisierung & Prozesse (w/m/d) befristet in Vollzeit",
-      "url": "https://karriere.tha.de/Projektmanager-Digitalisierung-Prozesse-wmd-befristet-in-V-de-j1241.html",
-      "reason": "Administrative business-process management role unrelated to art, design, or labs.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "26e0e8ede941efca",
-      "university_id": "th-nuernberg",
-      "university_short": "TH Nürnberg",
-      "country": "DE",
-      "title": "Professur für Elektronische Medizinsysteme (W2)",
-      "url": "https://karriere.service.th-nuernberg.de/jobposting/dfcd685b6ca6dd00f143f67e6c73a9a7b04bbebe0",
-      "reason": "Clinical CT medical imaging and medical device engineering outside art/design/media/creative tech.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "028b3589224c9b75",
-      "university_id": "th-nuernberg",
-      "university_short": "TH Nürnberg",
-      "country": "DE",
-      "title": "Stiftungsprofessur für Industrial Data Intelligence (W2)",
-      "url": "https://karriere.service.th-nuernberg.de/jobposting/9199f3acc8d176146be1c3d59c9ea556d024d0220",
-      "reason": "Industrial SME data intelligence professorship without art, design, or creative tech angle.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "5526de5f3ecf522f",
-      "university_id": "se-umu-uid",
-      "university_short": "Umeå / UID",
-      "country": "SE",
-      "title": "Post-doctoral researcher (2 years) within computer science with focus on causally trustworthy AI for fraud detection and decision support",
-      "url": "https://www.umu.se/en/work-with-us/open-positions/post-doctoral-researcher-2-years-within-computer-science-with-focus-on-causally-trustworthy-ai-for-fraud-detection-and-decision-support_992689/",
-      "reason": "Welfare fraud detection and legal fairness ML without art, design, or physical sensing angle.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "332f5eb81fc5847a",
-      "university_id": "se-skh",
-      "university_short": "SKH Stockholm",
-      "country": "SE",
-      "title": "Forskare",
-      "url": "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=17",
-      "reason": "Position already filled/appointed on 2026-12-22.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "2cacd3097a85275b",
-      "university_id": "se-skh",
-      "university_short": "SKH Stockholm",
-      "country": "SE",
-      "title": "Forskare",
-      "url": "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=18",
-      "reason": "Position already filled/appointed on 2026-12-22.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "0baa5f006a28da38",
-      "university_id": "se-skh",
-      "university_short": "SKH Stockholm",
-      "country": "SE",
-      "title": "Adjunkt i film och media med inriktning immersiva medier",
-      "url": "https://web103.reachmee.com/ext/I012/2963/job?site=17&lang=SE&validator=f0bd683ad1f51a4d3ea7a2e158a4b01e&job_id=21",
-      "reason": "Position already filled/appointed on 2026-12-22.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "fb8140dcf308c2d4",
-      "university_id": "se-lu-malmo",
-      "university_short": "Lund / Malmö Art",
-      "country": "SE",
-      "title": "Project Assistant to the Neurodegenerative Research Group (PA2026/3663)",
-      "url": "https://lu.varbi.com/en/what:job/jobID:1000659/type:job/where:4/apply:1",
-      "reason": "Clinical medical neuroimaging role unrelated to art, design, or creative tech.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "97b3a34977f647fb",
-      "university_id": "se-kkh",
-      "university_short": "KKH Stockholm",
-      "country": "SE",
-      "title": "Information till utländska medarbetare",
-      "url": "https://kkh.se/sv/om/",
-      "reason": "Non-job HR information page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "d9337b7e31c21634",
-      "university_id": "rsh-duesseldorf",
-      "university_short": "RSH Düsseldorf",
-      "country": "DE",
-      "title": "Gleichstellung und Familie",
-      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/gleichstellung-und-familie",
-      "reason": "Non-job equality and family office page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "96d8b3f0b1c36cde",
-      "university_id": "rsh-duesseldorf",
-      "university_short": "RSH Düsseldorf",
-      "country": "DE",
-      "title": "Sprache",
-      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/gleichstellung-und-familie/geschlechtergerechte-sprache",
-      "reason": "Non-job language guideline page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "7317eb3cefcc7524",
-      "university_id": "rsh-duesseldorf",
-      "university_short": "RSH Düsseldorf",
-      "country": "DE",
-      "title": "Wir gegen sexualisierte Belästigung",
-      "url": "https://www.rsh-duesseldorf.de/musikhochschule/wir-ueber-uns/beratung-und-hilfe/schutz-vor-sexualisierter-belaestigung",
-      "reason": "Non-job campus support policy page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "bba0024b4d372607",
-      "university_id": "no-ntnu",
-      "university_short": "NTNU Trondheim",
-      "country": "NO",
-      "title": "Researcher in Socio-Technical Fraud Systems (jobbnorge.no)",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311632/researcher-in-socio-technical-fraud-systems",
-      "reason": "Information security and fraud systems role unrelated to art, media, or creative tech.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "5ac1439332a60ae2",
-      "university_id": "no-ntnu",
-      "university_short": "NTNU Trondheim",
-      "country": "NO",
-      "title": "Postdoctoral Fellowship in Cognitive Science (jobbnorge.no)",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/313009/postdoctoral-fellowship-in-cognitive-science",
-      "reason": "Cognitive science postdoc in information security department without art/media/workshop angle.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "064fd05268bfda90",
-      "university_id": "no-ntnu",
-      "university_short": "NTNU Trondheim",
-      "country": "NO",
-      "title": "PhD Candidate in Impacts of Balancing Market Design on Operational Costs and Market Prices (jobbnorge.no)",
-      "url": "https://www.jobbnorge.no/en/available-jobs/job/311379/phd-candidate-in-impacts-of-balancing-market-design-on-operational-costs-and-market-prices",
-      "reason": "Electricity market economics PhD unrelated to art, design, media, or electronics prototyping.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "b66a1d41b9693f67",
-      "university_id": "muthesius-kiel",
-      "university_short": "Muthesius Kiel",
-      "country": "DE",
-      "title": "glân – Reinigungstool für Rollstuhlreifen",
-      "url": "https://medical-design.muthesius-kunsthochschule.de/arbeiten/glan-reinigungstool-fuer-rollstuhlreifen/",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "9edcb21e87e03883",
-      "university_id": "muthesius-kiel",
-      "university_short": "Muthesius Kiel",
-      "country": "DE",
-      "title": "SOLUM – Soil Based Forest Intelligence",
-      "url": "https://medical-design.muthesius-kunsthochschule.de/arbeiten/solum-soil-based-forest-intelligence/",
-      "reason": "Non-job student project showcase page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "7c8f5aeef36bcb9c",
-      "university_id": "muthesius-kiel",
-      "university_short": "Muthesius Kiel",
-      "country": "DE",
-      "title": "Diese Absolvent*innen erhalten den Arthur-Petersen-Preis",
-      "url": "https://muthesius-kunsthochschule.de/2026/11/16/arthur-petersen-preis2026/",
-      "reason": "Non-job award news article.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "69b2234d6b31929c",
-      "university_id": "merz-akademie",
-      "university_short": "Merz Akademie",
-      "country": "DE",
-      "title": "Focus Open 2026 – Special Mention für Solid White",
-      "url": "https://www.merz-akademie.de/blog/focus-open-2026-solid-white/",
-      "reason": "Non-job blog award announcement.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "40087ed690a908a7",
-      "university_id": "merz-akademie",
-      "university_short": "Merz Akademie",
-      "country": "DE",
-      "title": "Cyberangriff auf die Merz Akademie",
-      "url": "https://www.merz-akademie.de/blog/cyberangriff-auf-die-merz-akademie/",
-      "reason": "Non-job IT cyberattack notice page.",
-      "decided_at": "2026-12-26T11:13:32Z"
-    },
-    {
-      "job_id": "088efd45a005eec6",
-      "university_id": "merz-akademie",
-      "university_short": "Merz Akademie",
-      "country": "DE",
-      "title": "Preise und Auszeichnungen",
-      "url": "https://www.merz-akademie.de/blog/?typ=67",
-      "reason": "Non-job blog awards archive page.",
-      "decided_at": "2026-12-26T11:13:32Z"
     }
   ],
-  "rejections_total": 997,
+  "rejections_total": 1030,
   "config_suggestions": {
-    "updated_at": "2026-12-29T11:14:30Z",
+    "updated_at": "2026-12-31T11:04:30Z",
     "items": [
       {
         "university_id": "ca-ecuad",
@@ -3072,11 +3052,18 @@
         "country": "SE",
         "issue": "KKH lists an active call ('adjunkt med inriktning rörlig bild och konstnärlig digitalitet') inline on /sv/om/arbeta-har/ alongside standard HR info.",
         "suggestion": "Ensure kkh.se crawler also follows inline vacancy links from /sv/om/arbeta-har/ and /sv/om/arbeta-har/lediga-tjanster/."
+      },
+      {
+        "university_id": "hbksaar",
+        "university_short": "HBKsaar",
+        "country": "DE",
+        "issue": "Configured jobs_url https://www.hbksaar.de/stellenausschreibungen renders client-side / shows no active list while job postings are hosted on BITE portal https://stellen.hbksaar.org/.",
+        "suggestion": "Poll HBKsaar BITE portal https://stellen.hbksaar.org/ directly alongside https://www.hbksaar.de/stellenausschreibungen (hbksaar.org and b-ite.com are already in allowed_domains)."
       }
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-31T03:04:00Z",
+    "updated_at": "2026-12-31T11:04:30Z",
     "seen_external_urls_count": 133,
     "targets": [
       {
@@ -3119,9 +3106,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "Major German media-art & interdisciplinary tech research institutes.",
-        "last_searched": "2026-12-28T03:00:40Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-31T11:03:55Z",
+        "ready": false,
+        "days_until_ready": 3
       },
       {
         "id": "de-art-workshops-labs",
@@ -3207,9 +3194,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "Norwegian academic portal (jobbnorge.no) for art, design, media, and workshop roles.",
-        "last_searched": "2026-12-27T19:11:00Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-31T11:03:55Z",
+        "ready": false,
+        "days_until_ready": 3
       },
       {
         "id": "fi-media-art-ai-fabrication",
@@ -3262,9 +3249,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "Canadian art/design university workshop, fabrication, and AV studio technician roles.",
-        "last_searched": "2026-12-27T19:11:00Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2026-12-31T11:03:55Z",
+        "ready": false,
+        "days_until_ready": 3
       },
       {
         "id": "ca-hexagram-research-labs",
@@ -3383,9 +3370,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US sound art, music tech, XR, and experimental game positions.",
-        "last_searched": "2026-12-26T03:12:30Z",
+        "last_searched": "2026-12-31T11:03:55Z",
         "ready": false,
-        "days_until_ready": 1
+        "days_until_ready": 5
       },
       {
         "id": "kr-english-art-tech-faculty",
@@ -3418,7 +3405,7 @@
         "notes": "Gradual expansion: International English higher-ed job boards for South Korea — STRICTLY English-only.",
         "last_searched": "2026-12-27T03:09:15Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "kr-english-sound-game-xr",
@@ -3451,7 +3438,7 @@
         "notes": "Gradual expansion: US university & museum art-tech fellowships and research roles.",
         "last_searched": "2026-12-29T03:10:35Z",
         "ready": false,
-        "days_until_ready": 4
+        "days_until_ready": 3
       },
       {
         "id": "de-zkm-ars-institutes",

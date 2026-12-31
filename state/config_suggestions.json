@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:14:30Z",
+  "updated_at": "2026-12-31T11:04:30Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -115,6 +115,11 @@
       "university_id": "se-kkh",
       "issue": "KKH lists an active call ('adjunkt med inriktning rörlig bild och konstnärlig digitalitet') inline on /sv/om/arbeta-har/ alongside standard HR info.",
       "suggestion": "Ensure kkh.se crawler also follows inline vacancy links from /sv/om/arbeta-har/ and /sv/om/arbeta-har/lediga-tjanster/."
+    },
+    {
+      "university_id": "hbksaar",
+      "issue": "Configured jobs_url https://www.hbksaar.de/stellenausschreibungen renders client-side / shows no active list while job postings are hosted on BITE portal https://stellen.hbksaar.org/.",
+      "suggestion": "Poll HBKsaar BITE portal https://stellen.hbksaar.org/ directly alongside https://www.hbksaar.de/stellenausschreibungen (hbksaar.org and b-ite.com are already in allowed_domains)."
     }
   ]
 }

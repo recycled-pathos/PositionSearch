@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T03:04:00Z",
+  "updated_at": "2026-12-31T11:04:30Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-30T19:05:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -8,16 +8,16 @@
     "us-creative-tech-faculty": "2026-12-29T19:11:45Z",
     "de-art-workshops-labs": "2026-12-30T19:05:00Z",
     "de-academics-ai-sensing": "2026-12-31T03:03:00Z",
-    "no-media-art-sound-labs": "2026-12-27T19:11:00Z",
+    "no-media-art-sound-labs": "2026-12-31T11:03:55Z",
     "us-fabrication-media-labs": "2026-12-30T11:13:40Z",
     "de-zeit-art-media-prof": "2026-12-28T11:15:30Z",
     "fi-media-art-ai-fabrication": "2026-12-31T03:03:00Z",
-    "ca-media-workshops-technicians": "2026-12-27T19:11:00Z",
+    "ca-media-workshops-technicians": "2026-12-31T11:03:55Z",
     "kr-english-art-tech-faculty": "2026-12-31T03:03:00Z",
-    "de-zkm-fraunhofer-dfki": "2026-12-28T03:00:40Z",
+    "de-zkm-fraunhofer-dfki": "2026-12-31T11:03:55Z",
     "se-media-art-interaction-labs": "2026-12-28T11:15:30Z",
     "eu-euraxess-ai-sensing-robotics": "2026-12-28T03:00:40Z",
-    "us-sound-xr-game-art": "2026-12-26T03:12:30Z",
+    "us-sound-xr-game-art": "2026-12-31T11:03:55Z",
     "dk-media-art-design-labs": "2026-12-28T03:00:40Z",
     "ca-art-tech-faculty": "2026-12-28T11:16:10Z",
     "de-sound-stage-av-tech": "2026-12-28T11:16:10Z",
@@ -40,30 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:ltu.se OR site:varbi.com 6116-2026 OR 6523-2026 OR 6511-2026 OR 6513-2026 OR 6248-2026 Robotics OR Musical Performance",
-      "ts": "2026-12-29T11:13:45Z"
-    },
-    {
-      "query": "site:jobs.fraunhofer.de OR site:stellenticket.de OR site:jobs.b-ite.com 2027 Prototyping OR Elektronik OR FabLab OR Makerspace OR Medientechnik OR Robotik OR Sensorik",
-      "ts": "2026-12-29T11:13:45Z"
-    },
-    {
-      "query": "site:uni-weimar.de OR site:htw-dresden.de OR site:fh-aachen.de OR site:th-luebeck.de OR site:ovgu.de Stellenausschreibung Bewerbungsfrist 2027 Elektronik OR Medien OR Design OR Prototyping OR Robotik OR KI",
-      "ts": "2026-12-29T11:13:45Z"
-    },
-    {
-      "query": "site:myworkdayjobs.com OR site:dayforcehcm.com Canada 2027 OR 2026 technician OR specialist OR coordinator makerspace OR fabrication OR electronics OR media OR audio",
-      "ts": "2026-12-29T11:13:45Z"
-    },
-    {
-      "query": "site:higheredjobs.com/faculty/details.cfm OR site:higheredjobs.com/admin/details.cfm 2027 creative technology OR media art OR makerspace OR fabrication OR physical computing OR sound",
-      "ts": "2026-12-29T11:13:45Z"
-    },
-    {
-      "query": "site:tum.de OR site:uni-stuttgart.de OR site:tu-braunschweig.de OR site:uni-hannover.de OR site:khm.de Stellenausschreibung Bewerbungsfrist 2027 Elektronik OR Prototyping OR Robotik OR Medienkunst OR KI OR Sensorik",
-      "ts": "2026-12-29T19:11:45Z"
-    },
     {
       "query": "site:dtu.dk OR site:aau.dk OR site:itu.dk OR site:ntnu.no OR site:uit.no vacancy OR PhD OR engineer OR technician 2027 electronics OR robotics OR media OR interaction OR sound OR AI",
       "ts": "2026-12-29T19:11:45Z"
@@ -199,6 +175,30 @@
     {
       "query": "site:jobbnorge.no/en/available-jobs/job/ OR site:phd.tech.au.dk/for-applicants/ OR site:web103.reachmee.com 2027 interaction OR media OR sound OR robotics OR electronics OR AI",
       "ts": "2026-12-31T03:03:15Z"
+    },
+    {
+      "query": "site:deutsches-museum.de OR site:bundeskunsthalle.de OR site:hmkv.de OR site:mkghamburg.de OR site:hamburgerbahnhof.de Stellenausschreibung OR Stelle 2027 Technik OR Medien OR Ausstellung OR Elektronik OR Digital",
+      "ts": "2026-12-31T11:03:55Z"
+    },
+    {
+      "query": "site:academics.de/jobs/ OR site:jobs.zeit.de/jobs/ 2027 Werkstattleitung OR Medienwerkstatt OR Elektronikwerkstatt OR FabLab OR Medientechnik OR Medienkunst OR Klangkunst",
+      "ts": "2026-12-31T11:04:05Z"
+    },
+    {
+      "query": "site:stellen.uni-hamburg.de OR site:karriere.kit.edu OR site:jobs.uni-tuebingen.de OR site:karriere.tu-darmstadt.de OR site:stellen.fau.de 2027 Elektronik OR Prototyping OR Robotik OR Medien OR FabLab OR Sensorik",
+      "ts": "2026-12-31T11:04:05Z"
+    },
+    {
+      "query": "site:jobportal.ku.dk OR site:employment.ku.dk OR site:dtu.dk/english/about/job-and-career OR site:aau.dk/job OR site:itu.dk/about-itu/vacancies 2027 PhD OR technician OR engineer OR assistant robotics OR electronics OR interaction OR media OR sound OR AI",
+      "ts": "2026-12-31T11:04:05Z"
+    },
+    {
+      "query": "site:varbi.com/en/what:job/ OR site:laura.fi/en/vacancies/ OR site:euraxess.ec.europa.eu/jobs/ 2027 January OR February media OR design OR electronics OR robotics OR acoustics OR AI OR sensor",
+      "ts": "2026-12-31T11:04:05Z"
+    },
+    {
+      "query": "site:jobs.utoronto.ca OR site:careers.mcgill.ca OR site:careers.yorku.ca OR site:concordia.ca/hr/jobs OR site:ubc.wd10.myworkdayjobs.com 2027 technician OR specialist OR coordinator OR instructor media OR electronics OR fabrication OR makerspace OR audio",
+      "ts": "2026-12-31T11:04:05Z"
     }
   ],
   "seen_external_urls": [

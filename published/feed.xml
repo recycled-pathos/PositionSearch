@@ -3,9 +3,43 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-31T03:04:25Z</updated>
+  <updated>2026-12-31T11:06:10Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:3175ff61fa7d73b5</id>
+    <title>[NO · NTNU Trondheim] Professor/Associate Professor in Contemporary Art: Focus on Performative Practices and Technologies</title>
+    <link href="https://www.jobbnorge.no/en/available-jobs/job/314212/professor-associate-professor-in-contemporary-art-focus-on-performative-practices-and-technologies" rel="alternate" />
+    <updated>2026-12-31T11:06:10Z</updated>
+    <author>
+      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Original: Professor/Associate Professor in Contemporary Art: focus on Performative Practices and Technologies (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-31 | Permanent Professor or Associate Professor position at NTNU Trondheim Academy of Fine Art focusing on performative practices and technologies.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:d8cdae528e011c89</id>
+    <title>[FI · Aalto ARTS] Project Employee for Developing a Portable Readout for Anti-Counterfeit Labels</title>
+    <link href="https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4" rel="alternate" />
+    <updated>2026-12-31T11:06:10Z</updated>
+    <author>
+      <name>Aalto University – School of Arts, Design and Architecture (ARTS)</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Location: Espoo / Helsinki | Project employee role at Aalto University in Espoo developing a portable hardware readout device.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:c89a2d8777f15420</id>
+    <title>[SE · Lund / Malmö Art] Research Engineer, Department of Electrical and Information Technology</title>
+    <link href="https://lu.varbi.com/en/what:job/jobID:996583/type:job/where:4/apply:1" rel="alternate" />
+    <updated>2026-12-31T11:06:10Z</updated>
+    <author>
+      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
+    </author>
+    <category term="electronics_workshops" />
+    <summary>Original: Research Engineer to The Department of Electrical and Information Technology (PA2026/3535) | Location: Malmö / Lund | Research Engineer at Lund University (LTH) developing and maintaining the 6G wireless testbed and supporting lab researchers.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:06442539573a044f</id>
     <title>[DE · FernUni Hagen] Research Associate (m/f/d) in Data Science - AI, Robotics &amp; XR (REMIND)</title>
@@ -947,44 +981,5 @@
     <category term="electronics_workshops" />
     <category term="ai_in_art" />
     <summary>Proactive discovery | Location: Dresden | Deadline: 2027-01-10 | Experimental research associate developing networked robotic systems with sensors, physical AI, Python/C++.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:515a00d57ae4e399</id>
-    <title>[US · Northeastern (Oakland)] Makerspace Technician (Oakland Campus)</title>
-    <link href="https://northeastern.wd1.myworkdayjobs.com/en-US/careers/job/Makerspace-Technician_R143546" rel="alternate" />
-    <updated>2026-12-24T03:10:31Z</updated>
-    <author>
-      <name>Northeastern University</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Proactive discovery | Original: Makerspace Technician | Location: Oakland | Pay grade: $35.90/hr | Full-time Makerspace Shop Technician supporting soldering, electronics, 3D printing, laser cutting, CNC routing, robotics, and student fabrication trainings.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:a2e6a54e631d6198</id>
-    <title>[FI · Aalto University] Doctoral Researcher in Responsible AI in Craft</title>
-    <link href="https://www.aalto.fi/en/open-positions/doctoral-researcher-in-responsible-ai-in-craft" rel="alternate" />
-    <updated>2026-12-24T03:10:31Z</updated>
-    <author>
-      <name>Aalto University</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="tech_and_design" />
-    <category term="creative_tech" />
-    <summary>Proactive discovery | Location: Espoo | Pay grade: 3,143 EUR/mo | Deadline: 2027-01-29 | Funded doctoral researcher in Aalto's Department of Design combining AI, HCI, and material craft practice with smart workshop tools and prototyping.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:a682b6169e00a5a7</id>
-    <title>[CA · York University] Technology Coordinator (AMPD Makerspace)</title>
-    <link href="https://jobs-ca.technomedia.com/yorkuniversity/index.cfm?offerId=15075&amp;language=E" rel="alternate" />
-    <updated>2026-12-24T03:10:31Z</updated>
-    <author>
-      <name>York University</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="creative_tech" />
-    <category term="tech_and_design" />
-    <summary>Proactive discovery | Original: Technology Coordinator (Makerspace, School of the Arts, Media, Performance and Design) | Location: Toronto | Pay grade: U05 ($28.89/hr) | Part-time casual coordinator supporting operations, laser cutters, 3D printers, and CAD/CAM rapid prototyping in York's AMPD Makerspace.</summary>
   </entry>
 </feed>
