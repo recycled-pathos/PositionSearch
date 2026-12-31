@@ -3,9 +3,33 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-31T11:06:10Z</updated>
+  <updated>2026-12-31T19:10:58Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:b09a86f98840c403</id>
+    <title>[SE · LTU] Postdoc Position in Robotics and Artificial Intelligence</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489364" rel="alternate" />
+    <updated>2026-12-31T19:10:58Z</updated>
+    <author>
+      <name>Luleå University of Technology</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 2-year experimental robotics postdoc focusing on multimodal perception, spatial world models, C++/ROS, and field autonomy.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:9a8990c78642c2ad</id>
+    <title>[SE · Lund University] Postdoc in Applied Mathematics: Anomaly Detection in Satellite Data Time Series</title>
+    <link href="https://euraxess.ec.europa.eu/jobs/489799" rel="alternate" />
+    <updated>2026-12-31T19:10:58Z</updated>
+    <author>
+      <name>Lund University</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Postdoctoral position in applied mathematics specialising in anomaly detection in satellite data time series | Location: Lund | Deadline: 2027-01-15 | 2-year postdoc in Computer Vision &amp; Machine Learning using self-supervised AI on Sentinel-1 radar and Sentinel-2 optical satellite imagery.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:3175ff61fa7d73b5</id>
     <title>[NO · NTNU Trondheim] Professor/Associate Professor in Contemporary Art: Focus on Performative Practices and Technologies</title>
@@ -957,29 +981,5 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Stellenausschreibung: Künstlerischer Mitarbeiter / Künstlerische Mitarbeiterin Künstlerische Fotografie (m/w/d) - Bewerbungsschluss 25.1.27 | Location: Karlsruhe | Pay grade: TV-L E13 | Deadline: 2027-01-25 | 50% E13 qualification role in Media Art (Code &amp; Image) teaching imaging techniques and maintaining lab gear.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:ec33dd81ad7f8fdd</id>
-    <title>[SE · Lund / Malmö Art] Postdoc in Computer Vision &amp; AI Anomaly Detection for Satellite Time Series</title>
-    <link href="https://lu.varbi.com/en/what:job/jobID:1003639/type:job/where:4/apply:1" rel="alternate" />
-    <updated>2026-12-24T11:06:35Z</updated>
-    <author>
-      <name>Lund University – Malmö Art Academy &amp; Industrial Design</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Original: Postdoctoral position in applied mathematics specialising in anomaly detection in satellite data time series (PA2026/3743) | Location: Malmö / Lund | Postdoctoral position in Computer Vision &amp; ML applying Sentinel-1 radar and Sentinel-2 optical sensing.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:761a996358c6d06f</id>
-    <title>[DE · TU Dresden] Research Associate (m/f/x) Robotics and System Integration</title>
-    <link href="https://tu-dresden.stellenticket.de/stellenangebote/209525" rel="alternate" />
-    <updated>2026-12-24T11:06:35Z</updated>
-    <author>
-      <name>Technische Universität Dresden</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Proactive discovery | Location: Dresden | Deadline: 2027-01-10 | Experimental research associate developing networked robotic systems with sensors, physical AI, Python/C++.</summary>
   </entry>
 </feed>

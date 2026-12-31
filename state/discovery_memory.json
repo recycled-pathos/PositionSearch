@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T11:04:30Z",
+  "updated_at": "2026-12-31T19:11:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-30T19:05:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -15,13 +15,13 @@
     "ca-media-workshops-technicians": "2026-12-31T11:03:55Z",
     "kr-english-art-tech-faculty": "2026-12-31T03:03:00Z",
     "de-zkm-fraunhofer-dfki": "2026-12-31T11:03:55Z",
-    "se-media-art-interaction-labs": "2026-12-28T11:15:30Z",
-    "eu-euraxess-ai-sensing-robotics": "2026-12-28T03:00:40Z",
+    "se-media-art-interaction-labs": "2026-12-31T19:10:00Z",
+    "eu-euraxess-ai-sensing-robotics": "2026-12-31T19:10:00Z",
     "us-sound-xr-game-art": "2026-12-31T11:03:55Z",
-    "dk-media-art-design-labs": "2026-12-28T03:00:40Z",
+    "dk-media-art-design-labs": "2026-12-31T19:10:00Z",
     "ca-art-tech-faculty": "2026-12-28T11:16:10Z",
     "de-sound-stage-av-tech": "2026-12-28T11:16:10Z",
-    "kr-english-ai-design-labs": "2026-12-26T11:09:30Z",
+    "kr-english-ai-design-labs": "2026-12-31T19:10:00Z",
     "de-game-xr-vfx-film": "2026-12-28T19:11:05Z",
     "eu-euraxess-art-tech": "2026-12-28T11:15:30Z",
     "ca-hexagram-research-labs": "2026-12-28T19:11:05Z",
@@ -40,30 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:dtu.dk OR site:aau.dk OR site:itu.dk OR site:ntnu.no OR site:uit.no vacancy OR PhD OR engineer OR technician 2027 electronics OR robotics OR media OR interaction OR sound OR AI",
-      "ts": "2026-12-29T19:11:45Z"
-    },
-    {
-      "query": "site:concordia.ca OR site:carleton.ca OR site:dal.ca OR site:yorku.ca OR site:polymtl.ca job OR career OR technician OR faculty OR researcher 2027 OR 2026 makerspace OR electronics OR fabrication OR media OR robotics",
-      "ts": "2026-12-29T19:11:45Z"
-    },
-    {
-      "query": "site:jobs.tum.de/stellen OR site:karriere.uni-stuttgart.de/job OR site:uni-hannover.de/universitaet/stellenangebote-arbeit-an-der-uni/jobboerse/job Bewerbungsfrist 2027 Elektronik OR Prototyping OR Robotik OR Sensorik OR KI OR Medien",
-      "ts": "2026-12-29T19:12:00Z"
-    },
-    {
-      "query": "site:karriere.fraunhofer.de OR site:stellenangebote.fraunhofer.de OR site:karriere.dlr.de OR site:jobportal.mpg.de 2027 Elektronik OR Sensorik OR Robotik OR Prototyping OR Computer Vision OR Audio OR Medientechnik",
-      "ts": "2026-12-29T19:12:00Z"
-    },
-    {
-      "query": "site:efzu.fa.em2.oraclecloud.com OR site:candidate.hr-manager.net OR site:career.emply.com 2027 PhD OR engineer OR technician OR designer electronics OR robotics OR AI OR media OR sound OR interaction",
-      "ts": "2026-12-29T19:12:00Z"
-    },
-    {
-      "query": "site:jobs-ca.technomedia.com OR site:careers.dal.ca OR site:concordia.ca/hr/jobs OR site:jobs.carleton.ca 2027 OR 2026 technician OR specialist OR engineer OR professor makerspace OR electronics OR mechatronics OR media OR audio OR fabrication",
-      "ts": "2026-12-29T19:12:00Z"
-    },
     {
       "query": "site:apply.interfolio.com 2027 assistant teaching professor OR lecturer OR visiting professor creative technology OR physical computing OR sound art OR experimental media OR digital fabrication",
       "ts": "2026-12-29T19:12:00Z"
@@ -199,6 +175,30 @@
     {
       "query": "site:jobs.utoronto.ca OR site:careers.mcgill.ca OR site:careers.yorku.ca OR site:concordia.ca/hr/jobs OR site:ubc.wd10.myworkdayjobs.com 2027 technician OR specialist OR coordinator OR instructor media OR electronics OR fabrication OR makerspace OR audio",
       "ts": "2026-12-31T11:04:05Z"
+    },
+    {
+      "query": "site:hs-augsburg.de OR site:h-da.de OR site:hs-bremen.de OR site:htwk-leipzig.de OR site:fh-dortmund.de Stellenausschreibung 2027 Elektronik OR Medien OR Prototyping OR FabLab OR Werkstattleitung OR Robotik",
+      "ts": "2026-12-31T19:09:45Z"
+    },
+    {
+      "query": "site:euraxess.ec.europa.eu/jobs/ February 2027 OR March 2027 Germany OR Sweden OR Norway OR Denmark OR Finland robotics OR electronics OR acoustics OR computer vision OR interaction OR AI",
+      "ts": "2026-12-31T19:10:00Z"
+    },
+    {
+      "query": "site:akademische-jobs.de/job/ OR site:stellenwerk.de OR site:service.bund.de/IMPORTE/Stellenangebote/ 2027 Elektronik OR Medientechnik OR Prototyping OR Robotik OR Sensorik OR FabLab OR Werkstatt",
+      "ts": "2026-12-31T19:10:00Z"
+    },
+    {
+      "query": "site:nordmedianetwork.org/latest/vacant-positions/ OR site:academicpositions.com/ad/ 2027 PhD OR researcher OR lecturer media OR design OR interaction OR sound OR AI OR robotics",
+      "ts": "2026-12-31T19:10:00Z"
+    },
+    {
+      "query": "site:jobs.fraunhofer.de OR site:karriere.dlr.de OR site:jobportal.mpg.de 2027 Elektronik OR Sensorik OR Robotik OR Prototyping OR Audio OR Computer Vision OR Medientechnik",
+      "ts": "2026-12-31T19:10:00Z"
+    },
+    {
+      "query": "site:jobs.dayforcehcm.com OR site:njoyn.com OR site:myworkdayjobs.com Canada 2027 technician OR specialist OR coordinator OR instructor OR professor media OR fabrication OR electronics OR makerspace OR audio OR design",
+      "ts": "2026-12-31T19:10:00Z"
     }
   ],
   "seen_external_urls": [
@@ -334,6 +334,10 @@
     "https://www.jobbnorge.no/en/available-jobs/job/313074/phd-candidate-in-underwater-hyperspectral-perception-and-mapping-for-marine-robotics",
     "https://www.jobbnorge.no/en/available-jobs/job/314073",
     "https://www.academicwork.ca/jobs/assistant-professor-tenure-track-artificial-intelligence-and-social-change-brock-university",
-    "https://www.jobs.tu-berlin.de/stellenausschreibungen/209485"
+    "https://www.jobs.tu-berlin.de/stellenausschreibungen/209485",
+    "https://euraxess.ec.europa.eu/jobs/489734",
+    "https://euraxess.ec.europa.eu/jobs/489799",
+    "https://euraxess.ec.europa.eu/jobs/489364",
+    "https://nordmedianetwork.org/latest/vacant-positions/postdoctoral-researchers-in-digital-media-computational-methods-and-democracy/"
   ]
 }
