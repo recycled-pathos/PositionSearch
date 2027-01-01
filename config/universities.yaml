@@ -608,7 +608,7 @@ universities:
     fallback_urls:
       - "https://www.hs-furtwangen.de/en/careers/job-opportunities"
       - "https://www.hs-furtwangen.de/stellenangebote"
-    allowed_domains: ["hs-furtwangen.de", "b-ite.com"]
+    allowed_domains: ["hs-furtwangen.de", "recruitingapp-5457.de.umantis.com", "b-ite.com"]
 
   - id: hs-mainz
     name: "Hochschule Mainz – Fachbereich Gestaltung"
@@ -889,9 +889,9 @@ universities:
     context_required: false
     focus: "Fine Art, Design, Performing Arts, Digital & Technical Workshops"
     homepage: "https://khio.no/"
-    jobs_url: "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1"
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=1563"
     fallback_urls:
-      - "https://khio.no/om-kunsthogskolen-i-oslo/organisasjon"
+      - "https://www.jobbnorge.no/apps/joblist/JobListBuilder.ashx?id=95d940ca-3ee7-4e90-851e-b395f0fc0e30&trid=1"
     allowed_domains: ["khio.no", "jobbnorge.no"]
 
   - id: no-aho
@@ -920,7 +920,7 @@ universities:
     context_required: true
     focus: "Contemporary Art, Visual Communication, Sound & Electronic Media Labs"
     homepage: "https://www.uib.no/en"
-    jobs_url: "https://www.uib.no/en/about-uib/career-at-uib"
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=724"
     allowed_domains: ["uib.no", "jobbnorge.no"]
 
   - id: no-ntnu
@@ -933,7 +933,8 @@ universities:
     context_required: true
     focus: "Fine Art (KiT), Interaction & Industrial Design, Music Technology"
     homepage: "https://www.ntnu.edu/"
-    jobs_url: "https://www.ntnu.edu/vacancies"
+    # ntnu.edu/vacancies redirects to ntnu.no/en/, which NTNU's robots.txt disallows
+    jobs_url: "https://publicapi.jobbnorge.no/v2/Jobs?employer=688"
     allowed_domains: ["ntnu.edu", "ntnu.no", "jobbnorge.no"]
 
   - id: no-oslomet
@@ -1168,8 +1169,9 @@ universities:
     context_required: true
     focus: "Digital Media, Computational Arts, Film, Sound & Design"
     homepage: "https://www.yorku.ca/"
-    jobs_url: "https://www.yorku.ca/about/careers/"
-    allowed_domains: ["yorku.ca", "myworkdayjobs.com"]
+    # Staff postings; the portal itself needs a browser session, its sitemap does not
+    jobs_url: "https://jobs-ca.technomedia.com/yorkuniversity/sitemap.xml"
+    allowed_domains: ["yorku.ca", "jobs-ca.technomedia.com", "myworkdayjobs.com"]
 
   - id: ca-banff
     name: "Banff Centre for Arts and Creativity"

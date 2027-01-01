@@ -56,12 +56,14 @@ class _StageA:
         self.config = root / "unis.json"  # JSON is valid YAML
         self.config.write_text(json.dumps({"universities": unis}), encoding="utf-8")
         self.pages: dict[str, str] = {}
+        self.content_types: dict[str, str] = {}  # per URL, default text/html
 
     def _serve(self, request: httpx.Request) -> httpx.Response:
         html = self.pages.get(str(request.url))
         if html is None:
             return httpx.Response(404)
-        return httpx.Response(200, headers={"Content-Type": "text/html"}, text=html)
+        content_type = self.content_types.get(str(request.url), "text/html")
+        return httpx.Response(200, headers={"Content-Type": content_type}, text=html)
 
     def run(self, **kwargs: Any) -> dict[str, Any]:
         with SafeFetcher(min_interval=0, transport=httpx.MockTransport(self._serve)) as fetcher:

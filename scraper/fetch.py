@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import logging
 import time
+from collections.abc import Callable
 from dataclasses import dataclass
 from urllib.parse import urljoin, urlsplit, urlunsplit
 
@@ -21,6 +22,21 @@ from scraper.safety import (
 )
 
 logger = logging.getLogger(__name__)
+
+ATS_RETRY_DELAY_SECONDS = 3.0
+_TRANSIENT_STATUS_CODES = frozenset({429, 500, 502, 503, 504})
+
+
+def send_with_retry(send: Callable[[], httpx.Response]) -> httpx.Response:
+    """Call `send`, repeating it once after a transient failure (the second httpx error propagates)."""
+    try:
+        resp = send()
+        if resp.status_code not in _TRANSIENT_STATUS_CODES:
+            return resp
+    except httpx.TransportError as exc:
+        logger.debug("Retrying after transport error: %s", exc)
+    time.sleep(ATS_RETRY_DELAY_SECONDS)
+    return send()
 
 
 @dataclass

@@ -9,6 +9,7 @@ from urllib.parse import urlsplit
 
 import httpx
 
+from scraper.fetch import send_with_retry
 from scraper.models import RawJob
 from scraper.safety import USER_AGENT, sanitize_public_url, sanitize_text_field
 
@@ -21,6 +22,8 @@ _WORKDAY_URL_RE = re.compile(
 _WORKDAY_HOST_RE = re.compile(r"^wd\d+\.myworkdayjobs\.com$")
 _WS_RE = re.compile(r"\s+")
 _SKIP_SITE_SEGMENTS = frozenset({"login", "userhome", "wday", "cxs", "en-us", "fr-ca"})
+# After this many failed requests a board counts as down; asking further only prolongs rate limits.
+_MAX_FAILED_REQUESTS = 3
 _CONTEXT_SEARCH_TERMS = ("", "art", "design", "media", "sound", "game", "film", "workshop", "lab", "ai")
 
 
@@ -108,8 +111,13 @@ def extract_jobs_from_workday(
     max_pages_per_term: int = 3,
     max_detail_fetches: int = 0,
     seen_urls_hint: set[str] | None = None,
+    errors: list[str] | None = None,
 ) -> list[RawJob]:
-    """Query Workday's public CXS JSON endpoint (with pagination & optional detail fetch)."""
+    """Query Workday's public CXS JSON endpoint (with pagination & optional detail fetch).
+
+    Every reason the result may be missing open postings is appended to `errors`, so callers can
+    tell "this job is gone" from "this request failed".
+    """
     if not sites:
         return []
 
@@ -125,35 +133,56 @@ def extract_jobs_from_workday(
     known_urls = seen_urls_hint or set()
     detail_fetches = 0
     page_size = 20
+    problems = errors if errors is not None else []
 
     with _workday_client(transport) as client:
         for tenant, wd_host, site in sites[:2]:
             api_url = f"https://{tenant}.{wd_host}/wday/cxs/{tenant}/{site}/jobs"
             base_web = f"https://{tenant}.{wd_host}/{site}"
+            failed_requests = 0
+            listed_all = False
             for term in search_terms:
+                # Searches only return subsets of the full list, so they are needed just to reach
+                # postings beyond the page cap (or to salvage some when the full list failed).
+                if listed_all or failed_requests >= _MAX_FAILED_REQUESTS:
+                    break
                 term_pages = max_pages_per_term if term == "" else 1
+                term_total: int | None = None
                 for page_idx in range(term_pages):
                     offset = page_idx * page_size
+                    request_body = {
+                        "appliedFacets": {},
+                        "limit": page_size,
+                        "offset": offset,
+                        "searchText": term,
+                    }
+                    failure = ""
+                    payload: Any = None
                     try:
-                        resp = client.post(
-                            api_url,
-                            json={
-                                "appliedFacets": {},
-                                "limit": page_size,
-                                "offset": offset,
-                                "searchText": term,
-                            },
-                        )
-                        if resp.status_code != 200:
-                            logger.debug("Workday HTTP %s for %s (%s)", resp.status_code, uni_id, api_url)
-                            break
-                        payload = resp.json()
+                        resp = send_with_retry(lambda: client.post(api_url, json=request_body))
+                        if resp.status_code == 200:
+                            payload = resp.json()
+                        else:
+                            failure = f"HTTP {resp.status_code}"
                     except (httpx.HTTPError, ValueError) as exc:
-                        logger.debug("Workday request failed for %s: %s", uni_id, exc)
+                        failure = type(exc).__name__
+                    postings = payload.get("jobPostings") if isinstance(payload, dict) else None
+                    if not failure and not isinstance(postings, list):
+                        failure = "unexpected response"
+                    if failure:
+                        failed_requests += 1
+                        logger.warning("Workday request failed for %s (%r, offset %s): %s", uni_id, term, offset, failure)
+                        # A failed search term hides nothing the full list would not have shown
+                        if term == "":
+                            problems.append(f"Workday: {failure}")
                         break
 
-                    postings = payload.get("jobPostings") if isinstance(payload, dict) else None
-                    if not isinstance(postings, list) or not postings:
+                    if page_idx == 0:
+                        # Only the first page reports the real total; later pages say 0
+                        raw_total = payload.get("total")
+                        term_total = raw_total if isinstance(raw_total, int) and raw_total > 0 else None
+                    if not postings:
+                        listed_all = listed_all or term == ""
                         break
 
                     for item in postings:
@@ -200,10 +229,12 @@ def extract_jobs_from_workday(
                             has_detail=has_detail,
                         ))
 
-                    total = payload.get("total") if isinstance(payload, dict) else None
-                    if len(postings) < page_size:
+                    end = offset + len(postings)
+                    if len(postings) < page_size or (term_total is not None and end >= term_total):
+                        listed_all = listed_all or (term == "" and end >= (term_total or 0))
                         break
-                    if isinstance(total, int) and offset + len(postings) >= total:
-                        break
+                else:
+                    if term == "":
+                        problems.append(f"Workday: only the first {term_pages * page_size} of {term_total or 'more'} postings listed")
 
     return jobs

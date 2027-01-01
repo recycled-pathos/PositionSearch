@@ -25,7 +25,8 @@ from scraper.feeds import generate_atom_feed
 from scraper.safety import is_allowed_url, sanitize_proactive_url, sanitize_public_url, sanitize_text_field
 
 SCHEMA_VERSION = 5
-TRANSIENT_RETENTION_HOURS = 72
+# How long postings survive a portal that cannot be read (or is only partly readable)
+OUTAGE_RETENTION_DAYS = 14
 PROACTIVE_DATELESS_TTL_DAYS = 28
 LEDGER_RETENTION_DAYS = 90
 MAX_NEW_PROACTIVE_PER_RUN = 8
@@ -157,7 +158,7 @@ def _sort_jobs(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 def _is_within_grace(job: dict[str, Any], now_dt: datetime) -> bool:
-    cutoff = now_dt - timedelta(hours=TRANSIENT_RETENTION_HOURS)
+    cutoff = now_dt - timedelta(days=OUTAGE_RETENTION_DAYS)
     today_iso = now_dt.date().isoformat()
     last_seen_dt = _parse_iso_dt(str(job.get("last_seen", "")))
     if last_seen_dt is None or last_seen_dt < cutoff:
@@ -444,7 +445,7 @@ def publish_agent_run(
             if j.get("university_id") == uid and j.get("source", "monitored") == "monitored"
         ]
 
-        # Sudden 0-link drop on a uni that had active jobs gets 72h transient grace
+        # Sudden 0-link drop on a uni that had active jobs is treated as an outage for two crawls
         sudden_zero_drop = (
             status == "zero_jobs"
             and int(pend.get("total_candidates") or 0) == 0
@@ -452,6 +453,10 @@ def publish_agent_run(
             and int(pend.get("zero_streak") or 0) <= 2
         )
         transient_outage = status in ("http_error", "site_maintenance", "js_shell") or sudden_zero_drop
+        # Absent in pending snapshots written before these fields existed
+        listing_complete = pend.get("listing_complete", True)
+        still_listed_urls = set(pend.get("still_listed_urls") or [])
+        missing_urls = set(pend.get("missing_since") or {})
 
         uni_final_jobs: list[dict[str, Any]] = []
 
@@ -471,7 +476,7 @@ def publish_agent_run(
             led = ledger_entries.get(ojid)
             if isinstance(led, dict) and led.get("decision") == "rejected" and led.get("decided_at") == generated_at:
                 continue
-            if transient_outage:
+            if transient_outage or (not listing_complete and ourl not in still_listed_urls):
                 if _is_within_grace(old_job, now_dt):
                     uni_final_jobs.append(old_job)
                     seen_canonical_urls.add(ourl)
@@ -480,7 +485,8 @@ def publish_agent_run(
                     continue
                 # Bump last_seen for active jobs on healthy/unchanged universities
                 updated_old = dict(old_job)
-                updated_old["last_seen"] = generated_at
+                if ourl not in missing_urls:
+                    updated_old["last_seen"] = generated_at
                 updated_old.setdefault("source", "monitored")
                 updated_old.setdefault("discovery_query", None)
                 updated_old.setdefault("discovery_rationale", "")

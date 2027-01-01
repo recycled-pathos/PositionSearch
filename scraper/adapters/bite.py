@@ -9,6 +9,7 @@ from typing import Any
 import httpx
 from bs4 import BeautifulSoup
 
+from scraper.fetch import send_with_retry
 from scraper.models import RawJob
 from scraper.safety import USER_AGENT, sanitize_public_url
 
@@ -88,14 +89,18 @@ def find_bite_inline_keys(html: str) -> list[str]:
 def _fetch_bite_api_keys(
     listings: list[tuple[str, str]],
     client: httpx.Client,
+    errors: list[str],
 ) -> list[str]:
     keys: list[str] = []
     seen: set[str] = set()
     for customer, target in listings:
         js_url = f"https://cs-assets.b-ite.com/{customer}/jobs-api/{target}.min.js"
         try:
-            resp = client.get(js_url)
+            resp = send_with_retry(lambda: client.get(js_url))
             if resp.status_code != 200 or len(resp.content) > MAX_LISTING_JS_BYTES:
+                # A missing script is an outdated widget, not an outage
+                if resp.status_code not in (200, 404, 410):
+                    errors.append(f"BITE widget: HTTP {resp.status_code}")
                 continue
             found = _API_KEY_RE.findall(resp.text)
             if not found:
@@ -106,7 +111,8 @@ def _fetch_bite_api_keys(
                     seen.add(key)
                     keys.append(key)
         except httpx.HTTPError as exc:
-            logger.debug("BITE listing JS fetch failed for %s: %s", js_url, exc)
+            logger.warning("BITE listing JS fetch failed for %s: %s", js_url, exc)
+            errors.append(f"BITE widget: {type(exc).__name__}")
     return keys
 
 
@@ -167,8 +173,13 @@ def extract_jobs_from_bite(
     transport: httpx.BaseTransport | None = None,
     extra_keys: list[str] | None = None,
     seen_urls_hint: set[str] | None = None,
+    errors: list[str] | None = None,
+    empty_boards: list[str] | None = None,
 ) -> list[RawJob]:
     """Query BITE's structured JSON Jobs API v5 for all discovered widgets on a university page.
+
+    Every reason the result may be missing open postings is appended to `errors`; the key of every
+    board that answered "no open postings" is appended to `empty_boards`.
 
     Note: Deliberately ignores BITE's `keywords` field because employers often attach
     school-wide SEO keywords to every posting (even administrative roles).
@@ -183,9 +194,10 @@ def extract_jobs_from_bite(
     seen_urls: set[str] = set()
     known_urls = seen_urls_hint or set()
     detail_fetches = 0
+    problems = errors if errors is not None else []
 
     with _bite_client(transport) as client:
-        api_keys = _fetch_bite_api_keys(listings, client)
+        api_keys = _fetch_bite_api_keys(listings, client, problems)
         for k in extra_keys or []:
             if k not in api_keys:
                 api_keys.append(k)
@@ -193,22 +205,36 @@ def extract_jobs_from_bite(
         collected: list[tuple[str, str, str, str]] = []
         for key in api_keys:
             try:
-                resp = client.post(
-                    BITE_SEARCH_URL,
-                    headers={"Content-Type": "application/json", "Accept": "application/json"},
-                    json={"key": key, "channel": 0, "locale": "de"},
+                resp = send_with_retry(
+                    lambda: client.post(
+                        BITE_SEARCH_URL,
+                        headers={"Content-Type": "application/json", "Accept": "application/json"},
+                        json={"key": key, "channel": 0, "locale": "de"},
+                    )
                 )
                 if resp.status_code != 200:
-                    logger.debug("BITE search HTTP %s for %s", resp.status_code, uni_id)
+                    logger.warning("BITE search HTTP %s for %s", resp.status_code, uni_id)
+                    problems.append(f"BITE search: HTTP {resp.status_code}")
                     continue
                 payload = resp.json()
             except (httpx.HTTPError, ValueError) as exc:
-                logger.debug("BITE search failed for %s: %s", uni_id, exc)
+                logger.warning("BITE search failed for %s: %s", uni_id, exc)
+                problems.append(f"BITE search: {type(exc).__name__}")
                 continue
 
             postings = payload.get("jobPostings") if isinstance(payload, dict) else None
-            if not isinstance(postings, list):
+            page = payload.get("page") if isinstance(payload, dict) else None
+            total = page.get("total") if isinstance(page, dict) else None
+            if total == 0 and not postings:
+                # An empty board has no jobPostings field at all
+                if empty_boards is not None:
+                    empty_boards.append(key)
                 continue
+            if not isinstance(postings, list):
+                problems.append("BITE search: unexpected response")
+                continue
+            if isinstance(total, int) and total > len(postings):
+                problems.append(f"BITE search: only {len(postings)} of {total} postings listed")
 
             for item in postings:
                 if not isinstance(item, dict):
