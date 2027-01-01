@@ -529,7 +529,7 @@ def publish_agent_run(
         next_url_hashes = dict(prev_snap.get("url_hashes") or {})
         pend_url_hashes = dict(pend.get("url_hashes") or {})
 
-        if uid in unchanged_ids and status in ("ok", "fallback_url_used", "zero_jobs"):
+        if uid in unchanged_ids and listing_complete and status in ("ok", "fallback_url_used", "zero_jobs"):
             next_url_hashes = pend_url_hashes
             next_snap["main_text_hash"] = pend.get("main_text_hash", "")
             next_snap["main_lines"] = pend.get("main_lines", [])

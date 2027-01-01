@@ -17,8 +17,10 @@ from unittest import mock
 import httpx
 
 from scraper.adapters.bite import extract_jobs_from_bite
+from scraper.adapters.html_list import extract_jobs_from_html, scrape_university
 from scraper.adapters.workday import extract_jobs_from_workday
 from scraper.diff_monitor import _find_aliases
+from scraper.fetch import SafeFetcher
 from scraper.models import RawJob
 from scraper.publish_agent_run import publish_agent_run
 from tests.test_triage_queue import _full_text, _job_list, _StageA, _uni
@@ -163,6 +165,19 @@ class TestRemovalConfirmation(_PortalTestCase):
         self.assertEqual(pending["missing_since"], {})
         self.assertEqual(pending["status"], "fallback_url_used")
 
+    def test_bot_challenge_on_extra_page_marks_listing_incomplete(self) -> None:
+        extra = "https://art.example/extra-jobs/"
+        uni = {**_uni("art"), "extra_urls": [extra]}
+        stage = self.stage(uni, _published("art", self.URL, "Media Lab Technician"))
+        stage.pages["https://art.example/jobs/"] = _job_list(("other", "Library Assistant Role"))
+        stage.pages[extra] = "<html><body>Just a moment... Checking your browser</body></html>"
+        stage.run()
+        pending = self.pending(stage, "art")
+        self.assertFalse(pending["listing_complete"])
+        self.assertEqual(pending["missing_since"], {})
+        self.assertEqual(pending["status"], "fallback_url_used")
+        self.assertIn("anti-bot", pending["note"])
+
 
 class TestDroppedPostings(_PortalTestCase):
     """Accepted postings that an earlier crawl removed although they were still open."""
@@ -242,6 +257,25 @@ class TestAtsOutage(_PortalTestCase):
         diff = stage.run(workday_transport=transport)
         self.assertEqual([b["status"] for b in diff["broken_or_suspicious"]], ["http_error"])
 
+    def test_partial_outage_does_not_mark_unchanged_or_wipe_snapshot_hashes(self) -> None:
+        design, lab = f"{WORKDAY_BASE}/job/Espoo/Design", f"{WORKDAY_BASE}/job/Espoo/Lab"
+        stage = self.stage(
+            self._uni(),
+            _published("nordic", design, "Professor in Furniture Design"),
+            _published("nordic", lab, "Media Lab Engineer"),
+        )
+        stage.write_state(
+            "site_snapshots.json",
+            {"universities": {"nordic": {"url_hashes": {design: "hash-d", lab: "hash-l"}}}},
+        )
+        stage.pages["https://nordic.example/jobs/"] = _job_list(("design", "Professor in Furniture Design"))
+        transport, _ = _workday_board([], failing=True)
+        diff = stage.run(workday_transport=transport)
+        self.assertNotIn("nordic", diff["unchanged_ids"])
+        self.publish(stage)
+        snaps = json.loads((stage.state / "site_snapshots.json").read_text(encoding="utf-8"))
+        self.assertEqual(snaps["universities"]["nordic"]["url_hashes"], {design: "hash-d", lab: "hash-l"})
+
     def test_same_title_on_the_same_host_is_a_different_posting(self) -> None:
         title = "Wissenschaftliche*r Mitarbeiter*in (m/w/d)"
         old, new = "https://jobs.example/posting/1", "https://jobs.example/posting/2"
@@ -312,6 +346,22 @@ class TestWorkdayPaging(_PortalTestCase):
         self.assertEqual(self._list(transport), ([], []))
         self.assertEqual(calls, [("", 0)])
 
+    def test_premature_empty_page_before_total_is_reported_as_incomplete(self) -> None:
+        calls: list[tuple[str, int]] = []
+
+        def handler(request: httpx.Request) -> httpx.Response:
+            body = json.loads(request.content)
+            calls.append((body["searchText"], body["offset"]))
+            if body["searchText"] == "" and body["offset"] == 0:
+                postings = [{"title": f"Role {i}", "externalPath": f"/job/Espoo/R-{i}"} for i in range(20)]
+                return httpx.Response(200, json={"total": 45, "jobPostings": postings})
+            return httpx.Response(200, json={"total": 0, "jobPostings": []})
+
+        jobs, errors = self._list(httpx.MockTransport(handler))
+        self.assertEqual(len(jobs), 20)
+        self.assertEqual(errors, ["Workday: only 20 of 45 postings listed"])
+        self.assertIn(("design", 0), calls)
+
 
 class TestBiteErrors(_PortalTestCase):
     # The real API omits jobPostings when a board is empty
@@ -360,6 +410,36 @@ class TestBiteErrors(_PortalTestCase):
                 stage.run(bite_transport=httpx.MockTransport(handler))
                 self.assertNotIn(closed, self.publish(stage))
 
+    def test_partial_bite_fallback_reports_error_status_and_note(self) -> None:
+        def partial_handler(request: httpx.Request) -> httpx.Response:
+            if request.url.host == "cs-assets.b-ite.com":
+                return httpx.Response(200, text=json.dumps({"key": "a" * 40}))
+            return httpx.Response(
+                200,
+                json={
+                    "jobPostings": [{"title": "Media Lab Lead (m/w/d)", "url": "https://art.example/jobs/lead"}],
+                    "page": {"offset": 0, "total": 3},
+                },
+            )
+
+        uni = {**_uni("art"), "bite_listings": ["art:main"]}
+        stage = self.stage(uni)
+        stage.run(bite_transport=httpx.MockTransport(partial_handler))
+        pending = self.pending(stage, "art")
+        self.assertFalse(pending["listing_complete"])
+        self.assertEqual(pending["status"], "fallback_url_used")
+        self.assertIn("only 1 of 3 postings listed", pending["note"])
+
+        def failing_handler(request: httpx.Request) -> httpx.Response:
+            if request.url.host == "cs-assets.b-ite.com":
+                return httpx.Response(200, text=json.dumps({"key": "a" * 40}))
+            return httpx.Response(500)
+
+        stage.run(bite_transport=httpx.MockTransport(failing_handler))
+        failed = self.pending(stage, "art")
+        self.assertEqual(failed["status"], "http_error")
+        self.assertIn("BITE search: HTTP 500", failed["note"])
+
 
 class TestJobListInNavigation(_PortalTestCase):
     def test_nav_is_kept_only_when_it_lists_job_postings(self) -> None:
@@ -372,6 +452,17 @@ class TestJobListInNavigation(_PortalTestCase):
             "</main></body></html>"
         )
         self.assertEqual([i["url"] for i in _full_text(stage.run())["hfu"]], [job])
+
+    def test_fallback_html_extractor_also_keeps_nav_job_list(self) -> None:
+        host = "recruitingapp-5457.de.umantis.com"
+        job = f"https://{host}/Vacancies/1361/Description/1?lang=ger"
+        html = (
+            '<html><body><main><nav><a href="/campus">Campus und Anfahrt</a></nav>'
+            f'<nav><ul><li><h2>Grafikgestaltung (m/w/d)</h2><a href="{job}">Grafikgestaltung (m/w/d)</a></li></ul></nav>'
+            "</main></body></html>"
+        )
+        jobs = extract_jobs_from_html(html, "https://hfu.example/jobs/", _uni("hfu", extra_domains=(host,)))
+        self.assertEqual([j.url for j in jobs], [job])
 
 
 class TestJobSitemap(_PortalTestCase):
@@ -392,6 +483,31 @@ class TestJobSitemap(_PortalTestCase):
         self.assertIn("robotics workshop", items[0]["text"])
         stage.decide_all(stage.run())
         self.assertEqual(stage.run()["unchanged_ids"], ["york"])
+
+    def test_switching_campus_order_in_sitemap_keeps_published_job_without_re_triage(self) -> None:
+        base = "https://jobs.example/york/"
+        slug = "?jobsitemap=technicianmechatronics-{}-canada-job-114900"
+        keele, glendon = base + slug.format("keelecampus"), base + slug.format("glendon")
+        uni = {**_uni("york", context_required=True), "allowed_domains": ["jobs.example"], "jobs_url": base + "sitemap.xml"}
+        stage = self.stage(uni, _published("york", keele, "Technician - Mechatronics"))
+        xmlns = "http://www.sitemaps.org/schemas/sitemap/0.9"
+        stage.pages[uni["jobs_url"]] = (
+            f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="{xmlns}">'
+            f"<url><loc>{glendon}</loc></url><url><loc>{keele}</loc></url></urlset>"
+        )
+        stage.pages[glendon] = "<html><body><h1>Technician - Mechatronics</h1><p>Runs the robotics workshop.</p></body></html>"
+        stage.content_types[uni["jobs_url"]] = "text/xml"
+
+        diff = stage.run()
+        self.assertEqual(_full_text(diff), {})
+        live = self.publish(stage)
+        self.assertEqual(list(live), [keele])
+        self.assertGreater(live[keele]["last_seen"], _iso(1))
+
+        with SafeFetcher(min_interval=0, transport=httpx.MockTransport(stage._serve)) as fetcher:
+            fallback_jobs, _, status, _ = scrape_university(uni, fetcher)
+        self.assertEqual(status, "ok")
+        self.assertEqual([(j.url, j.title) for j in fallback_jobs], [(glendon, "Technician - Mechatronics")])
 
 
 if __name__ == "__main__":

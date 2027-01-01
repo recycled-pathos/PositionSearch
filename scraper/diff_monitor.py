@@ -99,6 +99,7 @@ MAX_WORKDAY_PAGES = 10
 # A published posting is only removed when a second complete crawl, at least this much later, misses it too
 REMOVAL_CONFIRMATION_HOURS = 12
 _JOBBNORGE_ID_RE = re.compile(r"jobbnorge\.no/.*/(?:job|stilling)/(\d+)", re.IGNORECASE)
+_TECHNOMEDIA_ID_RE = re.compile(r"[?&]jobsitemap=[^&]+-job-(\d+)$", re.IGNORECASE)
 AUDIT_COOLDOWN_DAYS = 14
 
 
@@ -389,22 +390,35 @@ def fetch_university_permissive(
                 empty_boards=empty_boards,
             )
             if fallback_bite_jobs or (empty_boards and not listing_errors):
+                if listing_errors:
+                    reason = "; ".join(dict.fromkeys(listing_errors))
+                    bite_status = "fallback_url_used"
+                    bite_note = (
+                        f"Listing incomplete ({reason}); fetched {len(fallback_bite_jobs)} posting(s) "
+                        "via configured BITE API and removing nothing."
+                    )
+                else:
+                    bite_status = "ok" if fallback_bite_jobs else "zero_jobs"
+                    bite_note = f"Fetched {len(fallback_bite_jobs)} posting(s) via configured BITE API."
                 return {
                     "candidates": fallback_bite_jobs,
                     "resolved_url": resolved_url,
-                    "status": "ok" if fallback_bite_jobs else "zero_jobs",
-                    "note": f"Fetched {len(fallback_bite_jobs)} posting(s) via configured BITE API.",
+                    "status": bite_status,
+                    "note": bite_note,
                     "main_text_hash": "",
                     "main_lines": [],
                     "listing_complete": not listing_errors,
                 }
+        primary_err = result.error or f"HTTP {result.status_code}"
+        err_note = "; ".join(dict.fromkeys([primary_err, *listing_errors]))
         return {
             "candidates": [],
             "resolved_url": resolved_url,
             "status": "http_error",
-            "note": result.error or f"HTTP {result.status_code}",
+            "note": err_note,
             "main_text_hash": "",
             "main_lines": [],
+            "listing_complete": False,
         }
 
     resolved_url = result.url
@@ -418,7 +432,9 @@ def fetch_university_permissive(
     for extra_url in list(uni_config.get("extra_urls") or []):
         if extra_url and extra_url != resolved_url:
             extra_res = fetcher.get(extra_url, allowed_domains)
-            if extra_res.ok:
+            if extra_res.ok and is_bot_challenge_page(extra_res.text, extra_res.content_type):
+                listing_errors.append(f"Extra page: {BOT_CHALLENGE_NOTE}")
+            elif extra_res.ok:
                 pages_to_parse.append((extra_res, extra_res.url))
             elif extra_res.status_code not in (404, 410):
                 listing_errors.append(f"Extra page: {extra_res.error or f'HTTP {extra_res.status_code}'}")
@@ -525,9 +541,14 @@ def fetch_university_permissive(
 
 
 def _posting_key(url: str) -> str:
-    """Identity of a posting; Jobbnorge serves the same numbered posting under several URLs."""
+    """Identity of a posting across alternate URLs (Jobbnorge routes, Technomedia campuses)."""
     match = _JOBBNORGE_ID_RE.search(url)
-    return f"jobbnorge:{match.group(1)}" if match else url
+    if match:
+        return f"jobbnorge:{match.group(1)}"
+    tm_match = _TECHNOMEDIA_ID_RE.search(url)
+    if tm_match:
+        return f"technomedia:{tm_match.group(1)}"
+    return url
 
 
 def _find_aliases(
@@ -554,7 +575,9 @@ def _find_aliases(
     unlisted_by_title: dict[str, list[str]] = {}
     for url, job in published_jobs.items():
         if url not in candidate_urls:
-            unlisted_by_title.setdefault(title_key(str(job.get("title") or "")), []).append(url)
+            tkey = title_key(str(job.get("title") or ""))
+            if tkey:
+                unlisted_by_title.setdefault(tkey, []).append(url)
 
     aliases: dict[str, str] = {}
     for cand in candidates:
@@ -564,12 +587,13 @@ def _find_aliases(
         if cand.url in decided_urls and known_url not in published_jobs:
             # Decided under its own URL: only a published twin matters, to keep that one alive
             known_url = None
-        if not known_url:
+        tkey = title_key(cand.title)
+        if not known_url and tkey:
             # Same title on the same host is a different posting ("Wissenschaftliche*r Mitarbeiter*in")
-            same_title = unlisted_by_title.get(title_key(cand.title)) or []
+            same_title = unlisted_by_title.get(tkey) or []
             if (
                 len(same_title) == 1
-                and candidate_titles[title_key(cand.title)] == 1
+                and candidate_titles[tkey] == 1
                 and urlsplit(same_title[0]).hostname != urlsplit(cand.url).hostname
             ):
                 known_url = same_title[0]
@@ -767,6 +791,7 @@ def run_diff_monitor(
                 url = str(job.get("url") or "")
                 if uid and url:
                     prev_active_by_uni.setdefault(uid, {})[url] = job
+        published_refs.discard("")
 
     def was_dropped(jid: str, entry: Any) -> bool:
         """Accepted earlier but no longer published: if still listed, it was removed by mistake."""
@@ -932,7 +957,7 @@ def run_diff_monitor(
                 })
 
             if not unseen_or_changed and not removed_urls and not inline_diff_lines:
-                if status in ("ok", "fallback_url_used", "zero_jobs"):
+                if listing_complete:
                     unchanged_ids.append(uid)
                 continue
 

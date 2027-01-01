@@ -182,7 +182,11 @@ def extract_jobs_from_workday(
                         raw_total = payload.get("total")
                         term_total = raw_total if isinstance(raw_total, int) and raw_total > 0 else None
                     if not postings:
-                        listed_all = listed_all or term == ""
+                        if term == "":
+                            if term_total is not None and offset < term_total:
+                                problems.append(f"Workday: only {offset} of {term_total} postings listed")
+                            else:
+                                listed_all = True
                         break
 
                     for item in postings:

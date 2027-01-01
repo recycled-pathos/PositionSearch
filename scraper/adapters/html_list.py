@@ -360,6 +360,9 @@ def extract_jobs_from_html(html: str, base_url: str, uni_config: dict) -> list[R
     )
 
     for unwanted in root.find_all(["nav", "footer", "script", "style", "noscript", "svg"]):
+        # Some sites (HFU) wrap the job list itself in <nav>
+        if unwanted.name == "nav" and unwanted.find("a", href=ATS_DETAIL_URL_RE):
+            continue
         unwanted.decompose()
     for banner in root.find_all(
         attrs={
@@ -547,7 +550,7 @@ def scrape_university(
             # 1b. Workday CXS JSON boards (used by Aalto & several Canadian universities)
             workday_sites = find_workday_sites(html_text, explicit_url=uni_config.get("workday_url"))
             if workday_sites:
-                for wj in extract_jobs_from_workday(workday_sites, uni_config):
+                for wj in extract_jobs_from_workday(workday_sites, uni_config, max_pages_per_term=10):
                     if wj.url not in seen_urls:
                         seen_urls.add(wj.url)
                         raw_jobs.append(wj)
@@ -594,6 +597,9 @@ def scrape_university(
             main_el = detail_soup.find("main") or detail_soup.body or detail_soup
             for tag in main_el.find_all(["nav", "footer", "header", "script", "style", "aside"]):
                 tag.decompose()
+            heading = main_el.find("h1") if job.source_kind == "sitemap" else None
+            if heading:
+                job.title = _clean_text(heading.get_text(" ", strip=True), 260) or job.title
             detail_text = _clean_text(main_el.get_text(" ", strip=True), 3500)
             if len(detail_text) > len(job.snippet):
                 job.snippet = detail_text

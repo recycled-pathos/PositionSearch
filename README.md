@@ -68,7 +68,7 @@ Zero-framework vanilla HTML/CSS/JS with a crisp monospace aesthetic, light & dar
 | [`scripts/sync_state.py`](scripts/sync_state.py) | Worktree sync (`pull` / `push`) between `.state_worktree/` and `origin/agent-data` with pre-push validation. |
 | [`scripts/budget_status.py`](scripts/budget_status.py) | Tracks search counts and elapsed runtime against `config/agent_budget.json`. |
 | [`site/`](site/) | Static GitHub Pages frontend (`index.html`, `app.js`, `styles.css`). |
-| [`tests/`](tests/) | Offline stdlib `unittest` suite (`77` tests across safety, adapters, portal outages, triage queue, scorer, LLM fallback, agentic publish/validate, and Discord notifier). |
+| [`tests/`](tests/) | Offline stdlib `unittest` suite (`83` tests across safety, adapters, portal outages, triage queue, scorer, LLM fallback, agentic publish/validate, and Discord notifier). |
 | [`.github/workflows/`](.github/workflows/) | `prefetch-diff.yml` (Stage A), `deploy-pages.yml` (Stage C), and manual legacy `scrape-and-deploy.yml`. |
 
 ---
@@ -110,7 +110,7 @@ Configure under **Settings → Secrets and variables → Actions**:
 ## Running Locally & Testing
 
 ```bash
-# Run full offline unit & safety test suite (77 tests, Python stdlib unittest)
+# Run full offline unit & safety test suite (83 tests, Python stdlib unittest)
 python3 -m unittest discover -s tests -v
 
 # Syntax-check the frontend JS
