@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T03:08:25Z",
+  "updated_at": "2027-01-01T11:05:20Z",
   "entries": {
     "4541a30de9426234": {
       "university_id": "abk-karlsruhe",
@@ -11939,22 +11939,22 @@
       "university_id": "se-gu-hdk",
       "url": "https://web103.reachmee.com/ext/I005/1035/auth?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
       "title": "Sign In or Sign Up",
-      "index_hash": "47a2666151cd6c36",
-      "content_hash": "47a2666151cd6c36",
+      "index_hash": "30b3ad0b314ed877",
+      "content_hash": "30b3ad0b314ed877",
       "decision": "rejected",
-      "reason": "Non-job ATS login page.",
-      "decided_at": "2026-12-30T11:15:26Z",
+      "reason": "Non-job ATS authentication page.",
+      "decided_at": "2027-01-01T11:05:20Z",
       "needs_detail_fetch": false
     },
     "46666e411b255adf": {
       "university_id": "se-gu-hdk",
       "url": "https://web103.reachmee.com/ext/I005/1035/subscribe?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
       "title": "Subscribe",
-      "index_hash": "ec8f777c397b6b05",
-      "content_hash": "ec8f777c397b6b05",
+      "index_hash": "cdc14464675cb0c0",
+      "content_hash": "cdc14464675cb0c0",
       "decision": "rejected",
       "reason": "Non-job ATS subscription page.",
-      "decided_at": "2026-12-30T11:15:26Z",
+      "decided_at": "2027-01-01T11:05:20Z",
       "needs_detail_fetch": false
     },
     "803cf3734a744cb8": {
@@ -12736,6 +12736,105 @@
       "decision": "matched",
       "reason": "Student summer lab positions in electronics engineering at Aalto University.",
       "decided_at": "2026-12-31T11:06:10Z",
+      "needs_detail_fetch": false
+    },
+    "a9d40952c6637ac2": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
+      "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
+      "index_hash": "577f58c171c400ff",
+      "content_hash": "22019ce98d8a55ee",
+      "decision": "rejected",
+      "reason": "Pure applied physics / quantum computing cryogenics postdoc unrelated to art, design, media, creative technology, or workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "5888d6b15a61c4cc": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+      "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
+      "index_hash": "077361a6c529e88f",
+      "content_hash": "f9e8a503d1e81fa8",
+      "decision": "rejected",
+      "reason": "Pure cryogenic superconducting quantum electronics physics postdoc unrelated to art, design, media, creative tech, or electronics workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "78ad620f82f88ef0": {
+      "university_id": "fi-aalto",
+      "url": "https://www.aalto.fi/en/open-positions/pre-business-developer-for-future-quantum-tech-startup",
+      "title": "Pre-business developer for future quantum tech startup",
+      "index_hash": "033670e671dc2391",
+      "content_hash": "033670e671dc2391",
+      "decision": "rejected",
+      "reason": "Startup business development role unrelated to art, design, media, creative technology, or workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "4912b9f1a4449a16": {
+      "university_id": "fi-lapland",
+      "url": "https://ats.talentadore.com/apply/erityisopetuksen-lehtori-2-kpl/ZQ5kLW",
+      "title": "Erityisopetuksen lehtori (2 kpl)",
+      "index_hash": "550c7727ed41b77b",
+      "content_hash": "550c7727ed41b77b",
+      "decision": "rejected",
+      "reason": "Special education teaching role unrelated to art, design, media, creative technology, or workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "352484f3e494945d": {
+      "university_id": "fi-lapland",
+      "url": "https://ats.talentadore.com/apply/paatoiminen-tuntiopettaja/m5nMQR",
+      "title": "Päätoiminen tuntiopettaja",
+      "index_hash": "53dd07c93990549d",
+      "content_hash": "53dd07c93990549d",
+      "decision": "needs_detail_fetch",
+      "reason": "Title-only RSS entry from University of Lapland without discipline context; fetch full posting to check Art/Design/Media relevance.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": true
+    },
+    "ec31135653096772": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/digitalisation",
+      "title": "Digitalisation",
+      "index_hash": "343dfbda50538fde",
+      "content_hash": "a13ec05da8ac5290",
+      "decision": "rejected",
+      "reason": "Non-job informational page crawled from Metropolia's about-us section.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "9bc78d25aa129e72": {
+      "university_id": "fi-metropolia",
+      "url": "https://www.metropolia.fi/fi/metropoliasta/nain-toimimme/digitalisaatio",
+      "title": "Digitalisaatio",
+      "index_hash": "596bcb60149892fc",
+      "content_hash": "0e32ba5674866704",
+      "decision": "rejected",
+      "reason": "Non-job informational page crawled from Metropolia's about-us section.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "17bb310f672649b8": {
+      "university_id": "se-gu-hdk",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41963",
+      "title": "Doktorandplats i plasmafysik",
+      "index_hash": "19faa04b769b65cc",
+      "content_hash": "19faa04b769b65cc",
+      "decision": "rejected",
+      "reason": "Pure plasma physics doctoral role unrelated to art, design, media, creative technology, or workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
+      "needs_detail_fetch": false
+    },
+    "70cb16876897ea57": {
+      "university_id": "se-gu-hdk",
+      "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42327",
+      "title": "Doctoral student in plasma physics",
+      "index_hash": "8d8b72e5cb8f321f",
+      "content_hash": "8d8b72e5cb8f321f",
+      "decision": "rejected",
+      "reason": "Pure plasma physics doctoral role unrelated to art, design, media, creative technology, or workshops.",
+      "decided_at": "2027-01-01T11:05:20Z",
       "needs_detail_fetch": false
     }
   }

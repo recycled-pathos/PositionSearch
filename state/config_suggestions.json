@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:04:30Z",
+  "updated_at": "2027-01-01T11:04:30Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -120,6 +120,11 @@
       "university_id": "hbksaar",
       "issue": "Configured jobs_url https://www.hbksaar.de/stellenausschreibungen renders client-side / shows no active list while job postings are hosted on BITE portal https://stellen.hbksaar.org/.",
       "suggestion": "Poll HBKsaar BITE portal https://stellen.hbksaar.org/ directly alongside https://www.hbksaar.de/stellenausschreibungen (hbksaar.org and b-ite.com are already in allowed_domains)."
+    },
+    {
+      "university_id": "fi-metropolia",
+      "issue": "Crawler on https://www.metropolia.fi/en/about-us/this-is-how-we-work surfaces static informational pages (/digitalisation, /digitalisaatio) instead of open job postings.",
+      "suggestion": "Point fi-metropolia jobs_url to Metropolia's actual recruitment portal (Kuntarekry / Laura / metropolia.fi/en/about-us/careers) and exclude /this-is-how-we-work/ info pages."
     }
   ]
 }

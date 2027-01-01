@@ -3,7 +3,7 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2027-01-01T03:08:25Z</updated>
+  <updated>2027-01-01T11:05:20Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
   <entry>
@@ -78,17 +78,6 @@
     <category term="new_media_art" />
     <category term="tech_and_design" />
     <summary>Original: Professor/Associate Professor in Contemporary Art: focus on Performative Practices and Technologies (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-31 | Permanent Professor or Associate Professor position at NTNU Trondheim Academy of Fine Art focusing on performative practices and technologies.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:d8cdae528e011c89</id>
-    <title>[FI · Aalto ARTS] Project Employee for Developing a Portable Readout for Anti-Counterfeit Labels</title>
-    <link href="https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4" rel="alternate" />
-    <updated>2026-12-31T11:06:10Z</updated>
-    <author>
-      <name>Aalto University – School of Arts, Design and Architecture (ARTS)</name>
-    </author>
-    <category term="electronics_workshops" />
-    <summary>Location: Espoo / Helsinki | Project employee role at Aalto University in Espoo developing a portable hardware readout device.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:c89a2d8777f15420</id>
@@ -981,5 +970,17 @@
     <category term="creative_tech" />
     <category term="tech_and_design" />
     <summary>Proactive discovery | Location: Gothenburg | Pay grade: 35,725 SEK/mo | Deadline: 2027-02-01 | Fully funded 4-year PhD position designing and evaluating interactive digital-twin human-machine interfaces and demonstrators.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:77856e5ef6a27d23</id>
+    <title>[SE · Luleå Univ. of Tech] PhD Student in Robotics and Artificial Intelligence</title>
+    <link href="https://web103.reachmee.com/ext/I003/583/job?job_id=10837&amp;lang=UK&amp;site=6&amp;validator=e4575239eb8c0828707e2b716f86c5f8" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Luleå University of Technology</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 4-year PhD in spatial and physical AI, multi-sensor fusion, active perception, and autonomous field robotics.</summary>
   </entry>
 </feed>
