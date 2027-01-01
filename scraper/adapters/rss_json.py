@@ -1,4 +1,4 @@
-"""RSS 2.0, Atom 1.0, and JSON job feed parser."""
+"""RSS 2.0, Atom 1.0, job sitemap, and JSON job feed parser."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from scraper.models import RawJob
 from scraper.safety import resolve_and_validate_link
 
 _WS_RE = re.compile(r"\s+")
+_TECHNOMEDIA_SLUG_RE = re.compile(r"[?&]jobsitemap=([^&]+)-job-(\d+)$", re.IGNORECASE)
 
 
 def _strip_html(raw: str, max_len: int = 1200) -> str:
@@ -25,7 +26,7 @@ def _local_tag(tag: str) -> str:
 
 
 def extract_jobs_from_feed(content: str, base_url: str, uni_config: dict) -> list[RawJob]:
-    """Parse RSS 2.0, Atom 1.0, or simple JSON job listing into validated RawJob items."""
+    """Parse RSS 2.0, Atom 1.0, a job sitemap, or simple JSON job listing into validated RawJob items."""
     allowed_domains = uni_config.get("allowed_domains", [])
     uni_id = uni_config["id"]
     stripped = content.lstrip()
@@ -106,6 +107,24 @@ def extract_jobs_from_feed(content: str, base_url: str, uni_config: dict) -> lis
                     published_hint=pub,
                     source_kind="rss",
                 ))
+    elif root_name == "urlset":
+        # Technomedia portals need a browser session but publish one sitemap entry per job and campus.
+        # Entries only carry a run-together slug; the real title comes from the posting page.
+        seen_job_numbers: set[str] = set()
+        for elem in root.iter():
+            if _local_tag(elem.tag) != "loc":
+                continue
+            valid_url = resolve_and_validate_link((elem.text or "").strip(), base_url, allowed_domains)
+            slug = _TECHNOMEDIA_SLUG_RE.search(valid_url or "")
+            if not valid_url or not slug or slug.group(2) in seen_job_numbers:
+                continue
+            seen_job_numbers.add(slug.group(2))
+            jobs.append(RawJob(
+                university_id=uni_id,
+                title=slug.group(1).replace("-", " ")[:240],
+                url=valid_url,
+                source_kind="sitemap",
+            ))
 
     return jobs
 

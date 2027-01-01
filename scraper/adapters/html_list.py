@@ -51,6 +51,8 @@ ATS_DETAIL_URL_RE = re.compile(
     r"taleo\.net/.*/viewRequisition\?.*rid=\d+|"
     r"preview\.cfm\?posting_id=\d+|"
     r"/job/view/\d+|"
+    r"umantis\.com/Vacancies/\d+/Description/|"
+    r"[?&]jobsitemap=[^&]+-job-\d+$|"
     r"myworkdayjobs\.com/.*/job/)",
     re.IGNORECASE,
 )

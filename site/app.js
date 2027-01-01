@@ -1291,7 +1291,7 @@ function renderStatusSpan(status) {
     ok: ["OK", "st-ok"],
     zero_jobs: ["0 open", "st-muted"],
     fallback_url_used: ["Fallback URL", "st-warn"],
-    cached_fallback: ["Cached (72h)", "st-warn"],
+    cached_fallback: ["Cached", "st-warn"],
     site_maintenance: ["Maintenance", "st-warn"],
     js_shell: ["JS Portal", "st-warn"],
     pending_initial_triage: ["Queued", "st-muted"],

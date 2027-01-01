@@ -13,7 +13,7 @@ class RawJob:
     url: str
     snippet: str = ""
     published_hint: str = ""
-    source_kind: str = "html"  # html | rss | pdf | bite | workday
+    source_kind: str = "html"  # html | rss | pdf | bite | workday | sitemap
     # Listing-level text used for change detection when `snippet` may also hold fetched detail
     # text or volatile fields. None means `snippet` itself is the listing text.
     index_snippet: str | None = None

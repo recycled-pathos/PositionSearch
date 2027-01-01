@@ -18,6 +18,7 @@ import hashlib
 import json
 import logging
 import re
+from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -94,6 +95,10 @@ DEFAULT_MAX_NEW_DETAIL_FETCHES = 15
 # Matches the per-university detail-fetch cap: beyond it, items would reach the agent without a body.
 DEFAULT_MAX_BUCKET_A_PER_UNI = DEFAULT_MAX_NEW_DETAIL_FETCHES
 STALE_ZERO_STREAK_THRESHOLD = 6
+MAX_WORKDAY_PAGES = 10
+# A published posting is only removed when a second complete crawl, at least this much later, misses it too
+REMOVAL_CONFIRMATION_HOURS = 12
+_JOBBNORGE_ID_RE = re.compile(r"jobbnorge\.no/.*/(?:job|stilling)/(\d+)", re.IGNORECASE)
 AUDIT_COOLDOWN_DAYS = 14
 
 
@@ -135,6 +140,9 @@ def _extract_main_root(soup: BeautifulSoup) -> Tag:
         or soup
     )
     for unwanted in root.find_all(["nav", "footer", "header", "script", "style", "noscript", "svg"]):
+        # Some sites (HFU) wrap the job list itself in <nav>
+        if unwanted.name == "nav" and unwanted.find("a", href=ATS_DETAIL_URL_RE):
+            continue
         unwanted.decompose()
     for banner in root.find_all(
         attrs={
@@ -320,6 +328,10 @@ def fetch_university_permissive(
     resolved_url = primary_url
     status = "ok"
     note = ""
+    # Reasons this crawl may have missed open postings (empty = the listing is complete)
+    listing_errors: list[str] = []
+    # BITE boards that answered "no open postings", which is a readable listing and not an outage
+    empty_boards: list[str] = []
 
     result = fetcher.get(primary_url, allowed_domains)
 
@@ -373,15 +385,18 @@ def fetch_university_permissive(
                 max_detail_fetches=max_new_detail_fetches,
                 transport=bite_transport,
                 seen_urls_hint=known_urls,
+                errors=listing_errors,
+                empty_boards=empty_boards,
             )
-            if fallback_bite_jobs:
+            if fallback_bite_jobs or (empty_boards and not listing_errors):
                 return {
                     "candidates": fallback_bite_jobs,
                     "resolved_url": resolved_url,
-                    "status": "ok",
+                    "status": "ok" if fallback_bite_jobs else "zero_jobs",
                     "note": f"Fetched {len(fallback_bite_jobs)} posting(s) via configured BITE API.",
                     "main_text_hash": "",
                     "main_lines": [],
+                    "listing_complete": not listing_errors,
                 }
         return {
             "candidates": [],
@@ -405,6 +420,8 @@ def fetch_university_permissive(
             extra_res = fetcher.get(extra_url, allowed_domains)
             if extra_res.ok:
                 pages_to_parse.append((extra_res, extra_res.url))
+            elif extra_res.status_code not in (404, 410):
+                listing_errors.append(f"Extra page: {extra_res.error or f'HTTP {extra_res.status_code}'}")
 
     for page_res, page_url in pages_to_parse:
         if any(ft in page_res.content_type for ft in ("xml", "rss", "atom", "json")):
@@ -430,6 +447,8 @@ def fetch_university_permissive(
                     transport=bite_transport,
                     extra_keys=bite_inline_keys,
                     seen_urls_hint=known_urls,
+                    errors=listing_errors,
+                    empty_boards=empty_boards,
                 ):
                     ats_jobs_found = True
                     if bj.url not in seen_urls:
@@ -442,9 +461,10 @@ def fetch_university_permissive(
                     workday_sites,
                     uni_config,
                     transport=workday_transport,
-                    max_pages_per_term=3,
+                    max_pages_per_term=MAX_WORKDAY_PAGES,
                     max_detail_fetches=max_new_detail_fetches,
                     seen_urls_hint=known_urls,
+                    errors=listing_errors,
                 ):
                     ats_jobs_found = True
                     if wj.url not in seen_urls:
@@ -478,11 +498,20 @@ def fetch_university_permissive(
         if combined_raw_html and len(combined_raw_html) < 4000 and _MAINTENANCE_PAGE_RE.search(combined_raw_html):
             status = "site_maintenance"
             note = "Official university website offline for maintenance."
-        elif _is_js_shell_html(combined_raw_html, combined_norm_text, 0):
+        elif not empty_boards and _is_js_shell_html(combined_raw_html, combined_norm_text, 0):
             status = "js_shell"
             note = "Page appears to render listings client-side via JS/ATS iframe."
         else:
             status = "zero_jobs"
+
+    if listing_errors and status in ("ok", "fallback_url_used", "zero_jobs"):
+        reason = "; ".join(dict.fromkeys(listing_errors))
+        if raw_jobs:
+            status = "fallback_url_used"
+            note = f"Listing incomplete ({reason}); using what was readable and removing nothing."
+        else:
+            status = "http_error"
+            note = f"Listing unavailable ({reason})."
 
     return {
         "candidates": raw_jobs,
@@ -491,7 +520,97 @@ def fetch_university_permissive(
         "note": note,
         "main_text_hash": main_text_hash,
         "main_lines": all_main_lines[:250],
+        "listing_complete": not listing_errors,
     }
+
+
+def _posting_key(url: str) -> str:
+    """Identity of a posting; Jobbnorge serves the same numbered posting under several URLs."""
+    match = _JOBBNORGE_ID_RE.search(url)
+    return f"jobbnorge:{match.group(1)}" if match else url
+
+
+def _find_aliases(
+    candidates: list[RawJob],
+    published_jobs: dict[str, dict[str, Any]],
+    decided_urls: set[str],
+) -> dict[str, str]:
+    """Map candidate URLs to the URL under which the same posting is already published or decided.
+
+    Portals reachable through two sources (Workday API vs careers page, Jobbnorge API vs university
+    site) switch URLs when the source switches. Without this, every switch would drop the published
+    entry and queue the posting for triage again.
+    """
+    known_urls = decided_urls | set(published_jobs)
+    url_by_key = {_posting_key(u): u for u in sorted(known_urls) if _posting_key(u) != u}
+    # Published URLs win, so the published entry is the one marked as still listed
+    url_by_key.update({_posting_key(u): u for u in published_jobs if _posting_key(u) != u})
+
+    def title_key(title: str) -> str:
+        return re.sub(r"\W+", "", title).lower()
+
+    candidate_urls = {c.url for c in candidates}
+    candidate_titles = Counter(title_key(c.title) for c in candidates)
+    unlisted_by_title: dict[str, list[str]] = {}
+    for url, job in published_jobs.items():
+        if url not in candidate_urls:
+            unlisted_by_title.setdefault(title_key(str(job.get("title") or "")), []).append(url)
+
+    aliases: dict[str, str] = {}
+    for cand in candidates:
+        if cand.url in published_jobs:
+            continue
+        known_url = url_by_key.get(_posting_key(cand.url))
+        if cand.url in decided_urls and known_url not in published_jobs:
+            # Decided under its own URL: only a published twin matters, to keep that one alive
+            known_url = None
+        if not known_url:
+            # Same title on the same host is a different posting ("Wissenschaftliche*r Mitarbeiter*in")
+            same_title = unlisted_by_title.get(title_key(cand.title)) or []
+            if (
+                len(same_title) == 1
+                and candidate_titles[title_key(cand.title)] == 1
+                and urlsplit(same_title[0]).hostname != urlsplit(cand.url).hostname
+            ):
+                known_url = same_title[0]
+        if known_url:
+            aliases[cand.url] = known_url
+    return aliases
+
+
+def _confirm_removals(
+    published_jobs: dict[str, dict[str, Any]],
+    listed_urls: set[str],
+    prev_missing_since: dict[str, str],
+    listing_complete: bool,
+    now_dt: datetime,
+) -> tuple[list[str], dict[str, str]]:
+    """Return (removed_urls, missing_since) for published postings absent from this crawl.
+
+    A crawl that could not read the whole listing neither starts nor confirms a removal.
+    """
+    now_iso = now_dt.isoformat().replace("+00:00", "Z")
+    today_iso = now_dt.date().isoformat()
+    removed: list[str] = []
+    missing_since: dict[str, str] = {}
+    for url, job in sorted(published_jobs.items()):
+        if url in listed_urls:
+            continue
+        since = str(prev_missing_since.get(url) or "")
+        if not listing_complete:
+            if since:
+                missing_since[url] = since
+            continue
+        missing_since[url] = since or now_iso
+        expired = bool(job.get("deadline")) and str(job["deadline"]) < today_iso
+        try:
+            missing_for = now_dt - datetime.fromisoformat(missing_since[url].replace("Z", "+00:00"))
+        except ValueError:
+            missing_since[url] = now_iso
+            missing_for = timedelta(0)
+        if expired or missing_for >= timedelta(hours=REMOVAL_CONFIRMATION_HOURS):
+            removed.append(url)
+    return removed, missing_since
 
 
 def _enrich_candidate_detail(
@@ -530,6 +649,9 @@ def _enrich_candidate_detail(
         main_el = detail_soup.find("main") or detail_soup.body or detail_soup
         for tag in main_el.find_all(["nav", "footer", "header", "script", "style", "aside"]):
             tag.decompose()
+        heading = main_el.find("h1") if job.source_kind == "sitemap" else None
+        if heading:
+            job.title = _clean_text(heading.get_text(" ", strip=True), 260) or job.title
         detail_text = _clean_text(main_el.get_text(" ", strip=True), 3500)
         if len(detail_text) > len(job.snippet):
             job.snippet = detail_text
@@ -633,15 +755,28 @@ def run_diff_monitor(
             return recorded
         return str(prev_diff.get("generated_at") or "") if uid in prev_deferred else ""
 
-    prev_active_by_uni: dict[str, set[str]] = {}
+    prev_active_by_uni: dict[str, dict[str, dict[str, Any]]] = {}
+    published_refs: set[str] = set()  # job ids and URLs, across all universities and sources
     if published_jobs_path and published_jobs_path.is_file():
         pub_doc = _load_json(published_jobs_path, {})
         for job in pub_doc.get("jobs") or []:
+            if isinstance(job, dict):
+                published_refs.update({str(job.get("job_id") or ""), str(job.get("url") or "")})
             if isinstance(job, dict) and job.get("source", "monitored") == "monitored":
                 uid = str(job.get("university_id") or "")
                 url = str(job.get("url") or "")
                 if uid and url:
-                    prev_active_by_uni.setdefault(uid, set()).add(url)
+                    prev_active_by_uni.setdefault(uid, {})[url] = job
+
+    def was_dropped(jid: str, entry: Any) -> bool:
+        """Accepted earlier but no longer published: if still listed, it was removed by mistake."""
+        return (
+            bool(published_refs)
+            and isinstance(entry, dict)
+            and entry.get("decision") in ("matched", "borderline")
+            and jid not in published_refs
+            and str(entry.get("url") or "") not in published_refs
+        )
 
     # Dedicated art/design/film/music unis first; used as the tie-break when sharing triage slots
     ordered_unis = sorted(
@@ -712,6 +847,19 @@ def run_diff_monitor(
             current_urls = {c.url for c in prioritized}
             unseen_or_changed: list[tuple[RawJob, str, str, bool]] = []
             current_url_hashes: dict[str, str] = {}
+            published_jobs = prev_active_by_uni.get(uid) or {}
+            aliases = _find_aliases(
+                prioritized,
+                published_jobs,
+                {
+                    str(e.get("url") or "")
+                    for jid, e in ledger_entries.items()
+                    if isinstance(e, dict)
+                    and e.get("university_id") == uid
+                    and not e.get("needs_detail_fetch")
+                    and not was_dropped(jid, e)
+                },
+            )
 
             for cand in prioritized:
                 jid = compute_job_id(uid, cand.url)
@@ -730,12 +878,20 @@ def run_diff_monitor(
                     isinstance(ledger_rec, dict) and ledger_rec.get("needs_detail_fetch")
                 )
                 current_url_hashes[cand.url] = pre_hash
-                if not already_decided and not same_as_snap:
+                needs_triage = not (already_decided or same_as_snap) or was_dropped(jid, ledger_rec)
+                if needs_triage and cand.url not in aliases:
                     is_a = _is_bucket_a(cand, uni, art_specific_domains, requested_detail_ids, jid)
                     unseen_or_changed.append((cand, jid, pre_hash, is_a))
 
-            prev_active_urls = prev_active_by_uni.get(uid) or set()
-            removed_urls = sorted(u for u in prev_active_urls if u not in current_urls) if status in ("ok", "fallback_url_used", "zero_jobs") else []
+            listing_complete = fetched.get("listing_complete", True) and status in ("ok", "fallback_url_used", "zero_jobs")
+            still_listed_urls = sorted((current_urls | set(aliases.values())) & set(published_jobs))
+            removed_urls, missing_since = _confirm_removals(
+                published_jobs,
+                set(still_listed_urls),
+                (prev_pending.get(uid) or {}).get("missing_since") or {},
+                listing_complete,
+                now_dt,
+            )
 
             # Inline page text diff when link extraction found 0 candidates and text changed
             inline_diff_lines: list[str] = []
@@ -755,6 +911,9 @@ def run_diff_monitor(
                 "main_lines": main_lines[:120],
                 "zero_streak": zero_streak,
                 "fetched_at": generated_at,
+                "listing_complete": listing_complete,
+                "still_listed_urls": still_listed_urls,
+                "missing_since": missing_since,
             }
 
             if status in ("http_error", "site_maintenance", "js_shell") or (
