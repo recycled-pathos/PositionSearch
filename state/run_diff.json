@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_diff_id": "diff-20261231T061346Z",
-  "generated_at": "2026-12-31T06:13:46Z",
+  "run_diff_id": "diff-20270101T064800Z",
+  "generated_at": "2027-01-01T06:48:00Z",
   "summary": {
     "total_universities": 86,
-    "unchanged_count": 72,
-    "changed_count": 9,
+    "unchanged_count": 70,
+    "changed_count": 11,
     "broken_or_suspicious_count": 6,
     "deferred_count": 0,
-    "bucket_a_items": 46,
-    "bucket_b_items": 0
+    "bucket_a_items": 6,
+    "bucket_b_items": 5
   },
   "categories": [
     {
@@ -58,7 +58,6 @@
     "hbk-braunschweig",
     "hbk-essen",
     "hdm-stuttgart",
-    "hfbk-dresden",
     "hfbk-hamburg",
     "hff-muenchen",
     "hfg-gmuend",
@@ -67,6 +66,7 @@
     "hfm-karlsruhe",
     "hfmt-hamburg",
     "hgb-leipzig",
+    "hks-ottersberg",
     "ifs-koeln",
     "kh-berlin",
     "khm-koeln",
@@ -81,12 +81,12 @@
     "se-konstfack",
     "se-skh",
     "bauhaus-weimar",
+    "ca-sfu",
     "ca-tmu",
     "ca-york",
     "dk-aau",
     "fh-potsdam",
     "fi-lab",
-    "fi-metropolia",
     "fi-tuni",
     "haw-hamburg",
     "hawk-hildesheim",
@@ -95,13 +95,11 @@
     "hs-duesseldorf-pbsa",
     "hs-hannover",
     "hs-mainz",
-    "htw-berlin",
     "kh-kassel",
     "kh-mainz",
     "no-inn-filmskolen",
     "no-oslomet",
     "no-uib-kmd",
-    "se-gu-hdk",
     "se-umu-uid",
     "th-koeln-kisd",
     "th-nuernberg",
@@ -109,414 +107,6 @@
   ],
   "deferred_uni_ids": [],
   "changed_universities": [
-    {
-      "university_id": "hks-ottersberg",
-      "name": "Hochschule für Künste im Sozialen, Ottersberg",
-      "short_name": "HKS Ottersberg",
-      "country": "DE",
-      "city": "Ottersberg",
-      "context_required": false,
-      "status": "ok",
-      "resolved_url": "https://www.hks-ottersberg.de/aktuell/jobboerse.php",
-      "total_candidates_on_page": 68,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "248dcdebb0c7549f",
-          "index_hash": "1d82baf2c04d06e1",
-          "content_hash": "73d3cdcbcf07b715",
-          "url": "https://www.hks-ottersberg.de/projekte/",
-          "source_kind": "html",
-          "title": "Projekte",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"248dcdebb0c7549f\">\nTITLE: Projekte\nBODY: Home | Downloads | Kontakt | english | 中文    Suche Projekte Aktuelle Projekte Projekte Kunst im Sozialen. Kunsttherapie Projekte Tanz und Theater im Sozialen. Tanzpädagogik und Theaterpädagogik Projekte Freie Bildende Kunst Studium Künste im Sozialen B.A./B.F.A. Schwerpunkt Freie Kunst (B.F.A.) Schwerpunkt Kunsttherapie (B.A.) Schwerpunkt Kreatives Schreiben als Soziale Praxis (B.A.) Schwerpunkt Soziale Arbeit (B.A.) Schwerpunkt Performative Künste – Tanz- und Theaterpädagogik (B.A.) Tanz-Masterclass Lehrende Bewerbung Gebühren Arts and Community (M.A./M.F.A.) Bewerbung Lehrende Gebühren Kunsttherapie (B.A.) auslaufend Tanz- / Theaterpädagogik (B.A.) auslaufend Soziale Arbeit (B.A.) auslaufend Freie Bildende Kunst (B.F.A.) auslaufend Studienführer Finanzierung und BaföG einstieg + Inklusive Hochschule Deutschlandstipendium Studienberatung und Nachteilsausgleich Studienvorbereitung ArtCompass Vertrauensdozent:innen und psychosoziale Unterstützungsangebote Krisenintervention, Suizidalität und Akuthilfe Studieren in Ottersberg – als ausländische:r Mitbürger:in Stud.IP Lehrveranstaltungen hks.jetzt Hochschule Die Hochschule Leitbild Hochschulleitung AStA Träger der Hochschulgesellschaft Hochschulrat Senat Service Kontakt Anfahrt Downloads Wohnen / Quartiere Downloads Lehrende Verwaltung Ehemalige der HKS Medienausleihe Einrichtungen der Hochschule Bibliothek Inklusives Kunstatelier Arberger Mühle levelone Hamburg Gleichstellungsbüro Open Campus Day Campus Einweihung Mensa Institut für künstlerische Therapien & Forschung Neubau Campus Große Straße Labor Kunst und Unternehmen PAULA - lebendiger Galerieraum Kunst_Sommer Forum Positionen Weiterbildung Weiterbildungsprogramm hks+ Klinisch anthroposophische Kunsttherapie Heilpraktiker für Psychotherapie Kreative Agilität Förderverein Publikationen Internationales ERASMUS+ STIBET PROMOS Datenschutzerklärung Forschung Forschungsprofil Forschungsschwerpunkte Künstlerische Interventionen in Gesundheitsförderung und Prävention Forschungsprojekte EchoRaum - An-Institut der HKS Aktuell Veranstaltungen Presse News Jobbörse Projekte Kreative Agilität Anwendung und Verankerung kunstbasierter Strategien in Organisationen Nach der Entwicklung eines Trainings mit erfolgreichen Praxiserprobungen folgt nun die Anwendung und Verankerung in Organisationen. Die Ottersberger:innen und ihre Vorgärten. P2-Projekt SoSe26 Im Rahmen der P2-Projektwoche untersuchten interessierte Student:innen die Geschichte, Gegenwart und Zukunft von Gärten aus verschiedensten Perspektiven. B2-Modul – „Haut“ und „Spuren“ Im B2-Modul der Grundlehre treffen sich die Studierenden dienstags zum gemeinsamen Arbeiten in wechselnden Gruppen. Zwei Themenfelder werden parallel erforscht, begleitet von jeweils zwei Professor:innen. Artivism P2-Projekt SoSe25 Der britisch-italienische Social Artist Leo Kay kommt an die HKS, um im Rahmen der P2 Woche mit Studierenden rituelle Performances und Fermentierungsprozesse zu erforschen. Beziehungsweisen Worpswede Der Heimat- und Geschichtsverein Worpswede und die Hochschule für Künste im Sozialen, HKS Ottersberg wollen gemeinsam mit einem breiten gesellschaftlichen und kulturellen Bündnis unter den Bürgerinnen und Bürgern des Ortes recherchieren: „Was ist Dein Worpswede?\" Erfindungswahn! Das Segelluftschiff des \"Ingenieur von Tarden\" In enger Kooperation mit dem Berliner Medizinhistorischen Museum sowie \n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "no-ntnu",
-      "name": "NTNU – Trondheim Academy of Fine Art & Department of Design",
-      "short_name": "NTNU Trondheim",
-      "country": "NO",
-      "city": "Trondheim",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.ntnu.no/en/vacancies",
-      "total_candidates_on_page": 102,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "43447f304ab8763e",
-          "index_hash": "6a88a010d3044755",
-          "content_hash": "6a88a010d3044755",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313155/instituttleder-ved-institutt-for-arkitektur-og-planlegging",
-          "source_kind": "html",
-          "title": "Instituttleder ved Institutt for arkitektur og planlegging (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"43447f304ab8763e\">\nTITLE: Instituttleder ved Institutt for arkitektur og planlegging (jobbnorge.no)\nBODY: Instituttleder ved Institutt for arkitektur og planlegging (jobbnorge.no) Faculty of Architecture and Design Full-time Temporary Trondheim 29 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "53430e130ed0e5fe",
-          "index_hash": "0411a8ef61bc8430",
-          "content_hash": "0411a8ef61bc8430",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313626/phd-candidate-in-safe-design-and-operation-of-liquid-hydrogen-carrier-ships",
-          "source_kind": "html",
-          "title": "PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"53430e130ed0e5fe\">\nTITLE: PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships (jobbnorge.no)\nBODY: PhD Candidate in Safe Design and Operation of Liquid Hydrogen Carrier Ships (jobbnorge.no) Department of Mechanical and Industrial Engineering Full-time Temporary Trondheim 8 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "9a343233eb71f35a",
-          "index_hash": "2006b9083bf007dc",
-          "content_hash": "2006b9083bf007dc",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313699/researcher-in-textile-recycling-using-synthetic-biology-approaches-threads-project-60",
-          "source_kind": "html",
-          "title": "Researcher in textile recycling using synthetic biology approaches - THREADS project (60 %) (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"9a343233eb71f35a\">\nTITLE: Researcher in textile recycling using synthetic biology approaches - THREADS project (60 %) (jobbnorge.no)\nBODY: Researcher in textile recycling using synthetic biology approaches - THREADS project (60 %) (jobbnorge.no) Faculty of Natural Sciences Part-time Temporary Trondheim 31 Dec 2026\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "8f02ae8342b947c8",
-          "index_hash": "dd30ce05af7e5e37",
-          "content_hash": "dd30ce05af7e5e37",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313705/up-to-two-phd-positions-in-artistic-research",
-          "source_kind": "html",
-          "title": "Up to two PhD positions in artistic research (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"8f02ae8342b947c8\">\nTITLE: Up to two PhD positions in artistic research (jobbnorge.no)\nBODY: Up to two PhD positions in artistic research (jobbnorge.no) Faculty of humanities Full-time Temporary Trondheim 8 Feb 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "5487058081390687",
-          "index_hash": "742b95a01e430aea",
-          "content_hash": "742b95a01e430aea",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313759/phd-candidate-in-biological-inspired-ai-approaches-for-mitigating-the-spread-of-misinformation",
-          "source_kind": "html",
-          "title": "PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"5487058081390687\">\nTITLE: PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation (jobbnorge.no)\nBODY: PhD Candidate in Biological-inspired AI-approaches for mitigating the spread of misinformation (jobbnorge.no) Department of Computer Science Full-time Temporary Trondheim 4 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "45d22924f9b1044f",
-          "index_hash": "5d8ef5187234877c",
-          "content_hash": "5d8ef5187234877c",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313828/forskningsraadgiver",
-          "source_kind": "html",
-          "title": "Forskningsrådgiver (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"45d22924f9b1044f\">\nTITLE: Forskningsrådgiver (jobbnorge.no)\nBODY: Forskningsrådgiver (jobbnorge.no) Department of Architecture and Planning Full-time Permanent Trondheim 11 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "e31e0d65a5a6b91f",
-          "index_hash": "64ba8da4d272b891",
-          "content_hash": "64ba8da4d272b891",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313829/raadgiver-innen-etter-og-videreutdanning-evu",
-          "source_kind": "html",
-          "title": "Rådgiver innen etter- og videreutdanning (EVU) (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"e31e0d65a5a6b91f\">\nTITLE: Rådgiver innen etter- og videreutdanning (EVU) (jobbnorge.no)\nBODY: Rådgiver innen etter- og videreutdanning (EVU) (jobbnorge.no) Department of Architecture and Planning Full-time Permanent Trondheim 11 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "c6279877cc217e21",
-          "index_hash": "6565698d10740957",
-          "content_hash": "6565698d10740957",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/313855/phd-candidate-in-advancing-corrosion-science-through-ai-and-high-throughput-experimentation",
-          "source_kind": "html",
-          "title": "PhD Candidate in Advancing Corrosion Science Through AI and High-Throughput Experimentation (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"c6279877cc217e21\">\nTITLE: PhD Candidate in Advancing Corrosion Science Through AI and High-Throughput Experimentation (jobbnorge.no)\nBODY: PhD Candidate in Advancing Corrosion Science Through AI and High-Throughput Experimentation (jobbnorge.no) Department of Mechanical and Industrial Engineering Full-time Temporary Trondheim 31 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "8023c307c40b2159",
-          "index_hash": "756a08ea3ad40bab",
-          "content_hash": "756a08ea3ad40bab",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/314033/phd-candidate-in-marine-bioacoustics-and-ecological-modeling",
-          "source_kind": "html",
-          "title": "PhD Candidate in marine bioacoustics and ecological modeling (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"8023c307c40b2159\">\nTITLE: PhD Candidate in marine bioacoustics and ecological modeling (jobbnorge.no)\nBODY: PhD Candidate in marine bioacoustics and ecological modeling (jobbnorge.no) Department of Biology Full-time Temporary Trondheim 31 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "a075e0789dbc5b08",
-          "index_hash": "716376e7d805e205",
-          "content_hash": "716376e7d805e205",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/314180/researcher-position-in-statistical-mechanics-of-multiphase-flow-in-porous-media",
-          "source_kind": "html",
-          "title": "Researcher position in statistical mechanics of multiphase flow in porous media (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"a075e0789dbc5b08\">\nTITLE: Researcher position in statistical mechanics of multiphase flow in porous media (jobbnorge.no)\nBODY: Researcher position in statistical mechanics of multiphase flow in porous media (jobbnorge.no) Department of Physics Full-time Temporary Trondheim 24 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "3175ff61fa7d73b5",
-          "index_hash": "8202fe0b88e0ad01",
-          "content_hash": "8202fe0b88e0ad01",
-          "url": "https://www.jobbnorge.no/en/available-jobs/job/314212/professor-associate-professor-in-contemporary-art-focus-on-performative-practices-and-technologies",
-          "source_kind": "html",
-          "title": "Professor/Associate Professor in Contemporary Art: focus on Performative Practices and Technologies (jobbnorge.no)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"3175ff61fa7d73b5\">\nTITLE: Professor/Associate Professor in Contemporary Art: focus on Performative Practices and Technologies (jobbnorge.no)\nBODY: Professor/Associate Professor in Contemporary Art: focus on Performative Practices and Technologies (jobbnorge.no) Trondheim Academy of Fine Art Full-time Permanent Trondheim 31 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "212e29e3f1121f29",
-          "index_hash": "fbca5ba4446d0b89",
-          "content_hash": "7c6308fba8b6f0d3",
-          "url": "https://www.ntnu.edu/positions/",
-          "source_kind": "html",
-          "title": "Discover what it's like to work at NTNU",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"212e29e3f1121f29\">\nTITLE: Discover what it's like to work at NTNU\nBODY: Working at NTNU × Working at NTNU Employee benefits Application process International Researcher Support Interviews MENU Working at NTNU Working at NTNU Gløshaugen campus in Trondheim. Photo: Lars Strømman/NTNU NTNU is an attractive workplace with several campuses in Norway. About NTNU NTNU's strategy Faculties and departments Joint administration Research Innovation resources PhD opportunities Vacancies Academic posts Our work areas consist mainly of research and teaching positions in a variety of academic disciplines, ranging from junior academic roles such as research assistants and PhD candidates to associate professors («førsteamanuensis» or «dosent») and professors. Technical and administrative positions If you are seeking an academic career, NTNU offers you a wealth of opportunities. Effective administration and infrastructure are crucial for supporting core activities, including research and education. NTNU has many technical and administrative positions that ensure the university functions smoothly. We constantly need skilled employees who can provide new expertise in areas such as IT, finance, HR, and communication. NTNU in several cities NTNU has its headquarters in Trondheim, with campuses in Gjøvik and Ålesund. We also have an Oslo office (in Norwegian) for continuing education and professional development, and a Brussels office for European collaboration. Campus development at NTNU Over the next years, NTNU’s academic communities in Trondheim will be consolidated from dispersed locations into a unified campus in the area around Gløshaugen. Campus development at NTNU . Working at NTNU - video\n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "se-lu-malmo",
-      "name": "Lund University – Malmö Art Academy & Industrial Design",
-      "short_name": "Lund / Malmö Art",
-      "country": "SE",
-      "city": "Malmö / Lund",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
-      "total_candidates_on_page": 88,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "e1629c66110f6542",
-          "index_hash": "d7dd313038b0fd70",
-          "content_hash": "d185dd7d1e973031",
-          "url": "https://lu.varbi.com/en/what:job/jobID:986580/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Professor in Industrial Biotechnology (PA2026/3191)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"e1629c66110f6542\">\nTITLE: Professor in Industrial Biotechnology (PA2026/3191)\nBODY: Professor in Industrial Biotechnology Login and apply Lund University, LTH, Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. The Department of Process and Life Science Engineering (PLE) at Lund University is located at Kemicentrum, one of the Nordics' largest centers for education and research in the field of chemistry. PLE has around 150 employees, of which around 65 are PhD students. The department offers a broad competence in areas such as chemical engineering, food technology, biotechnology and applied microbiology. The research and education at PLE spans the entire subject of chemistry and includes both undergraduate and graduate education. The Department of Process Engineering and Applied Biosciences (PLE) at Lund University works actively to ensure a good working environment through several initiatives and routines. PLE encourages open communication and collaboration between employees, students and management to continuously improve and have regular meetings and dialogues to discuss workplace safety. The Division of Biotechnology and Applied Microbiology is located at Kemicentrum in Lund and consists of approximately 50 researchers and teaching staff. Kemicentrum is part of the LTH campus, close to both the university area in central Lund, the Biomedical Center, Ideon Science Park, Medicon Village, MAX IV, ESS, and Science Village in Brunnshög. This provides excellent opportunities for both collaborations with industry and academic collaborations with various branches of chemistry at Kemicentrum, as well as interdisciplinary collaborations with other parts of the university. Both applied and fundamental research is conducted in the field of biotechnology, focusing on microbial physiology, precision fermentation, synthetic biology, bioinformatics, enzymes, and enzymatic processes. The purpose of the research is often linked to the development of technology to create sustainable and circular solutions for products and services with applications in the environmental contexts, analytical work, food, water, agriculture, medicine, and industrial biotechnology for the production of materials, chemicals, and fuels. The department actively participates in undergraduate education at LTH, primarily in several engineering programs and international master's programs. Subject Industrial Biotechnology Subject description Industrial biotechnology encompasses the development and application of enzymes, microorganisms and other biological platforms for sustainable production processes. The long-term ambition is to connect molecular and cellular engineering with performance under industrially relevant process conditions. The subject includes both fundamental and applied research in microbial biotechnology, including microbial physiology and metabolism, systems and metabolic engineering, and the development, optimisation and scale-up of bioprocesses. Research may draw on computational and experimental approaches to support the predictive design of enzymes\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "55051fd59e4451d7",
-          "index_hash": "f65eb019654f0f61",
-          "content_hash": "f65eb019654f0f61",
-          "url": "https://lu.varbi.com/en/what:job/jobID:987165/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Assistant professor in Logistics and supply chain management with a focus on digitalisation of sustainable distribution, warehousing and materials handling (PA2026/3217)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"55051fd59e4451d7\">\nTITLE: Assistant professor in Logistics and supply chain management with a focus on digitalisation of sustainable distribution, warehousing and materials handling (PA2026/3217)\nBODY: Assistant professor in Logistics and supply chain management with a focus on digitalisation of sustainable distribution, warehousing and materials handling (PA2026/3217) Department of Industrial and Mechanical Sciences, LTH, Faculty of Engineering, LTH Date published: 18 Nov 2026 Last application date: 13 Jan 2027\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "1696307308a66bfd",
-          "index_hash": "7a5dd5fc4ea53e92",
-          "content_hash": "394edc803bd0f122",
-          "url": "https://lu.varbi.com/en/what:job/jobID:987542/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials (PA2026/3225)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"1696307308a66bfd\">\nTITLE: Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials (PA2026/3225)\nBODY: Post-doctoral fellow in AI-based design of de novo protein-semiconductor functional materials Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Subject description AI-based protein design for generating programmable protein–semiconductor two-dimensional metamaterials. The focus of the project is to utilize de novo designed proteins as nanoscale construction systems for semiconductor materials. The research combines AI-driven protein design, protein self-assembly, semiconductor nanotechnology, and solid-state physics to develop new approaches to semiconductor nanofabrication. Rather than relying on conventional top-down fabrication, the project aims to use designed proteins to organize semiconductor materials into precisely defined periodic structures with control approaching the molecular scale. The work may include AI-based protein design, experimental protein expression and validation, protein self-assembly, semiconductor synthesis, high-throughput screening, and structural, optical, and electrical characterization of the resulting hybrid materials. Our lab is committed to translating fundamental discoveries into technologies with real-world impact. Protein-programmed semiconductor assembly could enable applications extending beyond the initial project, including metasurfaces and metalenses, optical materials, sensors, nanoelectronics, photonics, and new forms of biologically manufactured functional materials. The lab’s first spinout company is already funded and operational, with additional translational opportunities under development. Postdoctoral researchers are actively encouraged to identify and pursue new scientific directions, applications, and potential spinouts emerging from their work. This provides a unique environment for researchers interested in careers in academia tackling ambitious fundamental research problems, or in technology development and entrepreneurship. We value creativity, community spirit, dedication, and the pursuit of unconventional ideas with the potential to make a meaningful impact on future technologies. For more information : saragovi.science All early-stage researchers recruited into the WISE program will be a part of the WISE Research School https://wise-materials.org/research-school/ an ambitious nationwide program of seminars, courses, research visits, and other activities to promote a strong multi-disciplinary and international network between PhD students, postdocs, researchers, and industry. Work duties The main duties involved in a post-doctoral posistion is to conduct research. Teaching may also be included, but up to no more than 20% of working hours. The position shall include the opportunity for three weeks of training in higher education teaching and learning. Research within AI-based protein design, protein self-assembly, and protein–semiconductor hybrid materials. Development and implementation of computational pipelines for the de novo design of proteins and pr\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "cc9f50247f99be7c",
-          "index_hash": "2ddbd7d37209098e",
-          "content_hash": "130d806e4993c011",
-          "url": "https://lu.varbi.com/en/what:job/jobID:991326/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"cc9f50247f99be7c\">\nTITLE: Associate Researcher in Translational Oncogenomics and Bioinformatics (PA2026/3350)\nBODY: Associate Researcher in Translational Oncogenomics and Bioinformatics Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the workplace The position is based at the Division of Oncology, Department of Clinical Sciences, Lund, located at Medicon Village. The Translational Oncogenomics research group conducts research in cancer genomics, bioinformatics, biomarkers and precision medicine, with close links to clinical practice. The group provides an international and interdisciplinary research environment comprising researchers, doctoral students and bioinformaticians, with national and international collaborations. Research activities include the population-based breast cancer study SCAN-B and the interdisciplinary research centre CIRCE, which focuses on improving cancer outcomes for women. We offer Lund University is a public authority, which means that employees are entitled to special benefits, generous annual leave and a favourable occupational pension. We also have a flexible working hours agreement that promotes a healthy work–life balance. Read more about working at Lund University on the University's website: Work at Lund University. Work duties and responsibilities We are seeking an experienced researcher with expertise in cancer research, genomics, bioinformatics and scientific project management to contribute to research projects within the Translational Oncogenomics research group and the CIRCE centre. The position will strengthen our research activities through bioinformatic analyses, coordination of interdisciplinary research projects, research funding applications and international collaborations. Work duties include: Independently and in collaboration with other researchers, planning and conducting research projects in cancer genomics and translational cancer research. Performing bioinformatic analyses of genomic, molecular and clinical data. Compiling, interpreting and presenting research results, and contributing to scientific publications. Coordinating interdisciplinary research projects and national and international research collaborations. Sample handling, supervision of students and junior researchers, planning of scientific meetings and activities, and administrative work may also be included. Qualifications The requirements for the position are: A doctoral degree in biomedicine, genomics, bioinformatics or a related field. Documented experience in bioinformatic analysis of cancer genomic and molecular biological data, including next-generation sequencing (NGS)-based analyses and molecular subtyping of cancer. Documented experience in project management and coordination of research projects. Experience in preparing research grant applications and contributing to research funding activities. Experience in scientific writing, publication and reporting of research results. Very good command of English, both spoken and written. We are looking for someone who is thorough, responsible \n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "5f3c4b2d6784993d",
-          "index_hash": "592bcf65f18678aa",
-          "content_hash": "b7b009dbac3e888e",
-          "url": "https://lu.varbi.com/en/what:job/jobID:992837/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Postdoctoral research fellow position in computational biology (PA2026/3404)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"5f3c4b2d6784993d\">\nTITLE: Postdoctoral research fellow position in computational biology (PA2026/3404)\nBODY: Postdoctoral research fellow position in computational biology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the workplace The research group led by David Fenyö develops computational and machine learning methods and applies them to integrate multi-omics data, tissue imaging, and electronic health record data. The aim is to advance our understanding of disease biology and contribute to improved patient care. Read more about the research group on the Fenyö Lab website . Description of the project Spatial omics technologies have developed more rapidly than the methods needed to analyse the data they generate. We are now seeking a postdoctoral researcher to lead the development and application of computational methods for analysing spatial omics data from human tumour tissue. Depending on the applicant's interests and background, the research may primarily focus on one or more of the following areas: Representation learning for spatial omics. Developing models capable of learning general representations of tissue from large-scale spatial transcriptomics, spatial proteomics, and histological data. The work also includes developing methods to evaluate the extent to which these representations capture biological properties rather than batch effects and technical artefacts. Mechanistic generative models of tissue. Simulating tissue based on underlying cellular processes to generate synthetic spatial data with known ground truth. These data will subsequently be used to evaluate and calibrate analytical methods. This work combines statistical inference with explicit biological mechanisms and is a central component in developing more rigorous methods for spatial analysis. Spatial inference and multimodal integration. Developing methods to reconstruct single-cell-level information from lower-resolution spatial data and to integrate spatial data with matched bulk and single-cell multi-omics data and histopathology. The work also includes managing and propagating uncertainty through the different stages of the analytical process. Translational applications. Analysing associations between characteristics of the tumour microenvironment and clinical outcomes, as well as responses to immune checkpoint inhibitor treatment in endometrial and cervical cancer. The work will be conducted in close collaboration with clinical researchers, with access to patient cohorts. The project is computational in nature, and the successful applicant is expected to contribute their own ideas regarding relevant scientific questions and methodological development. We encourage applications from candidates with a strong background in machine learning who wish to develop their expertise in spatial biology, as well as computational biologists who wish to deepen their expertise in modelling. The postdoctoral researcher will work with data generated by collaborators as well as publicly available consortium datasets and will have the oppo\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "2bbf5287d1a50fd3",
-          "index_hash": "ba0fbbc0b898e5e5",
-          "content_hash": "936dfca6b81e8557",
-          "url": "https://lu.varbi.com/en/what:job/jobID:994324/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research (PA2026/3450)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"2bbf5287d1a50fd3\">\nTITLE: Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research (PA2026/3450)\nBODY: Doctoral student in Optical Chemical Sensor Development and Imaging for Soil Research Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the workplace We are looking for a doctoral student to join a newly established research group in chemical sensing and imaging at the Department of Chemistry, Lund University. The group is part of the Centre for Analysis and Synthesis (CAS), an established research environment with expertise in analytical chemistry, molecular and materials science, and chemical analysis. Our research focuses on developing new optical chemical sensors and quantitative imaging methods to investigate chemical processes in complex environmental systems. You will work closely with your supervisor and have opportunities to collaborate with researchers in chemistry, materials science, and soil biogeochemistry. As a member of a new research group, you will also participate in developing its research activities and experimental approaches. Being a doctoral student As a doctoral student, you are both admitted as a student and employed at Lund University. As a doctoral student, you will be trained in a scientific approach. In short, you will be trained to think critically and analytically, to solve problems independently using the right methods, and to develop an awareness of research ethics. In addition, you will have the opportunity to work on projects, to develop your leadership and pedagogical skills. Throughout your studies, you will be guided by supervisors. Doctoral studies end with a thesis and a doctoral degree. More about being a doctoral student at the Faculty of Science at naturvetenskap.se Doctoral studies | Faculty of Science Subject and project description Chemical processes in environmental samples (for example, soils or sediments) often occur on spatial scales that are difficult to investigate using conventional analytical methods. Key parameters, such as oxygen availability or nutrient concentrations, can vary significantly over distances of only a few millimetres. Understanding these changes is important for studying nutrient cycling, microbial activity, and interactions between plants and their surrounding environment. Optical chemical sensors offer a promising way to visualize these processes by converting chemical information (concentration) into measurable optical signals (color change or luminescence). However, developing imaging methods for complex environments such as soil remains challenging. Sensor selectivity, interference between chemical species, calibration stability, and measurement uncertainty all need to be addressed. The aim of this PhD project is to develop new optical chemical sensors and imaging methods to visualize and quantify chemical processes in soil. The research will primarily focus on experimental sensor development, including the design, preparation, optimization, and characterization of sensing materials. Optical instrumentation, image processi\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "3b93883b632e3767",
-          "index_hash": "5fb1e0113f8bf928",
-          "content_hash": "08264350b863a4bb",
-          "url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"3b93883b632e3767\">\nTITLE: Doctoral Student in Media and Communication (Children and digital media) (PA2026/3454)\nBODY: Doctoral Student in Media and Communication (Children and digital media) Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. The Department of Communication is an interdisciplinary, international, and dynamic environment for education and research in media and communication studies, strategic communication, and journalism, with particular emphasis on digital communication technologies. The Department is part of the Faculty of Social Sciences, which is highly ranked internationally (46th place according to Times Higher Education). We combine theoretical knowledge with practical skills to prepare students for professional careers as well as further academic studies. The Department has close collaborations with the media and communication industry, civil society, and public authorities. Our researchers study communication and media environments at all levels and analyse communication practices in organizations, politics, society, and culture. Research and teaching are conducted in Lund, Malmö, and Helsingborg. About the project Digital Childhoods: Rights, Regulations and Resistance (DigiRights) examines how children understand and experience their digital rights amid an escalating digital backlash. Across global and Nordic settings, new policies, e.g., school smartphone bans, screen time guidelines, and age gating of social media, are reshaping children’s digital practices. Public debates focus largely on protection through restrictions, overlooking how such measures may limit children’s participation, expression, and access to information, especially impacting marginalised groups, and children’s own perspectives remain largely absent. DigiRights addresses this by positioning children as active participants and rightsholders. Guided by the UN Convention on the Rights of the Child, it uses innovative participatory, creative methods with children aged 8–16 to explore children’s everyday digital media cultures and practices, and how they navigate restrictions and assert agency in communication, play, creativity and civic engagement. A key concern is how restrictions risk exacerbating existing inequalities by disproportionately impacting marginalised groups (e.g., children with disabilities, LGBTQ youth, socio-economically disadvantaged children, minorities, and children from migrant backgrounds). These insights are complemented by critical analysis of Swedish media discourse and policy shaping ideas of ‘the digital childhood’. DigiRights maps regulatory narratives, co-produces empirical insights with diverse groups of children, translates their perspectives into policy and youth-facing outputs, and integrates findings into strategies for digital rights, challenging deficit framings of children’s media use and highlighting their competencies, creativity, and visions for a just digital future. About the position The doctoral position is connected to the DigiRights project, funded by the Swedish Research Council. The resear\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "36cee5a1aef589e2",
-          "index_hash": "124a1278a937287d",
-          "content_hash": "ede438fc2ad368f5",
-          "url": "https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Assistant researcher within Computational Biology with a focus on Precision Medicine (PA2026/3469)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"36cee5a1aef589e2\">\nTITLE: Assistant researcher within Computational Biology with a focus on Precision Medicine (PA2026/3469)\nBODY: Assistant researcher within Computational Biology with a focus on Precision Medicine Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Subject area Computational biology and precision medicine, with emphasis on multi-omics integration, proteomics and machine learning applied to human disease. About the position The Fenyo Lab (https://fenyolab.org) develops computational and machine learning methods and applies them to integrate multi-omics, tissue imaging and electronic health record data in order to understand disease biology and improve patient care. We are looking for a senior scientist to take on a leadership role in the group to make an ambitious, multi-project, international research programme run well. Current research directions include: Multi-omics integration: proteogenomic methods applied across cancer types to uncover tumour biology and therapeutic vulnerabilities. Histology and spatial omics: methods for high-dimensional spatial data, including generative and mechanistic models of tissue architecture. Cancer biology: gynecological and lung cancers, biomarker and target discovery from multi-modal data. Retrotransposons: computational methods for studying the LINE-1 lifecycle in cancer, aging and development. Modelling and simulation of biological systems. We work a lot with public data, and a recurring requirement across these projects is the ability to turn scattered, heterogeneous, partly restricted-access omics data into harmonised resources that a whole working group can build on. This is a senior, broad-scope and permanent position. Roughly half the role is scientific and operational leadership of the group, and the remainder is the postholder's own research. It suits someone who enjoys building infrastructure, standards and teams as much as publishing, who wants substantial influence over how a new lab is set up, and who is looking for a long-term scientific career outside the sequence of short postdoctoral contracts. Work duties Scientific and project leadership: Coordinate a portfolio of concurrent projects: milestones, dependencies, deliverables and reporting for funders. Act as day-to-day scientific point of contact for the group in the PI's absence, and as coordinator towards multi-site working groups and consortium partners. Prepare and contribute to grant applications, progress reports and manuscripts. Data resources and research computing: Build and maintain harmonised, well-documented multi-study data resources by collecting and reprocessing open and restricted-access omics datasets, standardising metadata, and making them usable across the group and its collaborators. Design and maintain the group's computational environment: HPC and cloud usage, storage, environment and dependency management, containerisation. Establish and enforce standards for reproducibility: version control, code review, workflow managers (e.g. Nextflow), testing, documentation, release of tools and data. Develop \n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "0e3368b28050c72b",
-          "index_hash": "036535f84c5ce7d6",
-          "content_hash": "d1b54baf5ba6cd34",
-          "url": "https://lu.varbi.com/en/what:job/jobID:995006/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Postdoctoral position in symbolic automated reasoning and/or theoretical computer science (PA2026/3472)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"0e3368b28050c72b\">\nTITLE: Postdoctoral position in symbolic automated reasoning and/or theoretical computer science (PA2026/3472)\nBODY: Postdoctoral position in symbolic automated reasoning and/or theoretical computer science Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the workplace We are looking for an outstanding junior researcher with an innovative mindset and intellectual curiosity to strengthen and complement the research profile of the Mathematical Insights into Algorithms for Optimization (MIAO) group at the Department of Computer Science at Lund University. The research group, which is headed by Jakob Nordström , is also active at the University of Copenhagen. Lund University is located in the Öresund region, which offers one of the strongest and most exciting environments in Europe for research into the foundations of computer science. We cooperate not only with the University of Copenhagen, where the Basic Algorithms Research Copenhagen (BARC) centre is located, but also with the IT University of Copenhagen (ITU) and the Technical University of Denmark (DTU). Subject description The MIAO research group has a unique profile in that we are doing cutting-edge research both on the mathematical foundations of efficient computation and on state-of-the-art practical algorithms for real-world problems. This creates a very special environment, where we not only conduct in-depth research on different theoretical and applied topics, but where different lines of research cross-fertilize each other and unexpected and exciting synergies often arise. Many of the group’s activities revolve around powerful algorithmic paradigms such as Boolean satisfiability (SAT) solving, Gröbner basis computations, integer linear programming, and constraint programming. This leads to classical questions in computational complexity theory—often with new, fascinating twists—but also involves work on devising clever algorithms that can exploit the power of such paradigms in practice. Our most recent line of research is on how to verify the correctness of state-of-the-art algorithms for combinatorial optimization and symbolic automated reasoning more broadly. Such algorithms are often highly complex, and even the most mature solvers in academia and industry are known to sometimes produce wrong results. Our work on designing a new generation of certifying solvers, which output not only a solution but also a machine-verifiable mathematical proof that this solution is correct, has already led to several prestigious international awards, but many more exciting problems are still waiting to be solved! With this call, we are mainly looking for a researcher with a strong mathematical background combined with excellent algorithmic thinking and programming skills to further expand our world-leading work on certifying algorithms for combinatorial optimization and symbolic automated reasoning. However, there is a lot of flexibility regarding the research agenda, and all candidates doing research in the area are welcome, both those who want to go deep into eithe\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "4e12deb3a323b852",
-          "index_hash": "7d2cb937ce08f972",
-          "content_hash": "90967719a5d09a02",
-          "url": "https://lu.varbi.com/en/what:job/jobID:995305/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "PhD position in Media and Communication Studies (PA2026/3489)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"4e12deb3a323b852\">\nTITLE: PhD position in Media and Communication Studies (PA2026/3489)\nBODY: PhD position in Media and Communication Studies Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. The Faculty of Social Sciences at Lund University is one of Sweden's leading centres for research and education in the social and behavioural sciences. With activities in Lund, Helsingborg and Malmö, nearly 800 employees and approximately 6,000 full-time students, the Faculty is one of the largest at Lund University. The Department of Communication is an interdisciplinary, international and dynamic environment for teaching and research, encompassing journalism, media and communication studies, and strategic communication. Communication studies at Lund University are ranked 46th by Times Higher Education. We emphasise both theoretical knowledge and practical skills to prepare students for professional careers and further academic studies. We maintain close collaboration with the media industry, civil society organisations and public authorities. Our researchers study communication and media environments at all levels, exploring, explaining and critically analysing communication and digital media in contemporary organisations, politics, society and culture. Research and teaching take place in Malmö, Lund and Helsingborg. Duties The principal duty is to pursue doctoral studies, which include both independent research and doctoral-level coursework. In addition to doctoral studies, participation in teaching and other departmental duties (maximum 20%) may be included. The position is limited to four years (up to five years following an extension due to 20% departmental service). Regulations concerning doctoral student employment are set out in the Higher Education Ordinance (1998:80). Research at the Department covers a broad range of subfields within media and communication studies. Our researchers investigate communication and media environments at all levels and explore, explain and critically analyse communication and digital media in contemporary organisations, politics, society and culture. The Department's research is organised around several strong profile areas: audiences, diversity and digital media cultures; crisis communication and social resilience; organisational communication, leadership and branding; political communication, media and democracy; and security and psychological defence. As a doctoral student at the Department of Communication, you will become part of a creative international research environment and have opportunities to exchange ideas with scholars from around the world. We foster an open and dynamic academic culture and offer regular seminar series, workshops and conferences. For further information about doctoral studies, see the website: http://www.isk.lu.se/forskning/forskarutbildning . In the appointment process, consideration will be given to applicants with educational backgrounds in and experience of media and communication studies, strategic communication, journalism, or equivalent \n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "c89a2d8777f15420",
-          "index_hash": "4ffe75080dcc434c",
-          "content_hash": "b1b55a296b80ee26",
-          "url": "https://lu.varbi.com/en/what:job/jobID:996583/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Research Engineer to The Department of Electrical and Information Technology (PA2026/3535)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"c89a2d8777f15420\">\nTITLE: Research Engineer to The Department of Electrical and Information Technology (PA2026/3535)\nBODY: Research Engineer to The Department of Electrical and Information Technology Login and apply Lund University, LTH, Electrical and Information Technology Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the workplace Your workplace is at the Department of Electrical and Information Technology, EIT, at The Faculty of Engineering, LTH, Lund University. The department is one of the larger departments with around 130 employees and consists of four divisions and a group of technical and administrative staff. We are located on LTH's campus in northern Lund but also have teaching activities in Helsingborg. EIT has a nationally and internationally recognized research activity, which often includes research infrastructures and testbeds. Researchers at EIT lead several major research projects and competence centers, often in collaboration with industry. Interdisciplinary projects are shaped through our research collaboration platforms and national and international research networks, which contribute to a dynamic research environment. We are now looking for a new colleague, a Research Engineer with a primary focus on the development and maintenance of our 6G testbed. We offer Lund University is a public authority, which means that employees get particular benefits, generous annual leave and an advantageous occupational pension scheme. We also have a flexi-time agreement that creates good conditions for work-life balance. Read more on the University website about being a Lund University employee Work at Lund University . Work duties You will primarily work on developing and maintaining our 6G testbed within the EIT research infrastructure known as the Wireless Technologies Lab, which is part of the EIT Research Laboratory, and also its associated 5G network cloud infrastructure and channel measurement systems. Your role will involve both developing the infrastructure and providing technical support to the researchers who use the 6G testbed for their research. More about the EIT Research Laboratory (eit-research-laboratory). More about the 5G testbed (elliit.se/lisa/). You will be active within Digital Arena Sweden—a national test center for advanced applications on digital infrastructure, funded by Vinnova. Within Digital Arena Sweden, you will collaborate with other stakeholders and provide technical support to companies wishing to utilize the Wireless Technologies Lab. More about Digital Arena Sweden (digitalarenasweden.se/). You will also be part of the strategic research area ELLIIT and involved in Vinnova’s competence center NextG2Com and the Swedish Foundation for Strategic Research centre ClassIC. Within these research environments, you will collaborate with external partners from both academia and industry. Within ELLIIT and NextG2Com you will also contribute with technical development and support to researchers who wish to utilize the research infrastructure. More about ELLIIT (elliit.se/). More about NextG2Com (nextg2com.lu.se/en/\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "f330e4275b2d3bee",
-          "index_hash": "1016b464d6731af7",
-          "content_hash": "1436a6a217c42065",
-          "url": "https://lu.varbi.com/en/what:job/jobID:998302/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Project assistant the Medical Radiation Physics research group (PA2026/3587)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"f330e4275b2d3bee\">\nTITLE: Project assistant the Medical Radiation Physics research group (PA2026/3587)\nBODY: Project assistant the Medical Radiation Physics research group Login and apply Lund University, Medical Faculty, Department of translational medicine Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Description of the research group The Medical Radiation Physics research group in Malmö conducts research within the interdisciplinary field of medical radiation physics. The group studies and further develops techniques for diagnostics and treatments using both ionizing and non-ionizing radiation, aiming to optimize their application within healthcare and medical research. For many years, this research has been at the forefront of the field. The group is led by Professor Lars E. Olsson and comprises both research and technical staff. Professor Christopher Rääf and Associate Professor Christian Bernhardsson possess extensive experience in environmental radiology and radiation protection; they coordinate the group’s contributions to the Swedish Radiation Safety Authority’s expert support organization. The group’s activities are based at imaging and functional Medicine in Malmö, which is part of Skåne University Hospital. You can read more about our exciting research here. We are an international research group that values a good working environment characterised by respect and consideration. We strive for a workplace that is developing and stimulating for all employees, and we work continuously to create conditions that promote well-being, development and participation. We safeguard both physical safety and the psychosocial work environment. What we offer Lund University is a public authority, which means that you will have special benefits, generous annual leave and an advantageous occupational pension. We also have a flexitime agreement that creates good conditions for work/life balance. Read more on the University’s website about being a Lund University employee, Work at Lund University Work duties and areas of responsibility The primary task of the project assistant is to conduct an experimental study using a set of radiation detectors. The study also involves the construction, irradiation, and evaluation of the laboratory’s own types of radiation dosimeters, as well as the comparison and evaluation of commercially available dosimeters and detectors. The measurement results are to be compiled into text to serve as a basis for individual papers intended for publication in scientific journals. The study is part of a project aimed at assessing radiological consequences for emergency responders and the general public in the event of a hostile attack in a Swedish public environment. The project entails collaboration with organisations handling security-classified information. Applicants must therefore be able to collaborate with Swedish authorities engaged in security-sensitive activities and be authorized to do so. The position also includes other duties, accounting for 20% of the role, which consist of participating in mandatory laboratory maintena\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "909de5e0a21d1d2f",
-          "index_hash": "6371121f604bb9f0",
-          "content_hash": "ed74792df42dabc6",
-          "url": "https://lu.varbi.com/en/what:job/jobID:998903/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "PhD students in physics on theory for quantum sensors (PA2026/3607)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"909de5e0a21d1d2f\">\nTITLE: PhD students in physics on theory for quantum sensors (PA2026/3607)\nBODY: PhD students in physics on theory for quantum sensors Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. Mathematical Physics is a common division between the Natural Science and Engineering (LTH) faculties and is part of the Department of Physics. Research is conducted primarily in the field of quantum mechanical many particle physics, which includes theoretical nuclear structure physics, nanometer physics, quantum information, atomic theory and material modeling, with numerous partnerships both internationally and within Lund University. Being a doctoral student As a doctoral student, you are both admitted as a student and employed at Lund University. As a doctoral student, you will be trained in a scientific approach. In short, you will be trained to think critically and analytically, to solve problems independently using the right methods, and to develop an awareness of research ethics. In addition, you will have the opportunity to work on projects, to develop your leadership and pedagogical skills. Throughout your studies, you will be guided by supervisors. Doctoral studies end with a thesis and a doctoral degree. More about being a doctoral student at LTH on lth.se . Subject and project description This position is supported by the Wallenberg Centre for Quantum Technology (WACQT), which receives funding from Knut & Alice Wallenberg Foundation. WACQT is a 12-year, billion-SEK initiative with the purpose of advancing Swedish academia and industry to the forefront of quantum technology, and to build a Swedish quantum computer. WACQT is committed to promoting career development, diversity, and gender equality through networking and supporting activities. The project leader and doctoral student shall participate in WACQT meetings and workshops and, upon request, report on publications and activities. WACQT pillar: Sensing and metrology Higher education institution: Lund University This call concerns the following two projects: Project A: Ultrafast Quantum Sensing Supervisor: Senior Lecturer Jan Marcus Dahlström, Lund University Faculty of Engineering (LTH) Project title: Ultrafast Quantum Sensing of Correlations in Hybrid Ion–Electron–Photon Systems Attosecond physics provides unprecedented temporal insight into electron dynamics, while free-electron lasers (FELs) enable coherent control at intense, short wavelengths. Together, these advances open up a new field of light–matter interactions, characterized by strong driving at high excitation energies on ultrafast timescales. This further strengthens Sweden’s already prominent expertise in quantum sensing and metrology. We now move beyond “snapshots” of photoelectrons by controlling quantum and classical correlations in the strong-coupling regime. For example, our joint experimental and theoretical work in 2024 provided the first evidence of fully entangled ion–electron pairs generated by intense, short-wavelength FEL radiation. We have also pioneered the transfer\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "af82fcbed0290e26",
-          "index_hash": "3e3850248a60dca9",
-          "content_hash": "8a66970d72251ca3",
-          "url": "https://lu.varbi.com/en/what:job/jobID:999240/type:job/where:4/apply:1",
-          "source_kind": "html",
-          "title": "Postdoctoral researcher in gerontology (PA2026/3620)",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"af82fcbed0290e26\">\nTITLE: Postdoctoral researcher in gerontology (PA2026/3620)\nBODY: Postdoctoral researcher in gerontology Login and apply Lund University Lund University was founded in 1666 and is repeatedly ranked among the world’s top universities. The University has around 46 000 students and 8 500 staff based in Lund, Helsingborg and Malmö. We are united in our efforts to understand, explain and improve our world and the human condition. Lund University welcomes applicants with diverse backgrounds and experiences. We regard equality, equal opportunities and diversity as a strength and an asset. About the Ageing and Health research group The research group Ageing and Health is led by Professor Karin Modig. We are seeking a postdoctoral researcher in gerontology, with an interest in ageing studies and prototype development of AI-assisted advance care planning. You will work with project coordinator, dr. Wenqian Xu and an international team on older adults’ participation, care preferences and equitable access to support. Preferred start date: 1st April 2027 Read more on the University’s website: Work at Lund University . Project context Within this full-time position, 80% of working time is allocated to ACCESS-ACP and 20% to TWIN4CARE. ACCESS-ACP brings together partners in five European countries to co-design and evaluate a multilingual conversational AI tool. It aims to help kin-limited older adults reflect on their priorities, express wishes for future care and prepare for conversations with care professionals. The research examines users’ needs and conditions for accessible support across health and care systems. TWIN4CARE is a Horizon Europe Twinning project on participatory approaches to trustworthy welfare technologies for ageing societies. Your contribution will focus on organizing workshops, journal clubs, research seminars, and other knowledge exchange activities. Duties Working independently and with the project teams, your main duties will include: Contributing to recruitment and data collection with older adults and care professionals alongside within the Swedish project team. Conducting qualitative analyses and contributing to mixed methods research on advance care planning needs and attitudes towards conversational AI. Reviewing advance care planning documents and policies to inform the tool’s content. Planning and facilitating participatory workshops and translating findings into user requirements with technical partners. Contributing to usability, acceptability and feasibility evaluations. Leading and contributing to scientific and popular science publications, conference presentations. Communication with non-academic audiences. Supporting scientific coordination, project reporting and international collaboration. International travel will be required for research activities, workshops and project meetings. Other duties may also be assigned according to project needs. Qualifications Eligibility You must hold a doctoral degree in gerontology, human-computer interaction, health sciences, or a related field, or an international degree deemed equivalent to a doctoral degree. Priority is given to applicants whose degree was awarded within three years before the application deadline. Earlier degrees may be considered, including where there are special grounds such as parental leave or sick leave. Requirements Documented research experience relevant to ageing, health and care, or social/technical aspects of d\n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "ca-sfu",
-      "name": "Simon Fraser University – SIAT & School for the Contemporary Arts",
-      "short_name": "SFU / SIAT",
-      "country": "CA",
-      "city": "Burnaby / Vancouver",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/searchResults?org=SIMOFRAS&cws=37",
-      "total_candidates_on_page": 212,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "a20e28859ed1d985",
-          "index_hash": "e5effc7e47057999",
-          "content_hash": "14bfd1f0fb1c6768",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery.html",
-          "source_kind": "html",
-          "title": "Photo gallery",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"a20e28859ed1d985\">\nTITLE: Photo gallery\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 445 Immersive Environments Showcase School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost \n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "70e751e98bc2f44a",
-          "index_hash": "cbf23df4f6b81aeb",
-          "content_hash": "f207bef6a6cce7b6",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-222-interactive-arts-showcase.html",
-          "source_kind": "html",
-          "title": "IAT 222 Interactive Arts Showcase",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"70e751e98bc2f44a\">\nTITLE: IAT 222 Interactive Arts Showcase\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 222 Interactive Arts Showcase School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost IAT 35\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "7737bebf35c074cd",
-          "index_hash": "ce2d48e84dce7f4a",
-          "content_hash": "d897cc31e4e46a86",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-313-narrative-and-new-media-showcase.html",
-          "source_kind": "html",
-          "title": "IAT 313 Narrative and New Media Showcase",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"7737bebf35c074cd\">\nTITLE: IAT 313 Narrative and New Media Showcase\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 313 Narrative and New Media Showcase School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "9ffab3fc72b472f9",
-          "index_hash": "ced73791501114db",
-          "content_hash": "b47dd39fc6c17360",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-336-materials-in-design-showcase.html",
-          "source_kind": "html",
-          "title": "IAT 336 Materials in Design Showcase",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"9ffab3fc72b472f9\">\nTITLE: IAT 336 Materials in Design Showcase\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 336 Materials in Design Showcase School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost IAT\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "f060f45113e1adf1",
-          "index_hash": "c5f7b4e173b97ef7",
-          "content_hash": "f8e06a8746974efb",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-344-moving-images.html",
-          "source_kind": "html",
-          "title": "IAT 344 Moving Images Film Screening",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"f060f45113e1adf1\">\nTITLE: IAT 344 Moving Images Film Screening\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 344 Moving Images Film Screening School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost IAT\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "51557c31d70aa312",
-          "index_hash": "c658f64dc1a8e014",
-          "content_hash": "1b0553a8fab4d2d1",
-          "url": "https://www.sfu.ca/siat/showcase/fall-2022-project-showcase/photo-gallery/iat-445-immersive-environments-showcase.html",
-          "source_kind": "html",
-          "title": "IAT 445 Immersive Environments Showcase",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"51557c31d70aa312\">\nTITLE: IAT 445 Immersive Environments Showcase\nBODY: School of Interactive Arts & Technology Showcase Fall 2022 Project Showcase Photo gallery IAT 445 Immersive Environments Showcase School of Interactive Arts & Technology People Leadership & Staff Amy Yang Maja Jensen Naomi Loo Kim McKay Faria Rajput Tiffany Taylor Clare Slipiec Afshan Basaria J Tseng Yukti Gupta Research faculty Gabriela Aceves-Sepúlveda Juan Pablo Alperin Alissa N. Antle Sheelagh Carpendale Parmit Chilana Jon Corbett Steve DiPaola Halil Erhan Brian Fisher Marek Hatala Kate Hennessy Alireza Karduni Sylvain Moreno Carman Neustaedter Will Odom Philippe Pasquier Niranjan Rajah Bernhard Riecke Gillian Russell Thecla Schiphorst Chris Shaw Wolfgang Stuerzlinger Ron Wakkary Ö. Nilay Yalçin Palashi Vaghela Teaching faculty Susan Clements-Vivian Michael Filimowicz Chantal Gibson Andrew Hawryshkewich Mark Nazemi Mauve Pagé Helmine Serban Eric Yang Ken Zupan Emeritus Lyn Bartram Jim Bizzocchi John Bowes Tom Calvert John Dill Cheryl Geisler Robert Woodbury Diane Gromala Adjunct Faculty Manuhuia Barcham David Darvill Sara Diamond Lois Klassen Ernst Kruijff Mirjana Prpa Elif Sezen Yagmur-Kilimci Herbert H. Tsang Markus von der Heyde Owen Williamson Juan Pablo Alperin Frederik Lesage Alumni Get Involved Alumni Features Work at SIAT Lecturer in Design Interactions Research Themes Research faculty Research labs Recent publications Research news Programs Undergraduate Prospective students Degrees Concentrations Concentration Application Form Admissions & transfers Potential Careers SIAT Workshops Current students Advising & support Academic Concessions ↗ Enrollment Guide FAQs Student resources Pre-requisite map TechTeams Grading scale (recommended) Spaces & equipment Forms Territorial Acknowledgements Degrees Concentrations Course offerings Upcoming program changes Awards and scholarships Cody Sawatsky Award Study Abroad Study Abroad Feature: Sara Milosavic Study Abroad Feature: Kitty Cheung Co-op Co-op blogs SIAT Co-op blog post submission form Accelerated Master's Option IAT 499 Graduation Project Semester in Alternate Realities Graduate Prospective students Degrees Admissions Accelerated Master's Option Costs & funding Coursework & thesis Course offerings Forms Meet our students AI Use Policies Micro-credentials Creative Technology Human-Centred AI Micro-Certificate Building Blocks of Digital Media (CDM) Leadership & Management in Digital Media Production Creative Product Strategy & Innovation for Digital Leaders Demystifying AI for Business Professionals Cultural Intelligence for Inclusive Leadership (CDM) News & Events News 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 Events Project & Story Submission Spaces & Equipment StudioSIAT Cappuverse VTuber Program vAmbassador Auditions Mo Ayato Faye Ayato Cappu Wren Akane AP0110 the Owl Courses & Funding Editing Suites Hint Media Research news Art Installations and Exhibitions Podcasts Talks, seminars, and keynotes Showcase Showcase Submission Form Spring 2026 Project Showcase IAT 265 Louie's Sandwicheria IAT 265 Katana Master IAT 265 Supermarket Simulator IAT 312 Nightborder IAT 312 End of the World IAT 313 The Tavern IAT 343 Under Pressure IAT 343 Pot Bound IAT 343 WORLDS IAT 343 The Heist IAT 351 ReCallia IAT 355 Pokemon Cultural Relevance IAT 355 The Triad of Modern Cinema IAT 355 The Uneven Wave IAT 355 Delivered IAT 355 Dead Internet Theory IAT 355 Every AI Query Has a Carbon Cost \n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "65ec894c6cd13ca0",
-          "index_hash": "7660e140c2e25fe8",
-          "content_hash": "59a208879aadc8c6",
-          "url": "https://www.sfu.ca/siat/studiosiat.html",
-          "source_kind": "html",
-          "title": "StudioSIAT",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"65ec894c6cd13ca0\">\nTITLE: StudioSIAT\nBODY: Making Production Magic for SIAT & Beyond StudioSIAT at SFU’s School of Interactive Arts & Technology (SIAT) is a production and motion capture studio that aims to provide students with hands-on experiential learning opportunities, as well as access to the latest production technologies. Based out of SFU’s Surrey Campus and located at SRYC 3815 in the Central Building, StudioSIAT offers capabilities in video production, motion capture, 2D/3D/motion graphics animation, sound recording, post production, AR/XR development, and more. While it is primarily kn o wn for the creation of Cappuverse SFU , the world’s first official university VTuber program with Virtual Ambassadors both played by students and created by students from the ground up, StudioSIAT is also beginning to offer students portfolio project work experience opportunities through its industry connections. Subscribe! About Cappuverse & SFU's VTubers Auditions Cappuverse SFU SFU’s School of Interactive Arts & Technology is home to the world’s first official university VTuber program , created by StudioSIAT as a demonstration and integration of its motion capture capabilities. Not only are our Virtual Ambassadors played by SIAT students, but every aspect of their creation and debuts were produced by students working with us to gain hands-on experiential learning, funded through CEWIL Work Integrated Learning grants. From character design, illustration, graphic and logo design, to 3D models and environments, animation (2D, 3D, and motion graphics), as well as developing a unique mocap pipeline for livestreaming within Unity, students lived the authentic studio production work experience. This was crystallized into a single 6-credit senior level undergraduate course in Fall 2025, IAT 443: Senior Project In Creative Media, to produce the second class of SFU’s VTubers and their debuts in one semester. Featured in the press on CityNews and Dexerto ! 1 / 8 Studios & Spaces @StudioSIAT StudioSIAT offers a range of newly renovated studio spaces and suites useful for any technical that are available to be booked. These include: Motion Effects Studio (MES) , equipped with full floor to ceiling green screens, fully controlled studio lighting, photography backdrop screens, and multiple state of the art motion capture systems, including the highly precise 12-camera optical tracker mocap system PhaseSpace. Great for photography, video production, and recording motion capture for animation and games. *Requires the Control Room to be booked together for motion capture sessions. Sound Motion Hub (SMH) & Control Room, equipped with powerful audio mixing and mastering equipment, and with audio comms and a window to the MES to manage recording sessions. Great for audio engineers, and anyone directing a motion capture session in the MES. Sound Recording Studio (SRS) , equipped with a fully soundproofed recording booth, AV recording equipment, and foley pit with various available material inserts. The room configuration can be flexibly changed depending on the need. Great for sound designers, podcasts, and studio recordings of music performances. 5x editing suites , equipped with powerful computer workstations, multiple monitors, sound systems, graphics tablets, and more. Editing suites also support Bring Your Own Computer capabilities (BYOC) if students wish to utilize the AV equipment with their own c\n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
     {
       "university_id": "dk-kunstakademiet",
       "name": "Royal Danish Academy of Fine Arts – Schools of Visual Arts",
@@ -538,6 +128,24 @@
       ]
     },
     {
+      "university_id": "hfbk-dresden",
+      "name": "Hochschule für Bildende Künste Dresden",
+      "short_name": "HfBK Dresden",
+      "country": "DE",
+      "city": "Dresden",
+      "context_required": false,
+      "status": "ok",
+      "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
+      "total_candidates_on_page": 2,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://jobs.b-ite.com/jobposting/e73e564acadcd3becb98c0e4837f186ad01464340"
+      ],
+      "inline_diff_lines": []
+    },
+    {
       "university_id": "hfg-offenbach",
       "name": "Hochschule für Gestaltung Offenbach am Main",
       "short_name": "HfG Offenbach",
@@ -552,10 +160,10 @@
       "title_only_items": [],
       "removed_urls": [],
       "inline_diff_lines": [
-        "vor 14 Tagen",
-        "vor 17 Tagen",
-        "vor 21 Tagen",
-        "vor 21 Tagen"
+        "vor 15 Tagen",
+        "vor 18 Tagen",
+        "vor 22 Tagen",
+        "vor 22 Tagen"
       ]
     },
     {
@@ -588,122 +196,47 @@
       "context_required": true,
       "status": "ok",
       "resolved_url": "https://www.aalto.fi/en/open-positions",
-      "total_candidates_on_page": 12,
+      "total_candidates_on_page": 20,
       "truncated_for_next_run": false,
       "full_text_items": [
         {
-          "job_id": "d8cdae528e011c89",
-          "index_hash": "b7b17322f4e706bf",
-          "content_hash": "408cc111bb8bb298",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4",
-          "source_kind": "workday",
-          "title": "Project Employee for developing a portable readout for anti-counterfeit labels",
-          "published_hint": "Posted 8 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"d8cdae528e011c89\">\nTITLE: Project Employee for developing a portable readout for anti-counterfeit labels\nBODY: Project Employee for developing a portable readout for anti-counterfeit labels — Otaniemi, Espoo, Finland — R49081 — Posted 8 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "eb2813bb7e2902f9",
-          "index_hash": "7af9e8c0b5f23653",
-          "content_hash": "455075ccf9d303d1",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Assistant-Professor--Experimental-Quantum-Physics_R48064-3",
-          "source_kind": "workday",
-          "title": "Assistant Professor, Experimental Quantum Physics",
-          "published_hint": "Posted 30+ Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"eb2813bb7e2902f9\">\nTITLE: Assistant Professor, Experimental Quantum Physics\nBODY: Assistant Professor, Experimental Quantum Physics — Otaniemi, Espoo, Finland — R48064 — Posted 30+ Days Ago — Application deadline: 2027-02-01 — At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics; Quantum technology; Soft &amp; living matter; and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals; data specialists; technology experts; inventors; and scientists for industry and society.The Department of Applied Physics (www.aalto.fi/en/department-of-applied-physics) at Aalto University School of Science invites applications forAssistant Professor, Experimental Quantum PhysicsThe position is open to talented individuals who hold a doctorate in physics or a closely related field and have an outstanding track record and potential for further extending a productive scientific career. The position is to be filled at Assistant Professor level of the Aalto University tenure track system. The field of the open professorship is Experimental Quantum Physics. We invite applications from candidates with research experience and interest in exploring the physics of low-temperature mesoscopic quantum systems, including superconducting circuits. The candidates should aim at finding novel fundamental phenomena as well as functionalities relevant in sensing and control, or other quantum technologies. We seek a research profile that strengthens the current efforts at the Department. The appointed professor will be closely connected with the OtaNano national infrastructure which includes cleanroom facilities of Micronova, Nanomicroscopy Centre and Low Temperature Laboratory, and the equipment at the Department of Applied Physics. The professorship is supported by InstituteQ. For links to these facilities see “What we offer?” below. The successful candidate is expected to lead an outstanding independent research program at the Department of Applied Physics, as well as to take responsibility for education in this field at Aalto University. Preference will be given to candidates who can take advantage of the existing facilities. Your experienceThroughout their career, those in the academic tenure track system are expected to exercise and guide scientific research, to provide related higher academic education, to follow advances in their field, to participate in service to the Aalto University community, and to take part in societal interaction and international collaboration in their field.We seek applicants who have:A doctorate in a field closely related to this position;Potential to carry out research and attract research funding at the highest level;Ability to collaborate in an interdisciplinary environment; Potential to take responsibility for education and researcher training in physics;Potential to be an effective teacher in the undergraduate and graduate degree programmes of the Sch\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "1150563c85c6b24f",
-          "index_hash": "650f68b9bd877415",
-          "content_hash": "724bfef2be7715fb",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Biochemistry---Enzymes_R48869",
-          "source_kind": "workday",
-          "title": "Postdoctoral Researcher, Biochemistry / Enzymes",
-          "published_hint": "Posted 21 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"1150563c85c6b24f\">\nTITLE: Postdoctoral Researcher, Biochemistry / Enzymes\nBODY: Postdoctoral Researcher, Biochemistry / Enzymes — Otaniemi, Espoo, Finland — R48869 — Posted 21 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "375a143609a28fcd",
-          "index_hash": "62760f89a1c6cebc",
-          "content_hash": "6fe12f932c926de6",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--Data-driven-protein-design-and-analysis_R48787",
-          "source_kind": "workday",
-          "title": "Postdoctoral Researcher, Data-driven protein design and analysis",
-          "published_hint": "Posted 27 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"375a143609a28fcd\">\nTITLE: Postdoctoral Researcher, Data-driven protein design and analysis\nBODY: Postdoctoral Researcher, Data-driven protein design and analysis — Otaniemi, Espoo, Finland — R48787 — Posted 27 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "c89be9b548f556de",
-          "index_hash": "bec380dc5e94b268",
-          "content_hash": "94af7ba0872b4997",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher--SFQ-Electronics-for-Superconducting-Autonomous-Quantum-Processor_R48831",
-          "source_kind": "workday",
-          "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
-          "published_hint": "Posted 23 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"c89be9b548f556de\">\nTITLE: Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor\nBODY: Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor — Otaniemi, Espoo, Finland — R48831 — Posted 23 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "597aec5bfc071e93",
-          "index_hash": "ae2db81ee2a53ea0",
-          "content_hash": "54c676d2952aa5c1",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-Researcher-in-Autonomous-Superconducting-Quantum-Processors--Cryogenic-Measurements-and-Readout_R48822-2",
-          "source_kind": "workday",
+          "job_id": "a9d40952c6637ac2",
+          "index_hash": "577f58c171c400ff",
+          "content_hash": "22019ce98d8a55ee",
+          "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
+          "source_kind": "html",
           "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
-          "published_hint": "Posted 23 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"597aec5bfc071e93\">\nTITLE: Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout\nBODY: Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout — Otaniemi, Espoo, Finland — R48822 — Posted 23 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"a9d40952c6637ac2\">\nTITLE: Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout\nBODY: Open positions Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout 7.12.2026 Application closes on 18.1.2027 Unit School of Science Job category Other teaching and research personnel At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future. The School of Science is inviting applications for a Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society. Role and vision Did you recently get your PhD in superconducting circuits and know the dilution refrigerator and the measurement chain inside out? We are looking for a Postdoctoral Researcher to help build an autonomous superconducting quantum processor in the Quantum Computing and Devices (QCD) group at Aalto University. In this position you have a chance to demonstrate some of the first experiments of a quantum-computer technology that can be orders of magnitude more efficient than existing quantum processors. Instead of routing every measurement and control step to room temperature, our long-term vision is to provide readout, reset, control and feedback functions inside the cryogenic environment. If successful, this approach can reduce latency, wiring burden, dissipation and system complexity, and open a new path towards scalable superconducting quantum computers. This research direction, initiated by Prof. Mikko Möttönen, is supported by the Jane and Aatos Erkko Foundation, Research Council of Finland, and the Novo Nordisk Foundation. Why this is an exciting moment Thanks to our ERC-funded research, QCD has developed transmon qubits with coherence reaching the millisecond threshold, low-noise bolometers and high-resolution calorimeters. We have shown that a thermal detector can read out a qubit in a single shot, measured correlations of propagating microwave photons at millikelvin temperatures, and generated thermal states rapidly and on demand. Our recent \"Quantum dial\" arXiv paper introduces a first-generation device that switches a qubit on demand between isolation and strong coupling for reset, control and thermometry. Now these parts have to be measured together, at the lowest powers and in the same cryostat. This postdoc will make that happen: a clean cryogenic setup, a calibrated power scale and reliable qubit measurements that connect the detector, the qubit and the control electronics. Your network and team You will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit p\n</UNTRUSTED_SCRAPED_POSTING>"
         },
         {
-          "job_id": "e81f34deea8e8314",
-          "index_hash": "2ac0577cc08db21a",
-          "content_hash": "466900b258f751b5",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Postdoctoral-researcher-in-the-field-of-superconducting-quantum-circuits_R47444",
-          "source_kind": "workday",
-          "title": "Postdoctoral researcher in the field of superconducting quantum circuits",
-          "published_hint": "Posted 30+ Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"e81f34deea8e8314\">\nTITLE: Postdoctoral researcher in the field of superconducting quantum circuits\nBODY: Postdoctoral researcher in the field of superconducting quantum circuits — Otaniemi, Espoo, Finland — R47444 — Posted 30+ Days Ago — Application deadline: 2027-01-01 — Aalto University is where science and art meet technology and business. We shape a sustainable future by making research breakthroughs in and across our disciplines, sparking the game changers of tomorrow and creating novel solutions to major global challenges. Our community is made up of 16 000 students and 5 200 employees, including 446 professors. Our campus is in Espoo, Greater Helsinki, Finland. Diversity is part of who we are, and we actively work to ensure our community’s diversity and inclusiveness. This is why we warmly encourage qualified candidates from all backgrounds to join our community.At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft &amp; living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society.The Kvantti group (Superconducting Qubits and Circuit QED) at the Department of Applied Physics, Aalto University, is seeking outstanding candidates for the position ofPostdoctoral Researcher in experimental circuit QEDWe are looking for a bright, motivated postdoctoral researcher to join our team. You should have excellent study records in physics, quantum engineering, or related disciplines up to the level of Ph.D. (awarded or expected soon). You are an energetic, hands-on effective researcher who is confident to take initiative in the lab. Your main skills can be in any area of mesoscopic physics, nanoelectronics, cryogenics, microwave electronics, circuit design, clean-room techniques, simulations, data analysis, and instrument programming.Our group is doing research on circuits consisting of superconducting qubits and resonators - presently one of the most promising platforms for future quantum computers and quantum simulators. Moreover, we explore additional applications of these devices for emerging quantum technologies such as supersensitive detection. This field of research has had a tremendous development in recent times and presently offers plenty of exciting opportunities for scientific breakthroughs.We have several research directions in the group, with projects funded by EU, Research Council of Finland, and by Business Finland: axion detection using superconducting qubits, control of quantum computers using microwave and optical signals, and continuous-variables quantum information processing and sensing using parametric amplifiers. More details about these projects are available from the group leader. As a postdoctoral researcher you will be part of a vibrant international team striving to advance these exciting research topics, and we offer the possibility to engage in collaborations with industrial partners and other academic groups interested in quantum technologies that are part of these projects.Your experience and ambitionsApplicants for this position should hold (or expect soon) a PhD degree in physics, electrical engineering, or computer science. Ap\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "6003eb7d64127e95",
-          "index_hash": "27b1635c89275ebe",
-          "content_hash": "3ac8deff8bcffd58",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Manager--AI-Research_R48792",
-          "source_kind": "workday",
-          "title": "Project Manager, AI Research",
-          "published_hint": "Posted 9 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"6003eb7d64127e95\">\nTITLE: Project Manager, AI Research\nBODY: Project Manager, AI Research — Otaniemi, Espoo, Finland — R48792 — Posted 9 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "f66b18d1252b1b54",
-          "index_hash": "e861ed1ae85d766d",
-          "content_hash": "684b87c7babcdcd5",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Staff-Scientist-in-Computational-Water-and-Food-Systems-Research_R48925-1",
-          "source_kind": "workday",
-          "title": "Staff Scientist in Computational Water and Food Systems Research",
-          "published_hint": "Posted 19 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"f66b18d1252b1b54\">\nTITLE: Staff Scientist in Computational Water and Food Systems Research\nBODY: Staff Scientist in Computational Water and Food Systems Research — Otaniemi, Espoo, Finland — R48925 — Posted 19 Days Ago Application deadline: 2027-01-07 — At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future.The School of Engineering, Department of Built Environment is looking for aStaff Scientist in Computational Water and Food Systems Researchfor a permanent position.Research environment and dutiesThe position is located in the Water and Environmental Engineering research group (WAT), whose research and teaching cover water resources management, global water and food systems, environmental hydraulics, and water and wastewater engineering. WAT’s research infrastructure rests on three pillars: campus laboratories (analytics, hydraulics), field monitoring systems, and data infrastructure. The Staff Scientist will be the key person for the data infrastructure pillar, which covers high-performance computing, research software practices, and research data management and open publication. The role serves the whole group and, through university-level research data support, also the department and school. In addition, the Staff Scientist will carry out research on global water and food systems in close collaboration with Professor Matti Kummu and the Water and Development Research Group.Your responsibilities include:development, maintenance and support of the data and computing infrastructure of the WAT group, including high-performance computing (CSC), parallel computing, version control and data publication servicessupporting and training researchers at all career stages in scientific computing, coding, research software practices and research data management, and promoting open code and data according to the FAIR principlessupporting the responsible adoption of AI tools in research workflowscontributing to research data support at department, school and university levelactive research on global water and food systems, including the development and application of global, spatially explicit food system models, resulting in publications in high-impact journalsadvising BSc, MSc and doctoral students, and acting as line manager of doctoral researchersteaching on BSc- and MSc-level courses in water, environmental and computational topics, in Finland’s national languages and in Englishapplying for competitive research funding, contributing to the preparation of funding applications, and participating in the implementation of national and international research projectsWhat you bringTo thrive in this role, you will need:a doctoral degree in water resources, environmental engineering, physical geography, geoinformatics or a related fielddemonstrated research expertise in global water and food systems, shown by peer-reviewed publications in high-impact journalsexperience in developing and applying global, spatially explicit food system models, including integrating crop production, water use and environmental impact datastrong, documented experience in high-performance computing (preferably in CSC environments), parallel computing and processing large geospatial datasetsseveral years of experienc\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "239caa336ec74f76",
-          "index_hash": "0411a23fa52482a1",
-          "content_hash": "1386417e956588f2",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Summer-Jobs-at-the-Department-of-Information-and-Communications-Engineering-2027_R49062-1",
-          "source_kind": "workday",
-          "title": "Summer Jobs at the Department of Information and Communications Engineering 2027",
-          "published_hint": "Posted 9 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"239caa336ec74f76\">\nTITLE: Summer Jobs at the Department of Information and Communications Engineering 2027\nBODY: Summer Jobs at the Department of Information and Communications Engineering 2027 — Otaniemi, Espoo, Finland — R49062 — Posted 9 Days Ago — Application deadline: 2027-02-01 — The Department of Information and Communications Engineering (DICE) is now looking for Bachelor or Master students for several SUMMER JOB POSITIONS FOR RESEARCH AND TEACHING ASSISTANTS How to apply? Please submit your application through our recruitment system by using the &#34;Apply now!” link at the bottom of this page. Please note: Aalto University’s employees should apply for the position via our internal HR system Workday (Internal Jobs) by using their existing Workday user account (not via the external webpage for open positions). If you are a student or visitor at Aalto University, please apply with your personal email address (not aalto.fi) via Aalto University open positions Please include the following documents in your application:CVApplication letter – please include a brief introduction of yourself and preferred start and end dates for employmentTranscript of records Please note that the application and attached documents should be in English. You can apply for min. 1 and max. 3 of the open positions. You will be asked to prioritize your choices, using the position codes. You will find each position code after the name of the position in the list below - please remember your choices when you move forward with your application. Depending on the position, the summer job can last for max. 4 months and is carried out between May and September 2027. There are also positions, which have a possibility for 6-month master thesis position. Please note that these positions are available for Bachelor and Master level students only. The salary will be 2228 €–2622 € per month depending on the level of education and position type. Since our research groups are highly international, good English skills are required. If you are interested in any of the positions, we are really looking forward to hearing from you – please submit your application as soon as possible, but at the latest on 31.1.2027. We will start reviewing candidates immediately, and the positions will be filled as soon as suitable candidates are found. Aalto University reserves the right for justified reasons to leave the positions open, to extend the application period and to consider candidates who have submitted their application outside the application period. In any recruitment process related questions, please contact hr-elec&#64;aalto.fi and include “DICE Summer Jobs 2027” in the email title. In case of questions regarding a specific position, please contact the academic personnel mentioned below after each position. PLEASE FIND DETAILED DESCRIPTIONS OF OUR OPEN POSITIONS BELOW: Research Assistant in Technical Psychoacoustics [DICESUMMER 01_AREND] We are seeking a student research assistant for a 3-month summer position in 2027 to support ongoing work in the Technical Psychoacoustics research group at the Aalto Acoustics Lab. The exact tasks will depend on current projects and the background of the candidate, and can include preparation, execution, and analysis of psychoacoustic experiments, acoustic measurements, and assistance in research projects involving audio, acoustics, perception, and machine learning. This position offers an opportunity to gain hands-on experience in interdisciplinary resear\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "e1e9dd4e4cd62e82",
-          "index_hash": "a286343bade57976",
-          "content_hash": "155b32a54e8d6ef3",
-          "url": "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/XMLNAME-2027-Summer-Jobs-at-the-Department-of-Electronics-and-Nanoengineering_R48940-4",
-          "source_kind": "workday",
-          "title": "2027 Summer Jobs at the Department of Electronics and Nanoengineering",
-          "published_hint": "Posted 14 Days Ago",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"e1e9dd4e4cd62e82\">\nTITLE: 2027 Summer Jobs at the Department of Electronics and Nanoengineering\nBODY: 2027 Summer Jobs at the Department of Electronics and Nanoengineering — Otaniemi, Espoo, Finland — R48940 — Posted 14 Days Ago\n</UNTRUSTED_SCRAPED_POSTING>"
+          "job_id": "5888d6b15a61c4cc",
+          "index_hash": "077361a6c529e88f",
+          "content_hash": "f9e8a503d1e81fa8",
+          "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
+          "source_kind": "html",
+          "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"5888d6b15a61c4cc\">\nTITLE: Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor\nBODY: Open positions Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor 7.12.2026 Application closes on 18.1.2027 Unit School of Science Job category Other teaching and research personnel At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future. The School of Science is inviting applications for a Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society. About the position We are looking for a postdoctoral researcher in cryogenic superconducting digital electronics for quantum computing. The project will involve development of energy-efficient single-flux-quantum (ERSFQ) circuits that operate at millikelvin temperatures alongside superconducting qubits, performing readout and control directly in the cryogenic environment. The work covers Josephson junction circuit design and modelling, layout for superconducting fabrication processes tailored for the in-house fab and/or foundries, and cryogenic characterization. Your network and team You will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit physics, quantum-circuit theory, cryogenic microwave engineering, nanofabrication and data-driven experimentation. VTT is integrated in the project, and QCD collaborates closely with leading national and international partners. The group's entrepreneurial track record includes spinouts and alumni-linked companies such as IQM, QMill, Quanscient and Arctic Instruments. Key responsibilities Design and simulation of circuits including but not limited to SFQ logic blocks, flux comparators, and on-chip digital phase detectors. Build SFQ logic circuit for generation of control signals based on feedback from other SFQ blocks. Develop accurate Josephson junction circuit models, including bias network design (current-limiting junctions and bias inductors) and timing analysis. Build and verify cell libraries and layouts for superconducting fabrication processes optimized for millikelvin operation, including low-critical-current junctions and high kinetic-inductance layers. Assess and mitigate the effects of placing SFQ circuits near qubits: power dissipation and heat load at the mixing-chamber stage, quasiparticle generation and poisoning, flux trapping, crosstalk, and shielding. Contribute to multilayer, flip-chip and multi-chip-module integration of SFQ logic, control, and readout with qubit chips. Carry out cryogenic measurements in dilution refrigerators, and benchmark readout fidelity,\n</UNTRUSTED_SCRAPED_POSTING>"
         }
       ],
-      "title_only_items": [],
-      "removed_urls": [],
+      "title_only_items": [
+        {
+          "job_id": "78ad620f82f88ef0",
+          "index_hash": "033670e671dc2391",
+          "content_hash": "033670e671dc2391",
+          "url": "https://www.aalto.fi/en/open-positions/pre-business-developer-for-future-quantum-tech-startup",
+          "source_kind": "html",
+          "title": "Pre-business developer for future quantum tech startup",
+          "context": "Posted on: 17.12.2026 University Units 17.12.2026 Pre-business developer for future quantum tech startup Closes on: 17.1.2027"
+        }
+      ],
+      "removed_urls": [
+        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4",
+        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Manager--AI-Research_R48792",
+        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Summer-Jobs-at-the-Department-of-Information-and-Communications-Engineering-2027_R49062-1",
+        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/XMLNAME-2027-Summer-Jobs-at-the-Department-of-Electronics-and-Nanoengineering_R48940-4"
+      ],
       "inline_diff_lines": []
     },
     {
@@ -715,22 +248,177 @@
       "context_required": true,
       "status": "ok",
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
-      "total_candidates_on_page": 2,
+      "total_candidates_on_page": 4,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [
+        {
+          "job_id": "4912b9f1a4449a16",
+          "index_hash": "550c7727ed41b77b",
+          "content_hash": "550c7727ed41b77b",
+          "url": "https://ats.talentadore.com/apply/erityisopetuksen-lehtori-2-kpl/ZQ5kLW",
+          "source_kind": "rss",
+          "title": "Erityisopetuksen lehtori (2 kpl)",
+          "context": ""
+        },
+        {
+          "job_id": "352484f3e494945d",
+          "index_hash": "53dd07c93990549d",
+          "content_hash": "53dd07c93990549d",
+          "url": "https://ats.talentadore.com/apply/paatoiminen-tuntiopettaja/m5nMQR",
+          "source_kind": "rss",
+          "title": "Päätoiminen tuntiopettaja",
+          "context": ""
+        }
+      ],
+      "removed_urls": [],
+      "inline_diff_lines": []
+    },
+    {
+      "university_id": "fi-metropolia",
+      "name": "Metropolia UAS – Culture, XR Center & Media",
+      "short_name": "Metropolia",
+      "country": "FI",
+      "city": "Helsinki",
+      "context_required": true,
+      "status": "ok",
+      "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
+      "total_candidates_on_page": 13,
       "truncated_for_next_run": false,
       "full_text_items": [
         {
-          "job_id": "c31eb5eed1b417d0",
-          "index_hash": "3999e806d5df5a3c",
-          "content_hash": "d002e01ad8d7b8dc",
-          "url": "https://ats.talentadore.com/apply/jarjestelmaasiantuntija/mexJXR",
-          "source_kind": "rss",
-          "title": "Järjestelmäasiantuntija",
-          "published_hint": "Tue, 29 Dec 2026 07:02:00 GMT",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"c31eb5eed1b417d0\">\nTITLE: Järjestelmäasiantuntija\nBODY: JavaScript on pois päältä. Salli JavaScript saadaksesi parhaan rekrytointikokemuksen. Hae tähän työpaikkaan Järjestelmäasiantuntija Haemme Lapin korkeakoulukonsernin Tietohallinto ja IT-palvelut -yksikköön järjestelmäasiantuntijaa tietoverkon ylläpito- ja kehittämistehtäviin vakituiseen työsuhteeseen. Aloitus 1.2.2027 tai sopimuksen mukaan. Lapin korkeakoulukonserni (LUC) on kansallisesti ja kansainvälisesti johtava arktisen tutkimuksen ja osaamisen toimija ja edelläkävijä. Strategisia valintojamme ovat globaali arktinen vastuullisuus, kestävä matkailu sekä tulevaisuuden palvelut ja etäisyyksien hallinta. Lapin korkeakoulukonsernin muodostavissa Lapin yliopistossa ja Lapin ammattikorkeakoulussa opiskelee noin 10 000 opiskelijaa ja työskentelee noin 1 100 työntekijää Kemissä, Rovaniemellä ja Torniossa. Tehtävän palvelussuhde on Lapin yliopistossa ja työpiste yliopiston kampuksella Rovaniemellä. Tehtävänäsi on rakentaa entistä turvallisempaa ja sujuvampaa Lapin korkeakoulujen digitaalista arkea! Haemme joukkoomme järjestelmäasiantuntijaa vastaamaan tietoverkkojen ja palomuuriratkaisujen ylläpidosta ja kehittämisestä osana Jatkuvat ICT-palvelut -tiimiä. Tehtävässä työskentelet monipuolisesti tietoverkkoinfrastruktuurin, palomuurien ja verkkotietoturvan parissa sekä osallistut kiinteistöjärjestelmien tietoverkkoyhteyksien sekä sekä konesali- ja laitetilaympäristöjen ylläpitoon ja kehittämiseen. Tehtävä painottuu lähityöhön ja edellyttää liikkumista Lapin yliopiston ja Lapin ammattikorkeakoulun toimipisteiden välillä Rovaniemellä. Osittainen etätyöskentely on mahdollista. Toimit asiantuntijana vikatilanteiden ratkaisemisessa, yhteistyössä eri sidosryhmien kanssa sekä IT-palvelupisteen tukena. Koordinoit verkkoinfrastruktuurin kehittämisprojekteja ja osallistut verkkoinfrastruktuuriin liittyviin hankintaprosesseihin. Lapin korkeakoulukonsernin IT-palvelut toimii tiiviissä yhteistyössä Rovaniemen koulutuskuntayhtymän (REDU) IT-palveluiden kanssa. Tarjoamme sinulle monipuolisen ja vastuullisen asiantuntijatehtävän modernissa IT-ympäristössä. mahdollisuuden tarttua uusiin haasteisiin sekä oppia ja kehittyä osaavassa asiantuntijatiimissä, jossa yhteistyö on tiivistä. innostavan ja kannustavan työympäristön, kattavan perehdytyksen sekä asiantuntijatiimin tuen. modernit työvälineet. monipuolisesti työhyvinvointia tukevat työsuhde-edut. Odotamme sinulta hyviä vuorovaikutus- ja yhteistyötaitoja sekä ratkaisukeskeistä työskentelyotetta. soveltuvaa korkeakoulututkintoa tai muuta tehtävään soveltuvaa koulutusta. vahvaa osaamista tietoverkkojen toiminnasta, nykyaikaisista verkkoteknologioista sekä verkkolaitteista. osaamista palomuuriratkaisuista ja ymmärrystä tietoverkkojen tietoturvasta. ongelmanratkaisutaitoja, järjestelmällisyyttä, oma-aloitteisuutta ja halua kehittää palveluita ja toimintatapoja. sujuvaa suomen kielen taitoa sekä riittäviä englannin kielen valmiuksia teknisen dokumentaation hyödyntämiseen. voimassa olevaa B-luokan ajokorttia ja valmiutta liikkua työtehtävissä toimipisteiden välillä Rovaniemellä. Lisäksi arvostamme kokemusta VPN-ratkaisuista. kokemusta langattomista verkoista ja niiden ylläpidosta. kokemusta Linux- tai Windows-palvelinten ylläpidosta. ymmärrystä konesali- ja runkoverkkoratkaisuista. kokemusta tietoverkkojen valvonnasta, lokituksesta ja häiriönselvityksestä. skriptaus- ja automaatio-osaamista ylläpito- ja kehitystehtävi\n</UNTRUSTED_SCRAPED_POSTING>"
+          "job_id": "ec31135653096772",
+          "index_hash": "343dfbda50538fde",
+          "content_hash": "a13ec05da8ac5290",
+          "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/digitalisation",
+          "source_kind": "html",
+          "title": "Digitalisation",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"ec31135653096772\">\nTITLE: Digitalisation\nBODY: Digitalisation Forerunning digital transformation Rapid technological development and digital transformation bring new opportunities, but at the same time challenge us to continuously renew our operations. Our goal is to be a forerunner in this transformation. We use data, artificial intelligence and other digital solutions to support Metropolia's strategic management and decision-making. Metropolia has strong expertise in developing digital services and products, which is why the digital solutions developed by Metropolia are also widely used in the Finnish higher education sector. We participate actively in the digital transformation at the national and the EU level. Our steps in digitalisation Helsinki XR Center XR Center is an incubator for talent, an inspiring cultural hub of co-creation and learning for artists, entrepreneurs, engineers, scientists, students and enthusiasts. The aim is to create an XR hub, where students and other operators can come together with XR experts, collaborators, companies and visitors. Helsinki XR Center web pages Digivisio 2030 Digivisio 2030 is a joint project of Finnish higher education institutions aiming to create a future for learning that benefits higher education institutions, learners and the society as a whole. The goal is a new era of learning where everyone can learn more easily and flexibly. The project is coordinated by Metropolia and Aalto University. See Digivisio website. Contact us Director of it-business Pasi Hotari Director, IT Business Pasi.Hotari@metropolia.fi +358504872112 Show profile in People Finder (opens a new tab) Digitalisation Eeva Viitanen Director, Strategic Development Eeva.Viitanen@metropolia.fi +358400465953 Show profile in People Finder (opens a new tab) Digital learning solutions Kimmo Leiviskä Specialist Kimmo.Leiviska@metropolia.fi +358505708837 Show profile in People Finder (opens a new tab)\n</UNTRUSTED_SCRAPED_POSTING>"
+        },
+        {
+          "job_id": "9bc78d25aa129e72",
+          "index_hash": "596bcb60149892fc",
+          "content_hash": "0e32ba5674866704",
+          "url": "https://www.metropolia.fi/fi/metropoliasta/nain-toimimme/digitalisaatio",
+          "source_kind": "html",
+          "title": "Digitalisaatio",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"9bc78d25aa129e72\">\nTITLE: Digitalisaatio\nBODY: Digitalisaatio Digitalisaation edelläkävijä Nopea teknologinen kehitys ja digitaalinen murros tuovat uusia mahdollisuuksia, mutta haastavat samalla jatkuvaan uudistumiseen. Tavoitteenamme on olla edelläkävijä tässä murroksessa. Käytämme dataa, tekoälyä ja muita digitaalisia ratkaisuja Metropolian strategisen johtamisen ja päätöksenteon tukena. Metropoliassa on vahvaa osaamista digitaalisten palveluiden ja tuotteiden kehittäjänä, ja siksi meidän kehittämiä digiratkaisuja hyödynnetään laajalti myös Suomen korkeakoulukentällä. Haluamme myös osallistua aktiivisesti yhteiskunnan digitaaliseen uudistamiseen niin kansallisesti kuin Euroopan unionin tasolla. Digiaskeleitamme Korkeakoulutuksen Digivisio 2030 Digivisio 2030 on kaikkien Suomen korkeakoulujen yhteinen hanke, joka avaa oppimisen kansalliset tietovarannot yksilön ja yhteiskunnan käyttöön. Hanketta koordinoivat vastuukorkeakouluina Metropolia Ammattikorkeakoulu ja Aalto-yliopisto. Tutustu Digivisio-sivustoon Digitaalinen valintakoe Metropolian tuottama digitaalinen valintakoepalvelu mahdollistaa turvalliset, yhdenvertaiset, vertailukelpoiset ja skaalautuvat valintakokeet eri aloille ja hakijoille. Digitaalinen valintakoepalvelu on nykyään käytössä koko korkeakoulusektorilla. Vuodesta 2019 lähtien yli 500 000 korkeakouluhakijaa on tehnyt kokeensa digitaalisella valintakokeella. Lue lisää valintakokeesta Peppi Peppi on kattava palvelukokonaisuus korkeakoulun opintojen, opetuksen ja niihin liittyvien sähköisten palveluiden hallintaan. Metropolia ja Tampereen ammattikorkeakoulu omistavat Peppi-palvelukokonaisuuden lähdekoodin käyttöoikeudet suomalaisella koulutussektorilla. Peppi-konsortio vastaa kehitystyöstä. Tutustu Peppi-konsortion verkkosivuihin Helsinki XR Center Arabian kampuksella toimii XR-teknologioiden osaamisen keskittymä Helsinki XR Center, jossa kohtautetaan luovia tiimejä, startup-yrityksiä sekä suurempia XR-toimijoita ja rahoittajia. Lue lisää Helsinki XR Centeristä ChatGPT ja tekoäly asiantuntijatyössä ChatGPT ja tekoäly asiantuntijatyössä -verkkokoulutus tarjoaa perusteellisen johdatuksen tekoälyn hyödyntämiseen asiantuntijatyössä. Koulutus tarjoaa laajan näkökulman tekoälyn sovelluksiin, työn tuottavuutta parantaviin työkaluihin ja lähtökohtia tekoälyn ja kielimallien käyttöönottoon. Lue lisää ChatGPT ja tekoäly asiantuntijatyössä -täydennyskoulutuksesta Ota yhteyttä ICT-liiketoiminta Johtaja, IT-liiketoiminta +358504872112 Pasi.Hotari [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden) Digitaaliset oppimisratkaisut Asiantuntija +358505708837 Kimmo.Leiviska [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden) Digitalisaation edistäminen Kehitysjohtaja +358400465953 Eeva.Viitanen [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden)\n</UNTRUSTED_SCRAPED_POSTING>"
         }
       ],
       "title_only_items": [],
       "removed_urls": [],
+      "inline_diff_lines": []
+    },
+    {
+      "university_id": "htw-berlin",
+      "name": "HTW Berlin – Gestaltung und Kultur / DE:HIVE",
+      "short_name": "HTW Berlin",
+      "country": "DE",
+      "city": "Berlin",
+      "context_required": true,
+      "status": "ok",
+      "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
+      "total_candidates_on_page": 5,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://www.htw-berlin.de/karriere/jobs/professuren/knr-professur-im-fachgebiet-neu-4-2-1-1-1-1-1-1"
+      ],
+      "inline_diff_lines": []
+    },
+    {
+      "university_id": "no-ntnu",
+      "name": "NTNU – Trondheim Academy of Fine Art & Department of Design",
+      "short_name": "NTNU Trondheim",
+      "country": "NO",
+      "city": "Trondheim",
+      "context_required": true,
+      "status": "ok",
+      "resolved_url": "https://www.ntnu.no/en/vacancies",
+      "total_candidates_on_page": 94,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://www.jobbnorge.no/en/available-jobs/job/310802/phd-candidate-in-artistic-research-digital-environments"
+      ],
+      "inline_diff_lines": []
+    },
+    {
+      "university_id": "se-gu-hdk",
+      "name": "University of Gothenburg – HDK-Valand Academy of Art and Design",
+      "short_name": "GU / HDK-Valand",
+      "country": "SE",
+      "city": "Gothenburg",
+      "context_required": true,
+      "status": "ok",
+      "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
+      "total_candidates_on_page": 48,
+      "truncated_for_next_run": false,
+      "full_text_items": [
+        {
+          "job_id": "04870cd23a15daf0",
+          "index_hash": "30b3ad0b314ed877",
+          "content_hash": "30b3ad0b314ed877",
+          "url": "https://web103.reachmee.com/ext/I005/1035/auth?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
+          "source_kind": "html",
+          "title": "Sign In or Sign Up",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"04870cd23a15daf0\">\nTITLE: Sign In or Sign Up\nBODY: Subscribe Sign In or Sign Up Search List of available jobs. The headings can be sorted by clicking on them. Published to Vacancies Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik Published to: 2027-01-15 15/01/2027 Postdoctoral Researcher in Ecosystem Science Published to: 2027-02-17 17/02/2027 Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime Published to: 2027-01-20 20/01/2027 Researcher Published to: 2027-01-07 07/01/2027 Research Assistant in the ERC‑funded project THINGSTIGATE Published to: 2027-01-11 11/01/2027 Research Assi\n</UNTRUSTED_SCRAPED_POSTING>"
+        },
+        {
+          "job_id": "46666e411b255adf",
+          "index_hash": "cdc14464675cb0c0",
+          "content_hash": "cdc14464675cb0c0",
+          "url": "https://web103.reachmee.com/ext/I005/1035/subscribe?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
+          "source_kind": "html",
+          "title": "Subscribe",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"46666e411b255adf\">\nTITLE: Subscribe\nBODY: Subscribe Sign In or Sign Up Search List of available jobs. The headings can be sorted by clicking on them. Published to Vacancies Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik Published to: 2027-01-15 15/01/2027 Postdoctoral Researcher in Ecosystem Science Published to: 2027-02-17 17/02/2027 Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime Published to: 2027-01-20 20/01/2027 Researcher Published to: 2027-01-07 07/01/2027 Research Assistant in the ERC‑funded project THINGSTIGATE Published to: 2027-01-11 11/01/2027 Research Assi\n</UNTRUSTED_SCRAPED_POSTING>"
+        }
+      ],
+      "title_only_items": [
+        {
+          "job_id": "17bb310f672649b8",
+          "index_hash": "19faa04b769b65cc",
+          "content_hash": "19faa04b769b65cc",
+          "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41963",
+          "source_kind": "html",
+          "title": "Doktorandplats i plasmafysik",
+          "context": "Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik"
+        },
+        {
+          "job_id": "70cb16876897ea57",
+          "index_hash": "8d8b72e5cb8f321f",
+          "content_hash": "8d8b72e5cb8f321f",
+          "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42327",
+          "source_kind": "html",
+          "title": "Doctoral student in plasma physics",
+          "context": "Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics"
+        }
+      ],
+      "removed_urls": [],
+      "inline_diff_lines": []
+    },
+    {
+      "university_id": "se-lu-malmo",
+      "name": "Lund University – Malmö Art Academy & Industrial Design",
+      "short_name": "Lund / Malmö Art",
+      "country": "SE",
+      "city": "Malmö / Lund",
+      "context_required": true,
+      "status": "ok",
+      "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
+      "total_candidates_on_page": 83,
+      "truncated_for_next_run": false,
+      "full_text_items": [],
+      "title_only_items": [],
+      "removed_urls": [
+        "https://lu.varbi.com/en/what:job/jobID:994324/type:job/where:4/apply:1"
+      ],
       "inline_diff_lines": []
     }
   ],
@@ -758,7 +446,7 @@
       "jobs_url": "https://www.hbksaar.de/stellenausschreibungen",
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
       "status": "js_shell",
-      "zero_streak": 1,
+      "zero_streak": 2,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "hbksaar.de",
@@ -787,7 +475,7 @@
       "jobs_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "status": "js_shell",
-      "zero_streak": 12,
+      "zero_streak": 13,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "staedelschule.de",
@@ -801,7 +489,7 @@
       "jobs_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "status": "js_shell",
-      "zero_streak": 12,
+      "zero_streak": 13,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "udk-berlin.de",
@@ -816,7 +504,7 @@
       "jobs_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
       "resolved_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
       "status": "js_shell",
-      "zero_streak": 12,
+      "zero_streak": 13,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "fh-muenster.de",
