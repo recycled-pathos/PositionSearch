@@ -3,9 +3,46 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2026-12-31T19:10:58Z</updated>
+  <updated>2027-01-01T03:08:25Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:baeea1636e31fa33</id>
+    <title>[DE · HfMT Hamburg / ligeti zentrum] Artists and Scientists in Residence 2027: Where Sound Shapes Space</title>
+    <link href="https://www.hfmt-hamburg.de/en/hochschule/aktuelles/newsroom/article/residency-2027-jetzt-bewerben-1000" rel="alternate" />
+    <updated>2027-01-01T03:08:25Z</updated>
+    <author>
+      <name>Hochschule für Musik und Theater Hamburg (ligeti zentrum)</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="creative_tech" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Original: Artists and Scientists in Residence 2027: „Where Sound Shapes Space“ | Location: Hamburg | Pay grade: €1,200/month net + accommodation | Deadline: 2027-01-10 | 3-month interdisciplinary residency (€1,200/mo + housing) developing interactive sound sculptures, spatial audio, wireless speakers, or generative soundscapes.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:acb36fc74682323c</id>
+    <title>[US · Pima Community College] Instructional Faculty - Art (New Media, Painting/ Drawing)</title>
+    <link href="https://www.higheredjobs.com/faculty/details.cfm?JobCode=179646247" rel="alternate" />
+    <updated>2027-01-01T03:08:25Z</updated>
+    <author>
+      <name>Pima Community College</name>
+    </author>
+    <category term="new_media_art" />
+    <category term="tech_and_design" />
+    <summary>Proactive discovery | Location: Tucson | Pay grade: $48,038 - $73,779/year | Deadline: 2027-02-15 | Full-time faculty position teaching new media, time-based media, and foundational studio art while developing new media facilities and courses.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:66d7213dfcd13337</id>
+    <title>[DE · LUH IMES] Research Associate in Learning &amp; Control / Robotics &amp; Sensor Fusion (TV-L E13)</title>
+    <link href="https://www.imes.uni-hannover.de/en/institute/job-vacancies" rel="alternate" />
+    <updated>2027-01-01T03:08:25Z</updated>
+    <author>
+      <name>Leibniz University Hannover — Institute of Mechatronic Systems</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Original: Research Associate in the field of Learning &amp; Control (salary scale 13 TV-L, 100 %) | Location: Hannover | Pay grade: TV-L E13 (100%) | Deadline: 2027-01-04 | Full-time TV-L E13 research associate (PhD-track) developing learning-based control, sensor fusion, and test rigs for robotics and mechatronic systems.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:b09a86f98840c403</id>
     <title>[SE · LTU] Postdoc Position in Robotics and Artificial Intelligence</title>
@@ -944,42 +981,5 @@
     <category term="creative_tech" />
     <category term="tech_and_design" />
     <summary>Proactive discovery | Location: Gothenburg | Pay grade: 35,725 SEK/mo | Deadline: 2027-02-01 | Fully funded 4-year PhD position designing and evaluating interactive digital-twin human-machine interfaces and demonstrators.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:77856e5ef6a27d23</id>
-    <title>[SE · Luleå Univ. of Tech] PhD Student in Robotics and Artificial Intelligence</title>
-    <link href="https://web103.reachmee.com/ext/I003/583/job?job_id=10837&amp;lang=UK&amp;site=6&amp;validator=e4575239eb8c0828707e2b716f86c5f8" rel="alternate" />
-    <updated>2026-12-24T19:08:51Z</updated>
-    <author>
-      <name>Luleå University of Technology</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 4-year PhD in spatial and physical AI, multi-sensor fusion, active perception, and autonomous field robotics.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:4e68d51b41ee4417</id>
-    <title>[DE · ABK Stuttgart] Academic Staff Member for Architecture &amp; Digital Design (50% E13)</title>
-    <link href="https://stelle.pro/jobposting/b10ec1968ca1ee320e1cf4335e5ca5186377c1360" rel="alternate" />
-    <updated>2026-12-24T11:06:35Z</updated>
-    <author>
-      <name>Staatliche Akademie der Bildenden Künste Stuttgart</name>
-    </author>
-    <category term="tech_and_design" />
-    <category term="creative_tech" />
-    <category term="electronics_workshops" />
-    <summary>Original: Akademische*n Mitarbeiter*in für Architektur und Digitales Entwerfen (d/w/m) | Location: Stuttgart | Pay grade: TV-L E13 | Deadline: 2027-01-31 | 3-year E13 staff role in computational design, Python OOP, and 1:1 digital fabrication at ABK Stuttgart.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:72c6a30110a905fc</id>
-    <title>[DE · HfG Karlsruhe] Artistic Staff Member in Artistic Photography (Media Art, 50% E13)</title>
-    <link href="https://hfg-karlsruhe.de/aktuelles/stellenausschreibung-kuenstlerischer-mitarbeiter-kuenstlerische-mitarbeiterin-kuenstlerische-fotografie-mwithd-bewerbungsschluss-25127/" rel="alternate" />
-    <updated>2026-12-24T11:06:35Z</updated>
-    <author>
-      <name>Staatliche Hochschule für Gestaltung Karlsruhe</name>
-    </author>
-    <category term="new_media_art" />
-    <category term="tech_and_design" />
-    <summary>Original: Stellenausschreibung: Künstlerischer Mitarbeiter / Künstlerische Mitarbeiterin Künstlerische Fotografie (m/w/d) - Bewerbungsschluss 25.1.27 | Location: Karlsruhe | Pay grade: TV-L E13 | Deadline: 2027-01-25 | 50% E13 qualification role in Media Art (Code &amp; Image) teaching imaging techniques and maintaining lab gear.</summary>
   </entry>
 </feed>

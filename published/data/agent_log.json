@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:10:58Z",
+  "generated_at": "2027-01-01T03:08:25Z",
   "last_full_run_at": "2026-12-31T11:06:10Z",
   "recent_runs": [
+    {
+      "ts": "2027-01-01T03:08:25Z",
+      "run_diff_id": "diff-20261231T061346Z",
+      "run_mode": "proactive_and_fixes_only",
+      "model": "Gemini (agent)",
+      "monitored_matched_new": 0,
+      "monitored_rejected_new": 0,
+      "broken_portals_audited": 0,
+      "proactive_added": 3,
+      "proactive_active_total": 104,
+      "total_public_jobs": 239,
+      "web_searches_used": 9,
+      "elapsed_seconds": 55
+    },
     {
       "ts": "2026-12-31T19:10:58Z",
       "run_diff_id": "diff-20261231T061346Z",
@@ -338,20 +352,6 @@
       "total_public_jobs": 134,
       "web_searches_used": 10,
       "elapsed_seconds": 65
-    },
-    {
-      "ts": "2026-12-23T19:08:32Z",
-      "run_diff_id": "diff-20261222T141745Z",
-      "run_mode": "proactive_and_fixes_only",
-      "model": "Gemini Flash (agent)",
-      "monitored_matched_new": 0,
-      "monitored_rejected_new": 0,
-      "broken_portals_audited": 0,
-      "proactive_added": 2,
-      "proactive_active_total": 32,
-      "total_public_jobs": 129,
-      "web_searches_used": 9,
-      "elapsed_seconds": 95
     }
   ],
   "pending_detail_fetch": [
@@ -3063,8 +3063,8 @@
     ]
   },
   "discovery_coverage": {
-    "updated_at": "2026-12-31T19:11:00Z",
-    "seen_external_urls_count": 137,
+    "updated_at": "2027-01-01T03:07:45Z",
+    "seen_external_urls_count": 140,
     "targets": [
       {
         "id": "de-academics-media-art",
@@ -3086,7 +3086,7 @@
         "notes": "AI, sensing, robotics, and computational design roles on academics.de.",
         "last_searched": "2026-12-31T03:03:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-zeit-art-media-prof",
@@ -3128,9 +3128,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "Sound art, acoustics, music informatics, stage/lighting, and AV workshop roles in Germany.",
-        "last_searched": "2026-12-28T11:16:10Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2027-01-01T03:07:30Z",
+        "ready": false,
+        "days_until_ready": 3
       },
       {
         "id": "de-game-xr-vfx-film",
@@ -3140,8 +3140,8 @@
         "english_only": false,
         "notes": "Game art/design, XR/VR/AR, realtime graphics, and VFX roles in Germany.",
         "last_searched": "2026-12-28T19:11:05Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-interamt-public-media-labs",
@@ -3151,8 +3151,8 @@
         "english_only": false,
         "notes": "German public-sector and cultural-institution media/exhibition tech boards.",
         "last_searched": "2026-12-28T19:11:05Z",
-        "ready": false,
-        "days_until_ready": 1
+        "ready": true,
+        "days_until_ready": 0
       },
       {
         "id": "de-art-science-speculative",
@@ -3207,7 +3207,7 @@
         "notes": "Finnish universities and media/fabrication labs.",
         "last_searched": "2026-12-31T03:03:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "eu-euraxess-art-tech",
@@ -3216,9 +3216,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "EURAXESS research/PhD/postdoc calls in the 5 European core countries.",
-        "last_searched": "2026-12-28T11:15:30Z",
-        "ready": true,
-        "days_until_ready": 0
+        "last_searched": "2027-01-01T03:07:30Z",
+        "ready": false,
+        "days_until_ready": 3
       },
       {
         "id": "eu-euraxess-ai-sensing-robotics",
@@ -3260,9 +3260,9 @@
         "cooldown_days": 3,
         "english_only": false,
         "notes": "Canadian research-creation networks and interdisciplinary media labs.",
-        "last_searched": "2026-12-28T19:11:05Z",
+        "last_searched": "2027-01-01T03:07:30Z",
         "ready": false,
-        "days_until_ready": 1
+        "days_until_ready": 3
       },
       {
         "id": "de-university-makerspaces-fablabs",
@@ -3273,7 +3273,7 @@
         "notes": "German TU/FH/art university makerspaces, FabLabs, prototyping & electronics workshops.",
         "last_searched": "2026-12-30T03:01:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "de-museums-media-art-tech",
@@ -3284,7 +3284,7 @@
         "notes": "German media-art centers, museums, and cultural-tech institutions.",
         "last_searched": "2026-12-31T03:03:00Z",
         "ready": false,
-        "days_until_ready": 3
+        "days_until_ready": 2
       },
       {
         "id": "de-ai-hci-phd-postdoc",
@@ -3295,7 +3295,7 @@
         "notes": "English-friendly German PhD & research staff roles in HCI, physical computing, and creative AI.",
         "last_searched": "2026-12-30T03:01:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "nordic-fablab-makerspace-workshops",
@@ -3306,7 +3306,7 @@
         "notes": "Nordic university FabLabs, makerspaces, and electronics/prototyping workshops.",
         "last_searched": "2026-12-30T03:01:10Z",
         "ready": false,
-        "days_until_ready": 2
+        "days_until_ready": 1
       },
       {
         "id": "nordic-phd-hci-media-ai",
@@ -3359,9 +3359,9 @@
         "cooldown_days": 5,
         "english_only": false,
         "notes": "Gradual expansion: US higher-ed boards for art-tech & fabrication roles.",
-        "last_searched": "2026-12-26T19:13:00Z",
+        "last_searched": "2027-01-01T03:07:30Z",
         "ready": false,
-        "days_until_ready": 1
+        "days_until_ready": 5
       },
       {
         "id": "us-sound-xr-game-art",
@@ -3383,7 +3383,7 @@
         "notes": "Gradual expansion: South Korea — STRICTLY English-language postings & English-working roles only.",
         "last_searched": "2026-12-31T03:03:00Z",
         "ready": false,
-        "days_until_ready": 5
+        "days_until_ready": 4
       },
       {
         "id": "kr-english-ai-design-labs",

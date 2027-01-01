@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:11:00Z",
+  "updated_at": "2027-01-01T03:07:45Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-30T19:05:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -20,12 +20,12 @@
     "us-sound-xr-game-art": "2026-12-31T11:03:55Z",
     "dk-media-art-design-labs": "2026-12-31T19:10:00Z",
     "ca-art-tech-faculty": "2026-12-28T11:16:10Z",
-    "de-sound-stage-av-tech": "2026-12-28T11:16:10Z",
+    "de-sound-stage-av-tech": "2027-01-01T03:07:30Z",
     "kr-english-ai-design-labs": "2026-12-31T19:10:00Z",
     "de-game-xr-vfx-film": "2026-12-28T19:11:05Z",
-    "eu-euraxess-art-tech": "2026-12-28T11:15:30Z",
-    "ca-hexagram-research-labs": "2026-12-28T19:11:05Z",
-    "us-art-ai-hci-boards": "2026-12-26T19:13:00Z",
+    "eu-euraxess-art-tech": "2027-01-01T03:07:30Z",
+    "ca-hexagram-research-labs": "2027-01-01T03:07:30Z",
+    "us-art-ai-hci-boards": "2027-01-01T03:07:30Z",
     "de-interamt-public-media-labs": "2026-12-28T19:11:05Z",
     "de-art-science-speculative": "2026-12-28T11:16:10Z",
     "kr-english-global-boards": "2026-12-27T03:09:15Z",
@@ -40,22 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:apply.interfolio.com 2027 assistant teaching professor OR lecturer OR visiting professor creative technology OR physical computing OR sound art OR experimental media OR digital fabrication",
-      "ts": "2026-12-29T19:12:00Z"
-    },
-    {
-      "query": "site:sfu.ca OR site:ubc.ca OR site:nscad.ca OR site:etsmtl.ca OR site:uqam.ca job OR career OR technician OR specialist OR lecturer 2027 makerspace OR fabrication OR electronics OR media OR robotics OR audio",
-      "ts": "2026-12-30T03:01:10Z"
-    },
-    {
-      "query": "site:tu-ilmenau.de OR site:uni-paderborn.de OR site:fh-potsdam.de OR site:hs-mainz.de OR site:uni-kassel.de Stellenausschreibung 2027 Elektronik OR Medien OR Prototyping OR Design OR Robotik OR KI",
-      "ts": "2026-12-30T03:01:10Z"
-    },
-    {
-      "query": "site:academics.de/jobs/ OR site:jobs.zeit.de/jobs/ 2027 Bewerbungsfrist Gestaltung OR Medienkunst OR Medientechnik OR Elektronik OR Robotik OR Interaktion OR Sound",
-      "ts": "2026-12-30T03:01:25Z"
-    },
     {
       "query": "site:euraxess.ec.europa.eu/jobs/ 2027 January OR February OR March Germany OR Denmark OR Sweden OR Norway OR Finland robotics OR electronics OR interaction OR media OR sound OR AI",
       "ts": "2026-12-30T03:01:25Z"
@@ -199,6 +183,22 @@
     {
       "query": "site:jobs.dayforcehcm.com OR site:njoyn.com OR site:myworkdayjobs.com Canada 2027 technician OR specialist OR coordinator OR instructor OR professor media OR fabrication OR electronics OR makerspace OR audio OR design",
       "ts": "2026-12-31T19:10:00Z"
+    },
+    {
+      "query": "site:uni-weimar.de OR site:khm.de OR site:th-koeln.de OR site:hs-duesseldorf.de OR site:uni-siegen.de Stellenausschreibung OR Stelle 2027 Elektronik OR Medien OR Prototyping OR Design OR Klang OR KI OR Werkstatt",
+      "ts": "2027-01-01T03:07:35Z"
+    },
+    {
+      "query": "site:kth.se OR site:ntnu.no OR site:uio.no OR site:lu.se OR site:uniarts.se vacancy OR PhD OR engineer OR technician OR lecturer 2027 electronics OR robotics OR interaction OR media OR fabrication OR sound OR AI",
+      "ts": "2027-01-01T03:07:35Z"
+    },
+    {
+      "query": "site:uni-hannover.de OR site:uni-stuttgart.de OR site:tu-chemnitz.de OR site:fh-aachen.de OR site:hsbi.de Stellenausschreibung 2027 Elektronik OR Robotik OR Prototyping OR Medientechnik OR Sensorik OR FabLab OR Werkstatt",
+      "ts": "2027-01-01T03:07:35Z"
+    },
+    {
+      "query": "site:careers.ualberta.ca OR site:carleton.ca OR site:torontomu.ca OR site:dal.ca OR site:ecuad.ca job OR career OR technician OR faculty OR fellowship 2027 makerspace OR fabrication OR electronics OR media OR audio OR creative technology",
+      "ts": "2027-01-01T03:07:35Z"
     }
   ],
   "seen_external_urls": [
@@ -338,6 +338,9 @@
     "https://euraxess.ec.europa.eu/jobs/489734",
     "https://euraxess.ec.europa.eu/jobs/489799",
     "https://euraxess.ec.europa.eu/jobs/489364",
-    "https://nordmedianetwork.org/latest/vacant-positions/postdoctoral-researchers-in-digital-media-computational-methods-and-democracy/"
+    "https://nordmedianetwork.org/latest/vacant-positions/postdoctoral-researchers-in-digital-media-computational-methods-and-democracy/",
+    "https://www.hfmt-hamburg.de/en/hochschule/aktuelles/newsroom/article/residency-2027-jetzt-bewerben-1000",
+    "https://www.higheredjobs.com/faculty/details.cfm?JobCode=179646247",
+    "https://www.imes.uni-hannover.de/en/institute/job-vacancies"
   ]
 }
