@@ -3,9 +3,22 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2027-01-01T19:06:09Z</updated>
+  <updated>2027-01-02T03:04:12Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
+  <entry>
+    <id>urn:art-uni-jobs-de:81078c0a3cf79eb0</id>
+    <title>[SE · LTU Luleå] Senior Research Engineer in Robotics and AI</title>
+    <link href="https://web103.reachmee.com/ext/I003/583/job?site=6&amp;lang=UK&amp;validator=e4575239eb8c0828707e2b716f86c5f8&amp;job_id=10846" rel="alternate" />
+    <updated>2027-01-02T03:04:12Z</updated>
+    <author>
+      <name>Luleå University of Technology</name>
+    </author>
+    <category term="electronics_workshops" />
+    <category term="creative_tech" />
+    <category term="ai_in_art" />
+    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | Full-time research engineer in Robotics &amp; AI lab building autonomous robot hardware, ROS/Python/C++ integration, soldering, and lab electronics inventory.</summary>
+  </entry>
   <entry>
     <id>urn:art-uni-jobs-de:baeea1636e31fa33</id>
     <title>[DE · HfMT Hamburg / ligeti zentrum] Artists and Scientists in Residence 2027: Where Sound Shapes Space</title>
@@ -970,17 +983,5 @@
     <category term="creative_tech" />
     <category term="tech_and_design" />
     <summary>Proactive discovery | Location: Gothenburg | Pay grade: 35,725 SEK/mo | Deadline: 2027-02-01 | Fully funded 4-year PhD position designing and evaluating interactive digital-twin human-machine interfaces and demonstrators.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:77856e5ef6a27d23</id>
-    <title>[SE · Luleå Univ. of Tech] PhD Student in Robotics and Artificial Intelligence</title>
-    <link href="https://web103.reachmee.com/ext/I003/583/job?job_id=10837&amp;lang=UK&amp;site=6&amp;validator=e4575239eb8c0828707e2b716f86c5f8" rel="alternate" />
-    <updated>2026-12-24T19:08:51Z</updated>
-    <author>
-      <name>Luleå University of Technology</name>
-    </author>
-    <category term="ai_in_art" />
-    <category term="electronics_workshops" />
-    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 4-year PhD in spatial and physical AI, multi-sensor fusion, active perception, and autonomous field robotics.</summary>
   </entry>
 </feed>
