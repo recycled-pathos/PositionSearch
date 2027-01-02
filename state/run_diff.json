@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "run_diff_id": "diff-20270101T064800Z",
-  "generated_at": "2027-01-01T06:48:00Z",
+  "run_diff_id": "diff-20270102T060347Z",
+  "generated_at": "2027-01-02T06:03:47Z",
   "summary": {
     "total_universities": 86,
-    "unchanged_count": 70,
-    "changed_count": 11,
-    "broken_or_suspicious_count": 6,
+    "unchanged_count": 74,
+    "changed_count": 7,
+    "broken_or_suspicious_count": 7,
     "deferred_count": 0,
-    "bucket_a_items": 6,
-    "bucket_b_items": 5
+    "bucket_a_items": 4,
+    "bucket_b_items": 0
   },
   "categories": [
     {
@@ -49,7 +49,6 @@
     "dk-aarch",
     "dk-designskolen-kolding",
     "dk-filmskolen",
-    "dk-itu",
     "dk-royal-academy",
     "fi-uniarts",
     "filmakademie-bw",
@@ -58,6 +57,7 @@
     "hbk-braunschweig",
     "hbk-essen",
     "hdm-stuttgart",
+    "hfbk-dresden",
     "hfbk-hamburg",
     "hff-muenchen",
     "hfg-gmuend",
@@ -86,7 +86,9 @@
     "ca-york",
     "dk-aau",
     "fh-potsdam",
+    "fi-aalto",
     "fi-lab",
+    "fi-metropolia",
     "fi-tuni",
     "haw-hamburg",
     "hawk-hildesheim",
@@ -95,11 +97,13 @@
     "hs-duesseldorf-pbsa",
     "hs-hannover",
     "hs-mainz",
+    "htw-berlin",
     "kh-kassel",
     "kh-mainz",
     "no-inn-filmskolen",
     "no-oslomet",
     "no-uib-kmd",
+    "se-gu-hdk",
     "se-umu-uid",
     "th-koeln-kisd",
     "th-nuernberg",
@@ -107,6 +111,53 @@
   ],
   "deferred_uni_ids": [],
   "changed_universities": [
+    {
+      "university_id": "dk-itu",
+      "name": "IT University of Copenhagen (ITU)",
+      "short_name": "ITU Copenhagen",
+      "country": "DK",
+      "city": "Copenhagen",
+      "context_required": false,
+      "status": "ok",
+      "resolved_url": "https://en.itu.dk/about-itu/vacancies",
+      "total_candidates_on_page": 13,
+      "truncated_for_next_run": false,
+      "full_text_items": [
+        {
+          "job_id": "f8c455d48b9e0b31",
+          "index_hash": "d0b1d5be33642fe0",
+          "content_hash": "d0b1d5be33642fe0",
+          "url": "https://delta.hr-manager.net/Agent/Subscription.aspx?customer=ituniversitetet&UIculture=en",
+          "source_kind": "html",
+          "title": "please create a job agent",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"f8c455d48b9e0b31\">\nTITLE: please create a job agent\nBODY: ITU / About ITU / Vacancies Vacancies Position Application deadline 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København 03 January 2027 Infrastrukturspecialist til storage og fagkoordination, Infrastruktur Core, IT-Universitetet i København 05 January 2027 HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København 07 January 2027 IT-Universitetet søger forskningskommunikatør (vikariat) 08 January 2027 Assistant Professor (tenure track) or Associate Professor in Theoretical Computer Science at The IT University of Copenhagen 10 Janua\n</UNTRUSTED_SCRAPED_POSTING>"
+        },
+        {
+          "job_id": "4e4a91fcfac01d89",
+          "index_hash": "066c7e931f4b856e",
+          "content_hash": "066c7e931f4b856e",
+          "url": "https://en.itu.dk/About-ITU",
+          "source_kind": "html",
+          "title": "About ITU",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"4e4a91fcfac01d89\">\nTITLE: About ITU\nBODY: ITU / About ITU / Vacancies Vacancies Position Application deadline 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København 03 January 2027 Infrastrukturspecialist til storage og fagkoordination, Infrastruktur Core, IT-Universitetet i København 05 January 2027 HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København 07 January 2027 IT-Universitetet søger forskningskommunikatør (vikariat) 08 January 2027 Assistant Professor (tenure track) or Associate Professor in Theoretical Computer Science at The IT University of Copenhagen 10 Janua\n</UNTRUSTED_SCRAPED_POSTING>"
+        },
+        {
+          "job_id": "b5b91b5d32ed4ac7",
+          "index_hash": "62f57cc3385398d6",
+          "content_hash": "62f57cc3385398d6",
+          "url": "https://en.itu.dk/sitecore/service/notfound.aspx?item=web%3a%7b38D814F4-A0B4-42D7-B413-6BC3CE913B7D%7d%40en",
+          "source_kind": "html",
+          "title": "Read about ITU's PhD programme here.",
+          "published_hint": "",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"b5b91b5d32ed4ac7\">\nTITLE: Read about ITU's PhD programme here.\nBODY: ITU / About ITU / Vacancies Vacancies Position Application deadline 2 studie- og karrierevejledere der motiveres af at vejlede, udvikle trivselsindsatser og arbejde med potentielle studerende søges til IT-Universitetet i København 03 January 2027 Infrastrukturspecialist til storage og fagkoordination, Infrastruktur Core, IT-Universitetet i København 05 January 2027 HR-konsulent med stærke kompetencer inden for løn, data og digitale løsninger på IT-Universitetet i København 07 January 2027 IT-Universitetet søger forskningskommunikatør (vikariat) 08 January 2027 Assistant Professor (tenure track) or Associate Professor in Theoretical Computer Science at The IT University of Copenhagen 10 Janua\n</UNTRUSTED_SCRAPED_POSTING>"
+        }
+      ],
+      "title_only_items": [],
+      "removed_urls": [],
+      "inline_diff_lines": []
+    },
     {
       "university_id": "dk-kunstakademiet",
       "name": "Royal Danish Academy of Fine Arts – Schools of Visual Arts",
@@ -128,24 +179,6 @@
       ]
     },
     {
-      "university_id": "hfbk-dresden",
-      "name": "Hochschule für Bildende Künste Dresden",
-      "short_name": "HfBK Dresden",
-      "country": "DE",
-      "city": "Dresden",
-      "context_required": false,
-      "status": "ok",
-      "resolved_url": "https://www.hfbk-dresden.de/hochschule/organisation/stellenangebote/",
-      "total_candidates_on_page": 2,
-      "truncated_for_next_run": false,
-      "full_text_items": [],
-      "title_only_items": [],
-      "removed_urls": [
-        "https://jobs.b-ite.com/jobposting/e73e564acadcd3becb98c0e4837f186ad01464340"
-      ],
-      "inline_diff_lines": []
-    },
-    {
       "university_id": "hfg-offenbach",
       "name": "Hochschule für Gestaltung Offenbach am Main",
       "short_name": "HfG Offenbach",
@@ -160,10 +193,10 @@
       "title_only_items": [],
       "removed_urls": [],
       "inline_diff_lines": [
-        "vor 15 Tagen",
-        "vor 18 Tagen",
-        "vor 22 Tagen",
-        "vor 22 Tagen"
+        "vor 16 Tagen",
+        "vor 19 Tagen",
+        "vor 23 Tagen",
+        "vor 23 Tagen"
       ]
     },
     {
@@ -188,58 +221,6 @@
       ]
     },
     {
-      "university_id": "fi-aalto",
-      "name": "Aalto University – School of Arts, Design and Architecture (ARTS)",
-      "short_name": "Aalto ARTS",
-      "country": "FI",
-      "city": "Espoo / Helsinki",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.aalto.fi/en/open-positions",
-      "total_candidates_on_page": 20,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "a9d40952c6637ac2",
-          "index_hash": "577f58c171c400ff",
-          "content_hash": "22019ce98d8a55ee",
-          "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-in-autonomous-superconducting-quantum-processors-cryogenic-measurements-and",
-          "source_kind": "html",
-          "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"a9d40952c6637ac2\">\nTITLE: Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout\nBODY: Open positions Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout 7.12.2026 Application closes on 18.1.2027 Unit School of Science Job category Other teaching and research personnel At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future. The School of Science is inviting applications for a Postdoctoral Researcher in Autonomous Superconducting Quantum Processors: Cryogenic Measurements and Readout At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society. Role and vision Did you recently get your PhD in superconducting circuits and know the dilution refrigerator and the measurement chain inside out? We are looking for a Postdoctoral Researcher to help build an autonomous superconducting quantum processor in the Quantum Computing and Devices (QCD) group at Aalto University. In this position you have a chance to demonstrate some of the first experiments of a quantum-computer technology that can be orders of magnitude more efficient than existing quantum processors. Instead of routing every measurement and control step to room temperature, our long-term vision is to provide readout, reset, control and feedback functions inside the cryogenic environment. If successful, this approach can reduce latency, wiring burden, dissipation and system complexity, and open a new path towards scalable superconducting quantum computers. This research direction, initiated by Prof. Mikko Möttönen, is supported by the Jane and Aatos Erkko Foundation, Research Council of Finland, and the Novo Nordisk Foundation. Why this is an exciting moment Thanks to our ERC-funded research, QCD has developed transmon qubits with coherence reaching the millisecond threshold, low-noise bolometers and high-resolution calorimeters. We have shown that a thermal detector can read out a qubit in a single shot, measured correlations of propagating microwave photons at millikelvin temperatures, and generated thermal states rapidly and on demand. Our recent \"Quantum dial\" arXiv paper introduces a first-generation device that switches a qubit on demand between isolation and strong coupling for reset, control and thermometry. Now these parts have to be measured together, at the lowest powers and in the same cryostat. This postdoc will make that happen: a clean cryogenic setup, a calibrated power scale and reliable qubit measurements that connect the detector, the qubit and the control electronics. Your network and team You will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit p\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "5888d6b15a61c4cc",
-          "index_hash": "077361a6c529e88f",
-          "content_hash": "f9e8a503d1e81fa8",
-          "url": "https://www.aalto.fi/en/open-positions/postdoctoral-researcher-sfq-electronics-for-superconducting-autonomous-quantum-processor",
-          "source_kind": "html",
-          "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"5888d6b15a61c4cc\">\nTITLE: Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor\nBODY: Open positions Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor 7.12.2026 Application closes on 18.1.2027 Unit School of Science Job category Other teaching and research personnel At Aalto University, curiosity moves across disciplines, roles and communities. We bring people together to ask new questions, challenge familiar thinking and turn ideas into impact. Our work is rooted in responsibility, courage and collaboration, and in a shared commitment to shaping a more sustainable future. The School of Science is inviting applications for a Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor At the Department of Applied Physics, our pioneering research in physical sciences creates important industrial applications that hold great technological potential. Our research focuses on Materials physics, Quantum technology, Soft & living matter, and Advanced energy solutions. Topics extend from fundamental research to important applications. We educate future generations of research and development professionals, data specialists, technology experts, inventors, and scientists for industry and society. About the position We are looking for a postdoctoral researcher in cryogenic superconducting digital electronics for quantum computing. The project will involve development of energy-efficient single-flux-quantum (ERSFQ) circuits that operate at millikelvin temperatures alongside superconducting qubits, performing readout and control directly in the cryogenic environment. The work covers Josephson junction circuit design and modelling, layout for superconducting fabrication processes tailored for the in-house fab and/or foundries, and cryogenic characterization. Your network and team You will work in the QCD group with Prof. Mikko Möttönen as your direct superior. QCD has more than 20 members and hundreds of alumni, including professors and chief executives. The team combines superconducting-qubit physics, quantum-circuit theory, cryogenic microwave engineering, nanofabrication and data-driven experimentation. VTT is integrated in the project, and QCD collaborates closely with leading national and international partners. The group's entrepreneurial track record includes spinouts and alumni-linked companies such as IQM, QMill, Quanscient and Arctic Instruments. Key responsibilities Design and simulation of circuits including but not limited to SFQ logic blocks, flux comparators, and on-chip digital phase detectors. Build SFQ logic circuit for generation of control signals based on feedback from other SFQ blocks. Develop accurate Josephson junction circuit models, including bias network design (current-limiting junctions and bias inductors) and timing analysis. Build and verify cell libraries and layouts for superconducting fabrication processes optimized for millikelvin operation, including low-critical-current junctions and high kinetic-inductance layers. Assess and mitigate the effects of placing SFQ circuits near qubits: power dissipation and heat load at the mixing-chamber stage, quasiparticle generation and poisoning, flux trapping, crosstalk, and shielding. Contribute to multilayer, flip-chip and multi-chip-module integration of SFQ logic, control, and readout with qubit chips. Carry out cryogenic measurements in dilution refrigerators, and benchmark readout fidelity,\n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [
-        {
-          "job_id": "78ad620f82f88ef0",
-          "index_hash": "033670e671dc2391",
-          "content_hash": "033670e671dc2391",
-          "url": "https://www.aalto.fi/en/open-positions/pre-business-developer-for-future-quantum-tech-startup",
-          "source_kind": "html",
-          "title": "Pre-business developer for future quantum tech startup",
-          "context": "Posted on: 17.12.2026 University Units 17.12.2026 Pre-business developer for future quantum tech startup Closes on: 17.1.2027"
-        }
-      ],
-      "removed_urls": [
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Employee-for-developing-a-portable-readout-for-anti-counterfeit-labels_R49081-4",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Project-Manager--AI-Research_R48792",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/Summer-Jobs-at-the-Department-of-Information-and-Communications-Engineering-2027_R49062-1",
-        "https://aalto.wd3.myworkdayjobs.com/aalto/job/Otaniemi-Espoo-Finland/XMLNAME-2027-Summer-Jobs-at-the-Department-of-Electronics-and-Nanoengineering_R48940-4"
-      ],
-      "inline_diff_lines": []
-    },
-    {
       "university_id": "fi-lapland",
       "name": "University of Lapland – Faculty of Art and Design",
       "short_name": "Univ. of Lapland",
@@ -250,83 +231,20 @@
       "resolved_url": "https://ats.talentadore.com/positions/7eec1S9/rss?v=2&language=&tags=&notTags=&businessUnits=&notBusinessUnits=&display_description=job_title&categories=tags_and_extras",
       "total_candidates_on_page": 4,
       "truncated_for_next_run": false,
-      "full_text_items": [],
-      "title_only_items": [
-        {
-          "job_id": "4912b9f1a4449a16",
-          "index_hash": "550c7727ed41b77b",
-          "content_hash": "550c7727ed41b77b",
-          "url": "https://ats.talentadore.com/apply/erityisopetuksen-lehtori-2-kpl/ZQ5kLW",
-          "source_kind": "rss",
-          "title": "Erityisopetuksen lehtori (2 kpl)",
-          "context": ""
-        },
+      "full_text_items": [
         {
           "job_id": "352484f3e494945d",
           "index_hash": "53dd07c93990549d",
-          "content_hash": "53dd07c93990549d",
+          "content_hash": "26cf81801f33a845",
           "url": "https://ats.talentadore.com/apply/paatoiminen-tuntiopettaja/m5nMQR",
           "source_kind": "rss",
           "title": "Päätoiminen tuntiopettaja",
-          "context": ""
-        }
-      ],
-      "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "fi-metropolia",
-      "name": "Metropolia UAS – Culture, XR Center & Media",
-      "short_name": "Metropolia",
-      "country": "FI",
-      "city": "Helsinki",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work",
-      "total_candidates_on_page": 13,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "ec31135653096772",
-          "index_hash": "343dfbda50538fde",
-          "content_hash": "a13ec05da8ac5290",
-          "url": "https://www.metropolia.fi/en/about-us/this-is-how-we-work/digitalisation",
-          "source_kind": "html",
-          "title": "Digitalisation",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"ec31135653096772\">\nTITLE: Digitalisation\nBODY: Digitalisation Forerunning digital transformation Rapid technological development and digital transformation bring new opportunities, but at the same time challenge us to continuously renew our operations. Our goal is to be a forerunner in this transformation. We use data, artificial intelligence and other digital solutions to support Metropolia's strategic management and decision-making. Metropolia has strong expertise in developing digital services and products, which is why the digital solutions developed by Metropolia are also widely used in the Finnish higher education sector. We participate actively in the digital transformation at the national and the EU level. Our steps in digitalisation Helsinki XR Center XR Center is an incubator for talent, an inspiring cultural hub of co-creation and learning for artists, entrepreneurs, engineers, scientists, students and enthusiasts. The aim is to create an XR hub, where students and other operators can come together with XR experts, collaborators, companies and visitors. Helsinki XR Center web pages Digivisio 2030 Digivisio 2030 is a joint project of Finnish higher education institutions aiming to create a future for learning that benefits higher education institutions, learners and the society as a whole. The goal is a new era of learning where everyone can learn more easily and flexibly. The project is coordinated by Metropolia and Aalto University. See Digivisio website. Contact us Director of it-business Pasi Hotari Director, IT Business Pasi.Hotari@metropolia.fi +358504872112 Show profile in People Finder (opens a new tab) Digitalisation Eeva Viitanen Director, Strategic Development Eeva.Viitanen@metropolia.fi +358400465953 Show profile in People Finder (opens a new tab) Digital learning solutions Kimmo Leiviskä Specialist Kimmo.Leiviska@metropolia.fi +358505708837 Show profile in People Finder (opens a new tab)\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "9bc78d25aa129e72",
-          "index_hash": "596bcb60149892fc",
-          "content_hash": "0e32ba5674866704",
-          "url": "https://www.metropolia.fi/fi/metropoliasta/nain-toimimme/digitalisaatio",
-          "source_kind": "html",
-          "title": "Digitalisaatio",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"9bc78d25aa129e72\">\nTITLE: Digitalisaatio\nBODY: Digitalisaatio Digitalisaation edelläkävijä Nopea teknologinen kehitys ja digitaalinen murros tuovat uusia mahdollisuuksia, mutta haastavat samalla jatkuvaan uudistumiseen. Tavoitteenamme on olla edelläkävijä tässä murroksessa. Käytämme dataa, tekoälyä ja muita digitaalisia ratkaisuja Metropolian strategisen johtamisen ja päätöksenteon tukena. Metropoliassa on vahvaa osaamista digitaalisten palveluiden ja tuotteiden kehittäjänä, ja siksi meidän kehittämiä digiratkaisuja hyödynnetään laajalti myös Suomen korkeakoulukentällä. Haluamme myös osallistua aktiivisesti yhteiskunnan digitaaliseen uudistamiseen niin kansallisesti kuin Euroopan unionin tasolla. Digiaskeleitamme Korkeakoulutuksen Digivisio 2030 Digivisio 2030 on kaikkien Suomen korkeakoulujen yhteinen hanke, joka avaa oppimisen kansalliset tietovarannot yksilön ja yhteiskunnan käyttöön. Hanketta koordinoivat vastuukorkeakouluina Metropolia Ammattikorkeakoulu ja Aalto-yliopisto. Tutustu Digivisio-sivustoon Digitaalinen valintakoe Metropolian tuottama digitaalinen valintakoepalvelu mahdollistaa turvalliset, yhdenvertaiset, vertailukelpoiset ja skaalautuvat valintakokeet eri aloille ja hakijoille. Digitaalinen valintakoepalvelu on nykyään käytössä koko korkeakoulusektorilla. Vuodesta 2019 lähtien yli 500 000 korkeakouluhakijaa on tehnyt kokeensa digitaalisella valintakokeella. Lue lisää valintakokeesta Peppi Peppi on kattava palvelukokonaisuus korkeakoulun opintojen, opetuksen ja niihin liittyvien sähköisten palveluiden hallintaan. Metropolia ja Tampereen ammattikorkeakoulu omistavat Peppi-palvelukokonaisuuden lähdekoodin käyttöoikeudet suomalaisella koulutussektorilla. Peppi-konsortio vastaa kehitystyöstä. Tutustu Peppi-konsortion verkkosivuihin Helsinki XR Center Arabian kampuksella toimii XR-teknologioiden osaamisen keskittymä Helsinki XR Center, jossa kohtautetaan luovia tiimejä, startup-yrityksiä sekä suurempia XR-toimijoita ja rahoittajia. Lue lisää Helsinki XR Centeristä ChatGPT ja tekoäly asiantuntijatyössä ChatGPT ja tekoäly asiantuntijatyössä -verkkokoulutus tarjoaa perusteellisen johdatuksen tekoälyn hyödyntämiseen asiantuntijatyössä. Koulutus tarjoaa laajan näkökulman tekoälyn sovelluksiin, työn tuottavuutta parantaviin työkaluihin ja lähtökohtia tekoälyn ja kielimallien käyttöönottoon. Lue lisää ChatGPT ja tekoäly asiantuntijatyössä -täydennyskoulutuksesta Ota yhteyttä ICT-liiketoiminta Johtaja, IT-liiketoiminta +358504872112 Pasi.Hotari [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden) Digitaaliset oppimisratkaisut Asiantuntija +358505708837 Kimmo.Leiviska [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden) Digitalisaation edistäminen Kehitysjohtaja +358400465953 Eeva.Viitanen [at] metropolia.fi Katso People Finder - profiili (avaa uuden välilehden)\n</UNTRUSTED_SCRAPED_POSTING>"
+          "published_hint": "Thu, 31 Dec 2026 22:00:00 GMT",
+          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"352484f3e494945d\">\nTITLE: Päätoiminen tuntiopettaja\nBODY: JavaScript on pois päältä. Salli JavaScript saadaksesi parhaan rekrytointikokemuksen. Hae tähän työpaikkaan Päätoiminen tuntiopettaja Etsimme nyt sinua joukkoomme Lapin yliopiston harjoittelukouluun. Lapin yliopiston harjoittelukoulu on yhtenäinen peruskoulu, jonka perustehtäviin kuuluvat laadukas perusopetus, opetusharjoittelun ohjaus, tutkimus-, kokeilu- ja kehittämistoiminta sekä täydennyskoulutus. Harjoittelukoulu toimii tiiviissä yhteistyössä kasvatustieteiden tiedekunnan kanssa mm. kestävyys- ja luontokasvatuspainotteisen (luka) luokanopettaja- ja erityisopettajakoulutuksen kehittämisessä sekä erityisopettaja- ja luokanopettajakoulutuksen aktiivisena kehittäjänä. Koulussamme annetaan painotettua musiikin opetusta vuosiluokilla 3-6. Tehtävänäsi on Tuntiopettajan keskeisenä vastuualueena on yhtenäisen peruskoulun kielitietoinen opetus. Tehtävässä yhdistyvät oppilaiden kielellisen kehityksen tukeminen ja koko kouluyhteisön kielitietoisen opetuksen kehittäminen. Tehtävään kuuluu monialainen yhteistyö eri sidosryhmien kanssa. Opetusvelvollisuus on 24 viikkotuntia. Työhön sisältyy harjoittelukoulun johtosäännön (11-13§) mukaiset opettajakunnan tehtävät. Lisäksi tehtävässä huomioidaan 1.8.2025 voimaan tulleen oppimisen tuen lakiuudistuksen velvoitteet. Tarvittaessa lehtorille voidaan osoittaa myös muuta opetustyötä vuosiluokilla 1-6, johon voi sisältyä opetusharjoitteluiden ohjausta. Tarjoamme sinulle mielenkiintoisia työtehtäviä vakaan organisaation tuomaa turvaa modernit työvälineet mahdollisuuden ammatilliseen kehittymiseen asiantuntevan tiimin tuen hyvän tasapainon työn ja vapaa-ajan välillä kattavan työterveyshuollon liikunta-, kulttuuri- ja hyvinvointiedut. Odotamme sinulta Tehtävään valittattavalta edellytetään luokanopettajan kelpoisuutta. Tehtävään sisältyy kielitietoista opetusta sekä oppimisen ja koulunkäynnin tuen toteuttamista ryhmäkohtaisena tukena. Päätoimisen tuntiopettajan tehtävään voidaan sisällyttää opetusta vuosiluokilla 1-6. Lapin yliopiston harjoittelukoulun johtosäännön 11-13 §:n mukaan harjoittelukoulun opettajilta vaaditaan vähintään opetustoimen henkilöstön kelpoisuusvaatimuksista annetun asetuksen (986/1998) mukainen kelpoisuus. Niiltä osin kuin kyse on yläkouluopetuksesta, johon ei sisälly opetusharjoittelua määräytyvät kelpoisuusvaatimukset samoin kuin kunnallisissa yläkouluissa. Edellytämme monipuolista kokemusta luokanopettajan tehtävistä näyttöä kokeilu- ja kehittämistoiminnasta perusopetuksessa osaamista oppilaslähtöisen teknologian sekä tekoälyn soveltamisesta omassa työssä kokemusta yhteisopettajuudesta ja monipuolisesta yhteistyöstä eri ammattiryhmien kanssa. näyttöä monialaisesta oppilashuollon yhteistyöstä Katsomme eduksi kokemuksen perusopetuksesta eri opetuksenjärjestäjien tehtävissä kokemuksen kansainvälisyystyöstä. näyttöä tutkimus, kokeilu ja kehittamistoiminnasta Hakemuksen liitteet hakukirje CV työtodistukset olennaisimmista työkokemuksista. Työsuhteeseen valitun on esitettävä nähtäväksi lasten kanssa työskentelevien rikostaustan selvittämisestä annetun lain (504/2002) mukainen ote. Lisätietoja tehtävästä Lisätietoja tehtävästä antaa perusopetuksen rehtori Maarit Ala, puh. +358 40 525 2963, etunimi.sukunimi@ulapland.fi . Työpaikan osoite: Nuortenkatu 9, 96100 Rovaniemi Työn kesto: vakituinen alkaen 1.8.2027 Työaika: Kokoaikatyö Koeaika: 6 kk Palkkaus: Palkan lähtötaso on noin 3 794- 4 258 euroa\n</UNTRUSTED_SCRAPED_POSTING>"
         }
       ],
       "title_only_items": [],
       "removed_urls": [],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "htw-berlin",
-      "name": "HTW Berlin – Gestaltung und Kultur / DE:HIVE",
-      "short_name": "HTW Berlin",
-      "country": "DE",
-      "city": "Berlin",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://www.htw-berlin.de/karriere/jobs/professuren/",
-      "total_candidates_on_page": 5,
-      "truncated_for_next_run": false,
-      "full_text_items": [],
-      "title_only_items": [],
-      "removed_urls": [
-        "https://www.htw-berlin.de/karriere/jobs/professuren/knr-professur-im-fachgebiet-neu-4-2-1-1-1-1-1-1"
-      ],
       "inline_diff_lines": []
     },
     {
@@ -338,69 +256,13 @@
       "context_required": true,
       "status": "ok",
       "resolved_url": "https://www.ntnu.no/en/vacancies",
-      "total_candidates_on_page": 94,
+      "total_candidates_on_page": 93,
       "truncated_for_next_run": false,
       "full_text_items": [],
       "title_only_items": [],
       "removed_urls": [
-        "https://www.jobbnorge.no/en/available-jobs/job/310802/phd-candidate-in-artistic-research-digital-environments"
+        "https://www.jobbnorge.no/en/available-jobs/job/312833/postdoctoral-fellow-in-underwater-robotic-perception-and-autonomy"
       ],
-      "inline_diff_lines": []
-    },
-    {
-      "university_id": "se-gu-hdk",
-      "name": "University of Gothenburg – HDK-Valand Academy of Art and Design",
-      "short_name": "GU / HDK-Valand",
-      "country": "SE",
-      "city": "Gothenburg",
-      "context_required": true,
-      "status": "ok",
-      "resolved_url": "https://web103.reachmee.com/ext/I005/1035/main?site=7&validator=9b89bead79bb7258ad55c8d75228e5b7&lang=UK",
-      "total_candidates_on_page": 48,
-      "truncated_for_next_run": false,
-      "full_text_items": [
-        {
-          "job_id": "04870cd23a15daf0",
-          "index_hash": "30b3ad0b314ed877",
-          "content_hash": "30b3ad0b314ed877",
-          "url": "https://web103.reachmee.com/ext/I005/1035/auth?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
-          "source_kind": "html",
-          "title": "Sign In or Sign Up",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"04870cd23a15daf0\">\nTITLE: Sign In or Sign Up\nBODY: Subscribe Sign In or Sign Up Search List of available jobs. The headings can be sorted by clicking on them. Published to Vacancies Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik Published to: 2027-01-15 15/01/2027 Postdoctoral Researcher in Ecosystem Science Published to: 2027-02-17 17/02/2027 Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime Published to: 2027-01-20 20/01/2027 Researcher Published to: 2027-01-07 07/01/2027 Research Assistant in the ERC‑funded project THINGSTIGATE Published to: 2027-01-11 11/01/2027 Research Assi\n</UNTRUSTED_SCRAPED_POSTING>"
-        },
-        {
-          "job_id": "46666e411b255adf",
-          "index_hash": "cdc14464675cb0c0",
-          "content_hash": "cdc14464675cb0c0",
-          "url": "https://web103.reachmee.com/ext/I005/1035/subscribe?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7",
-          "source_kind": "html",
-          "title": "Subscribe",
-          "published_hint": "",
-          "text": "<UNTRUSTED_SCRAPED_POSTING id=\"46666e411b255adf\">\nTITLE: Subscribe\nBODY: Subscribe Sign In or Sign Up Search List of available jobs. The headings can be sorted by clicking on them. Published to Vacancies Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik Published to: 2027-01-15 15/01/2027 Postdoctoral Researcher in Ecosystem Science Published to: 2027-02-17 17/02/2027 Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime Published to: 2027-01-20 20/01/2027 Researcher Published to: 2027-01-07 07/01/2027 Research Assistant in the ERC‑funded project THINGSTIGATE Published to: 2027-01-11 11/01/2027 Research Assi\n</UNTRUSTED_SCRAPED_POSTING>"
-        }
-      ],
-      "title_only_items": [
-        {
-          "job_id": "17bb310f672649b8",
-          "index_hash": "19faa04b769b65cc",
-          "content_hash": "19faa04b769b65cc",
-          "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=41963",
-          "source_kind": "html",
-          "title": "Doktorandplats i plasmafysik",
-          "context": "Published to: 2027-04-15 15/04/2027 Doktorandplats i plasmafysik"
-        },
-        {
-          "job_id": "70cb16876897ea57",
-          "index_hash": "8d8b72e5cb8f321f",
-          "content_hash": "8d8b72e5cb8f321f",
-          "url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42327",
-          "source_kind": "html",
-          "title": "Doctoral student in plasma physics",
-          "context": "Published to: 2027-04-15 15/04/2027 Doctoral student in plasma physics"
-        }
-      ],
-      "removed_urls": [],
       "inline_diff_lines": []
     },
     {
@@ -412,12 +274,13 @@
       "context_required": true,
       "status": "ok",
       "resolved_url": "https://www.lunduniversity.lu.se/vacancies",
-      "total_candidates_on_page": 83,
+      "total_candidates_on_page": 79,
       "truncated_for_next_run": false,
       "full_text_items": [],
       "title_only_items": [],
       "removed_urls": [
-        "https://lu.varbi.com/en/what:job/jobID:994324/type:job/where:4/apply:1"
+        "https://lu.varbi.com/en/what:job/jobID:1000858/type:job/where:4/apply:1",
+        "https://lu.varbi.com/en/what:job/jobID:1003521/type:job/where:4/apply:1"
       ],
       "inline_diff_lines": []
     }
@@ -446,7 +309,7 @@
       "jobs_url": "https://www.hbksaar.de/stellenausschreibungen",
       "resolved_url": "https://www.hbksaar.de/stellenausschreibungen",
       "status": "js_shell",
-      "zero_streak": 2,
+      "zero_streak": 3,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "hbksaar.de",
@@ -475,7 +338,7 @@
       "jobs_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "resolved_url": "https://staedelschule.de/de/aktuelles/stellenangebote",
       "status": "js_shell",
-      "zero_streak": 13,
+      "zero_streak": 14,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "staedelschule.de",
@@ -489,7 +352,7 @@
       "jobs_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "resolved_url": "https://www.udk-berlin.de/universitaet/stellenausschreibungen/aktuelle-jobs/",
       "status": "js_shell",
-      "zero_streak": 13,
+      "zero_streak": 14,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "udk-berlin.de",
@@ -504,10 +367,24 @@
       "jobs_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
       "resolved_url": "https://www.fh-muenster.de/de/msd/ueber-uns/karriere-und-stellenanzeigen",
       "status": "js_shell",
-      "zero_streak": 13,
+      "zero_streak": 14,
       "note": "Page appears to render listings client-side via JS/ATS iframe.",
       "allowed_domains": [
         "fh-muenster.de",
+        "b-ite.com"
+      ]
+    },
+    {
+      "university_id": "fh-potsdam",
+      "short_name": "FH Potsdam",
+      "country": "DE",
+      "jobs_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
+      "resolved_url": "https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam",
+      "status": "zero_jobs",
+      "zero_streak": 6,
+      "note": "",
+      "allowed_domains": [
+        "fh-potsdam.de",
         "b-ite.com"
       ]
     }
