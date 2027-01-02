@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:04:12Z",
+  "updated_at": "2027-01-02T11:13:15Z",
   "entries": {
     "4541a30de9426234": {
       "university_id": "abk-karlsruhe",
@@ -2226,33 +2226,33 @@
       "university_id": "dk-itu",
       "url": "https://delta.hr-manager.net/Agent/Subscription.aspx?customer=ituniversitetet&UIculture=en",
       "title": "please create a job agent",
-      "index_hash": "59f2248ab9eaf323",
-      "content_hash": "59f2248ab9eaf323",
+      "index_hash": "d0b1d5be33642fe0",
+      "content_hash": "d0b1d5be33642fe0",
       "decision": "rejected",
-      "reason": "Non-job navigation/subscription page scraped from ITU vacancies.",
-      "decided_at": "2026-12-21T19:02:54Z",
+      "reason": "Subscription form link ('please create a job agent'), not a specific job posting.",
+      "decided_at": "2027-01-02T11:13:15Z",
       "needs_detail_fetch": false
     },
     "4e4a91fcfac01d89": {
       "university_id": "dk-itu",
       "url": "https://en.itu.dk/About-ITU",
       "title": "About ITU",
-      "index_hash": "c7f3f00f596e0d7c",
-      "content_hash": "c7f3f00f596e0d7c",
+      "index_hash": "066c7e931f4b856e",
+      "content_hash": "066c7e931f4b856e",
       "decision": "rejected",
-      "reason": "Non-job institutional overview page.",
-      "decided_at": "2026-12-21T19:02:54Z",
+      "reason": "Navigation page ('About ITU'), not a specific job posting.",
+      "decided_at": "2027-01-02T11:13:15Z",
       "needs_detail_fetch": false
     },
     "b5b91b5d32ed4ac7": {
       "university_id": "dk-itu",
       "url": "https://en.itu.dk/sitecore/service/notfound.aspx?item=web%3a%7b38D814F4-A0B4-42D7-B413-6BC3CE913B7D%7d%40en",
       "title": "Read about ITU's PhD programme here.",
-      "index_hash": "cb4da8c5f43b1aca",
-      "content_hash": "cb4da8c5f43b1aca",
+      "index_hash": "62f57cc3385398d6",
+      "content_hash": "62f57cc3385398d6",
       "decision": "rejected",
-      "reason": "Non-job broken 404/info page.",
-      "decided_at": "2026-12-21T19:02:54Z",
+      "reason": "Broken/not-found informational page about PhD programme, not a job posting.",
+      "decided_at": "2027-01-02T11:13:15Z",
       "needs_detail_fetch": false
     },
     "0816c698c04faf7d": {
@@ -12787,11 +12787,11 @@
       "url": "https://ats.talentadore.com/apply/paatoiminen-tuntiopettaja/m5nMQR",
       "title": "Päätoiminen tuntiopettaja",
       "index_hash": "53dd07c93990549d",
-      "content_hash": "53dd07c93990549d",
-      "decision": "needs_detail_fetch",
-      "reason": "Title-only RSS entry from University of Lapland without discipline context; fetch full posting to check Art/Design/Media relevance.",
-      "decided_at": "2027-01-01T11:05:20Z",
-      "needs_detail_fetch": true
+      "content_hash": "26cf81801f33a845",
+      "decision": "rejected",
+      "reason": "Primary school (grades 1-6) general classroom teacher requiring Finnish teacher qualification; outside art, media, design, electronics, or AI research.",
+      "decided_at": "2027-01-02T11:13:15Z",
+      "needs_detail_fetch": false
     },
     "ec31135653096772": {
       "university_id": "fi-metropolia",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:04:30Z",
+  "updated_at": "2027-01-02T11:13:00Z",
   "suggestions": [
     {
       "university_id": "ca-ecuad",
@@ -125,6 +125,16 @@
       "university_id": "fi-metropolia",
       "issue": "Crawler on https://www.metropolia.fi/en/about-us/this-is-how-we-work surfaces static informational pages (/digitalisation, /digitalisaatio) instead of open job postings.",
       "suggestion": "Point fi-metropolia jobs_url to Metropolia's actual recruitment portal (Kuntarekry / Laura / metropolia.fi/en/about-us/careers) and exclude /this-is-how-we-work/ info pages."
+    },
+    {
+      "university_id": "fh-potsdam",
+      "issue": "Official page https://www.fh-potsdam.de/hochschule-karriere/karriere/stellenangebote-fh-potsdam reports zero_jobs (streak 6) while project positions occasionally post on jobs.b-ite.com.",
+      "suggestion": "Verified official page genuinely lists no open faculty/staff/admin jobs right now; when active, BITE postings live on jobs.b-ite.com (already in allowed_domains)."
+    },
+    {
+      "university_id": "dk-itu",
+      "issue": "Scraper on https://en.itu.dk/about-itu/vacancies ingested 3 non-job links (Subscription.aspx, /About-ITU, /sitecore/service/notfound.aspx) instead of individual vacancy links.",
+      "suggestion": "Exclude Subscription.aspx, /About-ITU, and /sitecore/service/notfound.aspx on dk-itu, and poll ITU's HR-Manager vacancy feed directly (delta.hr-manager.net)."
     }
   ]
 }

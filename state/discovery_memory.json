@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T03:04:00Z",
+  "updated_at": "2027-01-02T11:13:00Z",
   "targets_last_searched": {
     "de-academics-media-art": "2026-12-30T19:05:30Z",
     "de-zkm-ars-institutes": "2026-12-19T18:07:30Z",
@@ -40,42 +40,6 @@
     "us-art-tech-fellowships-postdocs": "2026-12-29T03:10:35Z"
   },
   "exploratory_queries": [
-    {
-      "query": "site:academics.de/jobs/ 2027 KI OR Computer Vision OR Robotik OR Prototyping OR Game OR Animation OR Audiovisuelle OR Creative",
-      "ts": "2026-12-31T03:03:15Z"
-    },
-    {
-      "query": "site:udk-berlin.de OR site:kh-berlin.de OR site:hfg-karlsruhe.de OR site:hfg-offenbach.de OR site:kunsthochschulekassel.de Stellenausschreibung 2027 OR Bewerbungsfrist",
-      "ts": "2026-12-31T03:03:15Z"
-    },
-    {
-      "query": "site:laura.fi/en/vacancies/ OR site:academicpositions.com/ad/tampere-university/ 2027 Research Software Engineer OR media OR electronics OR robotics OR AI OR FabLab",
-      "ts": "2026-12-31T03:03:15Z"
-    },
-    {
-      "query": "site:universityaffairs.ca/career-advice-and-jobs/ OR site:academicwork.ca/jobs/ OR site:ubc.wd10.myworkdayjobs.com 2027 media OR fabrication OR electronics OR makerspace OR creative technology OR audio",
-      "ts": "2026-12-31T03:03:15Z"
-    },
-    {
-      "query": "site:jobbnorge.no/en/available-jobs/job/ OR site:phd.tech.au.dk/for-applicants/ OR site:web103.reachmee.com 2027 interaction OR media OR sound OR robotics OR electronics OR AI",
-      "ts": "2026-12-31T03:03:15Z"
-    },
-    {
-      "query": "site:deutsches-museum.de OR site:bundeskunsthalle.de OR site:hmkv.de OR site:mkghamburg.de OR site:hamburgerbahnhof.de Stellenausschreibung OR Stelle 2027 Technik OR Medien OR Ausstellung OR Elektronik OR Digital",
-      "ts": "2026-12-31T11:03:55Z"
-    },
-    {
-      "query": "site:academics.de/jobs/ OR site:jobs.zeit.de/jobs/ 2027 Werkstattleitung OR Medienwerkstatt OR Elektronikwerkstatt OR FabLab OR Medientechnik OR Medienkunst OR Klangkunst",
-      "ts": "2026-12-31T11:04:05Z"
-    },
-    {
-      "query": "site:stellen.uni-hamburg.de OR site:karriere.kit.edu OR site:jobs.uni-tuebingen.de OR site:karriere.tu-darmstadt.de OR site:stellen.fau.de 2027 Elektronik OR Prototyping OR Robotik OR Medien OR FabLab OR Sensorik",
-      "ts": "2026-12-31T11:04:05Z"
-    },
-    {
-      "query": "site:jobportal.ku.dk OR site:employment.ku.dk OR site:dtu.dk/english/about/job-and-career OR site:aau.dk/job OR site:itu.dk/about-itu/vacancies 2027 PhD OR technician OR engineer OR assistant robotics OR electronics OR interaction OR media OR sound OR AI",
-      "ts": "2026-12-31T11:04:05Z"
-    },
     {
       "query": "site:varbi.com/en/what:job/ OR site:laura.fi/en/vacancies/ OR site:euraxess.ec.europa.eu/jobs/ 2027 January OR February media OR design OR electronics OR robotics OR acoustics OR AI OR sensor",
       "ts": "2026-12-31T11:04:05Z"
@@ -199,6 +163,42 @@
     {
       "query": "site:queensu.ca OR site:ucalgary.ca OR site:mun.ca OR site:usask.ca OR site:concordia.ca 2027 technician OR technologist OR coordinator OR specialist makerspace OR fabrication OR electronics OR media OR audio",
       "ts": "2027-01-02T03:03:30Z"
+    },
+    {
+      "query": "site:hkw.de OR site:kampnagel.de OR site:hcu-hamburg.de OR site:hochschule-trier.de OR site:h-brs.de Stellenausschreibung OR Stelle 2027 Elektronik OR Medien OR Design OR FabLab OR Werkstatt OR Veranstaltungstechnik",
+      "ts": "2027-01-02T11:12:00Z"
+    },
+    {
+      "query": "site:rwth-aachen.de OR site:dfki.de OR site:uni-ulm.de OR site:uni-wuerzburg.de OR site:uni-oldenburg.de Stellenausschreibung 2027 Elektronik OR Sensorik OR Robotik OR KI OR Audio OR HCI OR Prototyping",
+      "ts": "2027-01-02T11:12:00Z"
+    },
+    {
+      "query": "site:mau.se OR site:bth.se OR site:ruc.dk OR site:helsinki.fi OR site:utu.fi vacancy OR PhD OR engineer OR technician 2027 robotics OR electronics OR interaction OR media OR sound OR AI",
+      "ts": "2027-01-02T11:12:00Z"
+    },
+    {
+      "query": "site:banffcentre.ca OR site:sheridancollege.ca OR site:nscad.ca OR site:concordia.ca OR site:yorku.ca 2027 technician OR technologist OR specialist OR instructor OR residency media OR fabrication OR audio OR electronics OR creative",
+      "ts": "2027-01-02T11:12:00Z"
+    },
+    {
+      "query": "site:rwth-aachen.de V000011616 OR V000011587 Bewerbungsfrist OR Frist OR 2027",
+      "ts": "2027-01-02T11:12:15Z"
+    },
+    {
+      "query": "site:bth.se distributed radar systems PhD requirements OR site:mau.se lediga jobb OR vacancy 2027 media OR interaction OR AI",
+      "ts": "2027-01-02T11:12:15Z"
+    },
+    {
+      "query": "site:igd.fraunhofer.de OR site:idmt.fraunhofer.de OR site:iis.fraunhofer.de OR site:hhi.fraunhofer.de OR site:dfki.de 2027 Stelle OR job Elektronik OR Audio OR XR OR Graphics OR KI OR Sensorik",
+      "ts": "2027-01-02T11:12:15Z"
+    },
+    {
+      "query": "site:sheridancollege.ca OR site:senecapolytechnic.ca OR site:ontariotechu.ca OR site:trentu.ca OR site:brocku.ca 2027 technician OR technologist OR lab OR media OR electronics OR fabrication",
+      "ts": "2027-01-02T11:12:15Z"
+    },
+    {
+      "query": "site:.edu 2027 makerspace OR fabrication lab OR physical computing OR creative technology technician OR manager OR specialist",
+      "ts": "2027-01-02T11:12:15Z"
     }
   ],
   "seen_external_urls": [
@@ -346,6 +346,8 @@
     "https://www.oru.se/english/career/available-positions/job/?jid=20260373",
     "https://web103.reachmee.com/ext/I003/583/job?site=6&lang=UK&validator=e4575239eb8c0828707e2b716f86c5f8&job_id=10846",
     "https://www.jobbnorge.no/en/available-jobs/job/312982/two-phd-candidates-in-machine-learning-for-trustworthy-distributed-decision-making",
-    "https://www.jobs.tu-berlin.de/stellenausschreibungen/209241"
+    "https://www.jobs.tu-berlin.de/stellenausschreibungen/209241",
+    "https://www.rwth-aachen.de/cms/root/wir/karriere/rwth-jobportal/~kbag/details/?file=V000011616",
+    "https://www.bth.se/english/vacancies/job/phd-student-in-signal-processing-with-a-focus-on-distributed-radar-systems-karlskrona"
   ]
 }

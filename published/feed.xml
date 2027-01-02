@@ -3,7 +3,7 @@
   <id>https://github.com/feed.xml</id>
   <title>KunstTech Jobs — Art &amp; Media University Tech Positions</title>
   <subtitle>New Media Art, Creative Technologies, Electronics Workshops, AI in Art &amp; Tech/Design positions across 86 monitored art, design, film, and media universities plus proactive international discoveries.</subtitle>
-  <updated>2027-01-02T03:04:12Z</updated>
+  <updated>2027-01-02T11:13:15Z</updated>
   <link href="https://github.com/" rel="alternate" />
   <link href="https://github.com/feed.xml" rel="self" />
   <entry>
@@ -340,18 +340,6 @@
     </author>
     <category term="electronics_workshops" />
     <summary>Original: Postdoctoral position in Electrical Engineering with focus on radio-based sensing and positioning (PA2026/3533) | Location: Malmö / Lund | Postdoctoral research at Lund University LTH on distributed radio sensing, environment mapping, and hardware testbeds.</summary>
-  </entry>
-  <entry>
-    <id>urn:art-uni-jobs-de:98285a615652fb8f</id>
-    <title>[NO · NTNU Trondheim] Postdoctoral Fellow in Underwater Robotic Perception and Autonomy</title>
-    <link href="https://www.jobbnorge.no/en/available-jobs/job/312833/postdoctoral-fellow-in-underwater-robotic-perception-and-autonomy" rel="alternate" />
-    <updated>2026-12-30T11:15:26Z</updated>
-    <author>
-      <name>NTNU – Trondheim Academy of Fine Art &amp; Department of Design</name>
-    </author>
-    <category term="electronics_workshops" />
-    <category term="ai_in_art" />
-    <summary>Original: Postdoctoral Fellow in Underwater Robotic Perception and Autonomy (jobbnorge.no) | Location: Trondheim | Deadline: 2027-01-01 | Postdoctoral fellowship at NTNU Department of Marine Technology on robotic perception and autonomous sensing.</summary>
   </entry>
   <entry>
     <id>urn:art-uni-jobs-de:b308edd90bdf4069</id>
@@ -983,5 +971,17 @@
     <category term="creative_tech" />
     <category term="tech_and_design" />
     <summary>Proactive discovery | Location: Gothenburg | Pay grade: 35,725 SEK/mo | Deadline: 2027-02-01 | Fully funded 4-year PhD position designing and evaluating interactive digital-twin human-machine interfaces and demonstrators.</summary>
+  </entry>
+  <entry>
+    <id>urn:art-uni-jobs-de:77856e5ef6a27d23</id>
+    <title>[SE · Luleå Univ. of Tech] PhD Student in Robotics and Artificial Intelligence</title>
+    <link href="https://web103.reachmee.com/ext/I003/583/job?job_id=10837&amp;lang=UK&amp;site=6&amp;validator=e4575239eb8c0828707e2b716f86c5f8" rel="alternate" />
+    <updated>2026-12-24T19:08:51Z</updated>
+    <author>
+      <name>Luleå University of Technology</name>
+    </author>
+    <category term="ai_in_art" />
+    <category term="electronics_workshops" />
+    <summary>Proactive discovery | Location: Luleå | Deadline: 2027-01-11 | 4-year PhD in spatial and physical AI, multi-sensor fusion, active perception, and autonomous field robotics.</summary>
   </entry>
 </feed>
